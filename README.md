@@ -1,2 +1,40 @@
-# passive-income-etf-summaries
-Summaries of high-yield and covered call ETFs discussed in Passive Income Investing transcripts, extracted from Google Drive folder.
+# Passive Income Investing ETF Summaries
+
+This repository contains detailed summaries of high-yield and covered call ETFs discussed across the transcripts in the "Passive Income Investing" Google Drive folder. The summaries are derived from the YouTube channel content focused on income-oriented investing, primarily for Canadian investors, covering funds from Hamilton, YieldMax, NEOS, Purpose, Brompton, Harvest, JPMorgan, and others.
+
+The channel emphasizes total return (income + capital appreciation), NAV stability, distribution sustainability, leverage strategies (often 25%), and comparisons to pure index ETFs like the S&P 500 or TSX.
+
+## Most Discussed Funds (Ranked by Frequency of Mentions and Dedicated Videos)
+
+1. **[HYLD](HYLD.md)** - Hamilton Enhanced U.S. Covered Call ETF (Most talked about)
+2. **[HDIV](HDIV.md)** - Hamilton Enhanced Canadian Covered Call ETF
+3. **[JEPI / JEPQ](JEPI-JEPQ.md)** - JPMorgan Equity Premium Income ETFs
+4. **[TSLY / YieldMax series](TSLY.md)** - YieldMax Option Income ETFs (single-stock and others)
+5. **[SPYI](SPYI.md)** - NEOS S&P 500 High Income ETF
+6. **[BTCI](BTCI.md)** - NEOS Bitcoin High Income ETF
+7. **[TSPY](TSPY.md)** - TappAlpha S&P 500 Covered Call ETF
+8. **[YTSL](YTSL.md)** - Purpose Tesla Yield Shares
+9. Additional funds: BMAX, PAYU/PAYI, KLIP, BIGY, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
+
+## Key Themes Across Transcripts
+
+- **NAV Erosion Concerns**: High yields can come from return of capital or capped upside; 25% leverage is used to offset the yield-return trade-off and aim for index-like total returns.
+- **Canadian Tax Efficiency**: Many CAD-listed funds are preferred for TFSA/RRSP; U.S.-listed ones have withholding tax implications.
+- **Distribution Increases**: Frequent positive updates on dividend raises for Hamilton funds (HYLD, HDIV, etc.).
+- **Portfolio Role**: Core income generators for passive income, complementary to growth holdings, with monthly or weekly payouts.
+- **Risks**: Concentration in tech/single stocks for some, leverage amplifies downside, options strategies underperform in strong bull markets.
+
+**Disclaimer**: These summaries are educational extractions from public transcripts. Not financial advice. Always verify with official fund documents, prospectus, and consult a qualified advisor. Data is as discussed in the videos (circa 2021-2025).
+
+## Full List of Individual Summaries
+
+- [HYLD.md](HYLD.md)
+- [HDIV.md](HDIV.md)
+- [JEPI-JEPQ.md](JEPI-JEPQ.md)
+- [TSLY.md](TSLY.md)
+- [SPYI.md](SPYI.md)
+- [BTCI.md](BTCI.md)
+- [TSPY.md](TSPY.md)
+- [YTSL.md](YTSL.md)
+
+More summaries can be added as additional transcripts are processed.
