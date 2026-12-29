@@ -4,40 +4,62 @@ This repository contains detailed summaries of high-yield and covered call ETFs 
 
 The channel emphasizes total return (income + capital appreciation), NAV stability, distribution sustainability, leverage strategies (often 25%), and comparisons to pure index ETFs like the S&P 500 or TSX.
 
-## Most Discussed Funds (Ranked by Frequency of Mentions and Dedicated Videos)
+## Funds by Category
 
-1. **[HYLD](HYLD.md)** - Hamilton Enhanced U.S. Covered Call ETF (Most talked about)
-2. **[HDIV](HDIV.md)** - Hamilton Enhanced Canadian Covered Call ETF
-3. **[JEPI / JEPQ](JEPI-JEPQ.md)** - JPMorgan Equity Premium Income ETFs
-4. **[TSLY / YieldMax series](TSLY.md)** - YieldMax Option Income ETFs (single-stock and others)
-5. **[SPYI](SPYI.md)** - NEOS S&P 500 High Income ETF
-6. **[BTCI](BTCI.md)** - NEOS Bitcoin High Income ETF
-7. **[TSPY](TSPY.md)** - TappAlpha S&P 500 Covered Call ETF
-8. **[YTSL](YTSL.md)** - Purpose Tesla Yield Shares
-9. **[HHIS](HHIS.md)** - Harvest Diversified High Income Shares ETF (1,608 mentions)
-10. **[QQCL](QQCL.md)** - Global X Enhanced Nasdaq-100 Covered Call ETF (766 mentions)
-11. **[USCL](USCL.md)** - Global X Enhanced S&P 500 Covered Call ETF (711 mentions)
-12. **[BIGY](BIGY.md)** - Evolve Ultra Yield U.S. covered call ETF, 33% leverage (651 mentions)
-13. **[QYLD](QYLD.md)** - Global X Nasdaq 100 Covered Call ETF, U.S.-listed (628 mentions)
-14. **[MSTE](MSTE.md)** - Harvest Strategy Enhanced High Income Shares ETF, leveraged single-stock covered calls on MSTR (624 mentions)
-15. **[QQQY](QQQY.md)** - Two funds share this ticker: Evolve NASDAQ Technology Enhanced Yield Index Fund (Canada) and Defiance NASDAQ 100 Enhanced Option Income ETF (U.S.) (519 mentions)
-16. **[HDIF](HDIF.md)** - Harvest Diversified Monthly Income ETF, all-in-one of Harvest covered call ETFs, 25% leverage (428 mentions)
-17. **[BMAX](BMAX.md)** - Brompton Enhanced Multi-Asset Income ETF, about 70% covered call equity ETFs and 30% fixed income, 33% leverage (352 mentions)
-18. **[QDTE](QDTE.md)** - Roundhill Innovation-100 0DTE Covered Call Strategy ETF, U.S.-listed Nasdaq-100 daily covered calls with weekly distributions (331 mentions)
-19. **[MSTY](MSTY.md)** - YieldMax MSTR covered call ETF, U.S.-listed unleveraged single-stock income on Strategy (Harvest has a separate Canadian ETF with the same ticker) (319 mentions)
-20. **[YMAX](YMAX.md)** - YieldMax Universe Fund of Option Income ETFs, U.S.-listed equal-weighted fund of funds (312 mentions)
-21. **[HHL](HHL.md)** - Harvest Healthcare Leaders Income ETF, 20 large healthcare companies with partial covered calls (251 mentions)
-22. **[QQQI](QQQI.md)** - NEOS Nasdaq-100 covered call ETF, U.S.-listed, rules-based monthly index calls (244 mentions)
-23. **[HHIC](HHIC.md)** - Harvest Canadian High Income Shares ETF, concentrated Canadian stocks with covered calls and 25% leverage (240 mentions)
-24. **[HMAX](HMAX.md)** - Hamilton Canadian Financials Yield Maximizer ETF, at-the-money covered calls with no leverage (237 mentions)
-25. **[QMAX](QMAX.md)** - Hamilton Technology Yield Maximizer ETF, equal-weighted U.S. technology stocks with partial at-the-money covered calls (169 mentions)
-26. **[KLIP](KLIP.md)** - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (151 mentions)
-27. **[UMAX](UMAX.md)** - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
-28. **[SMAX](SMAX.md)** - Hamilton U.S. Equity Yield Maximizer ETF, 25 equal-weighted large-cap U.S. stocks with partial at-the-money covered calls and no leverage (102 mentions)
-29. **[PAYU / PAYI](PAYU-PAYI.md)** - Brompton U.S. Equity HighPay ETF and Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call funds paying twice monthly (77 mentions: 54 PAYU + 23 PAYI)
-30. Additional funds: PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
+**How funds are ranked**: within each category, funds are ordered by cleaned case-insensitive mention counts across all 867 Passive Income Investing transcripts. Tickers are counted only where they refer to a real fund, based on fund-related context (such as ETF, issuer, distribution, yield, or nearby fund tickers). Ambiguous transcription aliases, including "clip" for KLIP and "pay you" for PAYU, were checked for context; ordinary-word uses, runs of repeated garbled captions, and known references to a different fund were removed. Most distinct tickers were already unambiguous. Weekly portfolio-update videos repeat holdings and therefore inflate these counts. Funds sharing a file are listed separately when they fall into different categories; those files are linked from both categories.
 
-**How the added funds are ranked**: funds added after the original eight are ordered by case-insensitive ticker mention counts across all 867 Passive Income Investing transcripts. Weekly portfolio-update videos repeat holdings and therefore inflate these counts. The original top eight keep their earlier ordering.
+## Diversified (分散型)
+
+Broad index, multi-asset, or many-company funds, including broad fund-of-funds.
+
+1. **[HYLD](HYLD.md)** - Hamilton Enhanced U.S. Covered Call ETF (1,879 mentions)
+2. **[HDIV](HDIV.md)** - Hamilton Enhanced Canadian Covered Call ETF (1,446 mentions)
+3. **[USCL](USCL.md)** - Global X Enhanced S&P 500 Covered Call ETF (711 mentions)
+4. **[JEPI](JEPI-JEPQ.md)** - JPMorgan Equity Premium Income ETF, S&P 500-style U.S. stocks with an income overlay (452 mentions)
+5. **[HDIF](HDIF.md)** - Harvest Diversified Monthly Income ETF, all-in-one of Harvest covered call ETFs, 25% leverage (417 mentions)
+6. **[BMAX](BMAX.md)** - Brompton Enhanced Multi-Asset Income ETF, about 70% covered call equity ETFs and 30% fixed income, 33% leverage (353 mentions)
+7. **[YMAX](YMAX.md)** - YieldMax Universe Fund of Option Income ETFs, U.S.-listed equal-weighted fund of funds (312 mentions)
+8. **[SPYI](SPYI.md)** - NEOS S&P 500 High Income ETF (118 mentions)
+9. **[TSPY](TSPY.md)** - TappAlpha S&P 500 Covered Call ETF (76 mentions)
+
+## Concentrated diversified (集中型分散)
+
+Several stocks, concentrated in a few mega-caps, a narrow index such as the Nasdaq-100, or a portfolio of roughly 10–25 stocks.
+
+1. **[HHIS](HHIS.md)** - Harvest Diversified High Income Shares ETF (1,609 mentions)
+2. **[QQCL](QQCL.md)** - Global X Enhanced Nasdaq-100 Covered Call ETF (766 mentions)
+3. **[BIGY](BIGY.md)** - Evolve Ultra Yield U.S. covered call ETF, 33% leverage (643 mentions)
+4. **[QYLD](QYLD.md)** - Global X Nasdaq 100 Covered Call ETF, U.S.-listed (628 mentions)
+5. **[QDTE](QDTE.md)** - Roundhill Innovation-100 0DTE Covered Call Strategy ETF, U.S.-listed Nasdaq-100 daily covered calls with weekly distributions (331 mentions)
+6. **[JEPQ](JEPI-JEPQ.md)** - JPMorgan Nasdaq Equity Premium Income ETF, Nasdaq-100-focused income strategy (310 mentions)
+7. **[QQQI](QQQI.md)** - NEOS Nasdaq-100 covered call ETF, U.S.-listed, rules-based monthly index calls (244 mentions)
+8. **[HHIC](HHIC.md)** - Harvest Canadian High Income Shares ETF, concentrated Canadian stocks with covered calls and 25% leverage (240 mentions)
+9. **[SMAX](SMAX.md)** - Hamilton U.S. Equity Yield Maximizer ETF, 25 equal-weighted large-cap U.S. stocks with partial at-the-money covered calls and no leverage (102 mentions)
+10. **[PAYU](PAYU-PAYI.md)** - Brompton U.S. Equity HighPay ETF, leveraged active covered call fund paying twice monthly (57 mentions)
+
+## Sector specific (行业型)
+
+Funds focused on a single sector, industry, or asset theme.
+
+1. **[QQQY (Evolve)](QQQY.md)** - Evolve NASDAQ Technology Enhanced Yield Index Fund (Canada), technology stocks of the Nasdaq-100; the same file also covers Defiance QQQY, a U.S. Nasdaq-100 option-income fund (519 mentions)
+2. **[HHL](HHL.md)** - Harvest Healthcare Leaders Income ETF, 20 large healthcare companies with partial covered calls (251 mentions)
+3. **[HMAX](HMAX.md)** - Hamilton Canadian Financials Yield Maximizer ETF, at-the-money covered calls with no leverage (237 mentions)
+4. **[QMAX](QMAX.md)** - Hamilton Technology Yield Maximizer ETF, equal-weighted U.S. technology stocks with partial at-the-money covered calls (169 mentions)
+5. **[KLIP](KLIP.md)** - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (135 mentions)
+6. **[UMAX](UMAX.md)** - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
+7. **[BTCI](BTCI.md)** - NEOS Bitcoin High Income ETF (84 mentions)
+8. **[PAYI](PAYU-PAYI.md)** - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
+
+Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
+
+## 单股备兑（不再新增）/ Single-stock covered call (no new additions)
+
+Existing summaries retained for reference; no new single-stock option-income ETFs will be added.
+
+1. **[TSLY / YieldMax series](TSLY.md)** - YieldMax Option Income ETFs (single-stock and others) (751 mentions)
+2. **[MSTE](MSTE.md)** - Harvest Strategy Enhanced High Income Shares ETF, leveraged single-stock covered calls on MSTR (624 mentions)
+3. **[MSTY](MSTY.md)** - YieldMax MSTR covered call ETF, U.S.-listed unleveraged single-stock income on Strategy (Harvest has a separate Canadian ETF with the same ticker) (318 mentions)
+4. **[YTSL](YTSL.md)** - Purpose Tesla Yield Shares (89 mentions)
 
 ## Key Themes Across Transcripts
 
@@ -49,27 +71,22 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 
 **Disclaimer**: These summaries are educational extractions from public transcripts. Not financial advice. Always verify with official fund documents, prospectus, and consult a qualified advisor. Data is as discussed in the videos (circa 2021-2025).
 
+> 信息整理，不是买卖建议
+
 ## Full List of Individual Summaries
 
 - [HYLD.md](HYLD.md)
-- [HDIV.md](HDIV.md)
-- [JEPI-JEPQ.md](JEPI-JEPQ.md)
-- [TSLY.md](TSLY.md)
-- [SPYI.md](SPYI.md)
-- [BTCI.md](BTCI.md)
-- [TSPY.md](TSPY.md)
-- [YTSL.md](YTSL.md)
 - [HHIS.md](HHIS.md)
+- [HDIV.md](HDIV.md)
 - [QQCL.md](QQCL.md)
 - [USCL.md](USCL.md)
 - [BIGY.md](BIGY.md)
 - [QYLD.md](QYLD.md)
-- [MSTE.md](MSTE.md)
 - [QQQY.md](QQQY.md)
+- [JEPI-JEPQ.md](JEPI-JEPQ.md)
 - [HDIF.md](HDIF.md)
 - [BMAX.md](BMAX.md)
 - [QDTE.md](QDTE.md)
-- [MSTY.md](MSTY.md)
 - [YMAX.md](YMAX.md)
 - [HHL.md](HHL.md)
 - [QQQI.md](QQQI.md)
@@ -78,7 +95,14 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 - [QMAX.md](QMAX.md)
 - [KLIP.md](KLIP.md)
 - [UMAX.md](UMAX.md)
+- [SPYI.md](SPYI.md)
 - [SMAX.md](SMAX.md)
+- [BTCI.md](BTCI.md)
+- [TSPY.md](TSPY.md)
 - [PAYU-PAYI.md](PAYU-PAYI.md)
+- [TSLY.md](TSLY.md)
+- [MSTE.md](MSTE.md)
+- [MSTY.md](MSTY.md)
+- [YTSL.md](YTSL.md)
 
 More summaries can be added as additional transcripts are processed.
