@@ -66,6 +66,7 @@ Concentrated diversified funds whose official site or ETF Facts states fund-leve
 6. **[ECHI](ECHI.md)** 🇨🇦 - Ninepoint Enhanced Canadian HighShares ETF, yield-weighted portfolio of Canadian single-stock covered call ETFs with up to 25% leverage — leverage up to 25%, [Ninepoint ECHI fund page](https://www.ninepoint.com/funds/ninepoint-enhanced-canadian-highshares-etf/) (206 mentions)
 7. **[QDAY](QDAY.md)** 🇨🇦 - Hamilton Enhanced Technology DayMAX ETF, U.S. big-tech stocks plus leveraged Nasdaq-100 exposure with daily call options and semi-monthly distributions (borderline: technology focused) — leverage 25%, [Hamilton QDAY fund page](https://hamiltonetfs.com/etf/qday/) (90 mentions)
 8. **[PAYU](PAYU-PAYI.md)** 🇨🇦 - Brompton U.S. Equity HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYU fund page](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) (57 mentions)
+9. **[YMAG](YMAG.md)** 🇨🇦 - Purpose Tech Innovators Yield Shares ETF, Canadian-listed technology and innovation basket with covered calls (separate from the U.S. YieldMax fund with the same ticker) — leverage up to 25%, [Purpose YMAG fund page](https://www.purposeinvest.com/funds/tech-innovators-yield-shares-purpose-etf) (52 mentions)
 
 ## Sector specific (行业型)
 
@@ -195,6 +196,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [EMAX.md](EMAX.md)
 - [MREL.md](MREL.md)
 - [UTES.md](UTES.md)
+- [YMAG.md](YMAG.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
