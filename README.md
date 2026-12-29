@@ -132,9 +132,10 @@ Sector-specific funds whose official site or ETF Facts states fund-level borrowi
 12. **[CBNK](CBNK.md)** 🇨🇦 - Mulvihill Canadian Bank Enhanced Yield ETF, Big Six Canadian banks with about 25% leverage and option writing mainly on the leveraged portion — leverage 25%, up to 25% per investor presentation, [Mulvihill CBNK fact sheet](https://www.mulvihill.com/fact_sheets/Fact_Sheet_CBNK.pdf) (84 mentions)
 13. **[UTES](UTES.md)** 🇨🇦 - Evolve Canadian Utilities Enhanced Yield Index Fund, ten Canadian utilities, telecom and pipeline companies with covered calls — leverage up to 25%, [Evolve UTES fund page](https://evolveetfs.com/product/utes/) (74 mentions)
 14. **[HTAE](HTAE.md)** 🇨🇦 - Harvest Tech Leaders Enhanced Income ETF, leveraged exposure to Harvest's technology covered call fund — leverage 约 25%, [Harvest HTAE fund page](https://harvestportfolios.com/etf/htae/) (66 mentions)
-15. **[HUTE](HUTE.md)** 🇨🇦 - Harvest Utilities Leaders Enhanced Income ETF, leveraged global utilities covered call fund holding HUTL — leverage 约 25%, [Harvest HUTE fund page](https://harvestportfolios.com/etf/hute/) (60 mentions)
-16. **[BCCL](BCCL.md)** 🇨🇦 - Global X Enhanced Bitcoin Covered Call ETF, leveraged Bitcoin exposure through BCCC with semi-monthly distributions — leverage 约 25% (1.25x), [Global X BCCL fund page](https://www.globalx.ca/product/bccl) (55 mentions)
-17. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYI fund page](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) (23 mentions)
+15. **[BDAY](BDAY.md)** 🇨🇦 - Hamilton Enhanced Bitcoin DayMAX ETF, Bitcoin through IBIT plus leveraged Nasdaq-100 exposure with daily call options and semi-monthly distributions — leverage 25%, [Hamilton BDAY fund page](https://hamiltonetfs.com/etf/bday/) (66 mentions)
+16. **[HUTE](HUTE.md)** 🇨🇦 - Harvest Utilities Leaders Enhanced Income ETF, leveraged global utilities covered call fund holding HUTL — leverage 约 25%, [Harvest HUTE fund page](https://harvestportfolios.com/etf/hute/) (60 mentions)
+17. **[BCCL](BCCL.md)** 🇨🇦 - Global X Enhanced Bitcoin Covered Call ETF, leveraged Bitcoin exposure through BCCC with semi-monthly distributions — leverage 约 25% (1.25x), [Global X BCCL fund page](https://www.globalx.ca/product/bccl) (55 mentions)
+18. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYI fund page](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) (23 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 
@@ -249,6 +250,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [CDAY.md](CDAY.md)
 - [QMVP.md](QMVP.md)
 - [SDAY.md](SDAY.md)
+- [BDAY.md](BDAY.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
