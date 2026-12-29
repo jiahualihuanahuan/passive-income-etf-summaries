@@ -66,10 +66,11 @@ Funds focused on a single sector, industry, or asset theme.
 10. **[HTA](HTA.md)** 🇨🇦 - Harvest Tech Leaders Income ETF, 20 equal-weighted large technology companies with active covered calls and no leverage (160 mentions)
 11. **[TXF](TXF.md)** 🇨🇦 - CI Tech Giants Covered Call ETF, equal-weighted large North American technology companies with covered calls and no leverage (157 mentions)
 12. **[GLCC](GLCC.md)** 🇨🇦 - Global X Gold Producer Equity Covered Call ETF, large North American-listed gold producers with dynamic covered calls and no leverage (148 mentions)
-13. **[KLIP](KLIP.md)** 🇺🇸 - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (135 mentions)
-14. **[UMAX](UMAX.md)** 🇨🇦 - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
-15. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
-16. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
+13. **[ZWU](ZWU.md)** 🇨🇦 - BMO Covered Call Utilities ETF, North American utilities, telecom and pipeline companies with dynamic covered calls (146 mentions)
+14. **[KLIP](KLIP.md)** 🇺🇸 - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (135 mentions)
+15. **[UMAX](UMAX.md)** 🇨🇦 - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
+16. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
+17. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 
@@ -136,6 +137,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [ZWC.md](ZWC.md)
 - [TXF.md](TXF.md)
 - [GLCC.md](GLCC.md)
+- [ZWU.md](ZWU.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
