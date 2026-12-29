@@ -60,10 +60,11 @@ Funds focused on a single sector, industry, or asset theme.
 6. **[BTCY](BTCY.md)** 🇨🇦 - Purpose Bitcoin Yield ETF, Bitcoin exposure through Purpose Bitcoin ETFs with covered calls and up to 25% leverage (187 mentions)
 7. **[QMAX](QMAX.md)** 🇨🇦 - Hamilton Technology Yield Maximizer ETF, equal-weighted U.S. technology stocks with partial at-the-money covered calls (169 mentions)
 8. **[ENCC](ENCC.md)** 🇨🇦 - Global X Canadian Oil and Gas Equity Covered Call ETF, equal-weighted large Canadian oil and gas producers and pipelines with dynamic covered calls and no leverage (167 mentions)
-9. **[KLIP](KLIP.md)** 🇺🇸 - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (135 mentions)
-10. **[UMAX](UMAX.md)** 🇨🇦 - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
-11. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
-12. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
+9. **[HFIN](HFIN.md)** 🇨🇦 - Hamilton Enhanced Canadian Financials ETF, equal-weight 12 largest Canadian financial companies (banks, insurers, asset managers) with 25% leverage and no covered calls (167 mentions)
+10. **[KLIP](KLIP.md)** 🇺🇸 - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (135 mentions)
+11. **[UMAX](UMAX.md)** 🇨🇦 - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
+12. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
+13. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 
@@ -92,6 +93,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 
 - [HYLD.md](HYLD.md)
 - [HHIS.md](HHIS.md)
+- [HFIN.md](HFIN.md)
 - [HDIV.md](HDIV.md)
 - [QQCL.md](QQCL.md)
 - [USCL.md](USCL.md)
