@@ -1,47 +1,75 @@
 # MREL - Middlefield Real Estate Dividend ETF
 
-**Ticker**: MREL 🇨🇦  
-**Provider**: Middlefield Limited  
-**Launch**: official inception date April 20, 2011  
-**Focus**: Actively managed, unleveraged real estate portfolio without covered calls; monthly distributions  
+**代码 / Ticker**: MREL 🇨🇦  
+**发行商 / Provider**: Middlefield Limited  
+**成立 / Launch**: 2011 年 4 月 20 日（官网成立日期）  
+**定位 / Focus**: 主动管理、不加杠杆、不卖备兑期权的房地产组合；每月派息  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+MREL 是 Middlefield 发行的主动管理房地产 ETF，持有北美房地产投资信托（REIT），不卖备兑看涨期权，不加杠杆，每月派息。
 
-- Adrian described MREL as a diversified REIT ETF from Middlefield that actively selects REITs rather than tracking an index. — *"Top Performing Canadian REIT ETF? It's not VRE or XRE! Get Higher Returns & Yield with MREL & RS"* [00:01:33], [00:05:25], [00:05:36]
-- He said MREL uses no covered calls and is simply a collection of REITs. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:46:46]
-- Middlefield's representative said the fund holds data center and cell tower REITs, U.S.-listed areas with more developed option markets where he could choose to start writing options. — *"REITs: Huge Opportunity in Real Estate! Covered Call REIT ETF?! MREL vs RS - Q&A w/Middlefield"* [00:20:08], [00:20:21]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- Adrian said MREL owns REITs across North America, including residential, industrial, retail, specialized office and healthcare, mainly in the U.S. and Canada with a small amount elsewhere. — *"Canadian GIC Rates Rising: 4 Reasons Why GICs are Bad Investments. Here are some Alternatives…"* [00:12:45], [00:12:55], [00:13:13]
-- Looking at the fund's breakdown, he identified multifamily residential and industrial REITs as its two top real estate sectors at the time. — *"REITs: Huge Opportunity in Real Estate! Covered Call REIT ETF?! MREL vs RS - Q&A w/Middlefield"* [00:09:47], [00:10:00]
-- He compared it with RS, Middlefield's real estate split fund, which holds many of the same REITs but fewer names. — *"Canadian Real Estate REITs + Enbridge (ENS) Q&A w/ Middlefield CEO | RS & ENS Dividend Increase?"* [00:16:14]
+- 主持人把 MREL 描述为 Middlefield 的分散型 REIT ETF，主动挑选 REIT，而不是跟踪指数。
+- 他说 MREL 不使用备兑期权，只是一组 REIT。
+- Middlefield 代表表示，基金持有数据中心和信号塔 REIT，这些是在美国上市、期权市场更成熟的领域，他可以选择开始在这些持仓上卖出期权。
+- 主持人说 MREL 持有北美各地的 REIT，包括住宅、工业、零售、专业办公和医疗保健，主要在美国和加拿大，其他地区占少量。官网截至 2026 年 11 月 30 日的地域分布为加拿大 74.7%、美国 23.9%、国际 1.4%。
+- 主持人查看基金分布时，认为当时多户住宅和工业 REIT 是其最大的两个房地产板块。官网截至 2026 年 11 月 30 日的数据显示零售 REIT 23.1%、工业 REIT 18.4%、多户住宅 REIT 16.7%，两者日期不同。
 
-## Role in a Portfolio
+### 期权操作
 
-- MREL was presented as the option for investors who want real estate but are hesitant to own the split fund RS. — *"Income-Oriented Fund Managers EP3: Middlefield | Real Estate Experts | Split Share Funds: ENS RS"* [00:10:33], [00:21:25], [00:21:36]; *"Canadian GIC Rates Rising: 4 Reasons Why GICs are Bad Investments. Here are some Alternatives…"* [00:12:34]
-- Adrian said he would consider MREL for a 5% to 10% real estate allocation. — *"Top Canadian Listed ETFs for Maximum Long Term GROWTH & Total Return"* [00:12:04]
-- He said he keeps MREL on his watchlist as an unleveraged reference for RS, looking for occasions when MREL rises and RS does not. — *"My $1.55 Million Stock Portfolio Unveiled | $22,626/Month Passive Income - Monthly UPDATE #38"* [00:11:54], [00:12:04], [00:12:16]
+- 不卖备兑看涨期权。官网未列出期权头寸。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- Adrian called MREL his preferred real estate ETF over the index-based XRE and VRE, citing his trust in Middlefield and its CEO. — *"Income-Oriented Fund Managers EP3: Middlefield | Real Estate Experts | Split Share Funds: ENS RS"* [00:10:33], [00:10:43], [00:10:57]
-- In July 2024 he said MREL had beaten VRE, XRE and ZRE over the previous ten years, making it suitable for investors who did not want to pick individual REITs. — *"July 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.51 (Canada)"* [00:16:58], [00:17:09], [00:17:22]
-- In another video, when the yield was above 7% after price pressure, the discussion described MREL as a good entry point. — *"REITs: Huge Opportunity in Real Estate! Covered Call REIT ETF?! MREL vs RS - Q&A w/Middlefield"* [00:21:10]
+- 不加杠杆。官网未列出杠杆。
 
-## History and Changes
+### 再平衡与选股
 
-- Adrian said the fund previously traded under the ticker IDR before Middlefield changed several of its symbols. — *"Top Performing Canadian REIT ETF? It's not VRE or XRE! Get Higher Returns & Yield with MREL & RS"* [00:05:12], [00:05:25]; *"Canadian Real Estate REITs + Enbridge (ENS) Q&A w/ Middlefield CEO | RS & ENS Dividend Increase?"* [00:06:18]
-- Middlefield's CEO said that during the 2022 REIT selloff the fund's price fell while he was not prepared to reduce the distribution, because the aim was stable distributions. — *"Canadian Real Estate REITs + Enbridge (ENS) Q&A w/ Middlefield CEO | RS & ENS Dividend Increase?"* [00:12:27], [00:12:54]
-- Over a long period starting with years of available data, Adrian said MREL ranked first among the REIT funds he compared, although all REIT funds lagged the broader benchmark he showed. — *"9 Assets I Will NEVER Invest In (As a Long Term Investor)"* [00:17:51], [00:17:57], [00:18:04], [00:18:37]
+- 主动选股。视频没有进一步讨论再平衡方法。
 
-## Risks
+### 派息政策
 
-- MREL has a higher management fee than index-based REIT ETFs because it is actively managed. Adrian cited 0.75%. — *"Top Performing Canadian REIT ETF? It's not VRE or XRE! Get Higher Returns & Yield with MREL & RS"* [00:05:36], [00:05:50]; *"Canadian Real Estate REITs + Enbridge (ENS) Q&A w/ Middlefield CEO | RS & ENS Dividend Increase?"* [00:06:35], [00:06:49]
-- The fund can fall with the REIT sector, as in 2022. — *"Canadian Real Estate REITs + Enbridge (ENS) Q&A w/ Middlefield CEO | RS & ENS Dividend Increase?"* [00:12:27]
-- In August and October 2026, Adrian said he personally was not a fan of real estate because it had not beaten the S&P 500, even though MREL remained ahead of other REIT funds. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:27:02]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:48:03], [00:48:13]
+- 每月派息。Middlefield CEO 表示，2022 年 REIT 抛售期间基金价格下跌，但他不准备降低派息，因为目标是保持派息稳定。
+
+### 费用
+
+- 管理费 0.75%，与官网一致。主持人说他找不到 MER，推测为 0.80% 或 0.85%；Middlefield 2026 年 4 月 27 日的 ETF Facts 列出的 MER 为 1.07%。
+
+## 优点
+
+- 主持人称 MREL 是他偏好的房地产 ETF，优于基于指数的 XRE 和 VRE，理由是他信任 Middlefield 及其 CEO。
+- 2024 年 7 月他说，过去十年 MREL 跑赢 VRE、XRE 和 ZRE，适合不想自己挑选 REIT 的投资者。
+- 在一段较长的可比较期间内，主持人说 MREL 在他比较的 REIT 基金中排名第一，尽管所有 REIT 基金都落后于他展示的更广泛基准。
+- 另一次讨论中，价格承压后收益率超过 7%，讨论认为 MREL 是不错的入场点。官网列出的年度分配收益率为 7.0%（按 2026 年 11 月 30 日净值计算）。
+
+## 缺点 / 风险
+
+- **费用较高**：因为主动管理，管理费高于基于指数的 REIT ETF。主持人提到 0.75%。
+- **行业下跌**：基金会随 REIT 行业下跌，例如 2022 年。
+- **长期落后大盘**：2026 年 8 月和 10 月，主持人说他个人不太喜欢房地产，因为它没有跑赢标普 500，尽管 MREL 仍领先于其他 REIT 基金。
+
+## 视频内容总结
+
+### 历史变动
+
+- 主持人说基金以前的代码是 IDR，后来 Middlefield 更改了旗下多个基金的代码。
+
+### 与其他基金的比较
+
+- **XRE、VRE、ZRE**：主持人认为 MREL 优于这些基于指数的 REIT ETF。
+- **RS**：Middlefield 的房地产拆分基金，持有许多相同的 REIT，但数量较少。主持人把 MREL 作为 RS 的不加杠杆参照放在观察名单中，寻找 MREL 上涨而 RS 没有上涨的时机。
+
+### 主持人与嘉宾观点
+
+- MREL 被定位为想投资房地产但不愿持有拆分基金 RS 的投资者的选择。
+- 主持人说他会考虑用 MREL 配置 5% 至 10% 的房地产。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -60,12 +88,7 @@ Official sources, checked December 28, 2026: [Middlefield — MREL](https://midd
 | Leverage | 官网未列出 |
 | Risk rating | Medium |
 
-### Disagreements between the videos and the official site
-
-- **MER**: Adrian said he could not find the MER and assumed it was 0.80% or 0.85%. Middlefield's April 27, 2026 ETF Facts reports **1.07%**. — *"Top Performing Canadian REIT ETF? It's not VRE or XRE! Get Higher Returns & Yield with MREL & RS"* [00:05:50]
-- **Sector mix**: one video identified multifamily residential and industrial REITs as the two largest sectors. As at November 30, 2026, the fact sheet shows **retail REITs 23.1%**, industrial REITs 18.4% and multi-family residential REITs 16.7%. These are different dates. — *"REITs: Huge Opportunity in Real Estate! Covered Call REIT ETF?! MREL vs RS - Q&A w/Middlefield"* [00:10:00]
-- **Yield**: an earlier video cited a yield above 7%; the fact sheet reports **7.0%** as at November 30, 2026. — *"REITs: Huge Opportunity in Real Estate! Covered Call REIT ETF?! MREL vs RS - Q&A w/Middlefield"* [00:21:10]
-- The 0.75% management fee and active management agree with Middlefield. The official documents reviewed do not explicitly state leverage or current option positions. — *"Top Performing Canadian REIT ETF? It's not VRE or XRE! Get Higher Returns & Yield with MREL & RS"* [00:05:36]
+0.75% 管理费和主动管理与 Middlefield 一致。所查阅的官方文件没有明确说明杠杆或当前期权头寸。MER、板块构成和收益率的差异已在正文中说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -89,20 +112,7 @@ Source: [Middlefield — MREL fact sheet](https://middlefield.com/wp-content/upl
 - **Cash / T-bills as at November 30, 2026**: 官网未列出. The [ETF Facts](https://middlefield.com/wp-content/uploads/2026/04/mrel-etffacts2026.pdf) listed cash and cash equivalents at **5.2%** as at February 27, 2026.
 - **Leverage / borrowing**: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Top Performing Canadian REIT ETF? It's not VRE or XRE! Get Higher Returns & Yield with MREL & RS"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-- "REITs: Huge Opportunity in Real Estate! Covered Call REIT ETF?! MREL vs RS - Q&A w/Middlefield"
-- "Canadian GIC Rates Rising: 4 Reasons Why GICs are Bad Investments. Here are some Alternatives…"
-- "Canadian Real Estate REITs + Enbridge (ENS) Q&A w/ Middlefield CEO | RS & ENS Dividend Increase?"
-- "Income-Oriented Fund Managers EP3: Middlefield | Real Estate Experts | Split Share Funds: ENS RS"
-- "Top Canadian Listed ETFs for Maximum Long Term GROWTH & Total Return"
-- "My $1.55 Million Stock Portfolio Unveiled | $22,626/Month Passive Income - Monthly UPDATE #38"
-- "July 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.51 (Canada)"
-- "9 Assets I Will NEVER Invest In (As a Long Term Investor)"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

@@ -1,49 +1,82 @@
 # HUTL - Harvest Utilities Leaders Income ETF
 
-**Ticker**: HUTL 🇨🇦  
-**Provider**: Harvest ETFs  
-**Launch**: official inception date January 15, 2019 (see official-site fact check)  
-**Focus**: Equally weighted portfolio of 30 global utilities, telecommunications and pipeline companies with covered calls  
+**代码 / Ticker**: HUTL 🇨🇦  
+**发行商 / Provider**: Harvest ETFs  
+**成立 / Launch**: 2019 年 1 月 15 日（官网成立日期）  
+**定位 / Focus**: 等权重持有 30 家全球公用事业、电信和管道公司，并卖出备兑看涨期权  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship**: Harvest sponsored the dedicated HUTL and HUTE review and the January 2026 monthly update. Harvest was also the monthly sponsor when HUTL was selected as the March 2021 pick. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:01:10]; *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:02:10]; *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | March 2021 Stock Picks Reviewed | Ep. 12"* [00:01:50]
+HUTL 是 Harvest 发行的不加杠杆的公用事业收入 ETF，等权重持有 30 家全球电力、电信和管道公司，并通过卖出备兑看涨期权提高收益率，每月派息。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- HUTL, then called the Harvest Equal Weight Global Utilities Income ETF, held an equal-weighted portfolio of 30 global utilities companies across electricity, telecommunications and pipelines, and used covered calls to enhance yield. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:05:20], [00:06:13], [00:07:08], [00:07:26]; *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | March 2021 Stock Picks Reviewed | Ep. 12"* [00:02:06]
-- Adrian cited a management fee of 0.50%, calling it very low compared with other covered call ETFs. — *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | March 2021 Stock Picks Reviewed | Ep. 12"* [00:03:01]; *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:06:45]
-- HUTL is the unleveraged fund; Harvest's HUTE is a separate version with 25% leverage, giving approximately 125% exposure. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:12:06], [00:12:23]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:25:48]
+### 策略与持仓
 
-## Key Holdings or Composition
+- HUTL 原名 Harvest Equal Weight Global Utilities Income ETF，等权重持有 30 家全球公用事业公司，覆盖电力、电信和管道，并用备兑看涨期权提高收益。
+- 主持人描述北美是组合中最大的部分，欧洲也占相当比重。他当时点名的持仓包括 Enbridge、Pembina、TC Energy、Kinder Morgan、National Grid、Brookfield Renewable、Duke Energy、AT&T、Bell 和 Telus。其中 Brookfield Renewable 和 Telus 不在 Harvest 截至 2026 年 11 月 30 日列出的 30 只股票持仓中。
+- HUTL 不加杠杆；Harvest 的 HUTE 是另一只使用 25% 杠杆的版本，约有 125% 的敞口。
 
-- Adrian described North America as the largest part of the portfolio, with substantial exposure to Europe as well. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:07:44]
-- Holdings he named included Enbridge, Pembina, TC Energy, Kinder Morgan, National Grid, Brookfield Renewable, Duke Energy, AT&T, Bell and Telus. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:08:00], [00:08:21], [00:08:37]
+### 期权操作
 
-## Role in a Portfolio
+- 基金卖出备兑看涨期权以提高收益率。视频没有说明覆盖比例、行权价和期限。官网持仓显示已卖出期权为 -0.37%（截至 2026-11-30）。
 
-- Adrian presented utilities as a defensive sector that provides stability, because people need electricity, phone and internet service regardless of market conditions. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:00:22], [00:00:37]
-- He held HUTL together with ZWU. ZWU focused on North America, while HUTL added global exposure, particularly European utilities and telecom companies. — *"My Entire $716,000 Dividend Portfolio: $6425/Month of PASSIVE INCOME | Update #9: October 2021"* [00:30:04], [00:30:17], [00:30:24]; *"My Entire $732,000 Dividend Portfolio Unveiled: $6648/Month PASSIVE INCOME | Update #10 (Nov. 2021)"* [00:26:08]
-- HUTL was one of the eight ETFs inside Harvest's HDIF. He suggested investors who did not want specific utilities exposure could get it through that diversified fund. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:12:59], [00:13:11]
+### 杠杆
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 不加杠杆。官网未列出 HUTL 的杠杆。
 
-- His March 2021 pick was based on sector and regional diversification and the relatively low volatility of defensive companies. At the selection price of $17.60, the yield was just under 8%. — *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | March 2021 Stock Picks Reviewed | Ep. 12"* [00:02:06], [00:02:24], [00:02:42]
-- In January 2024, he cited a distribution yield of 8.36% as of January 15, slightly higher than ZWU's at the time, though he described the two as pretty close. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:06:38], [00:06:45], [00:09:41]
-- He highlighted the consistency of HUTL's monthly distribution, which had not changed since launch at that point, as important for retirees. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:11:09], [00:11:16]
+### 再平衡与选股
 
-## History and Changes
+- 官网将投资方式描述为基于规则并使用备兑期权，等权重持有 30 家全球公用事业公司。视频没有进一步讨论再平衡方法。
 
-- One year after the March 2021 pick, HUTL's price was about $19, up 7.95%, and its distribution was unchanged. — *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | March 2021 Stock Picks Reviewed | Ep. 12"* [00:06:31]
-- He later sold half of his ZWU and HUTL positions to buy the new all-in-one HDIF, because HDIF already held HUTL and had considerable utilities exposure. — *"My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11.5% Yield | Update #12"* [00:19:23], [00:19:31]
-- In January, April and August 2026, Adrian said Harvest's HUTL and HUTE were leading his comparisons of utilities covered call ETFs. — *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:24:17], [00:24:34]; *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:21:15]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:25:42], [00:25:48]
+### 派息政策
 
-## Risks
+- 每月派息。2024 年 1 月主持人说 HUTL 自成立以来月度派息从未改变；但 Harvest 的派息记录显示，之后派息从 2024 年 7 月起提高到 $0.1216，从 2026 年 1 月起提高到 $0.13。
 
-- Utilities are sensitive to interest rates. Adrian said the sector had underperformed as interest rates rose. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:00:37], [00:03:08], [00:03:23]
-- He did not expect large distribution increases from such a defensive sector. — *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | March 2021 Stock Picks Reviewed | Ep. 12"* [00:06:31], [00:06:50]
-- At the end of 2023, HUTL's one-year performance was 2.16%, while the leveraged HUTE had performed slightly better. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:09:53], [00:14:06]
-- Even the unleveraged fund uses covered calls to generate its yield; HUTS, which does not write covered calls, was shown with a lower yield in the April 2026 comparison. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:09:06]; *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:22:16], [00:22:31]
+### 费用
+
+- 主持人提到管理费为 0.50%，认为与其他备兑期权 ETF 相比很低，与官网一致。
+
+## 优点
+
+- 行业和地域分散：覆盖全球公用事业、电信和管道，北美为主，欧洲也有相当比重。
+- 防御性：主持人认为公用事业是防御性行业，无论市场状况如何，人们都需要用电、电话和网络服务，因此能提供稳定性。
+- 派息稳定：主持人强调其月度派息的稳定性，认为这对退休人士很重要。
+- 管理费较低（0.50%）。
+
+## 缺点 / 风险
+
+- **利率敏感**：公用事业对利率敏感，主持人说随着利率上升，该行业表现落后。
+- **增长有限**：主持人不指望这种防御性行业带来大幅提高派息。
+- **备兑期权限制上涨**：即使不加杠杆，基金也依靠备兑期权产生收益；2026 年 4 月的比较中，不卖备兑期权的 HUTS 收益率较低。
+- **收益率变化**：视频提到 2024 年 1 月 15 日的分配收益率为 8.36%；Harvest 列出的当前收益率为 7.88%（截至 2026-12-24）。
+
+## 视频内容总结
+
+### 历史变动
+
+- 2021 年 3 月，主持人把 HUTL 选为当月推荐，理由是行业和地域分散，以及防御性公司波动相对较低。当时价格 $17.60，收益率略低于 8%。
+- 一年后，HUTL 价格约为 $19，上涨 7.95%，派息未变。
+- 主持人曾同时持有 HUTL 和 ZWU：ZWU 侧重北美，HUTL 补充全球敞口，尤其是欧洲公用事业和电信公司。
+- 后来他卖出一半 ZWU 和 HUTL 仓位，买入新的一体化基金 HDIF，因为 HDIF 已经持有 HUTL，公用事业敞口相当大。
+
+### 市场表现
+
+- 2023 年底，HUTL 一年表现为 2.16%，带杠杆的 HUTE 表现略好。
+- 2026 年 1 月、4 月和 8 月，主持人表示 Harvest 的 HUTL 和 HUTE 在他的公用事业备兑期权 ETF 比较中领先。
+
+### 与其他基金的比较
+
+- **ZWU**：ZWU 侧重北美，HUTL 提供全球敞口。2024 年 1 月 HUTL 的分配收益率 8.36%，略高于当时的 ZWU，主持人认为两者相当接近。
+- **HUTE**：HUTE 是 HUTL 的 25% 杠杆版。
+- **HDIF**：HUTL 是 Harvest HDIF 中的八只 ETF 之一；主持人建议不想单独配置公用事业的投资者可以通过这只分散型基金获得敞口。
+
+### 主持人与嘉宾观点
+
+- 主持人把公用事业看作提供稳定性的防御性行业，并看重 HUTL 的全球分散和派息稳定。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -63,13 +96,7 @@ Official sources, checked December 28, 2026: [Harvest ETFs — HUTL](https://har
 | Investment style | Rules-based with covered calls; equally weighted portfolio of 30 global utilities companies |
 | Top holdings | See the holdings table below |
 
-### Disagreements between the videos and the official site
-
-- **Distribution stability**: in January 2024, Adrian said HUTL had never changed its monthly distribution. Harvest's history shows the distribution later increased to $0.1216 from the July 2024 distribution and to **$0.13** from the January 2026 distribution. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:11:09], [00:11:16]
-- **Yield**: the video cited 8.36% as of January 2024; Harvest lists a current yield of **7.88%** as at December 24, 2026. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:06:38], [00:06:45]
-- **Name**: the videos used the former name, Harvest Equal Weight Global Utilities Income ETF; Harvest now calls it Harvest Utilities Leaders Income ETF. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:06:13]
-- **Holdings**: Brookfield Renewable and Telus, named in the 2024 review, are not among the 30 equity holdings listed by Harvest as at November 30, 2026. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:08:21], [00:08:37]
-- The 30-company global portfolio and 0.50% management fee agree with Harvest. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:05:20], [00:06:45]
+30 家公司的全球组合和 0.50% 管理费与官网一致。视频使用的是旧名称 Harvest Equal Weight Global Utilities Income ETF，现名为 Harvest Utilities Leaders Income ETF；派息稳定性、收益率和部分持仓的差异已在正文中说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -93,17 +120,7 @@ Source: [Harvest ETFs — HUTL](https://harvestportfolios.com/etf/hutl/), as at 
 - **Cash / T-bills**: Harvest Canadian T-Bill ETF (TBIL CN) **0.75%**; cash and other assets and liabilities **0.38%**.
 - **Leverage / borrowing**: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"
-- "Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"
-- "My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | March 2021 Stock Picks Reviewed | Ep. 12"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"
-- "My Entire $716,000 Dividend Portfolio: $6425/Month of PASSIVE INCOME | Update #9: October 2021"
-- "My Entire $732,000 Dividend Portfolio Unveiled: $6648/Month PASSIVE INCOME | Update #10 (Nov. 2021)"
-- "My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11.5% Yield | Update #12"
-- "Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"
-
-Figures are as stated in the videos and may be out of date. Verify with Harvest's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

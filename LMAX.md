@@ -1,45 +1,76 @@
 # LMAX - Hamilton Healthcare YIELD MAXIMIZER™ ETF
 
-**Ticker**: LMAX 🇨🇦  
-**Provider**: Hamilton Capital Partners Inc.  
-**Launch**: official inception date February 6, 2024  
-**Focus**: Equal-weight portfolio of mainly U.S. large-cap healthcare companies with active covered calls  
+**代码 / Ticker**: LMAX 🇨🇦  
+**发行商 / Provider**: Hamilton Capital Partners Inc.  
+**成立 / Launch**: 2024 年 2 月 6 日（官网成立日期）  
+**定位 / Focus**: 等权重持有以美国大型医疗保健公司为主的组合，主动卖出备兑看涨期权  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+LMAX 是 Hamilton 的医疗保健 Yield Maximizer ETF，等权重持有以美国为主的大型医疗保健公司，并主动卖出备兑看涨期权，提供月度收入，不使用杠杆。
 
-- LMAX is Hamilton's healthcare Yield Maximizer ETF, one of four Yield Maximizer ETFs launched with FMAX, EMAX and AMAX. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:00:54], [00:01:24]
-- Adrian said it had the same 65 basis point management fee and the same covered call strategy as the other three: normally at-the-money calls on about 30% of holdings. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:03:21], [00:03:54], [00:07:32]
-- Among the many healthcare covered call ETFs, including LMAX, Adrian said his favorite format was HHLE, which combined covered calls and leverage. — *"August 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.64 (Canada)"* [00:23:25]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- At launch he said LMAX held 25 equally weighted healthcare companies, many of them the same companies held by Harvest's HHL, which held 20. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:07:19], [00:07:49], [00:08:08]
-- He named Pfizer, AbbVie, Johnson & Johnson and Eli Lilly, and said the holdings were mostly U.S. companies diversified across medical equipment, pharmaceuticals and insurance. — *"HDIV 3 Years Later...UNIQUE Income & Growth ETF Beating the Competition! | Hamilton ETFs"* [00:10:51]
+- LMAX 是 Hamilton 的医疗保健 Yield Maximizer ETF，与 FMAX、EMAX、AMAX 同时推出，是四只新 Yield Maximizer ETF 之一。
+- 推出时主持人说 LMAX 等权重持有 25 家医疗保健公司，其中许多与 Harvest 的 HHL 所持的 20 家公司相同。Hamilton 基金页面截至 2026 年 11 月 30 日列出 **20 只股票**。
+- 他点名了 Pfizer、AbbVie、Johnson & Johnson 和 Eli Lilly，并说持仓以美国公司为主，分布在医疗设备、制药和保险等领域。
 
-## Role in a Portfolio
+### 期权操作
 
-- LMAX gives HDIV healthcare exposure, a sector Adrian said is largely absent from the Canadian market. He estimated it at about 8% of HDIV. — *"HDIV 3 Years Later...UNIQUE Income & Growth ETF Beating the Competition! | Hamilton ETFs"* [00:10:51]
-- He also liked HDIV's addition of QMAX and LMAX for adding U.S. diversification to a mostly Canadian fund. — *"HDIV 3 Years Later...UNIQUE Income & Growth ETF Beating the Competition! | Hamilton ETFs"* [00:15:13]
-- He noted that LMAX is held by HYLD as well. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:41:27]; *"Hamilton HYLD ETF: Outperforming the S&P 500 since 2024... and it Just got BETTER!"* [00:05:54]
+- 主持人说 LMAX 的备兑期权策略与另外三只相同：通常对约 30% 的持仓卖出平价（at-the-money）看涨期权。
+- Hamilton 的描述是灵活的覆盖比例，根据实现目标收益率和保留上涨空间的需要调整。
+- 视频没有说明行权价选择和期限的更多细节。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- He highlighted LMAX's management fee of 65 basis points, 20 basis points lower than the 85 basis points he cited for HHL. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:08:08], [00:08:19]
-- Throughout 2026 he repeatedly reported that LMAX led the healthcare covered call comparison, including ahead of HHL and the leveraged HHLE. — *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:23:18]; *"Top Income Covered Call ETFs in Canada Monthly Update: February 2026 - Ep.70"* [00:24:05]; *"Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"* [00:24:32]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:26:06]
-- In October 2026 he said LMAX was still first and right behind XLV, which he called impressive, and suggested the 30% at-the-money strategy and Hamilton's stock selection were working well. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:40:47], [00:40:57], [00:41:06]
+- 不使用杠杆，与官网一致。
 
-## History and Changes
+### 再平衡与选股
 
-- At LMAX's launch Adrian expected Hamilton to replace HHL with LMAX in its all-in-one funds. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:13:43]
-- He later said HDIV had replaced HHL with LMAX, as part of moving to Hamilton's own funds and reducing the management fees paid on external ETFs. — *"HDIV: The GREATEST Canadian ETF of ALL TIME? Growth Investors will be SHOCKED!"* [00:05:08]
+- 视频没有具体讨论再平衡方法。2026 年 10 月主持人认为 Hamilton 的选股效果不错。
 
-## Risks
+### 派息政策
 
-- In March 2026 he noted that the comparison could show only a limited history, and in October 2026 he advised taking the performance lead with a grain of salt. — *"Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"* [00:26:31]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:41:16]
-- He said healthcare had been struggling somewhat, and he generally associated defensive, low-volatility sectors with lower total returns. — *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:23:02]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:41:27]
-- At-the-money calls give up upside on the written portion of the portfolio. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:03:38]
+- 每月派息。视频没有进一步讨论 LMAX 的派息政策。
+
+### 费用
+
+- 管理费 65 个基点，与官网一致。
+
+## 优点
+
+- **费用较低**：主持人指出 LMAX 管理费为 65 个基点，比他提到的 HHL 的 85 个基点低 20 个基点。
+- **表现领先**：2026 年期间主持人多次报告 LMAX 在医疗保健备兑期权基金比较中领先，包括领先于 HHL 和带杠杆的 HHLE。
+- 2026 年 10 月他说 LMAX 仍排名第一，紧随 XLV 之后，他认为这很出色，并认为 30% 平价期权策略和 Hamilton 的选股效果不错。
+- 为 HDIV 等基金提供医疗保健敞口，主持人说加拿大市场基本没有这个行业。
+
+## 缺点 / 风险
+
+- **历史较短**：2026 年 3 月主持人指出比较只能展示有限的历史；2026 年 10 月他建议对领先的表现持保留态度。
+- **行业表现**：他说医疗保健当时表现有些吃力，并通常认为防御性、低波动的行业总回报较低。
+- **上涨受限**：平价看涨期权会让出已卖出期权那部分组合的上涨空间。
+
+## 视频内容总结
+
+### 历史变动
+
+- LMAX 推出时，主持人预计 Hamilton 会在其一体化基金中用 LMAX 替换 HHL。
+- 后来他说 HDIV 已用 LMAX 替换 HHL，这是转向 Hamilton 自家基金、减少支付给外部 ETF 管理费的一部分。
+
+### 与其他基金的比较
+
+- **HHL、HHLE**：2026 年 LMAX 在医疗保健备兑期权比较中领先于 HHL 和带杠杆的 HHLE。主持人说在众多医疗保健备兑期权 ETF 中，他最喜欢的形式是 HHLE，因为它结合了备兑期权和杠杆。
+- **XLV**：2026 年 10 月 LMAX 紧随 XLV 之后。
+- **HDIV、HYLD**：LMAX 为 HDIV 提供医疗保健敞口，主持人估计当时约占 HDIV 的 8%；他也喜欢 HDIV 加入 QMAX 和 LMAX，为以加拿大为主的基金增加美国分散。他还指出 HYLD 也持有 LMAX。
+
+### 主持人与嘉宾观点
+
+- 主持人认可 LMAX 较低的费用和 2026 年的领先表现，但对较短的业绩历史保持谨慎。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -58,11 +89,7 @@ Official sources, checked December 28, 2026: [Hamilton ETFs — LMAX](https://ha
 | Leverage | LMAX does not use leverage. |
 | Risk rating | Medium |
 
-### Disagreements between the videos and the official site
-
-- **Number of holdings**: at launch Adrian described 25 healthcare companies. Hamilton's fund page lists **20 stocks** as at November 30, 2026. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:07:19]
-- **Coverage**: Adrian described at-the-money calls on 30%. Hamilton describes a flexible coverage ratio adjusted to achieve the target yield and preserve upside. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:26:14]
-- **Consistent points**: the 0.65% management fee agrees with Hamilton, and Hamilton states that LMAX does not use leverage. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:07:32]
+0.65% 管理费和不使用杠杆与官网一致；持仓数量和覆盖比例的差异已在正文中说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -86,21 +113,7 @@ Source: [Hamilton ETFs — LMAX](https://hamiltonetfs.com/etf/lmax/), as at Nove
 - **Cash / T-bills**: Cash And Other Assets/Liabilities **-0.7%**.
 - **Leverage / borrowing**: LMAX does not use leverage.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"
-- "August 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.64 (Canada)"
-- "HDIV 3 Years Later...UNIQUE Income & Growth ETF Beating the Competition! | Hamilton ETFs"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-- "Hamilton HYLD ETF: Outperforming the S&P 500 since 2024... and it Just got BETTER!"
-- "Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"
-- "Top Income Covered Call ETFs in Canada Monthly Update: February 2026 - Ep.70"
-- "Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"
-- "HDIV: The GREATEST Canadian ETF of ALL TIME? Growth Investors will be SHOCKED!"
-- "Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"
-- "Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

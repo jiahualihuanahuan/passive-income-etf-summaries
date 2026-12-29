@@ -1,48 +1,74 @@
 # HUTS - Hamilton Enhanced Utilities ETF
 
-**Ticker**: HUTS 🇨🇦  
-**Provider**: Hamilton ETFs  
-**Launch**: official inception date September 1, 2022 (see official-site fact check)  
-**Focus**: Leveraged exposure to Canadian utility, telecom and pipeline companies, with no covered calls; monthly distributions  
+**代码 / Ticker**: HUTS 🇨🇦  
+**发行商 / Provider**: Hamilton ETFs  
+**成立 / Launch**: 2022 年 9 月 1 日（官网成立日期）  
+**定位 / Focus**: 带杠杆的加拿大公用事业、电信和管道公司敞口，不卖备兑期权；每月派息  
+**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+HUTS 是 Hamilton 发行的增强型公用事业 ETF，通过约 25% 杠杆持有加拿大公用事业、电信和管道公司，不卖备兑看涨期权，偏向总回报和增长，每月派息。
 
-- Adrian described HUTS as Hamilton Enhanced Utilities ETF, with no covered calls, aimed at investors who want total return or growth from utilities companies. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:11:48], [00:11:51]
-- He said HUTS has about a 4% to 4.5% high dividend yield plus 25% leverage, which is why it is called enhanced, and that the resulting yield is about 7%, not the roughly 13% yield of UMAX. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:12:02], [00:12:06], [00:12:11]
-- In monthly comparisons he used HUTS as a Canadian utilities benchmark: no covered calls, but 25% leverage. — *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:22:01]; *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:24:37]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- Adrian said HUTS holds very similar companies to UMAX, but without covered calls, so it captures the full upside, and more upside because of the 25% leverage. — *"HDIV Celebrates 5 Years! BEATING XEQT VDY & VFV (S&P 500) | 15 Dividend Increases, 10% Yield"* [00:10:27], [00:10:41]
-- He noted that pipelines are part of the HUTS exposure, alongside utilities. — *"HDIV Celebrates 5 Years! BEATING XEQT VDY & VFV (S&P 500) | 15 Dividend Increases, 10% Yield"* [00:12:20]
-- He described HUTS as Canadian utilities only, unlike Harvest's HUTE, which he described as global utilities. — *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:22:25]; *"Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"* [00:28:18]
+- 主持人把 HUTS 描述为不卖备兑期权的 Hamilton Enhanced Utilities ETF，面向希望从公用事业公司获得总回报或增长的投资者。
+- 他说 HUTS 持有的公司与 UMAX 非常相似，但不卖备兑期权，因此能获得完整的上涨空间，并因 25% 杠杆获得更多上涨空间。
+- 持仓包括管道公司。主持人称 HUTS 只投资加拿大公用事业，而 Harvest 的 HUTE 是全球公用事业。
+- 官网显示 HUTS 持有 Hamilton Champions Utilities Index ETF（UMVP）123.4%，现金及其他资产/负债 -23.4%（截至 2026-11-30）。官网的行业分布为管道 24.0%、电信 22.7%、公用事业 53.3%。
 
-## Role in a Portfolio
+### 期权操作
 
-- Adrian presented HUTS as the growth or total-return alternative to UMAX for someone who does not want covered calls on utilities. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:11:42], [00:11:51], [00:12:02]
-- He said HDIV holds both UMAX and HUTS, pairing the covered-call utilities fund with the leveraged growth utilities fund, similar to the HMAX and HFIN pairing. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:21:45], [00:21:54]; *"HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."* [00:02:20], [00:02:27], [00:02:34]
-- In a Hamilton Q&A, the Hamilton side said HUTS and HFIN were added to HDIV to give a bit more growth, because Canada is generally lower growth than the United States, and that utilities and Canadian financials were sectors where they thought most investors would be comfortable with leverage. — *"HYLD & HDIV: Lower Fees & Distribution Increase! FULL 2024 Update: Q&A w/Hamilton ETFs"* [00:17:46], [00:17:59], [00:18:11], [00:18:23]
+- HUTS 不卖备兑看涨期权。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- Adrian said that, without covered calls, HUTS was doing well and was in second place in one utilities comparison, behind HUTE, though its yield is lower because it has no covered calls. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:22:23], [00:22:35]
-- In June 2026 he said HUTS was number one in the utilities comparison, which did not surprise him because utilities have low volatility and covered-call funds have to write more calls to get the yield. — *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:24:47], [00:24:56]
-- He called the combination of growth funds such as HUTS and HFIN with covered-call Yield Maximizer funds inside HDIV a mix of income and growth. — *"HDIV Celebrates 5 Years! BEATING XEQT VDY & VFV (S&P 500) | 15 Dividend Increases, 10% Yield"* [00:17:24]; *"HDIV 2 Year Review. Beating the TSX60 & S&P 500?!  - The Perfect INCOME & GROWTH ETF?"* [00:19:37]
+- 约 25% 杠杆，因此称为 "enhanced"。官网说明为适度的 25% 现金杠杆，通过借款而非衍生品实现，由一家加拿大金融机构提供；投资目标是复制 Solactive Canadian Utility Services High Dividend Index TR 的 1.25 倍。
 
-## History and Changes
+### 再平衡与选股
 
-- In August 2023 Adrian said HDIV had added UMAX and also HUTS, which he described as the non-covered-call, leveraged version of UMAX, similar to what HFIN is to HMAX. — *"August 2023 High Yield Dividend Income Stock Picks & Stock Market Commentary | Ep.41"* [00:06:19]
-- In January 2024 he said he had seen HUTS, the non-covered-call version of UMAX, taken out, while HFIN was kept. The surrounding discussion is about changes to HYLD and HDIV. — *"January 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.46"* [00:06:22], [00:06:32]
-- Later HDIV reviews still described HUTS as one of HDIV's growth holdings, and in April 2026 he said both UMAX and HUTS were in HDIV. — *"HDIV 2 Year Review. Beating the TSX60 & S&P 500?!  - The Perfect INCOME & GROWTH ETF?"* [00:14:34]; *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:21:54]
+- 视频没有讨论 HUTS 的再平衡或选股方法。
 
-## Risks
+### 派息政策
 
-- HUTS has a lower yield than covered-call utilities funds. Adrian said an investor would get about 7%, not the roughly 13% from UMAX. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:12:02], [00:12:06]
-- It is focused on Canada. Adrian said Harvest's global utilities approach, with leverage, appeared to be winning in the utilities space, and that HUTE was outperforming HUTS in February 2026. — *"Top Income Covered Call ETFs in Canada Monthly Update: February 2026 - Ep.70"* [00:22:44], [00:22:58]
-- In August 2026 he said an equal-weight utilities benchmark, ZUT, was ahead of HUTS, and he was unsure why. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:25:21], [00:25:28]
-- The 25% leverage increases exposure to declines in the underlying utilities, telecom and pipeline companies. Adrian described the leverage as part of the enhanced structure. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:12:11]; *"HDIV: The GREATEST Canadian ETF of ALL TIME? Growth Investors will be SHOCKED!"* [00:07:39]
+- 每月派息。主持人说 HUTS 本身有约 4% 至 4.5% 的高股息收益率，加上 25% 杠杆，因此收益率约为 7%，而不是 UMAX 约 13% 的收益率。
+- Hamilton 的派息记录显示，月度派息从 $0.076 依次降至 $0.075、$0.074 和 $0.073（除息日 2026-06-30 至 2026-11-30）；相关视频没有讨论这些派息变化。
+
+## 优点
+
+- 保留上涨空间：不卖备兑期权，加上杠杆，能更充分地获得公用事业股的上涨。
+- 在公用事业比较中表现较好：2026 年 4 月主持人说 HUTS 表现不错，在一次公用事业比较中排名第二，仅次于 HUTE；2026 年 6 月他说 HUTS 在公用事业比较中排名第一，他认为这不意外，因为公用事业波动低，备兑期权基金需要卖出更多期权才能获得收益。
+- 作为 HDIV 的增长成分：主持人把 HDIV 中 HUTS、HFIN 等增长型基金与备兑期权 Yield Maximizer 基金的组合称为收入与增长的结合。
+
+## 缺点 / 风险
+
+- **收益率较低**：收益率低于备兑期权公用事业基金。主持人说投资者大约只能得到 7%，而不是 UMAX 约 13%。Hamilton 显示的当前年化收益率为 5.44%（以 2026 年 11 月 30 日单位价格计算）。
+- **集中于加拿大**：主持人表示 Harvest 带杠杆的全球公用事业策略似乎在公用事业领域领先，2026 年 2 月 HUTE 的表现优于 HUTS。
+- **相对基准落后**：2026 年 8 月主持人说等权重公用事业基准 ZUT 领先于 HUTS，他不确定原因。
+- **杠杆放大下跌**：25% 杠杆会放大底层公用事业、电信和管道公司下跌的影响。
+
+## 视频内容总结
+
+### 历史变动
+
+- 2023 年 8 月，主持人说 HDIV 加入了 UMAX 和 HUTS，他把 HUTS 描述为 UMAX 的不卖备兑期权、带杠杆版本，类似于 HFIN 与 HMAX 的关系。
+- 2024 年 1 月，他说看到不卖备兑期权的 UMAX 版本 HUTS 被移除，而 HFIN 被保留；相关讨论涉及 HYLD 和 HDIV 的调整。
+- 之后的 HDIV 回顾仍把 HUTS 描述为 HDIV 的增长型持仓之一，2026 年 4 月他说 UMAX 和 HUTS 都在 HDIV 中。官网持仓显示 HDIV 截至 2026 年 11 月 30 日持有 HUTS 4.1%。
+
+### 与其他基金的比较
+
+- **UMAX**：持有非常相似的公司，但 UMAX 卖备兑期权，收益率更高；HUTS 不卖备兑期权，保留上涨空间。
+- **HDIV**：HDIV 同时持有 UMAX 和 HUTS，把备兑期权公用事业基金与带杠杆的增长型公用事业基金搭配，类似 HMAX 与 HFIN 的搭配。在 Hamilton 问答中，Hamilton 方面表示把 HUTS 和 HFIN 加入 HDIV 是为了增加一些增长，因为加拿大整体增长低于美国；他们认为公用事业和加拿大金融是大多数投资者较能接受使用杠杆的行业。
+- **HUTE**：HUTE 是全球公用事业，HUTS 只投资加拿大。
+- 主持人在月度比较中把 HUTS 作为加拿大公用事业的参照：不卖备兑期权，但有 25% 杠杆。
+
+### 主持人与嘉宾观点
+
+- 主持人把 HUTS 定位为不想在公用事业上使用备兑期权的投资者的增长或总回报替代选择。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -61,11 +87,7 @@ Official sources, checked December 28, 2026: [Hamilton ETFs — HUTS](https://ha
 | Leverage | Modest 25% cash leverage, via borrowing, not derivatives. The objective is to replicate a 1.25 times multiple of the Solactive Canadian Utility Services High Dividend Index TR |
 | Risk rating | Medium |
 
-### Disagreements between the videos and the official site
-
-- **Yield**: Adrian said HUTS would yield about 7%, based on a high dividend yield of about 4% to 4.5% plus 25% leverage. Hamilton shows a current annualized yield of **5.44%**. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:12:06], [00:12:11]
-- **Distribution amount**: Hamilton's distribution history shows the monthly amount moving from $0.076 to $0.075, $0.074 and then **$0.073** (ex-dividend dates from 2026-06-30 through 2026-11-30). The videos reviewed here do not discuss these HUTS distribution changes.
-- The description of HUTS as leveraged Canadian utilities, telecom and pipeline exposure with no covered calls, and the 25% leverage, agree with Hamilton. — *"HDIV Celebrates 5 Years! BEATING XEQT VDY & VFV (S&P 500) | 15 Dividend Increases, 10% Yield"* [00:10:27], [00:12:20]; *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:22:01]
+视频把 HUTS 描述为带杠杆的加拿大公用事业、电信和管道敞口、不卖备兑期权、约 25% 杠杆，这些与官网一致；收益率差异已在「缺点 / 风险」中说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -101,23 +123,7 @@ Source: [Hamilton ETFs — HUTS](https://hamiltonetfs.com/etf/huts/), as at Nove
 - **Leverage / borrowing**: the page says portfolio weights include modest ~25% leverage via cash borrowing (not derivatives), provided by a Canadian financial institution.
 - **Sector allocation** as at November 30, 2026: pipelines 24.0%, telecoms 22.7%, utilities 53.3%.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"
-- "Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"
-- "Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"
-- "HDIV Celebrates 5 Years! BEATING XEQT VDY & VFV (S&P 500) | 15 Dividend Increases, 10% Yield"
-- "Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"
-- "HYLD & HDIV: Lower Fees & Distribution Increase! FULL 2024 Update: Q&A w/Hamilton ETFs"
-- "HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."
-- "HDIV 2 Year Review. Beating the TSX60 & S&P 500?!  - The Perfect INCOME & GROWTH ETF?"
-- "August 2023 High Yield Dividend Income Stock Picks & Stock Market Commentary | Ep.41"
-- "January 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.46"
-- "Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"
-- "Top Income Covered Call ETFs in Canada Monthly Update: February 2026 - Ep.70"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"
-- "HDIV: The GREATEST Canadian ETF of ALL TIME? Growth Investors will be SHOCKED!"
-
-Figures are as stated in the videos and may be out of date. Verify with Hamilton's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

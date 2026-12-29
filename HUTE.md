@@ -1,46 +1,74 @@
 # HUTE - Harvest Utilities Leaders Enhanced Income ETF
 
-**Ticker**: HUTE 🇨🇦  
-**Provider**: Harvest Portfolios Group Inc.  
-**Launch**: official inception date 2022-10-25  
-**Focus**: Leveraged global utilities covered call income  
+**代码 / Ticker**: HUTE (TSX) 🇨🇦  
+**发行商 / Provider**: Harvest Portfolios Group Inc.  
+**成立 / Launch**: 2022-10-25（官网成立日期）  
+**定位 / Focus**: 带杠杆的全球公用事业备兑看涨期权收入基金  
+**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+HUTE 是 Harvest 推出的 HUTL 杠杆版：持有约 125% 的 HUTL 敞口，相当于持有 HUTL 再多加 25%，通过底层的备兑看涨期权和约 25% 杠杆提供全球公用事业的月度收入。
 
-- HUTE is Harvest's leveraged version of HUTL: it holds approximately 125% exposure to HUTL, equivalent to owning HUTL plus 25% more. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:12:06]
-- It writes covered calls and uses 25% leverage. In May 2024 Adrian said HUTE used fewer covered calls than UMAX, which he described as writing at-the-money calls on about 50% of its portfolio. — *"May 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.49 (Canada)"* [00:12:49], [00:13:06], [00:13:20]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- In May 2024 Adrian said HUTE held global utilities, including electricity, telecom and pipelines. — *"May 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.49 (Canada)"* [00:12:49]
-- He described its geographic exposure as global, including Europe and North America, compared with Canadian or North American funds such as UMAX, UTES and ZWU. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:20:51], [00:20:57]
-- In September 2026 he again described HUTL and HUTE as global utilities, including electricity, pipelines and some energy. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:30:59]
+- HUTE 是 Harvest 的 HUTL 杠杆版，持有约 125% 的 HUTL 敞口。官网显示 HUTE 直接持有 HUTL 123.72%（截至 2026-11-30）。
+- 底层是全球公用事业，包括电力、电信和管道公司，2026 年 9 月主持人还提到包含一些能源公司。地域上覆盖欧洲和北美，区别于 UMAX、UTES、ZWU 等加拿大或北美公用事业基金。
 
-## Role in a Portfolio
+### 期权操作
 
-- The unleveraged HUTL was presented as the alternative for investors uncomfortable with leverage. Adrian noted that HUTL is already included in Harvest Diversified Monthly Income ETF. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:12:53]
-- He preferred the leveraged HUTE when choosing between the two Harvest utilities funds and highlighted its worldwide exposure. — *"February 2025 High Yield Income Funds Overview & Stock Market Update | Ep.58 (Canada)"* [00:26:06], [00:26:13]
+- 备兑看涨期权由底层 HUTL 卖出。2024 年 5 月主持人说 HUTE 使用的备兑期权比 UMAX 少；他把 UMAX 描述为对约 50% 的组合卖出平价（at-the-money）看涨期权。
+- 视频没有说明 HUTE 或 HUTL 的具体覆盖比例、行权价和期限。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- He cited a yield of over 10% and consistent distributions, and said a little leverage provides a bit more yield for long-term holdings in quality stocks. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:12:36], [00:13:42]
-- He said HUTE was performing slightly better than HUTL in the period shown, which made sense to him because leverage should increase total return during a positive period. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:14:06]
-- In January 2026 he called HUTE and HUTL the winners among the utilities funds, attributing this to worldwide utilities exposure. — *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:24:20], [00:24:34]
-- In March 2026 he called HUTE the top-performing utilities ETF at that time, combining global utilities, covered calls and leverage. — *"Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"* [00:28:00], [00:28:11]
-- In October 2026 he again said HUTE had been standing out because it was geographically diversified. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:43:05], [00:43:14]
+- 使用约 25% 杠杆。官网称杠杆约为 25%（"Modest leverage at around 25%"）；ETF Facts 说明杠杆通过现金借款等方式产生，现金借款总额一般不超过净资产的约 33%。
 
-## History and Changes
+### 再平衡与选股
 
-- In October 2023 he cited an HUTE yield of 11.46%. — *"October 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.43"* [00:15:51]
-- In January 2025 he described HUTE as a global utilities fund with 25% leverage and a yield over 10%. — *"January 2025 High Yield Income Funds Overview & Stock Market Update | Ep.57 (Canada)"* [00:16:02]
-- In January 2026 he reported that both HUTL and HUTE had increased their distributions. — *"Harvest High Income Shares January 2026 Update + Multiple  Distribution Increases! (HDIF, HTA etc.)"* [00:04:09]
+- 视频没有讨论 HUTE 的再平衡或选股方法。
 
-## Risks
+### 派息政策
 
-- Utilities are sensitive to interest rates: Adrian said rate cuts typically help utility stocks, but HUTE also experienced a downturn. — *"November 2024 High Yield Income Funds Overview & Stock Market Update | Ep.55 (Canada)"* [00:18:42], [00:18:52]
-- HUTE uses leverage, which he said should increase returns during positive periods; he pointed investors uncomfortable with leverage to HUTL. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:12:53], [00:14:06]
+- 每月派息。主持人提到其派息较为稳定。
+
+## 优点
+
+- 收益率较高：主持人曾提到超过 10% 的收益率和稳定的派息，并认为少量杠杆能为长期持有的优质股票多带来一些收益。
+- 全球分散：覆盖欧洲和北美的公用事业，主持人多次把 HUTE 和 HUTL 在公用事业基金比较中的领先归因于全球公用事业敞口。
+- 在上涨阶段，杠杆有助于提高总回报：主持人指出当时 HUTE 的表现略好于 HUTL，认为这符合预期。
+
+## 缺点 / 风险
+
+- **利率敏感**：公用事业对利率敏感。主持人说降息通常有利于公用事业股，但 HUTE 也曾经历下跌。
+- **杠杆放大亏损**：杠杆在上涨时提高回报，也会放大下跌；主持人对不适应杠杆的投资者推荐不加杠杆的 HUTL。
+- **收益率变化**：早期视频提到 11.46%（2023 年 10 月）和超过 10%（2025 年 1 月）的收益率；Harvest 官网列出的当前收益率为 9.56%（截至 2026-12-24）。
+
+## 视频内容总结
+
+### 历史变动
+
+- 2026 年 1 月，主持人报告 HUTL 和 HUTE 都提高了派息。
+
+### 市场表现
+
+- 在 HUTL/HUTE 专题回顾中，主持人展示的期间内 HUTE 表现略好于 HUTL。
+- 2026 年 1 月，主持人称 HUTE 和 HUTL 是公用事业基金中的赢家，归因于全球公用事业敞口。
+- 2026 年 3 月，他称 HUTE 是当时表现最好的公用事业 ETF，结合了全球公用事业、备兑期权和杠杆。
+- 2026 年 10 月，他再次表示 HUTE 因地域分散而表现突出。
+
+### 与其他基金的比较
+
+- **HUTL**：不加杠杆的版本，适合不适应杠杆的投资者。主持人在两者之间更偏好带杠杆的 HUTE，并强调其全球敞口。他还提到 HUTL 已包含在 Harvest Diversified Monthly Income ETF 中。
+- **UMAX、UTES、ZWU**：主持人把这些描述为加拿大或北美公用事业基金，而 HUTE 是全球性的。
+
+### 主持人与嘉宾观点
+
+- 主持人看好 HUTE 的全球分散和适度杠杆，认为它为长期持有的优质股票提供了更高的收益。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -59,11 +87,7 @@ Official sources, checked December 28, 2026: [Harvest — HUTE](https://harvestp
 | Leverage | Around **25%**, per Harvest ("Modest leverage at around 25%"). ETF Facts (September 23, 2026) state that leverage is created through cash borrowings or as otherwise permitted, and that aggregate cash borrowing will generally not exceed approximately **33%** of NAV. Holdings as at November 30, 2026 show HUTL at 123.72% and cash and other assets and liabilities at -23.72%. |
 | Risk rating | medium |
 
-### Disagreements between the videos and the official site
-
-- **Yield**: earlier videos cited yields of 11.46% (October 2023) and over 10% (January 2025 and in the HUTL/HUTE review). Harvest lists a current yield of **9.56%** as at December 24, 2026. — *"October 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.43"* [00:15:51]; *"January 2025 High Yield Income Funds Overview & Stock Market Update | Ep.57 (Canada)"* [00:16:02]; *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:12:36]
-- **Issuer**: a January 2025 transcript says "Harris ETFs"; the fund is issued by Harvest. — *"January 2025 High Yield Income Funds Overview & Stock Market Update | Ep.57 (Canada)"* [00:16:02]
-- **Consistent points**: the description of HUTL plus 25% leverage agrees with Harvest's fund page. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:12:06]
+官网关于 HUTL 加约 25% 杠杆的描述与视频一致。早期视频提到的收益率高于官网当前收益率（见「缺点 / 风险」）；另有一期字幕把发行商写成 "Harris ETFs"，实为 Harvest。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -92,21 +116,7 @@ Rows prefixed **HUTL** are the top 10 of 30 underlying securities from [Harvest 
 - **Cash / T-bills**: HUTE: cash and other assets and liabilities (-23.72%). Underlying HUTL: Harvest Canadian T-Bill ETF [TBIL CN] (0.75%), Cash and other assets and liabilities (0.38%).
 - **Leverage / borrowing**: Around **25%**, per Harvest ("Modest leverage at around 25%"). ETF Facts (September 23, 2026) state that leverage is created through cash borrowings or as otherwise permitted, and that aggregate cash borrowing will generally not exceed approximately **33%** of NAV. Holdings as at November 30, 2026 show HUTL at 123.72% and cash and other assets and liabilities at -23.72%.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"
-- "May 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.49 (Canada)"
-- "Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-- "February 2025 High Yield Income Funds Overview & Stock Market Update | Ep.58 (Canada)"
-- "Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"
-- "Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-- "October 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.43"
-- "January 2025 High Yield Income Funds Overview & Stock Market Update | Ep.57 (Canada)"
-- "Harvest High Income Shares January 2026 Update + Multiple  Distribution Increases! (HDIF, HTA etc.)"
-- "November 2024 High Yield Income Funds Overview & Stock Market Update | Ep.55 (Canada)"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
