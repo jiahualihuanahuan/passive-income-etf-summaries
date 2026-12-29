@@ -35,7 +35,7 @@ BDAY 是 Hamilton 的比特币 DayMAX ETF，约全部资产通过 IBIT 持有比
 
 ## 视频内容总结
 
-- 基金于 2026 年 6 月 24 日成立，是 Hamilton DayMAX 系列的第四只 ETF。字幕常写成 “B day” 或 “B-Day”。
+- 基金于 2026 年 6 月 24 日成立，是 Hamilton DayMAX 系列的第四只 ETF。
 - 推出前的公告被读成每月派发税收效率较高的收入；推出后主持人和官网都说明是每月两次派息。
 - 讨论中描述约 100% 比特币和 25% QQQM。官网截至 2026 年 11 月 30 日为 IBIT 100.0%、QQQM 27.5%。
 - 推出前，主持人曾希望 Hamilton 在 HDIV 和 HYLD 中加入少量 BDAY。推出后他说 Hamilton 没有这个计划，他个人希望大约 1%。

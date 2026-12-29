@@ -12,7 +12,7 @@ HBIX 是 Harvest 的比特币增强收入 ETF，通过持有 iShares Bitcoin Tru
 
 ## 基金经理如何管理
 
-- HBIX 通过持有 iShares Bitcoin Trust ETF（IBIT）获得比特币敞口，对该持仓卖出备兑期权，并使用 25% 杠杆。部分字幕把代码写成 “HBICS”，但基金名称相同。
+- HBIX 通过持有 iShares Bitcoin Trust ETF（IBIT）获得比特币敞口，对该持仓卖出备兑期权，并使用 25% 杠杆。
 - Harvest 说使用 IBIT 这只规模大、流动性好的比特币 ETF，使基金能够进入较大的期权市场。它最多可以对组合的 50% 卖出期权，推出时约卖出 33% 至 36%。
 - Harvest 确认 HBIX 不对冲加元。
 - 底层持仓是 BlackRock 的 IBIT，主持人把它描述为实物比特币 ETF。

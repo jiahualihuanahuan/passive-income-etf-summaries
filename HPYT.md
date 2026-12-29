@@ -4,7 +4,7 @@
 **Provider**: Harvest ETFs  
 **Launch**: official inception date September 28, 2023 (see official-site fact check)  
 **Focus**: Portfolio of ETFs holding longer-dated U.S. Treasury bonds, with covered calls written on up to 100% of the portfolio; no leverage  
-**类别 / Category**: Diversified (分散型) · 🇨🇦
+**类别 / Category**: Fixed income (固定收益) · 🇨🇦
 
 ## 一句话概述
 

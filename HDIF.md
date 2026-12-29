@@ -1,6 +1,6 @@
 # HDIF - Harvest Diversified Monthly Income ETF
 
-**Ticker**: HDIF (TSX, CAD); auto-captions sometimes render it as "HDF", "h diff" or "HLIF"  
+**Ticker**: HDIF (TSX, CAD)  
 **Provider**: Harvest ETFs  
 **Focus**: An "all-in-one" fund of Harvest covered call ETFs, with 25% (1.25x) leverage and monthly distributions  
 **类别 / Category**: Diversified + leverage (分散型 + 杠杆) · 🇨🇦

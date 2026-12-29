@@ -36,7 +36,7 @@ ECHI 是 Ninepoint 的增强型加拿大 HighShares ETF，把多只 Ninepoint �
 ## 视频内容总结
 
 - 2025 年 8 月推出，持有 10 只股票。Ninepoint 这些基金都以 $10 推出。
-- 推出时主持人点名 TD、Suncor、Shopify、Royal Bank、Enbridge、字幕中的 CNR、Canadian Natural Resources、Cameco、BCE 和 Barrick。推出时 Shopify 是最大持仓。
+- 推出时主持人点名 TD、Suncor、Shopify、Royal Bank、Enbridge、Canadian National Railway（CNR）、Canadian Natural Resources、Cameco、BCE 和 Barrick。推出时 Shopify 是最大持仓。
 - Ninepoint 后来计划加入三只新的加拿大股票，包括 Constellation Software 和 Kinross Gold。到 2026 年 4 月，主持人统计 ECHI 有 13 只股票。
 - Ninepoint 说新的美国基金不会加入 ECHI，ECHI 仍是加拿大基金。
 - 主持人称 ECHI 是他的集中加拿大持仓。他在 2026 年 1 月介绍它，并且只放在 TFSA 中。

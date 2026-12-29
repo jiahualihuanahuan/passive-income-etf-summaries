@@ -22,40 +22,35 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 
 ## Funds by Category
 
-**How funds are ranked**: within each category, funds are ordered by cleaned case-insensitive mention counts across all 867 Passive Income Investing transcripts. Tickers are counted only where they refer to a real fund, based on fund-related context (such as ETF, issuer, distribution, yield, or nearby fund tickers). Ambiguous transcription aliases, including "clip" for KLIP and "pay you" for PAYU, were checked for context; ordinary-word uses, runs of repeated garbled captions, and known references to a different fund were removed. Most distinct tickers were already unambiguous. Weekly portfolio-update videos repeat holdings and therefore inflate these counts. JEPI/JEPQ and PAYU/PAYI each share a file and are listed separately by category. QQQY counts combine two different funds.
+**How funds are ranked**: within each category, funds are ordered by cleaned case-insensitive mention counts across all 867 Passive Income Investing transcripts. Tickers are counted only where they refer to a real fund, based on fund-related context (such as ETF, issuer, distribution, yield, or nearby fund tickers). Ambiguous ticker mentions were checked for context; ordinary-word uses and known references to a different fund were removed. Most distinct tickers were already unambiguous. Weekly portfolio-update videos repeat holdings and therefore inflate these counts. JEPI/JEPQ and PAYU/PAYI each share a file and are listed separately by category. QQQY counts combine two different funds.
 
 **Top-10 sampling check**: 20 random contexts per top-10 ticker, hit rate applied. For each of HYLD, HHIS, HDIV, QQCL, TSLY / YieldMax series, USCL, BIGY, QYLD, MSTE and QQQY, all 20 sampled contexts referred to the fund or its fund series (20/20). Specific exclusions previously identified across the full corpus for HDIV and BIGY (no fund context, or a different fund) are still applied. Ordinary words such as "his" and "hold" are not counted as tickers.
 
 **Listing flags**: 🇨🇦 = listed in Canada; 🇺🇸 = listed in the U.S.; both flags indicate separate Canadian and U.S. funds or listings under the same ticker. The flag refers to the listing market, not the underlying investments.
 
-**Classification criteria / 分类标准**: Funds are grouped into six categories: Diversified (broad indexes, multi-asset funds and broad fund-of-funds), Diversified + leverage, Concentrated diversified (a narrow index or a portfolio concentrated in relatively few companies), Concentrated + leverage, Sector specific (a single sector, industry or asset theme), and Sector + leverage. A fund is placed in a "+ leverage" category only when the issuer's official site or ETF Facts explicitly states fund-level leverage through borrowing or cash leverage; covered calls and other options alone do not count as leverage. Funds whose official documents do not state such leverage remain in the corresponding base category. Existing single-stock covered call funds remain in their separate section at the end. 六个分类为：分散型、分散型 + 杠杆、集中型分散、集中型分散 + 杠杆、行业型、行业型 + 杠杆。只有发行商官网或 ETF Facts 明确说明基金层面使用借款或现金杠杆的基金，才归入“+ 杠杆”分类；仅使用备兑或其他期权不算杠杆。
+**Classification criteria / 分类标准**: Funds are grouped into eight categories: Diversified (broad indexes and broad fund-of-funds), Diversified + leverage, Concentrated diversified (a narrow index or a portfolio concentrated in relatively few companies), Concentrated + leverage, Sector specific (a single sector, industry or asset theme), Sector + leverage, Multi-asset (meaningful allocation across different asset classes), and Fixed income (bonds, Treasuries and fixed-income-like investments). Multi-asset and Fixed income have no separate leveraged subcategories; if a fund in either category has fund-level borrowing leverage, its README entry (with source) and file category line state the leverage ratio. Cash or Treasury holdings used only as collateral for equity options do not make a fund fixed income or multi-asset. A fund is placed in a "+ leverage" category only when the issuer's official site or ETF Facts explicitly states fund-level leverage through borrowing or cash leverage; covered calls and other options alone do not count as leverage. Funds whose official documents do not state such leverage remain in the corresponding base category. Existing single-stock covered call funds remain in their separate section at the end. 八个分类为：分散型、分散型 + 杠杆、集中型分散、集中型分散 + 杠杆、行业型、行业型 + 杠杆、多资产、固定收益。多资产和固定收益不另设杠杆子类；这两个分类中有基金层面借款杠杆的基金，在 README 条目（附来源）和文件类别行注明杠杆比例。现金或国债仅作为股票期权保证金的基金，按其所承担的股票期权风险分类。只有发行商官网或 ETF Facts 明确说明基金层面使用借款或现金杠杆的基金，才归入“+ 杠杆”分类；仅使用备兑或其他期权不算杠杆。
 
 ## Diversified (分散型)
 
-Broad index, multi-asset, or many-company funds, including broad fund-of-funds.
+Broad index or many-company funds, including broad fund-of-funds.
 
 1. **[JEPI](JEPI-JEPQ.md)** 🇺🇸 - JPMorgan Equity Premium Income ETF, S&P 500-style U.S. stocks with an income overlay — 杠杆未核实（美国上市，不再跟进） (452 mentions)
 2. **[YMAX](YMAX.md)** 🇺🇸 - YieldMax Universe Fund of Option Income ETFs, U.S.-listed equal-weighted fund of funds — 杠杆未核实（美国上市，不再跟进） (312 mentions)
 3. **[USCC](USCC.md)** 🇨🇦 - Global X S&P 500 Covered Call ETF, Canadian-listed unleveraged U.S. large-cap exposure with index calls (194 mentions)
-4. **[SPLT](SPLT.md)** 🇨🇦 - Brompton Split Corp. Preferred Share ETF, actively managed split-share preferreds across providers, lower-risk monthly income (borderline: diversified preferreds, heavy in financials) (168 mentions)
-5. **[ESPX](ESPX.md)** 🇨🇦 - Evolve S&P 500 Enhanced Yield Fund, Canadian-listed S&P 500 exposure with active covered calls on up to 33% and no leverage (164 mentions)
-6. **[ZWC](ZWC.md)** 🇨🇦 - BMO Canadian High Dividend Covered Call ETF, diversified Canadian high-dividend companies across sectors with dynamic covered calls (158 mentions)
-7. **[SPYI](SPYI.md)** 🇺🇸 - NEOS S&P 500 High Income ETF — 杠杆未核实（美国上市，不再跟进） (118 mentions)
-8. **[CNCC](CNCC.md)** 🇨🇦 - Global X S&P/TSX 60 Covered Call ETF, Canadian large-cap index with dynamic covered calls and no leverage (borderline: 40.47% financial services) (84 mentions)
-9. **[ZWG](ZWG.md)** 🇨🇦 - BMO Global High Dividend Covered Call ETF, global dividend stocks with a large U.S. weighting (83 mentions)
-10. **[HPYT](HPYT.md)** 🇨🇦 - Harvest Premium Yield Treasury ETF, portfolio of longer-dated U.S. Treasury bond ETFs with covered calls on up to 100% and no leverage — 「美国国债备兑，非股票」 (82 mentions)
-11. **[TSPY](TSPY.md)** 🇺🇸 - TappAlpha S&P 500 Covered Call ETF — 杠杆未核实（美国上市，不再跟进） (76 mentions)
-12. **[ZWQT](ZWQT.md)** 🇨🇦 - BMO Global Enhanced Income Fund, all-in-one global fund of funds predominantly using BMO covered call ETFs (70 mentions)
-13. **[HBND](HBND.md)** 🇨🇦 - Hamilton U.S. Bond YIELD MAXIMIZER ETF, long-term U.S. Treasury ETFs with covered calls, CAD-hedged and no leverage (65 mentions)
-14. **[HPYM](HPYM.md)** 🇨🇦 - Harvest Premium Yield 7-10 Year Treasury ETF, intermediate 7-10 year U.S. Treasury bond ETFs with covered calls and no leverage — 「美国国债备兑，非股票」 (49 mentions)
-15. **[HLIF](HLIF.md)** 🇨🇦 - Harvest Canadian Dividend Leaders Income ETF, 30 equally weighted large-cap Canadian dividend stocks with covered calls and no leverage (borderline: diversified across Canadian sectors, like ZWC) (48 mentions)
-16. **[ZPAY](ZPAY.md)** 🇨🇦 - BMO Premium Yield ETF, U.S. large-cap stocks and cash with written put and call options, lower-volatility monthly income and no stated borrowing (48 mentions)
-17. **[SMVP](SMVP.md)** 🇨🇦 - Hamilton Champions U.S. Dividend Index ETF, equal-weight portfolio of U.S. dividend growers, CAD-hedged, no covered calls or stated borrowing (46 mentions)
-18. **[EQCC](EQCC.md)** 🇨🇦 - Global X All-Equity Asset Allocation Covered Call ETF, global index covered call fund of funds with monthly distributions and no leverage (42 mentions)
-19. **[SPAY](SPAY.md)** 🇨🇦 - Global X Short-Term U.S. Treasury Premium Yield ETF, short-term U.S. Treasuries with dynamic call and put options and monthly distributions — 「美国国债期权收入，非股票」 (42 mentions)
-20. **[ZWS](ZWS.md)** 🇨🇦 - BMO US High Dividend Covered Call Hedged to CAD ETF, U.S. dividend stocks across sectors through ZWH, hedged to CAD (29 mentions)
-21. **[USSX](USSX.md)** 🇨🇦 - Global X S&P 500 Index ETF, Canadian-listed unleveraged S&P 500 index ETF, no covered calls (29 mentions)
-22. **[ZPW](ZPW.md)** 🇨🇦 - BMO US Put Write ETF, U.S. large-cap stocks and cash with written put options, monthly income and no stated borrowing (28 mentions)
+4. **[ESPX](ESPX.md)** 🇨🇦 - Evolve S&P 500 Enhanced Yield Fund, Canadian-listed S&P 500 exposure with active covered calls on up to 33% and no leverage (164 mentions)
+5. **[ZWC](ZWC.md)** 🇨🇦 - BMO Canadian High Dividend Covered Call ETF, diversified Canadian high-dividend companies across sectors with dynamic covered calls (158 mentions)
+6. **[SPYI](SPYI.md)** 🇺🇸 - NEOS S&P 500 High Income ETF — 杠杆未核实（美国上市，不再跟进） (118 mentions)
+7. **[CNCC](CNCC.md)** 🇨🇦 - Global X S&P/TSX 60 Covered Call ETF, Canadian large-cap index with dynamic covered calls and no leverage (borderline: 40.47% financial services) (84 mentions)
+8. **[ZWG](ZWG.md)** 🇨🇦 - BMO Global High Dividend Covered Call ETF, global dividend stocks with a large U.S. weighting (83 mentions)
+9. **[TSPY](TSPY.md)** 🇺🇸 - TappAlpha S&P 500 Covered Call ETF — 杠杆未核实（美国上市，不再跟进） (76 mentions)
+10. **[ZWQT](ZWQT.md)** 🇨🇦 - BMO Global Enhanced Income Fund, all-in-one global fund of funds predominantly using BMO covered call ETFs (70 mentions)
+11. **[HLIF](HLIF.md)** 🇨🇦 - Harvest Canadian Dividend Leaders Income ETF, 30 equally weighted large-cap Canadian dividend stocks with covered calls and no leverage (borderline: diversified across Canadian sectors, like ZWC) (48 mentions)
+12. **[ZPAY](ZPAY.md)** 🇨🇦 - BMO Premium Yield ETF, U.S. large-cap stocks and cash with written put and call options, lower-volatility monthly income and no stated borrowing (48 mentions)
+13. **[SMVP](SMVP.md)** 🇨🇦 - Hamilton Champions U.S. Dividend Index ETF, equal-weight portfolio of U.S. dividend growers, CAD-hedged, no covered calls or stated borrowing (46 mentions)
+14. **[EQCC](EQCC.md)** 🇨🇦 - Global X All-Equity Asset Allocation Covered Call ETF, global index covered call fund of funds with monthly distributions and no leverage (42 mentions)
+15. **[ZWS](ZWS.md)** 🇨🇦 - BMO US High Dividend Covered Call Hedged to CAD ETF, U.S. dividend stocks across sectors through ZWH, hedged to CAD (29 mentions)
+16. **[USSX](USSX.md)** 🇨🇦 - Global X S&P 500 Index ETF, Canadian-listed unleveraged S&P 500 index ETF, no covered calls (29 mentions)
+17. **[ZPW](ZPW.md)** 🇨🇦 - BMO US Put Write ETF, U.S. large-cap stocks and cash with written put options, monthly income and no stated borrowing (28 mentions)
 
 ## Diversified + leverage (分散型 + 杠杆)
 
@@ -64,11 +59,9 @@ Diversified funds whose official site or ETF Facts states fund-level borrowing l
 1. **[HDIV](HDIV.md)** 🇨🇦 - Hamilton Enhanced Canadian Covered Call ETF — leverage ~25%, [Hamilton HDIV fund page](https://hamiltonetfs.com/etf/hdiv/) (1,446 mentions)
 2. **[USCL](USCL.md)** 🇨🇦 - Global X Enhanced S&P 500 Covered Call ETF — leverage ~25% (125% exposure), [Global X USCL fund page](https://www.globalx.ca/product/uscl) (711 mentions)
 3. **[HDIF](HDIF.md)** 🇨🇦 - Harvest Diversified Monthly Income ETF, all-in-one of Harvest covered call ETFs, 25% leverage — leverage ~25% (1.25x), [Harvest HDIF fund page](https://harvestportfolios.com/etf/hdif/) (417 mentions)
-4. **[BMAX](BMAX.md)** 🇨🇦 - Brompton Enhanced Multi-Asset Income ETF, about 70% covered call equity ETFs and 30% fixed income, 33% leverage — leverage target 33% of NAV, [Brompton BMAX fund page](https://www.bromptongroup.com/product/brompton-enhanced-multi-asset-income-etf/) (353 mentions)
-5. **[SDAY](SDAY.md)** 🇨🇦 - Hamilton Enhanced U.S. Equity DayMAX ETF, SMVP U.S. dividend growers plus leveraged S&P 500 exposure with daily call options and semi-monthly distributions (borderline: diversified across sectors, but a selected group of dividend growers) — leverage 25%, [Hamilton SDAY fund page](https://hamiltonetfs.com/etf/sday/) (227 mentions)
-6. **[EQCL](EQCL.md)** 🇨🇦 - Global X Enhanced All-Equity Asset Allocation Covered Call ETF, global index covered call fund of funds with 25% leverage — leverage ~25% (125% exposure), [Global X EQCL fund page](https://www.globalx.ca/product/eqcl) (220 mentions)
-7. **[CNCL](CNCL.md)** 🇨🇦 - Global X Enhanced S&P/TSX 60 Covered Call ETF, Canadian large-cap index with covered calls and about 25% leverage (borderline: 40.4% financial services) — leverage ~25% (125% exposure), [Global X CNCL fund page](https://www.globalx.ca/product/cncl) (92 mentions)
-8. **[HBIE](HBIE.md)** 🇨🇦 - Harvest Balanced Income & Growth Enhanced ETF, leveraged balanced all-in-one of Harvest equity income and fixed income ETFs (about 60/40) — leverage 约 25%, [Harvest HBIE fund page](https://harvestportfolios.com/etf/hbie/) (64 mentions)
+4. **[SDAY](SDAY.md)** 🇨🇦 - Hamilton Enhanced U.S. Equity DayMAX ETF, SMVP U.S. dividend growers plus leveraged S&P 500 exposure with daily call options and semi-monthly distributions (borderline: diversified across sectors, but a selected group of dividend growers) — leverage 25%, [Hamilton SDAY fund page](https://hamiltonetfs.com/etf/sday/) (227 mentions)
+5. **[EQCL](EQCL.md)** 🇨🇦 - Global X Enhanced All-Equity Asset Allocation Covered Call ETF, global index covered call fund of funds with 25% leverage — leverage ~25% (125% exposure), [Global X EQCL fund page](https://www.globalx.ca/product/eqcl) (220 mentions)
+6. **[CNCL](CNCL.md)** 🇨🇦 - Global X Enhanced S&P/TSX 60 Covered Call ETF, Canadian large-cap index with covered calls and about 25% leverage (borderline: 40.4% financial services) — leverage ~25% (125% exposure), [Global X CNCL fund page](https://www.globalx.ca/product/cncl) (92 mentions)
 
 ## Concentrated diversified (集中型分散)
 
@@ -145,7 +138,7 @@ Sector-specific funds whose official site or ETF Facts states fund-level borrowi
 3. **[BTCY](BTCY.md)** 🇨🇦 - Purpose Bitcoin Yield ETF, Bitcoin exposure through Purpose Bitcoin ETFs with covered calls and up to 25% leverage — leverage up to 25%; ETF Facts permit up to 33%, [Purpose BTCY fund page](https://www.purposeinvest.com/funds/purpose-bitcoin-yield-etf) (187 mentions)
 4. **[HFIN](HFIN.md)** 🇨🇦 - Hamilton Enhanced Canadian Financials ETF, equal-weight 12 largest Canadian financial companies (banks, insurers, asset managers) with 25% leverage and no covered calls — leverage 25%, [Hamilton HFIN fund page](https://hamiltonetfs.com/etf/hfin/) (167 mentions)
 5. **[CMCL](CMCL.md)** 🇨🇦 - Global X Enhanced All-In-One Commodity Producers Equity Covered Call ETF, commodity-producer covered call ETFs across oil and gas, gold, copper, silver, lithium, natural gas and uranium with about 25% leverage (borderline: multi-commodity theme) — leverage ~25% (125% exposure), [Global X CMCL fund page](https://www.globalx.ca/product/cmcl) (129 mentions)
-6. **[HBIX](HBIX.md)** 🇨🇦 - Harvest Bitcoin Enhanced Income ETF, holds IBIT and writes covered calls on it (transcript spelling "HBICS" included in the count) — leverage 约 25%, [Harvest HBIX fund page](https://harvestportfolios.com/etf/hbix/) (123 mentions)
+6. **[HBIX](HBIX.md)** 🇨🇦 - Harvest Bitcoin Enhanced Income ETF, holds IBIT and writes covered calls on it — leverage 约 25%, [Harvest HBIX fund page](https://harvestportfolios.com/etf/hbix/) (123 mentions)
 7. **[BKCL](BKCL.md)** 🇨🇦 - Global X Enhanced Equal Weight Canadian Banks Covered Call ETF, six major Canadian banks with covered calls and approximately 25% leverage — leverage ~25% (125% exposure), [Global X BKCL fund page](https://www.globalx.ca/product/bkcl) (114 mentions)
 8. **[ETHY](ETHY.md)** 🇨🇦 - Purpose Ether Yield ETF, Ether exposure through Purpose Ether ETFs with covered calls and leverage up to 25% — leverage up to 25%; ETF Facts permit up to 33%, [Purpose ETHY fund page](https://www.purposeinvest.com/funds/purpose-ether-yield-etf) (99 mentions)
 9. **[GLCL](GLCL.md)** 🇨🇦 - Global X Enhanced Gold Producer Equity Covered Call ETF, leveraged gold producer covered calls through GLCC — leverage ~25% (125% exposure), [Global X GLCL fund page](https://www.globalx.ca/product/glcl) (96 mentions)
@@ -158,6 +151,23 @@ Sector-specific funds whose official site or ETF Facts states fund-level borrowi
 16. **[HUTE](HUTE.md)** 🇨🇦 - Harvest Utilities Leaders Enhanced Income ETF, leveraged global utilities covered call fund holding HUTL — leverage 约 25%, [Harvest HUTE fund page](https://harvestportfolios.com/etf/hute/) (60 mentions)
 17. **[BCCL](BCCL.md)** 🇨🇦 - Global X Enhanced Bitcoin Covered Call ETF, leveraged Bitcoin exposure through BCCC with semi-monthly distributions — leverage 约 25% (1.25x), [Global X BCCL fund page](https://www.globalx.ca/product/bccl) (55 mentions)
 18. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYI fund page](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) (23 mentions)
+
+## Multi-asset (多资产)
+
+Funds that allocate meaningfully across different asset classes, such as equities and fixed income. No separate leveraged subcategory; fund-level borrowing leverage is noted in each entry.
+
+1. **[BMAX](BMAX.md)** 🇨🇦 - Brompton Enhanced Multi-Asset Income ETF, about 70% covered call equity ETFs and 30% fixed income, 33% leverage — leverage target 33% of NAV, [Brompton BMAX fund page](https://www.bromptongroup.com/product/brompton-enhanced-multi-asset-income-etf/) (353 mentions)
+2. **[HBIE](HBIE.md)** 🇨🇦 - Harvest Balanced Income & Growth Enhanced ETF, leveraged balanced all-in-one of Harvest equity income and fixed income ETFs (about 60/40) — leverage 约 25%, [Harvest HBIE fund page](https://harvestportfolios.com/etf/hbie/) (64 mentions)
+
+## Fixed income (固定收益)
+
+Bond, Treasury and fixed-income-like funds, including funds holding preferred shares of split-share corporations. No separate leveraged subcategory; fund-level borrowing leverage is noted in each entry.
+
+1. **[SPLT](SPLT.md)** 🇨🇦 - Brompton Split Corp. Preferred Share ETF, actively managed ETF holding preferred shares of split-share corporations across providers, similar to fixed income, lower-risk monthly income（持有拆分股份公司优先股，类似固定收益） — leverage permitted up to 15% of NAV (ETF Facts of March 27, 2025: no current intention to use leverage), [Brompton SPLT fund page](https://www.bromptongroup.com/product/brompton-split-corp-preferred-share-etf/) (168 mentions)
+2. **[HPYT](HPYT.md)** 🇨🇦 - Harvest Premium Yield Treasury ETF, portfolio of longer-dated U.S. Treasury bond ETFs with covered calls on up to 100% and no leverage — 「美国国债备兑，非股票」 (82 mentions)
+3. **[HBND](HBND.md)** 🇨🇦 - Hamilton U.S. Bond YIELD MAXIMIZER ETF, long-term U.S. Treasury ETFs with covered calls, CAD-hedged and no leverage (65 mentions)
+4. **[HPYM](HPYM.md)** 🇨🇦 - Harvest Premium Yield 7-10 Year Treasury ETF, intermediate 7-10 year U.S. Treasury bond ETFs with covered calls and no leverage — 「美国国债备兑，非股票」 (49 mentions)
+5. **[SPAY](SPAY.md)** 🇨🇦 - Global X Short-Term U.S. Treasury Premium Yield ETF, short-term U.S. Treasuries with dynamic call and put options and monthly distributions — 「美国国债期权收入，非股票」 (42 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 

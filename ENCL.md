@@ -13,7 +13,7 @@ ENCL 是 Global X Canada 的增强型加拿大石油天然气股票备兑看涨�
 ## 基金经理如何管理
 
 - ENCL 是 Global X Canada 的 ENCC 的 25% 杠杆版本。
-- 两只基金都跟踪加拿大石油天然气公司的等权重指数。字幕把指数写成 “Murray Asset” 或 “Selective”。官网名称为 Solactive Equal Weight Canada Oil & Gas Index。
+- 两只基金都跟踪加拿大石油天然气公司的等权重指数。官网名称为 Solactive Equal Weight Canada Oil & Gas Index。
 - 期权：底层 ENCC 对不超过 50% 的组合卖出期权。能源比较中，主持人展示覆盖比例约 43%，期权平均约价外 0.5%。他说要看 ENCL 的股票持仓，应查看无杠杆的 ENCC。
 - 收入来自公司股息和期权费。他指出石油天然气生产商和管道公司往往支付较高股息。
 - 税务：他说 ENCL 只持有加拿大股票，因此分配包括加拿大合资格股息、资本返还和资本利得，没有外国收入。
@@ -68,7 +68,7 @@ Official source, checked December 28, 2026: [Global X Canada — ENCL](https://w
 | Leverage | Cash borrowing to maintain approximately 125% leverage |
 | Top holdings | See the holdings table below |
 
-指数名称的字幕写法与官网不同。较早的收益率与当前官网收益率来自不同日期。2025 年 1 月下调后的派息与官网最新派息不同，属于之后的变化。
+较早的收益率与当前官网收益率来自不同日期。2025 年 1 月下调后的派息与官网最新派息不同，属于之后的变化。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 

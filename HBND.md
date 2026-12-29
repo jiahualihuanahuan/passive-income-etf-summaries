@@ -4,7 +4,7 @@
 **Provider**: Hamilton Capital Partners Inc.  
 **Launch**: official inception date September 14, 2023  
 **Focus**: Long-term U.S. Treasury ETFs with covered calls, hedged to CAD  
-**类别 / Category**: Diversified (分散型) · 🇨🇦
+**类别 / Category**: Fixed income (固定收益) · 🇨🇦
 
 ## 一句话概述
 

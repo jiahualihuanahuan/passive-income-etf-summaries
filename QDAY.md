@@ -44,7 +44,7 @@ QDAY 是 Hamilton 的 DayMAX ETF：主要部分持有不卖备兑期权的美国
 ### 费用与货币
 
 - 主持人提到管理费为 85 个基点，是 HHIS 的 40 个基点的两倍多，与官网的 0.85% 一致。
-- 在 HHIS 比较中，字幕记录主持人说 QDAY 是 "Canadian hedged"；Hamilton 列出 QDAY 为 **CAD-unhedged**（不对冲）。
+- 在 HHIS 比较中，主持人说 QDAY 是 "Canadian hedged"；Hamilton 列出 QDAY 为 **CAD-unhedged**（不对冲）。
 
 ## 优点
 

@@ -1,6 +1,6 @@
 # MSTY - YieldMax MicroStrategy (MSTR) Covered Call ETF
 
-**代码 / Ticker**: MSTY（美国上市）；字幕常写成 "Misty"  
+**代码 / Ticker**: MSTY（美国上市）  
 **发行商 / Provider**: YieldMax  
 **成立 / Launch**: 2024 年初  
 **定位 / Focus**: 不加杠杆的单股收入策略，在 Strategy（原 MicroStrategy，MSTR）上卖出看涨期权以最大化收入  
@@ -24,7 +24,7 @@ MSTY 是 YieldMax 发行的美国上市单股收入 ETF，通过在 MSTR 上卖�
 - 主持人称 MSTY 是这类 MSTR 收入 ETF 中 "the original"、"the OG"，并且非常受欢迎。
 - 敞口是单一股票 MSTR。主持人把 MSTR 描述为投资比特币的杠杆方式，因为该公司借钱购买更多比特币。
 - 主持人说，许多甚至所有美国 MSTR 收入基金都通过看涨和看跌期权**合成**获得敞口，而不是直接持有 MSTR 股票，剩余现金投入短期政府债券以获得少量额外收入。他以 Bitwise 的 IMST 持仓文件为例说明这一点，并说加拿大基金直接持有 MSTR。
-- YieldMax 以前把期权业务外包给 Zega Financial；主持人认为 YieldMax 后来收购了 Zega。他提到 Jay（字幕记为 "Jay Pesticelli"）是 YieldMax 期权策略的主要负责人。
+- YieldMax 以前把期权业务外包给 Zega Financial；主持人认为 YieldMax 后来收购了 Zega。他提到 Jay Pestrichelli 是 YieldMax 期权策略的主要负责人。
 
 ### 期权操作
 

@@ -4,7 +4,7 @@
 **Provider**: Brompton Funds  
 **Listed**: 2022 (available October 20, per the launch review)  
 **Focus**: An "all-in-one" income ETF holding Brompton covered call equity ETFs plus fixed income (preferred shares), with 33% leverage and monthly distributions  
-**类别 / Category**: Diversified + leverage (分散型 + 杠杆) · 🇨🇦
+**类别 / Category**: Multi-asset (多资产) · 🇨🇦 — 杠杆目标为 NAV 的 33%
 
 ## 一句话概述
 

@@ -1,6 +1,6 @@
 # QYLD - Global X Nasdaq 100 Covered Call ETF
 
-**代码 / Ticker**: QYLD（美国上市，Nasdaq）；自动字幕常写成 "QILD"  
+**代码 / Ticker**: QYLD（美国上市，Nasdaq）  
 **发行商 / Provider**: Global X（美国）；主持人说 Global X 的母公司是 Mirae Asset，他还说该公司也拥有加拿大的 Horizons ETFs  
 **成立 / Launch**: 一期视频称 "started in 2014"，后来的视频称 "the end of 2013"，说法不一致  
 **定位 / Focus**: 纳斯达克 100 股票，加上对整个组合卖出的系统性平价指数看涨期权，每月派息  

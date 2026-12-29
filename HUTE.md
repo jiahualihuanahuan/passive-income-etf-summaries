@@ -87,7 +87,7 @@ Official sources, checked December 28, 2026: [Harvest — HUTE](https://harvestp
 | Leverage | Around **25%**, per Harvest ("Modest leverage at around 25%"). ETF Facts (September 23, 2026) state that leverage is created through cash borrowings or as otherwise permitted, and that aggregate cash borrowing will generally not exceed approximately **33%** of NAV. Holdings as at November 30, 2026 show HUTL at 123.72% and cash and other assets and liabilities at -23.72%. |
 | Risk rating | medium |
 
-官网关于 HUTL 加约 25% 杠杆的描述与视频一致。早期视频提到的收益率高于官网当前收益率（见「缺点 / 风险」）；另有一期字幕把发行商写成 "Harris ETFs"，实为 Harvest。
+官网关于 HUTL 加约 25% 杠杆的描述与视频一致。早期视频提到的收益率高于官网当前收益率（见「缺点 / 风险」）。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 

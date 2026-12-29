@@ -4,11 +4,11 @@
 **发行商 / Provider**: Brompton Funds  
 **成立 / Launch**: 2023 年 6 月 12 日（官网成立日期；Brompton 嘉宾表示 2023 年 6 月上市）  
 **定位 / Focus**: 主动管理加拿大拆分股份公司发行的优先股，提供较低风险、类似固定收益的月度收入  
-**类别 / Category**: Diversified (分散型) · 🇨🇦  
+**类别 / Category**: Fixed income (固定收益) · 🇨🇦 — 官网允许杠杆最高为 NAV 的 15%（2025 年 3 月 27 日 ETF Facts：目前无意使用杠杆）  
 
 ## 一句话概述
 
-SPLT 是 Brompton 发行的主动管理 ETF，把多家发行商的加拿大拆分股份公司（split share corporation）优先股组合在一起，提供较低风险的月度收入。
+SPLT 是 Brompton 发行的主动管理 ETF，持有多家发行商的加拿大拆分股份公司（split share corporation）优先股，提供类似固定收益、较低风险的月度收入。
 
 ## 基金经理如何管理
 

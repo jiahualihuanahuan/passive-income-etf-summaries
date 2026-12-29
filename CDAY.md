@@ -12,7 +12,7 @@ CDAY 是 Hamilton 的加拿大股票 DayMAX ETF，核心持有 CMVP 的加拿大
 
 ## 基金经理如何管理
 
-- 与 SDAY、QDAY 一起推出，是 Hamilton 最早的当日到期（0DTE）备兑期权 ETF。字幕常写成 “C day” 或 “C-Day”。
+- 与 SDAY、QDAY 一起推出，是 Hamilton 最早的当日到期（0DTE）备兑期权 ETF。
 - 结构：约 100% 持有 CMVP，CMVP 本身不卖备兑期权；约 25% 杠杆投资标普 500（VOO）。日度备兑看涨期权只卖在标普 500 部分，通常目标约占组合的 20%。
 - Hamilton 的 Nick Piquard 确认，CDAY 的期权是 SPX 或标普 500 看涨期权，CMVP 部分不卖备兑期权。
 - 他说 Hamilton 选用 Champions 基金，是为了让 CDAY 和 SDAY 专注于当日到期策略，而不是把 HDIV 或 HYLD 这类已有备兑期权的基金放进去。
@@ -34,7 +34,7 @@ CDAY 是 Hamilton 的加拿大股票 DayMAX ETF，核心持有 CMVP 的加拿大
 
 - 股息股通常较防御，但 CDAY 仍使用杠杆。
 - 对 VOO 卖出平价日度看涨期权，会放弃标普 500 部分的上涨。
-- 一次比较中，CDAY 表现尚可，但 VDY 和字幕中的 XCI 略优于它。
+- 一次比较中，CDAY 表现尚可，但 VDY 和 XCI 略优于它。
 - 虽然以加拿大股票为主，主持人计算 2025 年收入中只有 2.58% 是合资格股息，其余为资本利得和资本返还。
 - 科技敞口很少；Hamilton 因此在 HDIV 中与 CDAY 一起加入少量 QDAY。
 - 主持人提到 Hamilton 也可能下调派息。

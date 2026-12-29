@@ -1,6 +1,6 @@
 # QMVP - Hamilton Champions U.S. Technology Index ETF
 
-**代码 / Ticker**: QMVP 🇨🇦；字幕也写成 "Q MVP"  
+**代码 / Ticker**: QMVP 🇨🇦  
 **发行商 / Provider**: Hamilton Capital Partners Inc.  
 **成立 / Launch**: 2026 年 1 月 20 日（基金页面和 2026 年 11 月概况表）；推出前的 ETF Facts（2026 年 1 月 8 日）列出的起始日期为 2026 年 1 月 8 日  
 **定位 / Focus**: 按盈利能力挑选的 25 家美国科技公司，采用修正市值加权，不卖备兑期权  

@@ -4,7 +4,7 @@
 **Provider**: Global X Investments Canada Inc. (formerly Horizons)  
 **Launch**: official inception date October 4, 2023  
 **Focus**: Short-term U.S. Treasury securities with a dynamic option program, monthly distributions  
-**类别 / Category**: Diversified (分散型) · 🇨🇦
+**类别 / Category**: Fixed income (固定收益) · 🇨🇦
 
 ## 一句话概述
 

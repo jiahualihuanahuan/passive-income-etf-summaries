@@ -1,12 +1,12 @@
 # MSTE - Harvest Strategy Enhanced High Income Shares ETF
 
-**代码 / Ticker**: MSTE (TSX)；自动字幕常写成 "MST"、"MSDE" 或 "Misty"  
+**代码 / Ticker**: MSTE (TSX)  
 **发行商 / Provider**: Harvest ETFs，High Income Shares 系列  
 **成立 / Launch**: 2025 年 3 月 5 日（与其他 High Income Shares 一样以 $12 起步）  
 **定位 / Focus**: 以 Strategy Inc.（MSTR，原 MicroStrategy）为标的的单股备兑看涨期权 ETF，约 25% 杠杆，每月派息  
 **类别 / Category**: 单股备兑（不再新增） · 🇨🇦  
 
-> 说明：MSTY 是 Harvest 不加杠杆的 Strategy High Income Share；YieldMax 在美国也使用 MSTY 这个代码。字幕有时会混淆 MSTE 和 MSTY，下文按视频所描述的基金名称记录。
+> 说明：MSTY 是 Harvest 不加杠杆的 Strategy High Income Share；YieldMax 在美国也使用 MSTY 这个代码。下文按视频所描述的基金名称记录。
 
 ## 一句话概述
 
@@ -41,7 +41,7 @@ MSTE 是 Harvest 发行的加拿大上市单股备兑期权 ETF，只持有 MSTR
 
 ### 费用
 
-- 管理费字幕记为 "40.4"（可能是 0.40%），相比之下 YieldMax 的 MSTY 为 0.99%。
+- 管理费为 0.40%，相比之下 YieldMax 的 MSTY 为 0.99%。
 
 ## 优点
 
@@ -73,7 +73,7 @@ MSTE 是 Harvest 发行的加拿大上市单股备兑期权 ETF，只持有 MSTR
 - **2026 年 2 月**：从 $0.20 降至 $0.15。
 - **2026 年 4 月**：派息 $0.15，价格约 $3.48，主持人计算出收益率约 51–52%，并说如果再削减他也不会意外。
 - **2026 年 6 月**：从 15 美分降至 10 美分；不加杠杆的 MSTY 从 12 美分降至 9 美分。按 $0.10 计算，收益率仍约 53.3%。
-- **2026 年 9 月**：主持人说 MSTE 和 MSTY "increased a little bit"，并说 "it went from 10 cents to seven and a half cents and now it's already back at nine cents"。字幕没有完全说明 7.5 美分这一步指的是哪只基金。
+- **2026 年 9 月**：主持人说 MSTE 和 MSTY "increased a little bit"，并说 "it went from 10 cents to seven and a half cents and now it's already back at nine cents"。视频没有完全说明 7.5 美分这一步指的是哪只基金。
 
 ### 市场表现
 

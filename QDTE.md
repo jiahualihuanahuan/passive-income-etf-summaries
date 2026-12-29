@@ -1,7 +1,7 @@
 # QDTE - Roundhill Innovation 100 0DTE Covered Call Strategy ETF
 
-**代码 / Ticker**: QDTE（美国上市）；字幕常简写为 "QDT"  
-**发行商 / Provider**: Roundhill Investments（字幕内容确认；Roundhill 首席策略官 Dave Mazza 曾接受频道采访）  
+**代码 / Ticker**: QDTE（美国上市）  
+**发行商 / Provider**: Roundhill Investments（Roundhill 首席策略官 Dave Mazza 曾接受频道采访）  
 **成立 / Launch**: 2024 年 3 月（按视频中比较所用的起始日期为 2024 年 3 月 7 日）  
 **定位 / Focus**: 纳斯达克 100 敞口，加上每日当日到期（0DTE）备兑看涨期权，不加杠杆，每周派息  
 **类别 / Category**: Concentrated diversified (集中型分散) · 🇺🇸  
@@ -18,7 +18,7 @@ QDTE 是 Roundhill 发行的美国上市 ETF，通过合成方式获得纳斯达
 
 - Roundhill Innovation 100 当日到期备兑期权策略 ETF 本质上是一只每周派息的纳斯达克 100 备兑期权 ETF。
 - QDTE 聚焦纳斯达克 100；Roundhill 表示 QDTE 和 XDTE 本质上是相同的策略，只是底层指数不同。
-- 展示的持仓是两个合成纳斯达克仓位：大部分敞口在传统纳斯达克 100（NDX），微型版本（字幕记为 "X and D"）用于微调敞口，另有一只投资美国国债的货币市场基金。
+- 展示的持仓是两个合成纳斯达克仓位：大部分敞口在传统纳斯达克 100（NDX），微型版本用于微调敞口，另有一只投资美国国债的货币市场基金。
 - 每天卖出的看涨期权可能不会出现在常规持仓文件中，因为它当天到期；Roundhill 表示盘中文件会显示当天卖出的期权。
 - Roundhill 表示，这是第一只在真正的当日到期期权上卖出备兑看涨期权的 ETF。
 

@@ -1,7 +1,7 @@
 # KLIP - KraneShares China Internet and Covered Call Strategy ETF
 
-**代码 / Ticker**: KLIP（美国上市）；自动字幕通常写成 "clip" 或 "CLIP"  
-**发行商 / Provider**: KraneShares（自动字幕常写成 "Crane Shares"）  
+**代码 / Ticker**: KLIP（美国上市）  
+**发行商 / Provider**: KraneShares  
 **成立 / Launch**: 2023 年；视频中的说法在 1 月中旬和 2 月之间不一致  
 **定位 / Focus**: 持有 KraneShares CSI China Internet ETF（KWEB），卖出平价备兑看涨期权；每月浮动派息  
 **类别 / Category**: Sector specific (行业型) · 🇺🇸  
@@ -78,7 +78,7 @@ KLIP 是 KraneShares 发行的美国上市 ETF，持有其中国互联网 ETF KW
 
 ### 主持人与嘉宾观点
 
-- 两期 KLIP 专题都有 KraneShares 代表参与：首次评测中是被介绍为资本市场主管的 James Mond，一年后的更新中是 COO 兼投资组合经理 Jonathan Schellen（姓名按字幕记录）。
+- 两期 KLIP 专题都有 KraneShares 代表参与：首次评测中是被介绍为资本市场主管的 James Mond，一年后的更新中是 COO 兼投资组合经理 Jonathan Shelon。
 - 主持人表示，他绝不会把 KLIP 作为主要或基础仓位，而是看作提高组合整体收益率的次要仓位，最好放在 RRSP 或 LIRA 中。
 - 主持人对中国持怀疑态度，但因 KLIP 的高收入而觉得它有意思。他还提到 KWEB 当时接近低点，从 2021 年 2 月的 $102 跌到 $25 以下，最初也提到潜在的增长空间。
 - 主持人披露，他最初买入 KLIP 时与 KraneShares 有联系。

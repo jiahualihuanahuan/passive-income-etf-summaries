@@ -4,7 +4,7 @@
 **Provider**: Harvest Portfolios Group Inc.  
 **Launch**: official inception date 2024-04-15  
 **Focus**: Leveraged balanced (about 60/40) all-in-one portfolio of Harvest equity income ETFs and fixed income ETFs  
-**类别 / Category**: Diversified + leverage (分散型 + 杠杆) · 🇨🇦
+**类别 / Category**: Multi-asset (多资产) · 🇨🇦 — 杠杆约 25%
 
 ## 一句话概述
 

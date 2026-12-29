@@ -4,7 +4,7 @@
 **Provider**: Harvest Portfolios Group Inc.  
 **Launch**: official inception date January 16, 2024  
 **Focus**: Portfolio of U.S. Treasury bond ETFs focused on 7-10 year maturities, with covered calls on up to 100%  
-**类别 / Category**: Diversified (分散型) · 🇨🇦
+**类别 / Category**: Fixed income (固定收益) · 🇨🇦
 
 ## 一句话概述
 

@@ -12,7 +12,7 @@ ENCC 是 Global X Canada 的加拿大石油天然气股票备兑看涨期权 ETF
 
 ## 基金经理如何管理
 
-- 跟踪加拿大石油天然气公司的等权重指数。专门回顾中，字幕把指数写成 “Selected equal weight Canada oil and gas index”。其他字幕还有 “Selective” 或 “Murray Asset”。官方基准是 Mirae Asset Equal Weight Canadian Oil & Gas Index，页面免责声明则写 Solactive 指数。
+- 跟踪加拿大石油天然气公司的等权重指数。官方基准是 Mirae Asset Equal Weight Canadian Oil & Gas Index，页面免责声明则写 Solactive 指数。
 - 期权：Horizons 告诉主持人，包括 ENCC 在内的备兑期权 ETF 使用主动或动态卖出期权，覆盖组合的 25% 至 50%，期权可以价外或平价。他说不会对超过 50% 卖出期权，因此至少一半组合保留完整上涨空间。
 - 后来的能源比较中，主持人再次说 Global X 覆盖比例从不超过 50%，并展示约 43% 的覆盖比例，期权平均约价外 0.5%。
 - 收入来自公司股息加期权费。他估计这 10 家公司在计入期权收入之前的平均股息率约 4% 至 4.5%。
