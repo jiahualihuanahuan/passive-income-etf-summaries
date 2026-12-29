@@ -4,44 +4,41 @@
 **Provider**: Harvest Portfolios Group Inc.  
 **Launch**: official inception date January 16, 2024  
 **Focus**: Portfolio of U.S. Treasury bond ETFs focused on 7-10 year maturities, with covered calls on up to 100%  
+**类别 / Category**: Diversified (分散型) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+HPYM 是 Harvest 的美国中期国债备兑看涨期权 ETF，主要持有 7 至 10 年期美国国债 ETF，最多可对 100% 的组合卖出备兑期权。
 
-- HPYM is the Harvest Premium Yield 7-10 Year Treasury ETF, the second covered call ETF in Harvest's fixed income lineup after HPYT. Adrian said the main, and essentially only, difference from HPYT is duration. — *"Harvest HPYM ETF Review | HPYT vs HPYM: High Yield on Government Bonds + Q&A w/Harvest CIO!"* [00:00:20], [00:00:46], [00:01:28]
-- He explained that HPYT holds long-duration bonds of about 20-plus years, while HPYM holds 7 to 10 year bonds, which he called medium or intermediate duration. — *"Harvest HPYM ETF Review | HPYT vs HPYM: High Yield on Government Bonds + Q&A w/Harvest CIO!"* [00:01:41]
-- He said the strategy is the same as HPYT: covered calls on up to 100% of the portfolio. — *"Harvest HPYM ETF Review | HPYT vs HPYM: High Yield on Government Bonds + Q&A w/Harvest CIO!"* [00:01:41]
-- HPYM also has a USD version, HPYM.U, for investors who want distributions in U.S. dollars. — *"Harvest HPYM ETF Review | HPYT vs HPYM: High Yield on Government Bonds + Q&A w/Harvest CIO!"* [00:04:28], [00:04:38]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- HPYM 是 Harvest 固定收益系列中继 HPYT 之后的第二只备兑期权 ETF。主持人说，它与 HPYT 主要的、基本唯一的区别是久期：HPYT 持有约 20 年以上的长期债券，HPYM 持有 7 至 10 年的中期债券。
+- 期权：策略与 HPYT 相同，最多对 100% 的组合卖出备兑期权。
+- 杠杆：官网 ETF Facts 说明基金不使用杠杆。
+- 派息：每月派息。HPYM.U 是美元版本，供希望以美元收取分配的投资者使用；主持人说 .U 版本仍在加拿大市场上市。
 
-- Adrian compared the volatility of long, medium and short duration bonds and said volatility is much lower in medium duration bonds. — *"Harvest HPYM ETF Review | HPYT vs HPYM: High Yield on Government Bonds + Q&A w/Harvest CIO!"* [00:03:28]
-- He called HPYM more boring and less risky than HPYT, with even less volatility, in the same very safe asset class of U.S. government bonds. — *"Harvest HPYM ETF Review | HPYT vs HPYM: High Yield on Government Bonds + Q&A w/Harvest CIO!"* [00:03:58], [00:04:04]
-- Harvest said that if you track HPYT and HPYM, HPYM is much smoother, without the high highs or low lows, because it holds shorter-duration bonds. — *"HPYT Performance, "All in One" Single Stock Covered Call ETF? Market Crash Plan? | Harvest Q&A"* [00:18:40], [00:18:47]
+## 优点
 
-## Role in a Portfolio
+- 主持人比较长期、中期和短期债券后说，中期债券的波动低得多。
+- 他认为 HPYM 与 HPYT 同属非常安全的美国国债资产类别，但比 HPYT 更平稳、风险更低。
+- Harvest 说，HPYM 因持有期限较短的债券，走势比 HPYT 平滑得多，没有那么高的高点或那么低的低点。
+- 主持人认为，对一只风险很低的 ETF 来说，HPYM 提供了不错的收益率。
+- 他认为 HPYM 比 Horizons 的 MPAY 方便，因为 HPYM 可用加元买入并以加元派息，而 MPAY 以美元派息。
 
-- Adrian said HPYM might be nice for more conservative income investors. — *"Harvest HPYM ETF Review | HPYT vs HPYM: High Yield on Government Bonds + Q&A w/Harvest CIO!"* [00:04:04]
-- He suggested it could be a place for very conservative investors, maybe even for an emergency fund, while noting some people might disagree. — *"February 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.47"* [00:20:13]
-- In a video on cash-parking safety ETFs, he included HPYM among less risky fixed income bond exposures with covered calls, alongside Horizons' MPAY and SPAY. — *"2024 Cash Parking “Safety” ETFs: LOW RISK & 6% Yield | Emergency Fund Options!"* [00:05:28], [00:11:18]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 中期债券仍有一定的利率和久期风险，尽管低于长期债券。
+- 派息会变化：推出时每月 8 美分，官网显示自 2026 年 7 月 31 日登记日起每月派息为 $0.05。
 
-- Adrian said HPYM offers a nice high yield for a very low risk ETF and asset class. — *"February 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.47"* [00:02:05]
-- He found HPYM more convenient than Horizons' MPAY because HPYM can be bought in Canadian dollars and pays distributions in Canadian dollars, while MPAY pays in U.S. dollars. — *"February 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.47"* [00:04:55], [00:05:03]; *"2024 Cash Parking “Safety” ETFs: LOW RISK & 6% Yield | Emergency Fund Options!"* [00:07:08]
-- He said the .U versions are still listed on the Canadian market, so U.S.-dollar investors can use them. — *"February 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.47"* [00:05:24]
+## 视频内容总结
 
-## History and Changes
+- 官网成立日期为 January 16, 2024。
+- 2024 年初推出时，HPYM 宣布首次每月派息 8 美分。主持人以约 $11.70 的价格估算，收益率约 8%（8 美分 × 12 个月 = 0.96 美元）。官网当前收益率为 6.22%（截至 December 24, 2026）。
+- 2024 年 3 月，他称 HPYM 是 HPYT 较年轻的姊妹基金，久期风险更低。
+- 他认为 HPYM 可能适合更保守的收入投资者。他还说它可能是非常保守投资者的去处，甚至可能用于应急资金，同时指出有些人可能不同意。
+- 在讨论存放现金的较安全 ETF 时，他把 HPYM 与 Horizons 的 MPAY 和 SPAY 一起列为风险较低、带备兑期权的固定收益产品。
 
-- At launch in early 2024, Adrian said HPYM had declared its first distribution at 8 cents a month, giving a yield of about 8%. — *"Harvest HPYM ETF Review | HPYT vs HPYM: High Yield on Government Bonds + Q&A w/Harvest CIO!"* [00:01:11]; *"February 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.47"* [00:02:05]
-- He calculated the yield from the 8 cent distribution and a price of about $11.70. — *"2024 Cash Parking “Safety” ETFs: LOW RISK & 6% Yield | Emergency Fund Options!"* [00:07:08]
-- In March 2024 he called HPYM the younger sibling of HPYT, with less duration risk. — *"March 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.47 (Canada)"* [00:02:40]
-- The February 2024 monthly update thanked Harvest for sponsoring that video. — *"February 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.47"* [00:02:45]
-
-## Risks
-
-- Medium-duration bonds still carry some interest-rate and duration risk, though less than long-duration bonds. — *"2024 Cash Parking “Safety” ETFs: LOW RISK & 6% Yield | Emergency Fund Options!"* [00:05:28]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -60,11 +57,7 @@ Official sources, checked December 28, 2026: [Harvest HPYM fund page](https://ha
 | Leverage | ETF Facts (January 8, 2026) say the ETF invests **on a non-levered basis**; no fund-level borrowing is stated |
 | Risk rating | Low to medium (ETF Facts, January 8, 2026) |
 
-### Disagreements between the videos and the official site
-
-- **Yield**: at launch Adrian estimated about 8% from the 8 cent monthly distribution. Harvest lists a current yield of **6.22%** as at December 24, 2026, and the monthly distribution has been $0.05 since the July 31, 2026 record date, a later period. — *"February 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.47"* [00:02:05]
-- **Launch**: consistent. Adrian said HPYM launched on January 16, and Harvest gives January 16, 2024. — *"Harvest HPYM ETF Review | HPYT vs HPYM: High Yield on Government Bonds + Q&A w/Harvest CIO!"* [00:01:11]
-- **Leverage**: ETF Facts state the ETF invests on a non-levered basis.
+推出时约 8% 的收益率和每月 8 美分派息与当前官网数字来自不同时期，官网每月派息现为 $0.05。成立日期与官网一致，官网说明基金不使用杠杆。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -85,14 +78,7 @@ Source: [Harvest HPYM fund page](https://harvestportfolios.com/etf/hpym/), holdi
 - **Currency hedging**: foreign currency forwards (1.13)% as at November 30, 2026 (Class A is CAD-hedged).
 - **Leverage / borrowing**: ETF Facts (January 8, 2026) say the ETF invests on a non-levered basis.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Harvest HPYM ETF Review | HPYT vs HPYM: High Yield on Government Bonds + Q&A w/Harvest CIO!"
-- "HPYT Performance, "All in One" Single Stock Covered Call ETF? Market Crash Plan? | Harvest Q&A"
-- "February 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.47"
-- "2024 Cash Parking “Safety” ETFs: LOW RISK & 6% Yield | Emergency Fund Options!"
-- "March 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.47 (Canada)"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

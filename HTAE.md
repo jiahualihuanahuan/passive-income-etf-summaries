@@ -4,45 +4,41 @@
 **Provider**: Harvest Portfolios Group Inc.  
 **Launch**: official inception date 2022-10-25  
 **Focus**: Leveraged exposure to Harvest's technology covered call ETF HTA  
+**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+HTAE 是 Harvest 的增强型科技龙头收入 ETF，通过 25% 杠杆持有 Harvest 的科技备兑期权 ETF HTA。
 
-- Adrian identified HTAE as Harvest's leveraged version of HTA. — *"HHIS Dividend SAFE?! Tech Stocks Down | Q&A w/Harvest ETFs Paul MacDonald Pt1"* [00:19:49]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:27:46]
-- He described HTAE as HTA with 25% leverage, or 125% of HTA. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:27:46]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:16:30]
-- Harvest's Paul MacDonald, discussing HTA and HTAE, said the manager writes options actively, writing less on one name and more on another. — *"HHIS Dividend SAFE?! Tech Stocks Down | Q&A w/Harvest ETFs Paul MacDonald Pt1"* [00:19:49], [00:21:56], [00:22:08]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- 主持人称 HTAE 是 HTA 的杠杆版本，即 HTA 加 25% 杠杆，或 125% 的 HTA。
+- 底层 HTA 持有 20 只等权重股票。Harvest 的 Paul MacDonald 说，这使参与范围不止于最大的七家科技公司。
+- 期权：MacDonald 谈到 HTA 和 HTAE 时说，管理团队主动卖出期权，在一只股票上卖得少一些，在另一只上卖得多一些。
+- 杠杆：持有 HTA 并加约 25% 杠杆的描述与 Harvest 一致。官网 ETF Facts 补充说，现金借款通常不会超过净值的约 33%。
+- 派息：每月派息。主持人指出 HTA 是 HDIF 的持仓之一，因此 HTA 的派息变化也会影响 HDIF。
 
-- He listed HTAE among pure technology covered call ETFs, alongside TXF, QMAX, QQQY and ZWT. — *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:20:40], [00:20:51]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:27:46], [00:27:58]
-- MacDonald said HTA holds 20 equally weighted stocks, spreading participation beyond the largest seven technology names. — *"HHIS Dividend SAFE?! Tech Stocks Down | Q&A w/Harvest ETFs Paul MacDonald Pt1"* [00:21:32]
-- Adrian guessed that HTAE's stock picking favored older technology companies and held fewer chip makers, while saying he was unsure. — *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:22:18], [00:22:31]
+## 优点
 
-## Role in a Portfolio
+- 在较早的一次科技基金比较中，主持人称 HTAE 是唯一带杠杆的基金，并认为它可能适合寻求科技收入的投资者。
+- 他把 HTAE 列在自己认为各类别中最好的基金之中。
+- 他说，如果在相似的科技基金之间选择，他会选择杠杆版本。
+- Harvest 在科技市场困难时期，把 HTA 和 HTAE 放在科技股内部实现分散的角度来讨论。
 
-- He compared HTAE with other Canadian technology covered call funds and, in some comparisons, with the Nasdaq 100. — *"Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"* [00:16:31], [00:16:42]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:27:46], [00:27:58], [00:29:27]
-- He noted that HTA is one of the ETFs inside HDIF, so changes to its distribution also affect HDIF. — *"My $1.2 Million High Yield Stock Portfolio Unveiled | $15k/Month Passive Income - UPDATE #28"* [00:02:48], [00:03:01]
-- MacDonald discussed HTA and HTAE in the context of diversification within technology stocks during a challenging tech market. — *"HHIS Dividend SAFE?! Tech Stocks Down | Q&A w/Harvest ETFs Paul MacDonald Pt1"* [00:19:49], [00:20:04], [00:20:55], [00:21:07]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 2026 年 1 月，主持人对 HTAE 相对较差的表现提出疑问，指出无杠杆的 TXF 跑赢了它。
+- 2026 年 3 月和 4 月，他再次报告 HTAE 落后；4 月略有追赶，但仍排最后。
+- 2026 年 3 月，他说卖出较少备兑期权的 BMO 科技基金总回报最高，而 HTAE 是该组中唯一使用 25% 杠杆的基金。
 
-- He called HTAE the only leveraged fund in an earlier technology comparison and considered it a possible choice for investors seeking technology income. — *"August 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.52 (Canada)"* [00:15:20], [00:15:30]
-- He listed HTAE among funds he considered among the best in their categories. — *"Top Income Covered Call ETFs in Canada Monthly Update: February 2026 - Ep.70"* [00:02:46]
-- He said that, given the choice between similar technology funds, he would get the leveraged version. — *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:21:27]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:19:18]
+## 视频内容总结
 
-## History and Changes
+- 官网成立日期为 2022-10-25。主持人把 HTAE 与 TXF、QMAX、QQQY 和 ZWT 一起归为纯科技备兑期权 ETF，并在一些比较中把它与纳斯达克 100 对比。
+- 他报告 HTA 和 HTAE 的每月派息从 10 美分提高到 12 美分。2024 年 8 月，他报告 HTAE 派息大幅提高到 $0.15，并估计收益率可能超过 12%。Harvest 最新现金派息为 $0.2000（除息日 November 30, 2026）。
+- 2026 年 8 月，他还用旧称 “tech achievers” 提到这只基金。官网当前名称为 Harvest Tech Leaders Enhanced Income ETF，并注明原名为 Harvest Tech Achievers Enhanced Income ETF。
+- 之后的比较结果不一：2026 年 6 月 HTAE 在相似基金中排最后，而 7 月、8 月和 10 月他说它表现相对较好。
 
-- In one video he reported a distribution increase from 10 cents to 12 cents a month for HTA and HTAE. — *"My $1.2 Million High Yield Stock Portfolio Unveiled | $15k/Month Passive Income - UPDATE #28"* [00:02:48], [00:03:01]
-- In August 2024 he reported a large distribution increase to $0.15 and estimated the yield might exceed 12%. — *"August 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.52 (Canada)"* [00:15:20], [00:15:30]
-- In August 2026 he referred to the Harvest fund under the older name "tech achievers". — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:19:42]
-
-## Risks
-
-- In January 2026 he questioned HTAE's poor relative performance, noting that unleveraged TXF was outperforming it. — *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:21:23], [00:22:18], [00:22:31], [00:22:44]
-- In March and April 2026 he again reported HTAE lagging; in April it was catching up slightly but remained last. — *"Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"* [00:24:36]; *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:19:07]
-- In March 2026 he said the BMO technology fund, which writes fewer covered calls, had the highest total return, while HTAE was the only fund in that group using 25% leverage. — *"Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"* [00:24:06], [00:24:19], [00:24:51]
-- Later comparisons were mixed: in June 2026 HTAE was last among similar funds, while in July, August and October he said it was doing relatively well. — *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:21:27]; *"Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"* [00:17:09]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:20:46], [00:20:56]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:29:15]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -61,11 +57,7 @@ Official sources, checked December 28, 2026: [Harvest — HTAE](https://harvestp
 | Leverage | Around **25%**, per Harvest. ETF Facts state leverage is created through cash borrowings or other permitted means and cash borrowing will generally not exceed approximately **33%** of NAV. Holdings as at November 30, 2026 show 124.25% in HTA. |
 | Risk rating | high |
 
-### Disagreements between the videos and the official site
-
-- **Distributions**: older videos reported monthly distributions of 10 cents, 12 cents and $0.15. Harvest lists the latest cash distribution as **$0.2000**, ex-dividend November 30, 2026. — *"My $1.2 Million High Yield Stock Portfolio Unveiled | $15k/Month Passive Income - UPDATE #28"* [00:02:48], [00:03:01]; *"August 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.52 (Canada)"* [00:15:20]
-- **Name**: one transcript refers to Harvest "tech achievers". ETF Facts give the current name, **Harvest Tech Leaders Enhanced Income ETF**, and note the former name Harvest Tech Achievers Enhanced Income ETF. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:19:42]
-- The description of HTAE as HTA with about 25% leverage agrees with Harvest's fund page. ETF Facts add that cash borrowing will generally not exceed approximately 33% of NAV. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:27:46]
+较早的派息与官网最新派息来自不同时期。基金名称已由 Harvest Tech Achievers Enhanced Income ETF 改为 Harvest Tech Leaders Enhanced Income ETF。HTAE 是 HTA 加约 25% 杠杆的描述与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -89,21 +81,7 @@ Source: [Harvest — HTAE](https://harvestportfolios.com/etf/htae/) and [Harvest
 - **Cash / T-bills**: Cash and other assets and liabilities **-24.25%**; HTA: Cash and other assets and liabilities **1.43%**; HTA: Harvest Canadian T-Bill ETF **0.42%**.
 - **Leverage / borrowing**: Around **25%**, per Harvest. ETF Facts state leverage is created through cash borrowings or other permitted means and cash borrowing will generally not exceed approximately **33%** of NAV. Holdings as at November 30, 2026 show 124.25% in HTA.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "HHIS Dividend SAFE?! Tech Stocks Down | Q&A w/Harvest ETFs Paul MacDonald Pt1"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-- "Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"
-- "Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"
-- "Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"
-- "My $1.2 Million High Yield Stock Portfolio Unveiled | $15k/Month Passive Income - UPDATE #28"
-- "August 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.52 (Canada)"
-- "Top Income Covered Call ETFs in Canada Monthly Update: February 2026 - Ep.70"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"
-- "Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"
-- "Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

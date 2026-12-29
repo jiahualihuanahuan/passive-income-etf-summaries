@@ -4,39 +4,39 @@
 **Provider**: Harvest Portfolios Group Inc.  
 **Launch**: official inception date October 21, 2014 (converted to an ETF October 24, 2016)  
 **Focus**: 20 large global energy companies with active covered calls  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+HPF 是 Harvest 的能源龙头收入 ETF，持有 20 家全球大型能源公司，并主动卖出备兑看涨期权，不使用杠杆。
 
-- HPF is Harvest's energy covered call ETF. In earlier videos Adrian used its former name, Harvest Energy Leaders Plus Income ETF. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:01:27]; *"OIL PRICE CRASH |TAKE ADVANTAGE OF THE HUGE INVESTMENT OPPORTUNITY IN ENERGY| INVEST IN THESE 3 ETFS"* [00:05:01]
-- He said HPF holds 20 large global energy companies and uses covered calls to boost the yield, believing Harvest does not write on more than 33%. — *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT? | September 2020 Stock Picks Reviewed | Ep. 6"* [00:01:32]; *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:02:14]
-- In October 2026 he noted that HPF has no leverage. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:39:21]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- 持有 20 家分布在美国、加拿大和欧洲的大型能源公司，包括 Total、Shell、BP、TC Energy、Enbridge、Suncor、Pembina、Equinor 和 Eni。
+- 期权：通过备兑期权提高收益率。主持人认为 Harvest 卖出期权的比例不超过 33%，这与官网最多 33% 的覆盖比例一致。
+- 杠杆：2026 年 10 月，主持人指出 HPF 没有杠杆。
+- 派息与费用：每月派息。管理费 0.85%，主持人说它高于前面比较的一只基金，并提到 CI 的 NXF 为 0.65%。
 
-- He named Total, Shell, BP, TC Energy, Enbridge, Suncor, Pembina, Equinor and Eni among its holdings, spread across the U.S., Canada and Europe. — *"OIL PRICE CRASH |TAKE ADVANTAGE OF THE HUGE INVESTMENT OPPORTUNITY IN ENERGY| INVEST IN THESE 3 ETFS"* [00:05:01], [00:05:43]; *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:02:27], [00:02:35], [00:02:45], [00:02:47], [00:02:52], [00:03:00]
-- Compared with NXF, he said HPF had 20 stocks instead of 15 and also held some pipelines, giving it more diversification. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:02:27]; *"November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (Canada)"* [00:22:51]
+## 优点
 
-## Role in a Portfolio
+- 与持有 15 只股票的 NXF 相比，HPF 持有 20 只股票，还包括一些管道公司，因此更分散。
+- 油价暴跌期间，主持人提到 HPF 收益率为 18%，并认为它只持有超大型能源公司，相对安全。
+- 2026 年 8 月，他说 HPF 的特别之处在于，它是那次能源比较中唯一真正的全球基金。
 
-- During the 2020 oil price crash he included HPF among three energy ETFs, describing it as geographically diversified. — *"OIL PRICE CRASH |TAKE ADVANTAGE OF THE HUGE INVESTMENT OPPORTUNITY IN ENERGY| INVEST IN THESE 3 ETFS"* [00:05:01], [00:05:43]
-- In August 2026 he said what makes HPF special is that it is the only truly global fund in that energy comparison. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:22:52]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 主持人提到其 0.85% 的管理费较高。
+- 在主持人选择 HPF 之后，基金下调了派息。
 
-- In 2021 he recalled picking HPF in September 2020, when it yielded 16%, because energy had been hit hard during COVID-19. — *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT? | September 2020 Stock Picks Reviewed | Ep. 6"* [00:01:01], [00:01:19], [00:01:32]
-- During the oil crash he cited an 18% yield and described HPF as relatively safe because it held only very large energy companies. — *"OIL PRICE CRASH |TAKE ADVANTAGE OF THE HUGE INVESTMENT OPPORTUNITY IN ENERGY| INVEST IN THESE 3 ETFS"* [00:06:10], [00:06:39]
-- In August 2026 he was surprised to see HPF in second place in the energy comparison and said Harvest was doing very well with it. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:21:59], [00:22:52]
+## 视频内容总结
 
-## History and Changes
+- 官网成立日期为 October 21, 2014，于 October 24, 2016 转为 ETF。早期名称为 Harvest Energy Leaders Plus Income ETF，现在为 Harvest Energy Leaders Income ETF。
+- 2020 年油价暴跌期间，他把 HPF 列在三只能源 ETF 中，形容它在地区上较为分散。
+- 2021 年他回忆，自己在 2020 年 9 月选择了 HPF，当时收益率为 16%，因为能源业在新冠疫情期间受到严重冲击。另一次他提到收益率略高于 10%。官网收益率为 7.56%（截至 December 24, 2026）。
+- 他说每月派息长期稳定在 $0.03，后来报告股息已被下调。官网 2026 年 11 月的派息为 $0.0250。
+- 2026 年 8 月，他惊讶地看到 HPF 在能源比较中排第二，并说 Harvest 对这只基金的管理非常好。
 
-- He said the monthly distribution had stayed steady at $0.03 for a long time, but later reported that the dividend had been reduced. — *"OIL PRICE CRASH |TAKE ADVANTAGE OF THE HUGE INVESTMENT OPPORTUNITY IN ENERGY| INVEST IN THESE 3 ETFS"* [00:06:10]; *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT? | September 2020 Stock Picks Reviewed | Ep. 6"* [00:01:01]
-
-## Risks
-
-- Adrian noted that HPF's management fee of 0.85% was higher than that of the preceding fund in his comparison; he cited 0.65% for CI's NXF. — *"OIL PRICE CRASH |TAKE ADVANTAGE OF THE HUGE INVESTMENT OPPORTUNITY IN ENERGY| INVEST IN THESE 3 ETFS"* [00:05:01], [00:06:56]; *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:01:27]
-- The fund cut its distribution after he picked it. — *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT? | September 2020 Stock Picks Reviewed | Ep. 6"* [00:01:01]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -55,12 +55,7 @@ Official sources, checked December 28, 2026: [Harvest HPF fund page](https://har
 | Leverage | No fund-level borrowing is mentioned on the Harvest fund page or in the ETF Facts (June 5, 2026) |
 | Risk rating | High (ETF Facts, June 5, 2026) |
 
-### Disagreements between the videos and the official site
-
-- **Name**: earlier videos call it Harvest Energy Leaders Plus Income ETF. Harvest now calls it Harvest Energy Leaders Income ETF. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:01:27]
-- **Yield**: Adrian cited 16% and 18% in connection with 2020, and a little over 10% in another video. Harvest lists **7.56%** as at December 24, 2026. These are different dates. — *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT? | September 2020 Stock Picks Reviewed | Ep. 6"* [00:01:19]; *"OIL PRICE CRASH |TAKE ADVANTAGE OF THE HUGE INVESTMENT OPPORTUNITY IN ENERGY| INVEST IN THESE 3 ETFS"* [00:06:10]; *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:01:45]
-- **Distribution**: the earlier $0.03 monthly distribution compares with **$0.0250** in November 2026. — *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT? | September 2020 Stock Picks Reviewed | Ep. 6"* [00:01:01]
-- **Consistent points**: the 0.85% management fee, 20 holdings, monthly distributions and coverage of up to 33% agree with Harvest. — *"OIL PRICE CRASH |TAKE ADVANTAGE OF THE HUGE INVESTMENT OPPORTUNITY IN ENERGY| INVEST IN THESE 3 ETFS"* [00:05:01]; *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:02:14], [00:02:27]
+基金名称已由 Harvest Energy Leaders Plus Income ETF 改为 Harvest Energy Leaders Income ETF。早期收益率和 $0.03 的月度派息与当前官网数字来自不同时期。0.85% 管理费、20 只持仓、每月派息和最多 33% 的覆盖比例与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -85,15 +80,7 @@ Source: [Harvest HPF fund page](https://harvestportfolios.com/etf/hpf/), as at N
 - **Currency hedging**: foreign currency forwards **(0.79)%** as at November 30, 2026.
 - **Leverage / borrowing**: No fund-level borrowing is mentioned on the Harvest fund page or in the ETF Facts (June 5, 2026).
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"
-- "OIL PRICE CRASH |TAKE ADVANTAGE OF THE HUGE INVESTMENT OPPORTUNITY IN ENERGY| INVEST IN THESE 3 ETFS"
-- "My Dividend Stock Picks 1 Year Later: WAS I RIGHT? | September 2020 Stock Picks Reviewed | Ep. 6"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-- "November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (Canada)"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

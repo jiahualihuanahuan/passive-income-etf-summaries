@@ -4,53 +4,47 @@
 **Provider**: Harvest ETFs  
 **Launch**: official inception date May 26, 2015; converted from a closed-end fund to an ETF on June 22, 2017 (see official-site fact check)  
 **Focus**: Equal-weighted portfolio of 20 large technology companies with active covered calls, no leverage  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship and fund-company guests**: the September 2023 and October 2026 monthly updates were sponsored by Harvest ETFs. — *"September 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.42"* [00:01:28], [00:01:30]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:03:19] The HHIS Q&A featured Harvest's Paul MacDonald (transcribed as Paul McDonald), President and Co-Chief Investment Officer. — *"HHIS Dividend SAFE?! Tech Stocks Down | Q&A w/Harvest ETFs Paul MacDonald Pt1"* [00:00:19], [00:00:22]
+HTA 是 Harvest 的科技龙头收入 ETF，等权重持有 20 家大型科技公司，主动卖出备兑看涨期权，不使用杠杆。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- Adrian described HTA as a Harvest **pure technology covered call ETF**, holding 20 technology companies. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:06:03], [00:06:11]
-- HTA trades on the TSX. The main difference Adrian highlighted versus CI's TXF was that HTA distributes **monthly** rather than quarterly. — *"BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"* [00:07:58], [00:08:14], [00:08:21]
-- Harvest's Paul MacDonald described HTA as **20 equally weighted** technology stocks, selected actively, with an active option strategy that writes less on some names and more on others. — *"HHIS Dividend SAFE?! Tech Stocks Down | Q&A w/Harvest ETFs Paul MacDonald Pt1"* [00:21:22], [00:21:28], [00:21:32], [00:21:38], [00:22:08], [00:22:14]
-- HTA is hedged to the Canadian dollar; **HTA.B** is the unhedged version. Adrian first said HTA was unhedged, then corrected himself. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:12:09], [00:12:17], [00:12:19], [00:12:23]
-- **HTAE** is a separate leveraged version holding HTA with 25% leverage. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:07:25], [00:07:31], [00:07:37], [00:07:55]
+- Harvest 的 Paul MacDonald 说，HTA 主动选择 20 只等权重科技股，并采用主动期权策略，在一些公司上卖出较少期权，在另一些公司上卖出较多。
+- 主持人称这些公司为经典科技公司，并说 HTA 的持仓与 CI 的 TXF 几乎相同；他描述 TXF 持有 Amazon、Nvidia、Apple、Accenture、Zoom、Google、Microsoft、Cisco、Facebook 和 Intel。
+- 货币：HTA 在 TSX 交易，对冲加元；HTA.B 是不对冲版本。
+- 杠杆：HTA 本身不使用杠杆。HTAE 是另一只基金，通过 25% 杠杆持有 HTA。主持人有一次误把 HTA 说成 25% 杠杆版本。
+- 派息：每月派息，Harvest 通常每月支付相同金额。主持人认为，与每季度派息的 TXF 相比，这是主要区别。
+- 费用：管理费 0.85%。
 
-## Key Holdings or Composition
+## 优点
 
-- Adrian said HTA's holdings were almost identical to those of TXF, which he had described as holding Amazon, Nvidia, Apple, Accenture, Zoom, Google, Microsoft, Cisco, Facebook and Intel. He called HTA's companies classic technology companies. — *"BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"* [00:06:10], [00:06:22], [00:06:24], [00:08:02], [00:08:06], [00:08:12]
-- In the 2023 technology review, he said HTA and the other Canadian technology covered call ETFs held largely similar stocks. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:06:41], [00:06:47]
+- 主持人认为稳定的每月收入优于每季度派息。
+- 持有多家大型科技公司，减少对单一公司的依赖，备兑期权则增加收入。
+- 在科技股困难时期，Harvest 说 HTA 表现超出预期：那一年早些时候科技板块下跌了百分之几，HTA 却是上涨的。嘉宾把这归因于选股和 20 只股票的等权重配置。
+- Harvest 说 HTA 在 10 多年里六次提高派息。
+- 2026 年 10 月，主持人展示 HTA 和其他几只科技备兑期权 ETF 在所示期间跑赢纳斯达克 100，这些科技基金之间的回报相近。
 
-## Role in a Portfolio
+## 缺点 / 风险
 
-- Harvest presented HTA as core, consistent technology exposure with some distribution growth. — *"HHIS Dividend SAFE?! Tech Stocks Down | Q&A w/Harvest ETFs Paul MacDonald Pt1"* [00:22:48], [00:22:55]
-- Adrian saw HTA and HTAE as more **blue-chip, defensive technology** exposure: less exciting than HHIS but useful during volatile periods. — *"HHIS Dividend SAFE?! Tech Stocks Down | Q&A w/Harvest ETFs Paul MacDonald Pt1"* [00:23:38], [00:24:02], [00:24:10], [00:24:14]
-- In September 2023, HTA was **18%** of Harvest's all-in-one fund HDIF, according to Adrian. — *"September 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.42"* [00:04:16]
-- Adrian said he personally owned both TXF and HTA. He liked TXF slightly more for its higher yield and larger number of stocks, but liked HTA's consistent monthly distributions. — *"BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"* [00:09:45], [00:09:48], [00:09:50], [00:09:55], [00:10:01]
+- 0.85% 的管理费高于 CI 的 TXF 的 0.65%，主持人认为这可能解释部分落后。
+- 他把 QQQY 跑赢 HTA 主要归因于 QQQY 更偏向市值加权，给予 NVIDIA 等最强公司更大权重。
+- 货币对冲影响回报。加元对美元下跌时，不对冲的 ZWT 和 QMAX 受益；主持人指出，如果加元走强，情况可能相反。
+- 只持有科技公司。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+## 视频内容总结
 
-- **Consistent monthly income**: Harvest typically pays the same monthly amount, which Adrian saw as an advantage over quarterly payers. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:06:25], [00:06:30], [00:06:36]
-- **Diversification within technology**: holding many large technology companies reduces dependence on any single company, while covered calls boost income. — *"BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"* [00:09:20], [00:09:28], [00:09:35], [00:09:39]
-- **Equal weighting**: in a challenging period for technology, Harvest said HTA had outperformed expectations and was up earlier that year while the technology sector was down a couple of percent. The guest attributed this to security selection and equal weighting across 20 stocks. — *"HHIS Dividend SAFE?! Tech Stocks Down | Q&A w/Harvest ETFs Paul MacDonald Pt1"* [00:21:07], [00:21:16], [00:21:22], [00:21:43], [00:21:51]
-- **Distribution growth**: Harvest said HTA had increased its distribution six times over more than 10 years. — *"HHIS Dividend SAFE?! Tech Stocks Down | Q&A w/Harvest ETFs Paul MacDonald Pt1"* [00:22:39]
-- **Performance**: in October 2026, Adrian showed HTA and several other technology covered call ETFs beating the Nasdaq-100 over the period shown, with similar returns among the technology funds. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:29:33], [00:29:40], [00:30:24], [00:30:30]
+- 官网显示，基金于 May 26, 2015 以封闭式基金开始，于 June 22, 2017 转为 ETF。官网在截至 April 22, 2026 的名称变更中列出更名为 Harvest Tech Leaders Income ETF。
+- 主持人展示 2015 年月度派息为 $0.058，到 2020 年仍是这个金额，当时收益率为 5.94%。
+- 2023 年科技基金回顾中，HTA 收益率为 9.81%，新推出的 HTAE 为 12.34%。当时他说 HTA 与其他加拿大科技备兑期权 ETF 持有的股票大体相似。
+- Harvest 在 2023 年 9 月宣布，HTA 每月派息从 10 美分提高到 12 美分。官网现在列出每月 $0.18，当前收益率 10.51%（December 24, 2026）。
+- Harvest 把 HTA 介绍为核心、稳定的科技敞口，并带有一定的派息增长。主持人认为 HTA 和 HTAE 是更偏向蓝筹、较防守的科技敞口，不如 HHIS 那么吸引眼球，但在波动时期有用。他把 HTAE 描述为收益率更高、波动也更大的 HTA。
+- 他说 2023 年 9 月 HTA 占 Harvest 一体化基金 HDIF 的 18%。
+- 他自己同时持有 TXF 和 HTA。他稍微更喜欢 TXF，因为其收益率更高、股票更多，但也喜欢 HTA 稳定的每月派息。
 
-## History and Changes
-
-- Adrian traced HTA's distributions back to 2015, when he said the fund was created. He showed a monthly distribution of **$0.058** in 2015 and still in 2020, with a yield at the time of **5.94%**. — *"BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"* [00:08:23], [00:08:33], [00:08:36], [00:08:39], [00:09:02]
-- In the 2023 technology review, HTA yielded **9.81%**, compared with 12.34% for the newly launched HTAE. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:06:17], [00:07:25], [00:07:37]
-- Harvest announced in September 2023 that HTA's monthly distribution would rise from **10 cents to 12 cents**. — *"September 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.42"* [00:02:36], [00:02:42]
-
-
-## Risks
-
-- **Higher fees**: Adrian said HTA's **0.85%** management fee was higher than CI's TXF at 0.65%, and suggested this could explain some underperformance. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:07:03], [00:07:09], [00:07:15]
-- **Equal-weight drag in concentrated rallies**: Adrian attributed QQQY's outperformance over HTA mainly to QQQY being more market-cap weighted, giving bigger weights to the strongest companies such as NVIDIA. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:15:43], [00:15:53], [00:16:02], [00:16:14]
-- **Currency hedging**: hedging affects returns. ZWT and QMAX, which are unhedged, benefited when the Canadian dollar fell against the U.S. dollar; Adrian noted the opposite could happen if the Canadian dollar strengthened. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:11:51], [00:11:55], [00:12:03], [00:12:19]
-- **Sector focus**: HTA holds only technology companies. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:06:03], [00:06:11]
-- **Leveraged alternative**: Adrian described HTAE as a higher-yielding and more volatile version of HTA. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:08:01], [00:08:07]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -70,13 +64,7 @@ Official sources, checked December 28, 2026: [Harvest ETFs — HTA](https://harv
 | Investment style | Active with covered calls; equally weighted 20 large-cap technology companies |
 | Top holdings | See the holdings table below |
 
-### Disagreements between the videos and the official site
-
-- **Distribution and yield**: earlier videos cited monthly distributions of $0.058, 10 cents and 12 cents, and yields of 5.94% and 9.81%. Harvest now lists $0.18 monthly and a current yield of 10.51% (December 24, 2026). These are different dates. — *"BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"* [00:08:33], [00:09:02]; *"September 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.42"* [00:02:42]; *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:06:17]
-- **Leverage statement**: at one point in the Nasdaq comparison video, Adrian said Harvest HTA was a 25% leveraged version. The official HTA pages and holdings do not show leverage; other videos identify HTAE as the leveraged version. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:11:19]; *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:07:25], [00:07:31]
-- **Launch structure**: Adrian described 2015 as the year the ETF was created. Harvest says the fund began as a closed-end fund on May 26, 2015 and became an ETF on June 22, 2017. — *"BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"* [00:08:23], [00:08:26]
-- **Name**: the videos generally refer to HTA as Harvest's technology covered call ETF. Harvest lists a rename to Harvest Tech Leaders Income ETF among name changes as at April 22, 2026.
-- The 0.85% management fee, 20-stock equal-weighted portfolio and currency versions agree with the official site. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:06:11], [00:07:09]; *"HHIS Dividend SAFE?! Tech Stocks Down | Q&A w/Harvest ETFs Paul MacDonald Pt1"* [00:21:38]; *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:12:19], [00:12:23]
+早期派息和收益率与当前官网数字来自不同日期。一次把 HTA 称为 25% 杠杆版本的说法与官网不符，杠杆版本是 HTAE。基金 2015 年以封闭式基金开始，2017 年转为 ETF。0.85% 管理费、20 只等权重股票和货币版本与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -115,15 +103,7 @@ Sources: [Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/) and [Har
 - **Currency hedging**: foreign currency forwards **-1.52%**.
 - **Leverage / borrowing**: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "September 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.42"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-- "HHIS Dividend SAFE?! Tech Stocks Down | Q&A w/Harvest ETFs Paul MacDonald Pt1"
-- "Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"
-- "BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"
-- "QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"
-
-Figures are as stated in the videos and may be out of date. Verify with Harvest ETFs' official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
