@@ -1,61 +1,79 @@
 # ZWC - BMO Canadian High Dividend Covered Call ETF
 
-**Ticker**: ZWC 🇨🇦  
-**Provider**: BMO Global Asset Management  
-**Launch**: official inception date February 3, 2017 (see official-site fact check)  
-**Focus**: Diversified portfolio of high-dividend Canadian companies across sectors, with dynamic covered calls and no leverage  
+**代码 / Ticker**: ZWC 🇨🇦  
+**发行商 / Provider**: BMO Global Asset Management  
+**成立 / Launch**: 2017 年 2 月 3 日（官网成立日期）  
+**定位 / Focus**: 跨行业分散持有加拿大高股息公司，动态卖出备兑看涨期权，不加杠杆  
+**类别 / Category**: Diversified (分散型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship and fund-company guests**: the introduction to covered calls was sponsored by BMO ETFs. — *"Intro to Covered Call ETFs featuring BMO | Higher Dividend Yield with Less Volatility!"* [00:00:32], [00:00:36] The BMO Q&A featured BMO ETFs managers Danielle Neziol and Chris Heakes (transcribed as Danielle Nezio and Chris Heeks). — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:00:09], [00:00:15]
+ZWC 是 BMO 在加拿大上市的分散型高股息 ETF，投资跨行业的加拿大高股息公司，并通过动态备兑看涨期权提供稳定的月度收入。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- Adrian described ZWC as a Canadian-listed BMO ETF whose purpose is to provide consistent monthly income. — *"ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"* [00:01:18]
-- He read BMO's strategy description: a yield-weighted portfolio, broadly diversified across sectors, screening for dividend growth, sustainability and option liquidity, with dynamic out-of-the-money covered calls. — *"ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"* [00:06:56], [00:07:13]
-- According to the BMO strategy document he showed, out-of-the-money calls are sold on approximately **50%** of the portfolio depending on market conditions, leaving room to participate in rising markets. — *"ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"* [00:08:43], [00:09:01]
-- ZDV is BMO's similar Canadian dividend ETF without covered calls, with a lower yield. — *"ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"* [00:10:45], [00:11:02]; *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:21:31], [00:21:36]
-- BMO guests classified ZWC as a diversified Canadian dividend portfolio, one of several regional dividend covered call funds. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:11:45]
+### 策略与管理人思路
 
-## Key Holdings or Composition
+- BMO 的策略描述为：按股息率加权的组合，广泛分散于各行业，根据股息增长、股息可持续性和期权流动性筛选股票，并动态卖出价外备兑看涨期权。
+- BMO 称 ZWC 是其最受欢迎的产品之一，并说底层加拿大高股息股票的收益率可能约为 **4%**，期权目标是再增加 **3% 至 4%**。
+- 展示过的持仓包括 Bank of Nova Scotia、CIBC、Enbridge、Nutrien、TD、BMO、Pembina Pipeline、CNR、电信公司、保险公司、消费公司和 Fortis、Emera 等公用事业公司。
+- 基金被描述为 100% 加拿大投资，金融和能源占比较大，医疗保健或科技很少或没有。
+- 较早的讨论说 ZWC 持有 **35** 只领先的加拿大股息股，这也是 BMO 地区股息基金通常持有的公司数量。BMO 截至 2026 年 11 月 30 日列出 **74 项证券**。
+- ZDV 是 BMO 类似的加拿大股息 ETF，不卖备兑期权，收益率较低。主持人有一次误把 ZWC 说成不卖备兑期权的加拿大股息股基金；BMO 确认 ZWC 会动态卖出备兑看涨期权。
 
-- Holdings shown included Bank of Nova Scotia, CIBC, Enbridge, Nutrien, TD, BMO, Pembina Pipeline, CNR, telecoms, insurers, consumer companies and utilities such as Fortis and Emera. — *"ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"* [00:09:01], [00:09:20], [00:09:43], [00:10:06]
-- The fund was described as 100% Canadian, heavy in financials and energy, with little or no health care or technology. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:06:26], [00:06:45]
-- In the NAV erosion video, Adrian described ZWC as a vanilla covered call ETF holding **35** leading Canadian dividend stocks. In the first BMO episode, he referred to 35 companies as the usual number for BMO's regional dividend funds. — *"#1 Concern: Why Do High Yield Funds seem to Have NAV EROSION? Declining Stock Prices over time?"* [00:14:42]; *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:14:28]
-- BMO called ZWC one of its most popular products and said the underlying high-dividend Canadian equities might yield about 4%, with options aiming to add another 3% to 4%. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:21:46], [00:08:18]
+### 期权操作
 
-## Role in a Portfolio
+- 根据 BMO 的策略文件，视市场情况对约 **50%** 的组合卖出**价外**看涨期权，保留参与市场上涨的空间。
+- 视频没有说明期权期限。
 
-- Adrian presented ZWC as a simple way to own leading Canadian dividend stocks in one ETF without picking individual stocks. — *"ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"* [00:13:55]
-- He grouped ZWC with regional, mixed-sector ETFs suitable for investors seeking diversification, as distinct from sector-specific ETFs. — *"HOW TO INVEST YOUR FIRST $10,000 IN DIVIDEND PAYING ETFs| 5 PORTFOLIOS BASED ON INVESTOR PERSONALITY"* [00:03:26], [00:03:50]
-- In the Canadian covered call comparison, ZWC was introduced as the long-running original diversified Canadian fund. — *"Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."* [00:01:56], [00:02:26]
-- ZWC made up just under **15%** of BMO's all-in-one covered call ETF, ZWQT, representing its Canadian dividend exposure. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:07:21], [00:03:44]
-- Adrian called it the biggest diversified Canadian-focused covered call ETF when comparing it with Harvest's HLIV. — *"HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"* [00:00:35]
+### 杠杆
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 不加杠杆。
 
-- **Higher income**: option premiums raised the yield to nearly 8% in the dedicated review, versus 4.79% for ZDV at the time. — *"ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"* [00:07:50], [00:11:02]
-- **Two sources of income**: in another comparison, ZWC's stocks provided a 4.14% dividend yield and covered calls an additional 3.56%, for 7.69%. — *"Intro to Covered Call ETFs featuring BMO | Higher Dividend Yield with Less Volatility!"* [00:26:33], [00:26:58]
-- **Monthly income**: Adrian noted that ZWC pays monthly, whereas individual stocks usually pay less frequently. — *"ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"* [00:14:07]
-- **Taxes**: of the **$1.31** distributed per unit in 2019, $0.64 was eligible dividends and slightly more than half was return of capital, which Adrian presented as tax-efficient for a taxable account. — *"ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"* [00:12:56], [00:13:14], [00:13:30]
-- **Lower volatility**: BMO says option premiums provide some downside protection and reduce volatility; Adrian described this as a small cushion. — *"ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"* [00:07:13], [00:07:31]
-- **Fees**: Adrian considered the **0.65%** management fee worthwhile because of the option writing, and described BMO's fees as on the lower end among Canadian covered call ETFs. — *"ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"* [00:08:08], [00:08:25]; *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:05:01], [00:05:18]
+### 再平衡与选股
 
-## History and Changes
+- 按股息率加权，筛选标准见上文。视频没有说明再平衡频率。
 
-- Adrian said the fund was created in **2017**. — *"#1 Concern: Why Do High Yield Funds seem to Have NAV EROSION? Declining Stock Prices over time?"* [00:14:58]
-- In the first BMO episode, ZWC had assets of **$1.3 billion**, a 0.65% management fee and a **0.72%** MER. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:05:01], [00:05:36]
-- Adrian asked BMO why it had lowered the monthly distributions of ZWC and several other funds. BMO confirmed that lower volatility had reduced option premiums. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:28:14]; *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:16:53], [00:17:16]
-- Yields cited in different videos varied: nearly **8%**, **6.8%** and **6.33%**. — *"ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"* [00:07:50]; *"Intro to Covered Call ETFs featuring BMO | Higher Dividend Yield with Less Volatility!"* [00:22:23]; *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:21:36]
+### 派息政策
 
-## Risks
+- 每月派息，而个股通常派息频率较低。
+- 主持人询问 BMO 为什么下调 ZWC 和其他几只基金的月度派息，BMO 确认波动率下降减少了期权费收入。
 
-- **Capped upside and lower long-term returns**: Adrian showed ZWC with a 4.69% annualized return since inception versus 7.14% for ZDV, and said the non-covered-call version typically has higher long-term total returns. — *"Intro to Covered Call ETFs featuring BMO | Higher Dividend Yield with Less Volatility!"* [00:22:50], [00:23:11], [00:23:26]
-- **Underperformance in rising markets**: he said ZWC would typically beat the index in a bad market but probably not over the long term, and that these funds are designed for lower volatility. — *"#1 Concern: Why Do High Yield Funds seem to Have NAV EROSION? Declining Stock Prices over time?"* [00:22:39]
-- **Dividend-stock limitation**: in the later Canadian comparison, ZWC placed last. Adrian criticized the passive covered call approach and said ZWC's restriction to dividend stocks excluded companies such as Shopify. — *"Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."* [00:11:13], [00:11:39]
-- **Higher fees than non-covered-call ETFs**: ZDV had a lower MER. — *"Intro to Covered Call ETFs featuring BMO | Higher Dividend Yield with Less Volatility!"* [00:22:33], [00:22:50]
-- **Variable distributions**: lower volatility reduced option premiums and led to a one-cent distribution cut. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:16:53], [00:17:16]
-- **Sector and country concentration**: the Canadian portfolio is concentrated in Canada and has little health care or technology exposure. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:06:26], [00:06:45]
+### 费用
+
+- 管理费 **0.65%**，MER **0.72%**，与官网一致。主持人认为考虑到卖出期权的操作，这一管理费是值得的，并说 BMO 的费用在加拿大备兑期权 ETF 中偏低。
+
+## 优点
+
+- **更高收入**：一次介绍中，期权费把收益率提高到接近 **8%**，当时 ZDV 为 **4.79%**。
+- **两种收入来源**：另一次比较中，ZWC 的股票提供 **4.14%** 的股息率，备兑期权另提供 **3.56%**，主持人给出的合计为 **7.69%**。
+- **税务**：2019 年每单位派息 **$1.31**，其中 $0.64 为符合资格的股息，略多于一半为资本返还。主持人认为这对非注册账户具有税务效率。他也曾说资本返还完全免税；BMO 的资料说明，资本返还会降低投资者的调整后成本基础，调整后成本基础为负时会产生资本利得税。
+- **波动较低**：BMO 表示期权费提供一定的下行保护并降低波动；主持人把它描述为一个小缓冲。
+
+## 缺点 / 风险
+
+- **上涨受限和长期回报较低**：主持人展示 ZWC 自成立以来年化回报 **4.69%**，ZDV 为 **7.14%**，并说不卖备兑期权的版本通常有更高的长期总回报。
+- **上涨市场中落后**：他说 ZWC 在市场不好时通常会跑赢指数，但长期可能不会；这些基金的设计目标是降低波动。
+- **仅限股息股**：在后来的加拿大基金比较中，ZWC 排名最后。主持人批评了被动备兑期权做法，并说 ZWC 只投资股息股，因此排除了 Shopify 等公司。
+- **费用高于不卖备兑期权的 ETF**：ZDV 的 MER 较低。
+- **派息浮动**：波动率下降减少了期权费，导致派息下调一美分。
+- **行业和国家集中**：集中投资加拿大，医疗保健或科技敞口很小。
+
+## 视频内容总结
+
+### 历史变动
+
+- 基金创建于 **2017 年**。
+- 早期讨论中，ZWC 资产为 **13 亿**。不同时间提到的收益率有所不同：接近 **8%**、**7.69%**、**6.8%** 和 **6.33%**。成立以来的年化回报也被提到为 4.58% 和 4.69%。
+- BMO 截至 2026 年 11 月 30 日报告：收益率 **6.50%**，资产 **$2,492.42 million**，成立以来年化回报 **8.24%**。
+
+### 与其他基金的比较
+
+- 主持人把 ZWC 介绍为不用挑选个股、通过一只 ETF 持有领先加拿大股息股的简单方式，并把它与面向分散投资的跨行业地区基金归为一类，区别于行业型 ETF。
+- 在加拿大备兑期权基金比较中，ZWC 被介绍为历史悠久、最早的分散型加拿大基金。主持人与 Harvest 的 HLIV 比较时，称 ZWC 是规模最大的分散型加拿大备兑期权 ETF。
+- ZWC 曾占 BMO 一体化备兑期权 ETF **ZWQT** 的略低于 **15%**，代表其加拿大股息股敞口。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -75,14 +93,7 @@ Official sources, checked December 28, 2026: [BMO — ZWC profile (November 30, 
 | Risk rating | Medium |
 | Top holdings | See the holdings table below |
 
-### Disagreements between the videos and the official site
-
-- **Number of holdings**: older videos referred to about 35 stocks. BMO's November 30, 2026 profile lists **74 securities**. — *"#1 Concern: Why Do High Yield Funds seem to Have NAV EROSION? Declining Stock Prices over time?"* [00:14:42]; *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:14:28]
-- **Yield**: videos cited yields of nearly 8%, 6.8%, 6.33% and 7.69%. The official yield is 6.50% as at November 30, 2026. These figures are from different dates. — *"ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"* [00:07:50]; *"Intro to Covered Call ETFs featuring BMO | Higher Dividend Yield with Less Volatility!"* [00:22:23], [00:26:58]; *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:21:36]
-- **Assets and performance**: the videos cited assets of $1.3 billion and annualized performance since inception of 4.58% and 4.69%. BMO now reports $2,492.42 million and 8.24% annualized since inception, as at November 30, 2026. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:05:01]; *"#1 Concern: Why Do High Yield Funds seem to Have NAV EROSION? Declining Stock Prices over time?"* [00:14:56]; *"Intro to Covered Call ETFs featuring BMO | Higher Dividend Yield with Less Volatility!"* [00:22:50]
-- **Return of capital**: Adrian described return of capital as completely tax-free. BMO's profile says return of capital reduces the investor's adjusted cost base, and a negative adjusted cost base results in capital gains tax. — *"ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"* [00:13:30], [00:13:47]
-- **Slip of the tongue**: in one passage Adrian said ZWC was Canadian dividend stocks without covered calls; the surrounding discussion identifies ZDV as the version without covered calls. BMO confirms that ZWC dynamically writes covered calls. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:21:31], [00:22:06]
-- The 2017 launch, 0.65% management fee, 0.72% MER and medium risk rating agree with BMO. — *"#1 Concern: Why Do High Yield Funds seem to Have NAV EROSION? Declining Stock Prices over time?"* [00:14:58]; *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:05:01], [00:05:36]
+2017 年推出、0.65% 管理费、0.72% MER 和中等风险评级与 BMO 一致；持仓数量、收益率、资产、表现和资本返还税务的差异已在上文说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -107,18 +118,7 @@ Source: [BMO — ZWC profile](https://df.bmogam.com/assets/static/etf-profiles-p
 - **Older snapshot**: [BMO ETF Facts](https://fundfacts.bmo.com/EtfEnglish/BMO_Canadian_High_Dividend_Covered_Call_ETF-EN-CAD_Units.pdf) reported, as at November 30, 2025, written covered call option contracts of **-0.3%** and cash/receivables/payables of **0.0%**. Individual contracts: 官网未列出.
 - **Leverage / borrowing**: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Intro to Covered Call ETFs featuring BMO | Higher Dividend Yield with Less Volatility!"
-- "Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"
-- "ZWC: 1 ETF is ALL YOU NEED! | Own the BEST Canadian Dividend Stocks | Covered Call ETF | 8%Yield!"
-- "Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"
-- "#1 Concern: Why Do High Yield Funds seem to Have NAV EROSION? Declining Stock Prices over time?"
-- "HOW TO INVEST YOUR FIRST $10,000 IN DIVIDEND PAYING ETFs| 5 PORTFOLIOS BASED ON INVESTOR PERSONALITY"
-- "Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."
-- "BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"
-- "HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"
-
-Figures are as stated in the videos and may be out of date. Verify with BMO's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

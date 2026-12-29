@@ -1,48 +1,69 @@
 # ZWT - BMO Covered Call Technology ETF
 
-**Ticker**: ZWT 🇨🇦  
-**Provider**: BMO Asset Management Inc.  
-**Launch**: official inception date January 20, 2021  
-**Focus**: North American technology and technology-related companies with dynamic covered calls  
+**代码 / Ticker**: ZWT 🇨🇦  
+**发行商 / Provider**: BMO Asset Management Inc.  
+**成立 / Launch**: 2021 年 1 月 20 日（官网成立日期）  
+**定位 / Focus**: 北美科技及科技相关公司，动态卖出备兑看涨期权  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+ZWT 是 BMO 的科技备兑期权 ETF，不加杠杆，对部分科技股组合卖出动态备兑看涨期权。
 
-- ZWT is BMO's technology covered call ETF, launched in 2021. Adrian described it as one of several Canadian ETFs that invest in tech stocks and write covered calls on part of the portfolio to enhance the yield, alongside TXF, HTA and TLF. — *"Top 3 Dividend Stock Picks of the Month + 1 Bonus Pick & Stock Market Update | Ep.23: February 2022"* [00:13:21], [00:13:54]
-- In the BMO managers Q&A, the managers said ZWT was created to fill a gap because the BMO covered call lineup had been missing tech names, and that technology complements traditional dividend payers. — *"BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"* [00:18:11], [00:08:51]
-- Adrian repeatedly called ZWT a classic or basic covered call ETF on technology stocks, and said it is not leveraged. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:18:40]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:17:53]
-- He described BMO as more conservative and focused on consistency. — *"Top 3 (+1 Bonus) Stock Picks of the Month for Passive Income + Stock Market Update | Ep.27 June 2022"* [00:26:05]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与管理人思路
 
-- Adrian noted that ZWT holds technology companies, and that some of them, such as Meta and Amazon, do not pay dividends. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:11:21]
-- He said ZWT is not hedged to the Canadian dollar, which he gave as a reason for its return difference versus hedged peers when the Canadian dollar weakened. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:11:51]
-- ZWQT, BMO's all-in-one covered call fund, holds ZWT for technology exposure. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:04:14]
+- BMO 的基金经理表示，推出 ZWT 是为了填补 BMO 备兑期权产品线中缺少科技股的空白，科技股可以补充传统派息股。
+- 主持人多次称 ZWT 是一只经典或基础的科技股备兑期权 ETF，并说 BMO 更保守、注重稳定性。
+- ZWT 持有科技公司，其中一些如 Meta 和 Amazon 当时不派息。
+- BMO 的一体化备兑期权基金 ZWQT 通过 ZWT 获得科技敞口。
+- **货币**：不对冲至加元。主持人认为，这是加元走弱时 ZWT 与对冲同类基金回报不同的原因之一。
 
-## Role in a Portfolio
+### 期权操作
 
-- Adrian compared ZWT with other Canadian technology covered call ETFs: TXF, HTA, TLF, QQQY and QMAX. In 2022 he preferred TXF because it had the highest yield, while noting the others paid monthly and TXF quarterly. — *"Top 3 Dividend Stock Picks of the Month + 1 Bonus Pick & Stock Market Update | Ep.23: February 2022"* [00:13:21], [00:15:08]
-- He framed the choice between ZWT's higher total return and lower yield and higher-yielding peers as a personal decision about what matters most to the investor. — *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:16:04], [00:16:40]
+- 2026 年 4 月，主持人说 BMO 最多对 **50%** 的组合卖出看涨期权，但行权价远高于市价（深度价外）。
+- 视频没有说明期权期限。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- Adrian often said ZWT led the technology covered call group on total return, and attributed this to BMO probably writing the fewest covered calls, which helps in a rising market. In April 2026 he added that BMO writes calls on up to 50% of the portfolio, but way out of the money. — *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:15:32]; *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:18:48]; *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:21:11]; *"Who are the Best Covered Call ETF Providers in Canada? I Asked AI..."* [00:06:30]
-- In the BMO Q&A, Adrian said ZWT's one-year gain of about 45% was higher than the Nasdaq-100, and the managers said ZWT was up about 50% that year, giving growth as well as income. — *"BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"* [00:19:00], [00:08:51]
-- In January 2026 he said ZWT was in first place on total return among ZWT, QMAX, HTAE, QQQY and TXF. — *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:21:30]
-- In July 2026 he again said ZWT was in first place in the technology group. — *"Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"* [00:17:06]
+- 不加杠杆。所查看的 BMO 文件也没有提到借款。
 
-## History and Changes
+### 再平衡与选股
 
-- In June 2022 Adrian said ZWT came out in 2021, yielded about 6% with monthly distributions, and was a bit more conservative. — *"Top 3 (+1 Bonus) Stock Picks of the Month for Passive Income + Stock Market Update | Ep.27 June 2022"* [00:26:05]
-- In the BMO managers interview he cited a yield of 4.38% and said ZWT was launched in 2021. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:08:26]
-- From November 2025 through May 2026 he repeatedly described ZWT's yield as very low, under 5% or about 4–5%, while it led on total return. — *"November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (Canada)"* [00:18:09]; *"December 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.68 (Canada)"* [00:20:03]; *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:21:51]; *"Top Income Covered Call ETFs in Canada Monthly Update: February 2026 - Ep.70"* [00:21:09]; *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:16:04]
-- In October 2026 he said ZWT, HTA and QMAX had very similar total-return performance with dividends reinvested. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:30:09], [00:30:24]
+- 视频没有说明再平衡或选股方法。
 
-## Risks
+### 派息政策
 
-- The trade-off Adrian stressed is low income: ZWT gives very high performance but practically no yield, under 5%. — *"December 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.68 (Canada)"* [00:20:03], [00:20:33]
-- In 2023 he cautioned that ZWT's performance history looked poor partly because the fund was only about a year to a year and a half old. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:10:59]
+- 每月派息。视频没有讨论派息金额如何确定。
+
+## 优点
+
+- **总回报领先**：主持人经常说 ZWT 在科技备兑期权基金中总回报领先，他认为这可能是因为 BMO 卖出的备兑期权最少，这在上涨市场中有利。
+- **增长加收入**：主持人在与 BMO 的问答中说，ZWT 一年期约 **45%** 的涨幅高于纳斯达克 100；基金经理则说 ZWT 当年上涨约 **50%**，同时提供增长和收入。
+
+## 缺点 / 风险
+
+- **收入低**：主持人强调的取舍是，ZWT 表现非常好，但收益率很低，低于 5%。
+- **早期历史较短**：2023 年，主持人提醒，ZWT 当时的历史表现看起来不佳，部分原因是基金只成立了约一年到一年半。
+
+## 视频内容总结
+
+### 收益率变化
+
+- 2022 年 6 月，主持人说 ZWT 于 2021 年推出，收益率约 **6%**，每月派息，稍为保守。
+- 在 BMO 基金经理访谈中，他提到收益率 **4.38%**。
+- 2025 年 11 月至 2026 年 5 月，他多次说 ZWT 的收益率很低，低于 5% 或约 4% 至 5%，同时总回报领先。
+- BMO 报告截至 2026 年 11 月 30 日的年化分配收益率为 **6.83%**，这是较晚的数据。
+
+### 与其他基金的比较
+
+- 同类加拿大科技备兑期权 ETF 包括 TXF、HTA、TLF、QQQY 和 QMAX。2022 年主持人偏好 TXF，因为它收益率最高，同时指出其他基金每月派息，而 TXF 每季度派息。
+- **2026 年 1 月**：在 ZWT、QMAX、HTAE、QQQY 和 TXF 中，ZWT 总回报排名第一。**2026 年 7 月**，主持人再次说 ZWT 在科技组中排名第一。
+- **2026 年 10 月**：他说计入分红再投资后，ZWT、HTA 和 QMAX 的总回报非常相似。
+- 主持人认为，选择总回报较高、收益率较低的 ZWT，还是选择收益率较高的同类基金，取决于投资者最看重什么。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -61,11 +82,7 @@ Official sources, checked December 28, 2026: [BMO — ZWT profile (November 30, 
 | Leverage | No fund-level borrowing is mentioned in the BMO profile (November 30, 2026) or ETF Facts (January 23, 2026) |
 | Risk rating | Medium to High |
 
-### Disagreements between the videos and the official site
-
-- **Yield**: videos from late 2025 to 2026 described ZWT's yield as under 5% or about 4–5%. BMO reports an annualized distribution yield of **6.83%** as at November 30, 2026, a later date. — *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:21:51]; *"Top Income Covered Call ETFs in Canada Monthly Update: May 2026 - Ep.73"* [00:16:04]
-- **Leverage**: consistent. Videos said ZWT is not leveraged, and neither BMO document checked mentions borrowing. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:17:53]
-- **Launch**: consistent. Videos said 2021, and BMO gives January 20, 2021. — *"Top 3 (+1 Bonus) Stock Picks of the Month for Passive Income + Stock Market Update | Ep.27 June 2022"* [00:26:05]
+2021 年推出和不加杠杆与官网一致；收益率来自不同时间，差异已在上文说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -90,27 +107,7 @@ Source: [BMO — ZWT profile](https://df.bmogam.com/assets/static/etf-profiles-p
 - **Leverage / borrowing**: no fund-level borrowing is mentioned in the BMO profile (November 30, 2026) or ETF Facts (January 23, 2026).
 - **Note on data date**: the older profile URL ending `_Factsheet_EN_ZWT.pdf` still serves a profile dated December 31, 2024; the figures above come from the newer profile dated November 30, 2026.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Top 3 Dividend Stock Picks of the Month + 1 Bonus Pick & Stock Market Update | Ep.23: February 2022"
-- "BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"
-- "Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-- "Top 3 (+1 Bonus) Stock Picks of the Month for Passive Income + Stock Market Update | Ep.27 June 2022"
-- "BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"
-- "QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"
-- "Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"
-- "Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"
-- "Who are the Best Covered Call ETF Providers in Canada? I Asked AI..."
-- "Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"
-- "Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"
-- "Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"
-- "November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (Canada)"
-- "December 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.68 (Canada)"
-- "Top Income Covered Call ETFs in Canada Monthly Update: February 2026 - Ep.70"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-- "Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

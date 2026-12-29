@@ -1,56 +1,70 @@
 # ZWU - BMO Covered Call Utilities ETF
 
-**Ticker**: ZWU 🇨🇦  
-**Provider**: BMO Global Asset Management  
-**Launch**: official inception date October 20, 2011 (see official-site fact check)  
-**Focus**: North American utilities, telecommunications and pipeline companies with covered calls  
+**代码 / Ticker**: ZWU 🇨🇦  
+**发行商 / Provider**: BMO Global Asset Management  
+**成立 / Launch**: 2011 年 10 月 20 日（官网成立日期）  
+**定位 / Focus**: 北美公用事业、电信和管道公司，卖出备兑看涨期权  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship and fund-company guests**: Adrian thanked the BMO managers for sponsoring the BMO Q&A. — *"BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"* [00:00:00], [00:39:38] The Harvest utilities video was sponsored by Harvest. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:01:05]
+ZWU 是 BMO 在 TSX 上市的 ETF，持有领先的北美公用事业、电信和管道公司，通过备兑看涨期权提高月度派息。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- Adrian described ZWU as a TSX-listed BMO ETF holding leading North American utilities, telecommunications and pipeline companies, using covered calls to enhance its monthly distribution. — *"Top 3 Dividend Stock Picks Of The Month For HIGH INCOME + Stock Market Update | Ep.17: August 2021"* [00:11:07], [00:11:28]
-- BMO takes a systematic approach: up to **50%** covered call coverage, all out-of-the-money, which Adrian described as much less aggressive than Hamilton's UMAX. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:07:48]
-- ZWU focuses on North America, whereas Harvest's HUTL holds utilities worldwide. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:10:34]; *"My Entire $732,000 Dividend Portfolio Unveiled: $6648/Month PASSIVE INCOME | Update #10 (Nov. 2021)"* [00:25:52]
-- When reviewing BMO's covered call funds, Adrian described them as unleveraged and more conservative than split funds or closed-end funds. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:07:03]
+### 策略与持仓
 
-## Key Holdings or Composition
+- 持仓包括加拿大电信公司 Bell、Telus 和 Rogers；美国电信公司 AT&T 和 Verizon；电力公司 Fortis 和 Hydro One；管道公司 Enbridge、TC Energy（原代码 TRP）和 Pembina；以及美国电力公司 PPL、Southern、Duke 和 Exelon。
+- ZWU 专注北美，而 Harvest 的 HUTL 持有全球公用事业。在与 HUTL 的比较中，主持人报告 ZWU 为 **67% 加拿大、33% 美国**。BMO 截至 2026 年 11 月 30 日报告 **60.73% 加拿大、39.27% 美国**。
 
-- He named Canadian telecoms Bell, Telus and Rogers; U.S. telecoms AT&T and Verizon; electricity companies Fortis and Hydro One; and pipelines Enbridge, TC Energy (formerly TRP) and Pembina. — *"My Entire $732,000 Dividend Portfolio Unveiled: $6648/Month PASSIVE INCOME | Update #10 (Nov. 2021)"* [00:21:38], [00:22:02]
-- U.S. electricity companies mentioned included PPL, Southern, Duke and Exelon. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:10:26]
-- In the HUTL comparison, he reported ZWU as **67% Canada** and **33% United States**. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:10:34], [00:10:56]
+### 期权操作
 
-## Role in a Portfolio
+- BMO 采用系统性方法：备兑看涨期权最多覆盖 **50%**，全部为**价外**期权。主持人认为这比 Hamilton 的 UMAX 保守得多。
+- 视频没有说明期权期限。
 
-- ZWU was presented as an easy, one-fund way to own North American defensive utilities, telecoms and pipelines. — *"Top 3 Dividend Stock Picks Of The Month For HIGH INCOME + Stock Market Update | Ep.17: August 2021"* [00:13:05], [00:13:27]
-- In November 2021, Adrian held ZWU together with HUTL to combine North American and global utilities exposure. — *"My Entire $732,000 Dividend Portfolio Unveiled: $6648/Month PASSIVE INCOME | Update #10 (Nov. 2021)"* [00:25:52], [00:26:14]
-- ZWU was one of the seven funds in HDIV at that time. Later, when reviewing UMAX, Adrian guessed that Hamilton might replace HDIV's ZWU with UMAX, as he said ZWB had been replaced by HMAX. — *"My Entire $732,000 Dividend Portfolio Unveiled: $6648/Month PASSIVE INCOME | Update #10 (Nov. 2021)"* [00:26:38]; *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:10:37], [00:10:59]
-- BMO said its all-in-one fund had held ZWU early in one year and then rotated out of it as a tactical change. — *"BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"* [00:08:35], [00:10:05]
+### 杠杆
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 主持人介绍 BMO 的备兑期权基金时，称它们不加杠杆，比拆分基金或封闭式基金更保守。
 
-- **Defensive sector**: Adrian called ZWU one of his favourites because the underlying businesses are defensive and stable, with good dividends. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:09:09], [00:09:41]
-- **Use in a strong bull market**: he selected ZWU as a monthly pick in August 2021, at a yield of **7.40%**, as a defensive holding that typically moves less during a strong bull market. — *"Top 3 Dividend Stock Picks Of The Month For HIGH INCOME + Stock Market Update | Ep.17: August 2021"* [00:11:07], [00:11:52], [00:13:05], [00:13:27]
-- **Lower risk rating**: he cited BMO risk ratings of low in one video and low to medium in another, attributing this to the defensive sectors. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:09:41]; *"Top 3 Dividend Stock Picks Of The Month For HIGH INCOME + Stock Market Update | Ep.17: August 2021"* [00:13:27]
-- **Retirement income**: he suggested utilities covered call ETFs such as ZWU for older investors or retirees, including in registered accounts, and called ZWU the biggest utilities covered call ETF in Canada. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:05:38]
+### 再平衡与选股
 
-## History and Changes
+- 视频没有说明再平衡方法。
 
-- In August 2021, the annual distribution was a fairly steady **$0.96** per unit. — *"Top 3 Dividend Stock Picks Of The Month For HIGH INCOME + Stock Market Update | Ep.17: August 2021"* [00:11:28]
-- In 2023, the monthly distribution fell from **$0.08 to $0.07**. Adrian said ZWU's distribution was fairly consistent, but less consistent than HUTL's. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:11:36]; *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:08:11]
-- In another BMO Q&A, Adrian noted that ZWU, ZWB and ZWH had recently slightly reduced their monthly distributions. — *"BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"* [00:19:16]
-- Cited yields included **7.40%** and about **7.71%**; HUTL's yield was slightly higher than ZWU's or close to it in the January comparison. — *"Top 3 Dividend Stock Picks Of The Month For HIGH INCOME + Stock Market Update | Ep.17: August 2021"* [00:11:52]; *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:07:48]; *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:09:25], [00:09:47]
-- Adrian described ZWU as having almost **$2 billion** in assets in the UMAX review. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:07:48]
+### 派息政策
 
-## Risks
+- 每月派息。视频没有讨论派息金额如何确定。
 
-- **Interest rates**: utilities and ZWU rose when investors began discussing interest rates peaking, illustrating sensitivity to interest-rate expectations. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:05:13], [00:05:38]
-- **Negative returns**: as of the end of 2023, Adrian showed ZWU down **2.58%** over one year. HUTL had performed better over the one-, two- and three-year periods he compared. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:09:47], [00:10:14]
-- **Lower or variable distributions**: ZWU reduced its monthly distribution in 2023. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:11:36]
-- **Foreign income and limited geography**: unlike the Canadian-only UMAX, ZWU produces some foreign income, which Adrian considered less tax-efficient. It is also less geographically diversified than global HUTL. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:08:20]; *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:10:34]
-- **Lower yield than more aggressive strategies**: because BMO's covered calls are less aggressive, Adrian said investors should expect a much lower yield than from UMAX. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:07:48], [00:08:11]
+## 优点
+
+- **防御性行业**：主持人称 ZWU 是他最喜欢的基金之一，因为底层业务具有防御性、稳定，并支付良好的股息。一只基金即可方便地持有北美防御性公用事业、电信和管道公司。
+- **强势牛市中的防御配置**：2021 年 8 月，主持人在收益率为 **7.40%** 时选择 ZWU 作为月度推荐，因为它是防御性持仓，在强势牛市中通常波动较小。
+- **较低的风险评级**：主持人曾提到 BMO 的风险评级为低，另一次提到低至中等，并将其归因于防御性行业。BMO 截至 2026 年 11 月 30 日的评级为 **Medium（中等）**。
+- **退休收入**：主持人建议年长投资者或退休人士考虑 ZWU 等公用事业备兑期权 ETF，包括在注册账户中持有，并称 ZWU 是加拿大规模最大的公用事业备兑期权 ETF。
+
+## 缺点 / 风险
+
+- **利率**：当投资者开始讨论利率见顶时，公用事业和 ZWU 上涨，说明其对利率预期敏感。
+- **负回报**：截至 2023 年底，主持人显示 ZWU 一年期下跌 **2.58%**。在他比较的一年、两年和三年期间，HUTL 表现更好。
+- **派息下调或浮动**：ZWU 在 2023 年下调了月度派息。
+- **境外收入与地域限制**：与只投资加拿大的 UMAX 不同，ZWU 会产生一些境外收入，主持人认为税务效率较低；它的地域分散程度也低于全球的 HUTL。
+- **收益率低于更激进的策略**：由于 BMO 的备兑期权较不激进，主持人说投资者应预期其收益率远低于 UMAX。
+
+## 视频内容总结
+
+### 派息与规模
+
+- 2021 年 8 月，每年派息较为稳定，每单位 **$0.96**。
+- **2023 年**：月度派息从 **$0.08 降至 $0.07**。主持人说 ZWU 的派息相当稳定，但不如 HUTL 稳定。在另一次 BMO 问答中，主持人指出 ZWU、ZWB 和 ZWH 最近都略微下调了月度派息。
+- 提到的收益率包括 **7.40%** 和约 **7.71%**。BMO 现在报告的收益率为 **7.29%**，月度派息为 **$0.07**，与下调后的派息一致。
+- 主持人介绍 UMAX 时说，ZWU 资产接近 **20 亿**（$2 billion）。
+
+### 与其他基金的比较
+
+- **HUTL**：2021 年 11 月，主持人同时持有 ZWU 和 HUTL，以结合北美和全球公用事业敞口。在一次 1 月的比较中，HUTL 的收益率略高于或接近 ZWU。
+- **HDIV**：ZWU 曾是 HDIV 当时持有的七只基金之一。后来主持人猜测 Hamilton 可能用 UMAX 取代 HDIV 中的 ZWU，因为他说 ZWB 已被 HMAX 取代。
+- BMO 表示，其一体化基金曾在某一年年初持有 ZWU，之后作为战术调整将其调出。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -70,12 +84,7 @@ Official sources, checked December 28, 2026: [BMO — ZWU profile (November 30, 
 | Risk rating | **Medium** |
 | Top holdings | See the holdings table below |
 
-### Disagreements between the videos and the official site
-
-- **Risk rating**: Adrian cited a low risk rating in one video and low to medium in another. BMO's November 30, 2026 profile rates ZWU **Medium**. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:09:41]; *"Top 3 Dividend Stock Picks Of The Month For HIGH INCOME + Stock Market Update | Ep.17: August 2021"* [00:13:27]
-- **Yield**: earlier videos cited 7.40% and about 7.71%; the annual distribution was $0.96 in 2021. BMO now reports a 7.29% yield and a $0.07 monthly distribution. — *"Top 3 Dividend Stock Picks Of The Month For HIGH INCOME + Stock Market Update | Ep.17: August 2021"* [00:11:28], [00:11:52]; *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:07:48]
-- **Geographic mix**: the HUTL comparison showed 67% Canada and 33% U.S. BMO reports **60.73% Canada** and **39.27% United States** as at November 30, 2026. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:10:34]
-- The current $0.07 monthly distribution agrees with the reduced distribution described in the videos. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:11:36]
+目前每月 $0.07 的派息与之前下调后的派息一致；风险评级、收益率和地区分布的差异已在上文说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -100,15 +109,7 @@ Source: [BMO — ZWU profile](https://df.bmogam.com/assets/static/etf-profiles-p
 - **Older snapshot**: [BMO ETF Facts](https://fundfacts.bmo.com/EtfEnglish/BMO_Covered_Call_Utilities_ETF-EN-CAD_Units.pdf) reported, as at November 30, 2025, written covered call option contracts of **-0.2%** and cash/receivables/payables of **0.4%**. Individual contracts: 官网未列出.
 - **Leverage / borrowing**: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"
-- "Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"
-- "Top 3 Dividend Stock Picks Of The Month For HIGH INCOME + Stock Market Update | Ep.17: August 2021"
-- "UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"
-- "My Entire $732,000 Dividend Portfolio Unveiled: $6648/Month PASSIVE INCOME | Update #10 (Nov. 2021)"
-- "Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"
-
-Figures are as stated in the videos and may be out of date. Verify with BMO's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

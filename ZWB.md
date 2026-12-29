@@ -1,54 +1,73 @@
 # ZWB - BMO Covered Call Canadian Banks ETF
 
-**Ticker**: ZWB 🇨🇦  
-**Provider**: BMO Global Asset Management  
-**Launch**: official inception date January 28, 2011 (see official-site fact check)  
-**Focus**: Six major Canadian banks, typically equal-weighted, with out-of-the-money covered calls and no leverage  
+**代码 / Ticker**: ZWB 🇨🇦  
+**发行商 / Provider**: BMO Global Asset Management  
+**成立 / Launch**: 2011 年 1 月 28 日（官网成立日期）  
+**定位 / Focus**: 六大加拿大银行，通常等权重，卖出价外备兑看涨期权，不加杠杆  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Fund-company guests**: BMO ETFs representatives discussed ZWB in a Q&A and in the 2026 Toronto panel featuring Olivia Li. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:01:31]; *"PII Event Panel #6: BMO ETFs Featuring Olivia Li - No Leverage? WHY?! | Toronto 2026"* [00:01:39]
+ZWB 是 BMO 的经典加拿大银行备兑期权 ETF，主持人称它是规模最大、历史最久的加拿大银行备兑期权 ETF，持有加拿大六大银行，不加杠杆。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- Adrian described ZWB as the classic, largest and oldest Canadian bank covered call ETF: **six Canadian banks**, typically equal-weighted, **no leverage**, and out-of-the-money calls on a maximum of **50%** of the portfolio. — *"Evolve SIXY ETF: 20% Yield Canadian Banks Covered Call ETF | Better than BANK? HMAX BKCL ZWB"* [00:10:39]
-- BMO writes calls on approximately 50% of ZWB out of the money. In contrast, Hamilton's HMAX writes at-the-money calls, which generate higher premiums. — *"HMAX: Hamilton Canadian Financials YIELD MAXIMIZER Covered Call ETF Review | 13%+ Yield?! Big Banks!"* [00:03:56], [00:04:21]
-- ZWK is BMO's U.S. bank counterpart. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:07:40], [00:07:56]
-- BMO later added **ZWB.T**, a target cash flow series. BMO said the two series target the same total return and use the same option strategy; the difference is how distributions are packaged. — *"PII Event Panel #6: BMO ETFs Featuring Olivia Li - No Leverage? WHY?! | Toronto 2026"* [00:07:28], [00:07:43], [00:11:19], [00:11:39]
+### 策略与持仓
 
-## Key Holdings or Composition
+- ZWB 持有加拿大**六大银行**，通常等权重。主持人称这些银行为世界上最好的银行之一。
+- 目前 BMO 的资料显示，除了直接持有六大银行，ZWB 还有 **18.89%** 投资于 BMO Equal Weight Banks Index ETF。
+- ZWK 是 BMO 对应的美国银行基金。
+- **ZWB.T**：BMO 后来应希望获得更多现金流的投资者需求，推出了目标现金流系列 ZWB.T。BMO 表示两个系列的总回报目标和期权策略相同，区别在于派息的安排方式。
 
-- ZWB holds the six largest Canadian banks, which Adrian called some of the best banks in the world. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:06:45], [00:07:03]
-- Hamilton's HMAX also holds mostly the big six banks but adds some diversification beyond them. — *"HMAX: Hamilton Canadian Financials YIELD MAXIMIZER Covered Call ETF Review | 13%+ Yield?! Big Banks!"* [00:10:32]
+### 期权操作
 
-## Role in a Portfolio
+- BMO 最多对 **50%** 的组合卖出**价外**看涨期权，通常约 50%。相比之下，Hamilton 的 HMAX 卖出平价看涨期权，收取更高的期权费。
+- 视频没有说明期权期限。
 
-- ZWB represents the Canadian bank sector within a covered call income portfolio. It was originally one of the seven underlying ETFs in Hamilton's HDIV. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:07:20]; *"Income-Oriented Fund Managers EP4: Hamilton ETFs | Financials Expert HCAL HFIN HDIV HYLD"* [00:03:11], [00:04:58]
-- Adrian considered these unleveraged BMO covered call funds more conservative than split funds or closed-end funds. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:07:03]
-- BMO said investors used ZWB and its other popular covered call funds to participate in the economic reopening, noting the historically solid performance of Canadian banks. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:21:52], [00:22:13]
+### 杠杆
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 不加杠杆。主持人认为这些不加杠杆的 BMO 备兑期权基金比拆分基金或封闭式基金更保守。
 
-- **Popularity and size**: Adrian called ZWB the biggest and most popular Canadian bank covered call ETF, with almost $3 billion in assets at the time of the HMAX review. — *"HMAX: Hamilton Canadian Financials YIELD MAXIMIZER Covered Call ETF Review | 13%+ Yield?! Big Banks!"* [00:03:56], [00:12:14]
-- **Conservative option strategy**: out-of-the-money calls made ZWB less aggressive than higher-yielding alternatives such as HMAX. — *"HMAX: Hamilton Canadian Financials YIELD MAXIMIZER Covered Call ETF Review | 13%+ Yield?! Big Banks!"* [00:03:56], [00:04:21], [00:04:56]
-- **Fees**: the management fee was **0.65%**, the same as HMAX, which Adrian described as very competitive. — *"HMAX: Hamilton Canadian Financials YIELD MAXIMIZER Covered Call ETF Review | 13%+ Yield?! Big Banks!"* [00:10:32]
-- **Comparison with leveraged bank funds**: in the SIXY review, ZWB slightly outperformed or roughly matched the leveraged BKCL. Adrian took this as evidence that writing too many covered calls is not a good idea for Canadian financials. — *"Evolve SIXY ETF: 20% Yield Canadian Banks Covered Call ETF | Better than BANK? HMAX BKCL ZWB"* [00:14:04]
+### 再平衡与选股
 
-## History and Changes
+- 持有加拿大六大银行，通常等权重。视频没有说明再平衡频率。
 
-- BMO launched ZWB in **2011** as its first covered call ETF. — *"PII Event Panel #6: BMO ETFs Featuring Olivia Li - No Leverage? WHY?! | Toronto 2026"* [00:00:55], [00:01:39]; *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:01:31]
-- Reported assets were **$2.6 billion** in the first BMO episode, approaching $3 billion in the BMO Q&A, and almost $3 billion in the HMAX review. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:06:45]; *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:30:09]; *"HMAX: Hamilton Canadian Financials YIELD MAXIMIZER Covered Call ETF Review | 13%+ Yield?! Big Banks!"* [00:12:14]
-- Reported yields included **5.53%** and about **6.93%** (as of January 13 in the HMAX review). — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:07:03]; *"HMAX: Hamilton Canadian Financials YIELD MAXIMIZER Covered Call ETF Review | 13%+ Yield?! Big Banks!"* [00:12:14]
-- HDIV sold its ZWB position and replaced it with Hamilton's own financial funds, HMAX and HFIN. In March 2023, Adrian said only 1.6% remained and expected the rest to be swapped into HMAX. — *"March 2023 High Yield Dividend Income Stock Picks | Income Oriented Investing | Ep.36"* [00:04:00]; *"HDIV 2 Year Review. Beating the TSX60 & S&P 500?!  - The Perfect INCOME & GROWTH ETF?"* [00:14:18]
-- BMO added the higher-distribution .T series in response to demand from investors wanting more cash flow. — *"PII Event Panel #6: BMO ETFs Featuring Olivia Li - No Leverage? WHY?! | Toronto 2026"* [00:07:43], [00:07:58], [00:08:15]
+### 派息政策
 
-## Risks
+- 每月派息。主持人曾指出 ZWB 和其他几只 BMO 基金略微下调了月度派息。
 
-- **Sacrificing total return for income**: Adrian showed ZWB with a one-year return of 8.6%, lower than an alternative without covered calls, and said covered call strategies typically give up some total return for more income. — *"Rising Interest Rates = GOOD for Financial Stocks | Maximize Total Return with 2 Canadian ETFs + Q&A"* [00:07:04], [00:14:44]
-- **Leveraged alternatives**: Hamilton's leveraged financial funds had outperformed ZWB over the periods discussed in other videos. — *"Income-Oriented Fund Managers EP4: Hamilton ETFs | Financials Expert HCAL HFIN HDIV HYLD"* [00:11:14]; *"Rising Interest Rates = GOOD for Financial Stocks | Maximize Total Return with 2 Canadian ETFs + Q&A"* [00:14:44]
-- **Competing bank funds**: in the SIXY review, CBNK substantially outperformed ZWB. Adrian said ZWB's yield was low and its returns only okay, and he personally considered CBNK better on a total-return basis. — *"Evolve SIXY ETF: 20% Yield Canadian Banks Covered Call ETF | Better than BANK? HMAX BKCL ZWB"* [00:14:45], [00:18:25], [00:18:50]
-- **Sector concentration**: ZWB holds only the six Canadian banks. — *"HMAX: Hamilton Canadian Financials YIELD MAXIMIZER Covered Call ETF Review | 13%+ Yield?! Big Banks!"* [00:10:32]
-- **Variable distributions**: Adrian noted that ZWB and several other BMO funds had slightly reduced their monthly distributions. — *"BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"* [00:19:16]
+### 费用
+
+- 管理费 **0.65%**，与 HMAX 相同，也与官网一致；主持人认为非常有竞争力。
+
+## 优点
+
+- **规模和知名度**：主持人介绍 HMAX 时，称 ZWB 是规模最大、最受欢迎的加拿大银行备兑期权 ETF，资产接近 30 亿。
+- **保守的期权策略**：价外看涨期权使 ZWB 比 HMAX 等高收益率替代品更保守。
+- **与杠杆银行基金比较**：在一次比较中，ZWB 略微跑赢或大致持平于使用杠杆的 BKCL。主持人认为这说明对加拿大金融股卖出过多备兑期权并不是好主意。
+
+## 缺点 / 风险
+
+- **为收入牺牲总回报**：主持人展示 ZWB 一年期回报为 **8.6%**，低于一种不卖备兑期权的替代产品，并说备兑期权策略通常会放弃部分总回报以换取更多收入。
+- **杠杆替代品**：在其他比较中，Hamilton 的杠杆金融基金在所讨论的期间跑赢了 ZWB。
+- **同类竞争**：在同一次涉及 BKCL 的比较中，CBNK 大幅跑赢 ZWB。主持人说 ZWB 收益率低、回报只是一般，他个人认为按总回报计算 CBNK 更好。
+- **行业集中**：ZWB 专注于加拿大六大银行。
+- **派息浮动**：ZWB 曾略微下调月度派息。
+
+## 视频内容总结
+
+### 历史变动
+
+- BMO 于 **2011 年**推出 ZWB，这是 BMO 第一只备兑期权 ETF。
+- 不同时间报告的资产分别为 **26 亿**、接近 30 亿；报告的收益率包括 **5.53%** 和约 **6.93%**（截至 1 月 13 日）。BMO 截至 2026 年 11 月 30 日报告资产 **$4,314.18 million**，收益率 **7.17%**。
+- **HDIV**：ZWB 原本是 Hamilton HDIV 的七只底层 ETF 之一。HDIV 后来卖出 ZWB，换成 Hamilton 自己的金融基金 HMAX 和 HFIN；2023 年 3 月主持人说只剩 1.6%，预计其余部分会换成 HMAX。
+
+### 与其他基金的比较
+
+- **HMAX**：也主要持有六大银行，但另有一些其他公司以增加分散度。
+- BMO 表示，投资者使用 ZWB 及其其他热门备兑期权基金参与经济重启，并提到加拿大银行历史上稳健的表现。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -68,12 +87,7 @@ Official sources, checked December 28, 2026: [BMO — ZWB profile (November 30, 
 | Risk rating | Medium |
 | Top holdings | See the holdings table below |
 
-### Disagreements between the videos and the official site
-
-- **Assets and yield**: earlier videos cited assets of $2.6 billion to almost $3 billion and yields of 5.53% and about 6.93%. BMO reports $4,314.18 million and 7.17% as at November 30, 2026. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:06:45], [00:07:03]; *"HMAX: Hamilton Canadian Financials YIELD MAXIMIZER Covered Call ETF Review | 13%+ Yield?! Big Banks!"* [00:12:14]
-- **Holding structure**: the videos described ZWB as holding the six banks. BMO's current profile also shows **18.89%** in BMO Equal Weight Banks Index ETF alongside direct holdings in the six banks. — *"Evolve SIXY ETF: 20% Yield Canadian Banks Covered Call ETF | Better than BANK? HMAX BKCL ZWB"* [00:10:39]
-- **Slip of the tongue**: one video initially called ZWB BMO's utilities ETF, then corrected itself to the six banks ETF. — *"HDIV 2 Year Review. Beating the TSX60 & S&P 500?!  - The Perfect INCOME & GROWTH ETF?"* [00:14:18]
-- The 2011 launch and 0.65% management fee agree with BMO. — *"PII Event Panel #6: BMO ETFs Featuring Olivia Li - No Leverage? WHY?! | Toronto 2026"* [00:00:55]; *"HMAX: Hamilton Canadian Financials YIELD MAXIMIZER Covered Call ETF Review | 13%+ Yield?! Big Banks!"* [00:10:32]
+2011 年推出和 0.65% 管理费与 BMO 一致；资产、收益率和持有结构的差异已在上文说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -98,19 +112,7 @@ Source: [BMO — ZWB profile](https://df.bmogam.com/assets/static/etf-profiles-p
 - **Older snapshot**: [BMO ETF Facts](https://fundfacts.bmo.com/EtfEnglish/BMO_Covered_Call_Canadian_Banks_ETF-EN-CAD_Units.pdf) reported, as at November 30, 2025, written covered call options of **-0.2%** and cash/receivables/payables of **-0.3%**. Examples listed included CIBC calls expiring December 12, 2025 with a $130.00 strike, and December 5, 2025 with a $128.00 strike.
 - **Leverage / borrowing**: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"
-- "PII Event Panel #6: BMO ETFs Featuring Olivia Li - No Leverage? WHY?! | Toronto 2026"
-- "Evolve SIXY ETF: 20% Yield Canadian Banks Covered Call ETF | Better than BANK? HMAX BKCL ZWB"
-- "HMAX: Hamilton Canadian Financials YIELD MAXIMIZER Covered Call ETF Review | 13%+ Yield?! Big Banks!"
-- "Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"
-- "Income-Oriented Fund Managers EP4: Hamilton ETFs | Financials Expert HCAL HFIN HDIV HYLD"
-- "March 2023 High Yield Dividend Income Stock Picks | Income Oriented Investing | Ep.36"
-- "HDIV 2 Year Review. Beating the TSX60 & S&P 500?!  - The Perfect INCOME & GROWTH ETF?"
-- "Rising Interest Rates = GOOD for Financial Stocks | Maximize Total Return with 2 Canadian ETFs + Q&A"
-- "BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"
-
-Figures are as stated in the videos and may be out of date. Verify with BMO's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
