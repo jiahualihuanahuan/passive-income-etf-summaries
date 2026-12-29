@@ -67,8 +67,9 @@ Concentrated diversified funds whose official site or ETF Facts states fund-leve
 5. **[HHIC](HHIC.md)** 🇨🇦 - Harvest Canadian High Income Shares ETF, concentrated Canadian stocks with covered calls and 25% leverage — leverage ~25%, [Harvest HHIC fund page](https://harvestportfolios.com/high-income-shares/hhic/) (240 mentions)
 6. **[ECHI](ECHI.md)** 🇨🇦 - Ninepoint Enhanced Canadian HighShares ETF, yield-weighted portfolio of Canadian single-stock covered call ETFs with up to 25% leverage — leverage up to 25%, [Ninepoint ECHI fund page](https://www.ninepoint.com/funds/ninepoint-enhanced-canadian-highshares-etf/) (206 mentions)
 7. **[QDAY](QDAY.md)** 🇨🇦 - Hamilton Enhanced Technology DayMAX ETF, U.S. big-tech stocks plus leveraged Nasdaq-100 exposure with daily call options and semi-monthly distributions (borderline: technology focused) — leverage 25%, [Hamilton QDAY fund page](https://hamiltonetfs.com/etf/qday/) (90 mentions)
-8. **[PAYU](PAYU-PAYI.md)** 🇨🇦 - Brompton U.S. Equity HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYU fund page](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) (57 mentions)
-9. **[YMAG](YMAG.md)** 🇨🇦 - Purpose Tech Innovators Yield Shares ETF, Canadian-listed technology and innovation basket with covered calls (separate from the U.S. YieldMax fund with the same ticker) — leverage up to 25%, [Purpose YMAG fund page](https://www.purposeinvest.com/funds/tech-innovators-yield-shares-purpose-etf) (52 mentions)
+8. **[USHI](USHI.md)** 🇨🇦 - Ninepoint Enhanced U.S. Equity HighShares ETF, about 25 large-cap U.S. stocks with covered calls, more S&P 500-like than Nasdaq-like — leverage up to 33%, [Ninepoint USHI fund page](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/) (64 mentions)
+9. **[PAYU](PAYU-PAYI.md)** 🇨🇦 - Brompton U.S. Equity HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYU fund page](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) (57 mentions)
+10. **[YMAG](YMAG.md)** 🇨🇦 - Purpose Tech Innovators Yield Shares ETF, Canadian-listed technology and innovation basket with covered calls (separate from the U.S. YieldMax fund with the same ticker) — leverage up to 25%, [Purpose YMAG fund page](https://www.purposeinvest.com/funds/tech-innovators-yield-shares-purpose-etf) (52 mentions)
 
 ## Sector specific (行业型)
 
@@ -207,6 +208,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [HGY.md](HGY.md)
 - [HTAE.md](HTAE.md)
 - [HBIE.md](HBIE.md)
+- [USHI.md](USHI.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
