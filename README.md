@@ -24,7 +24,8 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 16. **[HDIF](HDIF.md)** - Harvest Diversified Monthly Income ETF, all-in-one of Harvest covered call ETFs, 25% leverage (428 mentions)
 17. **[BMAX](BMAX.md)** - Brompton Enhanced Multi-Asset Income ETF, about 70% covered call equity ETFs and 30% fixed income, 33% leverage (352 mentions)
 18. **[QDTE](QDTE.md)** - Roundhill Innovation-100 0DTE Covered Call Strategy ETF, U.S.-listed Nasdaq-100 daily covered calls with weekly distributions (331 mentions)
-19. Additional funds: PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
+19. **[MSTY](MSTY.md)** - YieldMax MSTR covered call ETF, U.S.-listed unleveraged single-stock income on Strategy (Harvest has a separate Canadian ETF with the same ticker) (319 mentions)
+20. Additional funds: PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
 
 **How the added funds are ranked**: funds added after the original eight are ordered by case-insensitive ticker mention counts across all 867 Passive Income Investing transcripts. Weekly portfolio-update videos repeat holdings and therefore inflate these counts. The original top eight keep their earlier ordering.
 
@@ -58,5 +59,6 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 - [HDIF.md](HDIF.md)
 - [BMAX.md](BMAX.md)
 - [QDTE.md](QDTE.md)
+- [MSTY.md](MSTY.md)
 
 More summaries can be added as additional transcripts are processed.
