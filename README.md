@@ -106,7 +106,8 @@ Sector-specific funds whose official site or ETF Facts states fund-level borrowi
 9. **[HCAL](HCAL.md)** 🇨🇦 - Hamilton Enhanced Canadian Bank ETF, equal-weight six largest Canadian banks with 25% leverage and no covered calls — leverage 25%, [Hamilton HCAL fund page](https://hamiltonetfs.com/etf/hcal/) (96 mentions)
 10. **[HUTS](HUTS.md)** 🇨🇦 - Hamilton Enhanced Utilities ETF, Canadian utility, telecom and pipeline companies with 25% leverage and no covered calls — leverage 25%, [Hamilton HUTS fund page](https://hamiltonetfs.com/etf/huts/) (89 mentions)
 11. **[CBNK](CBNK.md)** 🇨🇦 - Mulvihill Canadian Bank Enhanced Yield ETF, Big Six Canadian banks with about 25% leverage and option writing mainly on the leveraged portion — leverage 25%, up to 25% per investor presentation, [Mulvihill CBNK fact sheet](https://www.mulvihill.com/fact_sheets/Fact_Sheet_CBNK.pdf) (84 mentions)
-12. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYI fund page](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) (23 mentions)
+12. **[UTES](UTES.md)** 🇨🇦 - Evolve Canadian Utilities Enhanced Yield Index Fund, ten Canadian utilities, telecom and pipeline companies with covered calls — leverage up to 25%, [Evolve UTES fund page](https://evolveetfs.com/product/utes/) (74 mentions)
+13. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYI fund page](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) (23 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 
@@ -193,6 +194,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [ZWK.md](ZWK.md)
 - [EMAX.md](EMAX.md)
 - [MREL.md](MREL.md)
+- [UTES.md](UTES.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
