@@ -1,33 +1,85 @@
 # YTSL - Purpose Tesla Yield Shares
 
-**Ticker**: YTSL  
-**Provider**: Purpose Investments  
-**Focus**: Tesla single-stock covered call / yield strategy  
+**代码 / Ticker**: YTSL 🇨🇦  
+**发行商 / Provider**: Purpose Investments  
+**成立 / Launch**: 2022 年 12 月  
+**定位 / Focus**: 只持有 Tesla，使用 25% 杠杆并卖出备兑看涨期权  
+**类别 / Category**: 单股备兑（不再新增） · 🇨🇦  
 
-## Overview
+## 一句话概述
 
-Canadian-listed alternative to YieldMax TSLY. Dedicated video with fund manager Nicholas Mersch discussing ~17% yield on Tesla.
+YTSL 是 Purpose 在加拿大发行的单股备兑期权 ETF，持有 Tesla 股票，加上 25% 杠杆，并对一半组合卖出看涨期权，把 Tesla 的高波动转化为月度收入。
 
-## Strategy
+## 基金经理如何管理
 
-- Covered call or yield enhancement on Tesla exposure.
-- Designed for Canadian investors seeking Tesla income without U.S. listing complications.
+### 策略与管理人思路
 
-## Key Points
+- 基金只持有 Tesla。主持人对这类产品的理解是：投资者非常看好这家公司，但希望从中获得收入。
+- 基金经理表示，期权策略是系统性的，不会围绕财报等特定时期判断股价涨跌并做主动押注。
+- **货币**：主持人说 Purpose 的这类基金对冲至加元。
 
-- Compared directly to TSLY (Harvest or YieldMax versions).
-- Q&A with fund manager available.
-- Dividend increases discussed in some updates.
+### 期权操作
 
-## Role in a Portfolio
+- **覆盖比例**：约 **50%** 的组合卖出看涨期权，另一半不卖，跟随 Tesla 的走势。后来主持人表示覆盖率不会超过 50%。
+- **分散到期日**：卖出约 **8 至 12** 组期权，期限从一周到六周。这样可以降低财报、CPI 和美联储决议等单日大幅波动的影响，因为每次只有一部分期权会被行权，也能使每月收入更平稳。
+- **行权价**：基金经理一开始说平均期限 **25 天**、平均约 **2.5%** 价外；稍后又说目标平均期限 **25 天**、平均约 **5.5%** 价外。
+- 后来主持人说，他长期观察到 Purpose 通常使用多个行权价，有些比市价高 4%、8%，甚至 12%。
 
-- Speculative single-stock income position for Tesla bulls.
-- More tax-efficient for Canadians than U.S.-listed equivalents.
+### 杠杆
 
-## Risks
+- **25%** 杠杆。主持人解释，这意味着 Tesla 上涨时涨幅增加 25%，下跌时跌幅也增加 25%。
 
-- Extreme single-stock concentration.
-- Tesla volatility.
-- Yield sustainability dependent on options market and underlying performance.
+### 再平衡与选股
 
-**Sources**: Dedicated Purpose Tesla Yield Shares review + Q&A.
+- 只持有 Tesla，没有选股问题。
+- 管理人在 **50%** 覆盖率和 **25%** 杠杆这两个目标附近设置一个波动区间，以减少申赎和再平衡带来的交易成本。
+
+### 派息政策
+
+- 每月派息。隐含波动率低时收入减少，隐含波动率高时收入增加。
+- Tesla 不派息，主持人预计派息几乎全部为资本利得和资本返还；2022 年 12 月的首次派息由资本利得和资本返还组成。
+
+### 费用
+
+- 管理费 **0.40%**，被主持人认为很低；基金经理估计计入相关成本后的 MER 约 **50 个基点**。
+
+## 优点
+
+- 从不派息的 Tesla 获得较高的月度收入。
+- 一半组合不卖期权，保留自然增长；另一半期权较偏价外。
+- 管理费较低，且在加拿大上市。
+- 主持人认为，杠杆增加的波动与备兑期权降低的波动大致相互抵消，因此波动程度与直接持有 Tesla 差不多。
+
+## 缺点 / 风险
+
+- **单股风险**：只依赖 Tesla，Tesla 本身波动很大。
+- **杠杆**：放大 Tesla 的下跌。
+- **上涨受限**：Tesla 大涨时，被覆盖的部分收益受限。2025 年 1 月，主持人注意到由于 Tesla 持续上涨，当时的期权都已处于可能被行权的位置。
+- **汇率**：主持人说，加元相对美元走强对 YTSL 有利，加元走弱则不利。
+- **派息浮动**：单股期权费会随波动率大幅变化。
+
+## 视频内容总结
+
+### 派息变化
+
+- 早期月度派息略高于 30 美分，同类基金曾连续五个月派息相同。早期访谈时，基金资产为 2,500 万美元，主持人提到接近 19% 的收益率。
+- 派息一度从约 30 美分升至 35、40 美分，随后随 Tesla 下跌回到 30 美分，并维持了较长时间。
+- **2025 年 1 月**：Purpose 把月度派息提高到 **55 美分**，是当时的最高水平。按截至 2025 年 1 月 20 日的净值 $31.71 计算，$0.55 × 12 ÷ $31.71 = **20.81%**。
+
+### 与其他基金的比较
+
+- **YieldMax TSLY（美国）**：使用合成敞口，不使用杠杆，后来主持人说其覆盖率为 100%。
+- **Harvest TSLY（加拿大）**：两只加拿大基金的管理费都为 0.40%，都使用 25% 杠杆，覆盖率都不超过 50%。Harvest 不对冲至加元，且期权更接近市价，因此收益率更高：Harvest 首次派息 32 美分，按起始价 $12 计算为 **32%**，而 YTSL 按当时价格约为 20%。
+- 主持人推测，Purpose 能保留更多 Tesla 上涨空间，Harvest 提供更多收入；他认为两者表现会非常相似，但他个人更看好美元。
+- **HHIS**：不想承担单股风险的替代选择；当时 Tesla 占 HHIS 的 11%。
+
+### 主持人与嘉宾观点
+
+- 主持人曾在较早时期买入 YTSL，成本价为 $14。他对 Purpose 把期权分散到多个到期日的做法表示认可。
+
+部分内容来自赞助视频或发行人访谈
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

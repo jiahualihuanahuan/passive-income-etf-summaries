@@ -1,47 +1,74 @@
 # UTES - Evolve Canadian Utilities Enhanced Yield Index Fund
 
-**Ticker**: UTES 🇨🇦  
-**Provider**: Evolve Funds Group Inc.  
-**Launch**: September 3, 2024 per Evolve fund page; September 4, 2024 per ETF Facts  
-**Focus**: Equal-weight index of ten Canadian utilities, telecom and pipeline companies, with covered calls and up to 25% leverage  
+**代码 / Ticker**: UTES 🇨🇦  
+**发行商 / Provider**: Evolve Funds Group Inc.  
+**成立 / Launch**: Evolve 基金页面为 2024 年 9 月 3 日；ETF Facts 为 2024 年 9 月 4 日  
+**定位 / Focus**: 等权重跟踪十家加拿大公用事业、电信和管道公司的指数，卖出备兑看涨期权，最高 25% 杠杆  
+**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+UTES 是 Evolve 发行的杠杆备兑期权 ETF，等权重持有十家加拿大公用事业、管道和电信公司。
 
-- Adrian introduced UTES as Evolve's second leveraged covered call ETF after BANK, saying it was very similar to BANK and also held 10 stocks. — *"NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"* [00:00:37], [00:00:49], [00:00:59]
-- He said Evolve writes calls on up to 33% for UTES, typically out of the money, compared with UMAX's at-the-money calls on 50% and no leverage. — *"NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"* [00:06:19], [00:06:31], [00:06:42], [00:06:54]
-- Evolve's representative said UTES tracks an index because, in sectors with only a handful of large companies, stock picking has little room to add value. — *"UTES: 20% Yield SAFE? All your Questions & Concerns Answered!  + BANK ETF Update Q&A w/Evolve ETFs"* [00:02:35], [00:02:48]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与管理人思路
 
-- Adrian named electricity-related companies, the three major telecoms Bell, Telus and Rogers, and pipelines Enbridge, TC Energy and Pembina Pipeline. — *"My $1.63 Million Stock Portfolio Unveiled | $27,125/Month Passive Income - Monthly UPDATE #40"* [00:18:11], [00:18:21]
-- He confirmed with Evolve that UTES is not part of Evolve's Ultra Yield series and holds an equal-weight portfolio of the top 10 Canadian utilities, pipelines and telecoms. — *"UTES: 20% Yield SAFE? All your Questions & Concerns Answered!  + BANK ETF Update Q&A w/Evolve ETFs"* [00:15:00], [00:15:13], [00:15:35]
+- 主持人介绍 UTES 是 Evolve 继 BANK 之后的第二只杠杆备兑期权 ETF，与 BANK 非常相似，同样持有 10 只股票。
+- Evolve 的代表表示，UTES 跟踪指数，因为在只有少数大公司的行业中，选股增加价值的空间很小。Evolve 认为这些业务是基本服务，现金流具有持续性。
+- 主持人向 Evolve 确认，UTES 不属于 Evolve 的 Ultra Yield 系列。
+- 提到的持仓包括电力相关公司、三大电信公司 Bell、Telus 和 Rogers，以及管道公司 Enbridge、TC Energy 和 Pembina Pipeline。
 
-## Role in a Portfolio
+### 期权操作
 
-- He presented UTES as a complement to ENCL, because UTES includes pipelines and other dividend-paying large Canadian companies. — *"NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"* [00:05:46]; *"My $1.63 Million Stock Portfolio Unveiled | $27,125/Month Passive Income - Monthly UPDATE #40"* [00:18:21]
-- In Update #40, he said UTES was part of his Canadian exposure, while most of his portfolio was in the U.S. — *"My $1.63 Million Stock Portfolio Unveiled | $27,125/Month Passive Income - Monthly UPDATE #40"* [00:15:26], [00:15:39], [00:17:00]
-- He said UTES and UMAX are Canadian-only, whereas ZWU is North American and Harvest's HUTL and related funds are global. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:21:04]
+- Evolve 最多对 **33%** 的组合卖出看涨期权，通常为**价外**期权。相比之下，UMAX 对 50% 的组合卖出平价看涨期权，且不加杠杆。
+- 视频没有说明期权期限。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- Evolve's representative described the businesses as essential services with recurring cash flows. — *"UTES: 20% Yield SAFE? All your Questions & Concerns Answered!  + BANK ETF Update Q&A w/Evolve ETFs"* [00:19:25], [00:19:35]
-- Adrian bought $20,000 of UTES and said he became interested after Evolve declared its first distribution; he cited a 16% yield. — *"My $1.63 Million Stock Portfolio Unveiled | $27,125/Month Passive Income - Monthly UPDATE #40"* [00:17:00], [00:18:01], [00:18:11]
-- Evolve said BANK and UTES, both with 25% leverage, had been very successful. — *""I'm a Big Fan of Leverage" Evolve BIGY & CANY High Yield Covered Call ETFs w/33% Leverage🚀🔥"* [00:01:29], [00:01:39]
-- In April 2026, UTES ranked ahead of UMAX among the Canadian utility covered call funds he compared, although Harvest's global utility funds were ahead of both. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:21:15], [00:21:30]
+- 最高 **25%** 杠杆，与十家公司的组合一样，均与 Evolve 官网一致。Evolve 表示，BANK 和 UTES 这两只使用 25% 杠杆的基金都很成功。
 
-## History and Changes
+### 再平衡与选股
 
-- At launch, Adrian estimated a yield of roughly 12% to 14%. — *"NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"* [00:06:54]
-- Evolve later launched CUTE, an unleveraged fund based on the same index. — *"BANK & SIXY Raise Distributions! | Canadian Banks High Income ETFs from Evolve"* [00:09:51], [00:10:04]
-- In Update #44, Adrian sold his entire UTES position. — *"My $1.9 Million Stock Portfolio Unveiled | $40,000/Month Passive Income - UPDATE #44"* [00:08:24], [00:10:33]
+- 等权重跟踪加拿大前十大公用事业、管道和电信公司的指数。视频没有说明再平衡频率。
 
-## Risks
+### 派息政策
 
-- Evolve explained that rising interest rates had led some capital to move from high-dividend utilities into bonds. — *"UTES: 20% Yield SAFE? All your Questions & Concerns Answered!  + BANK ETF Update Q&A w/Evolve ETFs"* [00:18:53], [00:19:04], [00:19:14], [00:19:25]
-- The fund is concentrated in ten defensive Canadian companies. After selling, Adrian said he preferred the U.S. companies in HHIS, which also had a higher yield and lower fee. — *"My $1.9 Million Stock Portfolio Unveiled | $40,000/Month Passive Income - UPDATE #44"* [00:15:32], [00:15:42]
-- Adrian attributed some comparative weakness at UMAX to aggressive covered call writing; for UTES he noted that the higher yield comes with 25% leverage. — *"NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"* [00:06:31], [00:06:54]; *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:21:30]
+- 推出时，主持人估计收益率约为 12% 至 14%。Evolve 宣布首次派息后，主持人开始感兴趣，并提到 **16%** 的收益率。
+- Evolve 报告截至 2026 年 11 月 30 日的过去 12 个月收益率为 **19.76%**。这些数字来自不同时间，计算方法也可能不同。
+
+## 优点
+
+- 持有具有持续性现金流的基本服务公司。
+- 期权覆盖相对较少且多为价外，不同于 UMAX 对一半组合卖出平价期权的做法。
+- 主持人称其收益率曾达 16%；他买入了 $20,000 的 UTES。
+- 2026 年 4 月，在主持人比较的加拿大公用事业备兑期权基金中，UTES 排名高于 UMAX，但 Harvest 的全球公用事业基金排在两者之前。
+
+## 缺点 / 风险
+
+- **杠杆**：较高的收益率伴随着 25% 杠杆。
+- **集中**：集中持有十家防御型加拿大公司。
+- **利率**：Evolve 解释，利率上升曾导致部分资金从高股息公用事业转向债券。
+
+## 视频内容总结
+
+### 历史变动
+
+- Evolve 后来推出了 CUTE，这是基于同一指数、不加杠杆的基金。
+- Evolve 自己的文件对成立日期有一天的差异：基金页面为 2024 年 9 月 3 日，ETF Facts 为 2024 年 9 月 4 日。
+
+### 与其他基金的比较
+
+- **ENCL**：主持人把 UTES 视为 ENCL 的补充，因为 UTES 包括管道和其他派息的加拿大大型公司。
+- **地域**：UTES 和 UMAX 只投资加拿大，ZWU 投资北美，Harvest 的 HUTL 及相关基金投资全球。
+
+### 主持人与嘉宾观点
+
+- 主持人曾把 UTES 作为其加拿大敞口的一部分，而他的大部分组合在美国。
+- 主持人后来卖出了全部 UTES。卖出后他说，他更喜欢 HHIS 持有的美国公司，HHIS 的收益率也更高、费用更低。
+- 主持人把 UMAX 相对较弱的部分原因归于激进的备兑期权操作。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -60,11 +87,7 @@ Official sources, checked December 28, 2026: [Evolve ETFs — UTES](https://evol
 | Leverage | **Up to 25% (1.25x)**, through borrowing to purchase additional equity securities |
 | Risk rating | Medium |
 
-### Disagreements between the videos and the official site
-
-- **Yield**: Adrian estimated 12% to 14% at launch and later cited 16%. Evolve reports a trailing 12-month yield of **19.76%** as at November 30, 2026. These figures are from different dates and may use different measures. — *"NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"* [00:06:54]; *"My $1.63 Million Stock Portfolio Unveiled | $27,125/Month Passive Income - Monthly UPDATE #40"* [00:18:01]
-- **Inception date**: no transcript disagreement identified, but Evolve's own documents differ by one day: September 3, 2024 on the fund page and September 4, 2024 in ETF Facts.
-- The ten-company portfolio and 25% leverage agree with Evolve. — *"NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"* [00:00:59], [00:06:54]
+十家公司的组合和 25% 杠杆与 Evolve 一致；收益率和成立日期的差异已在上文说明。
 
 ### 持仓 / Holdings（截至 2026-12-23）
 
@@ -87,16 +110,7 @@ Source: [Evolve — UTES holdings CSV](https://evolveetfs.com/wp-content/uploads
 - **Cash / T-bills**: 官网未列出 in the holdings CSV.
 - **Leverage / borrowing**: up to 25%. The ten stocks total **100.26%**, as reported in the CSV; a separate borrowing position: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"
-- "UTES: 20% Yield SAFE? All your Questions & Concerns Answered!  + BANK ETF Update Q&A w/Evolve ETFs"
-- "My $1.63 Million Stock Portfolio Unveiled | $27,125/Month Passive Income - Monthly UPDATE #40"
-- "Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"
-- ""I'm a Big Fan of Leverage" Evolve BIGY & CANY High Yield Covered Call ETFs w/33% Leverage🚀🔥"
-- "BANK & SIXY Raise Distributions! | Canadian Banks High Income ETFs from Evolve"
-- "My $1.9 Million Stock Portfolio Unveiled | $40,000/Month Passive Income - UPDATE #44"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

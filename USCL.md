@@ -1,66 +1,77 @@
 # USCL - Global X Enhanced S&P 500 Covered Call ETF
 
-**Ticker**: USCL (TSX)  
-**Provider**: Global X Canada (formerly Horizons ETFs)  
-**Launch**: Around July or mid-2023; a comparison uses a start date of July 6, 2023  
-**Focus**: S&P 500 exposure with covered calls and 25% leverage, not hedged to the Canadian dollar  
+**代码 / Ticker**: USCL（TSX）  
+**发行商 / Provider**: Global X Canada（原 Horizons ETFs）  
+**成立 / Launch**: 2023 年 7 月 5 日（官网）  
+**定位 / Focus**: 标普 500 敞口，卖出备兑看涨期权，使用 25% 杠杆，不对冲至加元  
+**类别 / Category**: Diversified + leverage (分散型 + 杠杆) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+USCL 是 Global X Canada 的杠杆标普 500 备兑期权 ETF，是 USCC 的杠杆版本，持有 125% 的 USCC 敞口。
 
-- USCL is the leveraged version of USCC. USCC is described as essentially the S&P 500 with covered calls (technically U.S. large-cap equity via the HULC ETF, very close to the S&P 500). The leveraged version "will simply hold 125 percent exposure to USCC". — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:02:02], [00:05:03]
-- In a later comparison Adrian calls USCL "essentially 100% the S&P 500" and "a Global X Enhanced S&P 500 Covered Call ETF", with 25% leverage. — *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:00:21], [00:01:17], [00:03:11]
-- Covered calls: Global X writes index calls on the S&P 500 (SPX), on up to 50% of the portfolio, at the money or a little out of the money. — *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:03:39]
-- Horizons' covered call policy allowed up to 50% coverage; as of October 31 in the 2023 overview, 43% of USCC was covered, about 0.15% out of the money (basically at the money). — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:04:18], [00:04:40]
-- **Management fee**: 65 basis points, versus 39 for the non-leveraged USCC; Horizons said the difference reflects the extra work of handling leverage. — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:05:32], [00:05:53]
-- **Currency**: not hedged to the Canadian dollar. A weaker CAD / stronger USD helps USCL; the reverse hurts it. — *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:05:28], [00:05:50]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- Holds the non-leveraged covered call ETF at 125% exposure. — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:05:03]
-- Adrian describes it as "a pure S&P 500" and says he has no problem with the holdings. — *"What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:03:23]
-- Versus HYLD: USCL is "literally the S&P 500", while HYLD is a more concentrated version built from Hamilton's own ETFs, and USCL writes calls on the index rather than on individual stocks. — *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:18:16]
+- USCC 基本上是标普 500 加备兑期权（严格来说，是通过 HULC ETF 获得的美国大盘股敞口，与标普 500 非常接近）。杠杆版本的 USCL 只是持有 **125%** 的 USCC 敞口。官网显示 USCC 占 99.95%。
+- 主持人形容 USCL 就是纯粹的标普 500，对持仓没有意见。
 
-## Role in a Portfolio
+### 期权操作
 
-- Core S&P 500 income holding: Adrian calls USCL "one of my core holdings" and says he owns it. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:05:41]; *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:16:56]
-- Currency complement to HYLD: because HYLD is CAD-hedged and USCL is not, Adrian holds both and treats them as a unit, which he says mitigates CAD/USD currency effects. — *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:16:09]
-- Adrian says USCL "could easily be also a fourth horseman alongside HYLD". — *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:17:46]
-- Compare USCL with VFV (unhedged S&P 500), not VSP (hedged). — *"What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:05:02]
+- Global X 卖出标普 500 指数（SPX）看涨期权，最多覆盖组合的 **50%**，行权价为平价或略微价外。
+- Horizons 的备兑期权政策允许最高 **50%** 覆盖率。2023 年的介绍中，截至 10 月 31 日，USCC 的覆盖率为 **43%**，约 **0.15%** 价外（基本是平价）。这里记录的是底层基金 USCC 的数据。
+- 视频没有说明期权期限。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- Simplicity: "straight up super simple", the S&P 500 index with covered calls, with high yields "in the 14 and 15 range". — *"What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:03:30]
-- Total return close to the S&P 500: versus VFV, performance "very very close very similar to the S&P 500". — *"What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:05:53]
-- USCL and VFV "very very close neck and neck", which Adrian says shows 25% leverage helps covered call ETFs achieve returns similar to holding the index. — *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:19:40]
-- In the HYLD vs USCL video, from January 1, 2024 USCL was close to VFV, slightly underperforming at that check; from July 6, 2023 it lagged more (27.27 vs 32.76). Adrian suspected early small AUM made index option trading less efficient, but said he was not sure. — *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:10:30], [00:11:02], [00:11:33]
-- Consistent distributions that were also raised. — *"What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:04:38]
+- 约 **25%** 杠杆，即 125% 敞口，与官网一致。
 
-## History and Changes
+### 再平衡与选股
 
-- **2023**: launched around mid-2023 (July 6, 2023 used as a start date). Yield calculated at just under 14% from a 0.23 monthly distribution and a price of 19.82. — *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:11:02]; *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:06:12], [00:06:36]
-- **January 2025 announcement**: USCL raised from 23¢ to 25.5¢/month, an 11% increase. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:05:41]
-- **Later**: reduced from 25.5¢ to 23.5¢; Adrian noted it had started at 23¢, risen to 25.5¢, and was then at 23.5¢, with yield just under 14%. — *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:12:49], [00:13:18]
-- **Still later**: the cut to 23.5¢ applied to the April declaration / May payout, and it was raised back to 25.5¢. （⚠️ 官网显示 2026 年 7 月除息起为 $0.25000，最新 $0.25000，见下方核实） — *"What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:04:09], [00:04:38]
+- 视频没有讨论再平衡或选股方法。
 
-## Risks
+### 派息政策
 
-- **Leverage** amplifies losses in downturns. — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:08:14]
-- **Covered calls cap upside** on up to 50% of the portfolio. — *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:03:39]
-- **Currency**: unhedged, so a stronger Canadian dollar hurts CAD returns. — *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:05:50]
-- **Distribution cuts**: the monthly amount was reduced at least once (25.5¢ to 23.5¢). — *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:12:49]
-- **Fee**: Adrian finds 65 basis points competitive but wishes Global X charged no top-level fee, which he says would bring USCL down toward USCC's 39 basis points. — *"What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:04:25], [00:04:46], [00:05:16]
-- Early performance lagged VFV when measured from launch. — *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:11:02]
+- 每月派息。主持人认为派息较稳定，而且曾上调。详见下文派息变化。
 
-## Sources (Passive Income Investing transcripts)
+### 费用与货币
 
-- "Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."
-- "HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"
-- "Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."
-- "The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"
-- "What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"
-- "What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"
+- 管理费 **65 个基点**，与官网 0.65% 一致；不加杠杆的 USCC 为 39 个基点。Horizons 表示差价反映了管理杠杆的额外工作。官网 MER 为 **1.49%**（截至 2026 年 6 月 30 日）。
+- 不对冲至加元。加元走弱、美元走强对 USCL 有利，反之不利。
+
+## 优点
+
+- **简单**：主持人认为它非常简单，就是标普 500 指数加备兑期权，收益率在 **14% 至 15%** 左右。
+- **总回报接近标普 500**：与 VFV 的表现非常接近。主持人认为，这说明 25% 杠杆能帮助备兑期权 ETF 取得与持有指数相似的回报。
+
+## 缺点 / 风险
+
+- **杠杆**：市场下跌时放大损失。
+- **上涨受限**：最多 50% 的组合因备兑期权而限制上涨空间。
+- **汇率**：不对冲，加元走强会降低以加元计算的回报。
+- **削减派息**：月度派息至少下调过一次（25.5 美分降至 23.5 美分）。
+- **费用**：主持人认为 65 个基点有竞争力，但希望 Global X 不收取表层费用，认为这样 USCL 的费用可以接近 USCC 的 39 个基点。
+
+## 视频内容总结
+
+### 历史变动与派息
+
+- **2023 年**：约 2023 年年中推出；比较时使用 2023 年 7 月 6 日作为起点，官网成立日期为 **2023 年 7 月 5 日**。按月派息 $0.23 和价格 $19.82 计算，$0.23 × 12 ÷ $19.82，收益率略低于 **14%**。
+- **2025 年 1 月宣布**：月度派息从 23 美分上调至 25.5 美分，增加 **11%**。
+- **之后**：从 25.5 美分降至 23.5 美分，适用于 4 月宣布、5 月支付的派息，当时收益率略低于 14%；后来提到恢复至 25.5 美分。
+- **官网记录**：2025 年大多数月份为 $0.25500，2026 年 4 月至 6 月除息为 $0.23500，**2026 年 7 月除息起为 $0.25000**，最新仍为 $0.25000，而不是 25.5 美分。
+
+### 与其他基金的比较
+
+- **VFV**：主持人建议与不对冲的 VFV 比较，而不是与对冲的 VSP 比较。自 2024 年 1 月 1 日起，USCL 接近 VFV，当时略微落后；从 2023 年 7 月 6 日起差距较大（27.27 对 32.76）。主持人猜测早期资产规模较小，使指数期权交易效率较低，但他表示不确定。
+- **HYLD**：USCL 实际上是标普 500，并对指数卖出期权；HYLD 则由 Hamilton 自己的 ETF 构成，更加集中。HYLD 对冲至加元，USCL 不对冲，主持人同时持有两者并把它们视为一个整体，以减轻加元与美元汇率的影响。
+
+### 主持人与嘉宾观点
+
+- 主持人持有 USCL，称它是自己的核心持仓之一，并认为 USCL 完全可以与 HYLD 并列成为重要的核心基金。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check (as of 2026-12-28)
 
@@ -76,6 +87,8 @@
 | 资产规模 / AUM | Net Assets $244,365,958（截至 December 24, 2026） | [Global X USCL](https://www.globalx.ca/product/uscl) |
 | 杠杆 / Leverage | 轻度杠杆，约 125% 敞口 | [Global X USCL](https://www.globalx.ca/product/uscl) |
 | 策略 / Strategy | 通过持有 Global X S&P 500 Covered Call ETF（USCC）获得美国大型股备兑敞口，并用约 125% 的轻度杠杆提高增长潜力和收益。 | [Global X USCL](https://www.globalx.ca/product/uscl) |
+
+管理费、持有 USCC 和约 25% 杠杆与官网一致；成立日期和后续派息的差异已在上文说明。
 
 ### 持仓 / Holdings (as of 2026-11-30)
 
@@ -105,14 +118,7 @@
 - 杠杆 / Leverage：官网描述约 125% 敞口；持仓表本身显示 USCC 99.95%。
 - 来源 / Source：[Global X USCL](https://www.globalx.ca/product/uscl)，持仓截至 November 30, 2026。
 
-### 与视频说法对比 / Discrepancies
+---
 
-- ⚠️ **成立日期**：文件写比较时使用 July 6, 2023 作为起点；官网成立日期为 **July 5, 2023**。
-- ✅ **管理费 65 个基点**：官网 0.65%；MER 1.49%（截至 June 30, 2026）。
-- ✅ **持有 USCC**：官网 USCC 99.95%。
-- ✅ **约 25% 杠杆 / 125% 敞口**。
-- ⚠️ **派息**：文件说从 25.5¢ 降到 23.5¢，之后又升回 25.5¢。官网记录：2025 年多数月份 $0.25500，2026 年 4–6 月除息 $0.23500，**2026 年 7 月除息起为 $0.25000**，最新 $0.25000，不是 25.5¢。
-
-Figures are as stated in the videos and may be out of date. Verify with Global X's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

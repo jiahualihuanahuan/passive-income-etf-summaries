@@ -1,37 +1,80 @@
 # TSLY and YieldMax Option Income ETFs
 
-**Tickers**: TSLY, OARK, and other single-stock or thematic YieldMax ETFs  
-**Provider**: YieldMax (Elevate Shares)  
-**Focus**: Synthetic covered call strategies on single stocks (e.g., Tesla) or themes (ARK)  
+**代码 / Ticker**: TSLY、OARK 及其他 YieldMax 单股或主题 ETF（美国上市）  
+**发行商 / Provider**: YieldMax（Elevate Shares）  
+**定位 / Focus**: 针对单只股票（如 Tesla）或主题（ARK）的合成备兑看涨期权策略  
+**类别 / Category**: 单股备兑（不再新增） · 🇺🇸  
 
-## Overview
+## 一句话概述
 
-YieldMax pioneered extremely high-yield single-stock covered call ETFs. TSLY (Tesla) and OARK (ARK) were early examples with yields exceeding 60% initially, drawing significant attention (and later scrutiny).
+TSLY 是 YieldMax 的美国上市 ETF，通过期权合成 Tesla 的价格敞口，再卖出看涨期权，利用高波动率产生很高的月度派息；OARK 对 ARKK 使用相同策略。
 
-## Strategy
+## 基金经理如何管理
 
-- Synthetic covered calls: Buy the underlying (or synthetic exposure) and sell calls.
-- Generate very high monthly income from option premiums.
-- High yields often come with significant NAV erosion risk if the underlying underperforms or premiums are not sustainable.
+### 策略与管理人思路
 
-## Key Points from Transcripts
+- 基金不直接持有 Tesla：买入看涨期权并卖出相应的看跌期权，以合成复制底层资产 **100%** 的价格变动，然后再卖出看涨期权收取期权费。
+- 大部分资产是作为期权抵押品的美国国债。主持人查看持仓时，约 90% 以上是美国国债。
+- 实际交易由副顾问 Zega Financial 负责，产品以 YieldMax 品牌发行。
+- 管理人选择 Tesla 和 ARK 等高波动标的，因为波动率越高，期权费越高。主持人认为这实质上是在获取波动率带来的收益。
+- **OARK**：对 ARKK 使用相同策略，ARKK 当时的最大持仓也是 Tesla。YieldMax 当时还计划推出 Apple、Amazon、Nvidia 等单股产品，以及针对 KWEB、GDX、XBI 和 TLT 的产品。
 
-- Initial excitement over 60%+ yields.
-- Later videos discuss selling YieldMax holdings and moving to other strategies (e.g., Defiance QQQY & JEPY).
-- Honest discussions about feasibility of living off such high yields and NAV erosion concerns.
-- Comparison to Canadian alternatives like Purpose YTSL.
+### 期权操作
 
-## Role in a Portfolio
+- **行权价**：招股书描述卖出的看涨期权比当前 Tesla 股价高 **5% 至 15%**。管理人表示，这样可以保留这些高波动标的的一部分上涨空间，而有些基金卖出平价期权以尽量多收期权费。
+- **期限**：招股书描述为一个月或更短；管理人提到卖出一至两周到期的期权。
+- **覆盖比例**：后来的一次比较中，主持人说美国上市的 TSLY 覆盖率为 **100%**。
 
-- Speculative high-income satellite position, not core.
-- Suitable only for those who understand the high risk of capital decay.
-- Often used for short-term income boost rather than long-term compounding.
+### 杠杆
 
-## Risks
+- 不加杠杆。管理人希望合成敞口相当于一倍的股票多头。
 
-- Extreme NAV erosion potential.
-- Single-stock concentration.
-- Yield sustainability questionable over long periods.
-- High volatility.
+### 再平衡与选股
 
-**Sources**: Dedicated reviews of OARK & TSLY, later videos on selling YieldMax, and comparisons.
+- 视频没有讨论再平衡方法。
+
+### 派息政策
+
+- 每月派息。派息取决于底层资产的隐含波动率；管理人说 Tesla 或 ARK 的隐含波动率约为 **70% 至 80%**，只要波动率保持高位，就能提供相应的期权费。
+- 基金持有人不享有底层公司的股息。
+
+### 费用
+
+- 管理费 **0.99%**。
+
+## 优点
+
+- **高收入**：早期两次月度派息折算的年化收益率超过 **60%**。
+- **保留部分上涨**：期权为价外，保留一部分底层资产上涨的空间。
+- **不加杠杆**：与 Purpose 的加拿大 Tesla 基金不同，TSLY 不使用杠杆。
+
+## 缺点 / 风险
+
+- **下跌风险**：招股书说明，Tesla 上涨时基金收益受限，Tesla 下跌时基金承受全部损失，收到的收入不一定能抵消损失。
+- **不是对冲产品**：管理人明确表示这些产品不应被视为对冲产品，它们仍然承担底层资产的波动。
+- **派息不稳定**：底层资产波动率下降，派息也会随之下降。
+- **集中与净值侵蚀**：TSLY 集中于 Tesla；如果底层资产表现不佳或期权费无法持续，净值可能大幅侵蚀。
+
+## 视频内容总结
+
+### 派息
+
+- 基金最初两次月度派息为 99 美分和 90 美分。主持人按较低的 90 美分计算：$0.90 × 12 ÷ 约 $17.37，年化约 **62%**。管理人当时预计这类产品的收益率在 **50% 至 70%** 之间。
+
+### 与其他基金的比较
+
+- **Purpose YTSL**：加拿大上市的 Tesla 基金。主持人指出，该产品持有 Tesla 股票，使用 **25%** 杠杆，并对一半组合卖出价外看涨期权。
+- 同为 TSLY 代码的加拿大 Harvest Tesla 基金是另一只产品。
+
+### 主持人与嘉宾观点
+
+- 主持人最初对高收益率很感兴趣。后来在讨论能否依靠 YieldMax 等超高收益基金生活时，他强调收益率不等于总回报：60% 的收益率不代表当年或当月有 60% 的回报。他认为靠这类基金生活要先设定提取资金的目标。
+- 后来的讨论还涉及卖出 YieldMax 持仓并转向其他策略，例如 Defiance 的 QQQY 和 JEPY。
+- 管理人认为这些产品可以加入提供收入的 ETF 组合。
+
+部分内容来自赞助视频或发行人访谈
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
