@@ -1,67 +1,90 @@
 # SPLT - Brompton Split Corp. Preferred Share ETF
 
-**Ticker**: SPLT 🇨🇦; USD-hedged TSX unit **SPLT.U**  
-**Provider**: Brompton Funds  
-**Launch**: June 12, 2023 (official inception; Brompton guests said it listed in June 2023)  
-**Focus**: Actively managed portfolio of preferred shares issued by Canadian split share corporations; lower-risk, fixed-income-style monthly income  
+**代码 / Ticker**: SPLT 🇨🇦；美元对冲的 TSX 单位 **SPLT.U**  
+**发行商 / Provider**: Brompton Funds  
+**成立 / Launch**: 2023 年 6 月 12 日（官网成立日期；Brompton 嘉宾表示 2023 年 6 月上市）  
+**定位 / Focus**: 主动管理加拿大拆分股份公司发行的优先股，提供较低风险、类似固定收益的月度收入  
+**类别 / Category**: Diversified (分散型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship and fund-company guests**: several SPLT discussions were conversations with Brompton representatives. The BMAX & SPLT update featured Chris Cullen of Brompton. — *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:00:08] The CLSA split-share discussion also had Chris Cullen of Brompton as a guest. — *"Split Share Funds 🇨🇦 High Income & Total Returns! Brompton CLSA ETF OUTPERFORMING🚀"* [00:00:15] The cash-parking video was sponsored by Brompton Funds. — *"Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to ＂Lower＂ Risk!"* [00:05:13] The PREF comparison video was sponsored by Quadravest, the issuer of the competing PREF ETF. — *"PREF ETF: Great Alternative to GICs & HISAs | 6% Yield Cash Parking | Quadravest's First ETF!"* [00:02:13]
+SPLT 是 Brompton 发行的主动管理 ETF，把多家发行商的加拿大拆分股份公司（split share corporation）优先股组合在一起，提供较低风险的月度收入。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- SPLT is Brompton's ETF that combines many split-share preferred shares in Canada in one fund. Adrian introduced it shortly after launch as a brand-new ETF. — *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:01:04]
-- It is actively managed. Adrian said the distribution yield at that time was a little over **6%**. — *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:14:45]
-- A split share corporation holds a portfolio of stocks and issues two classes: preferred shares, which have priority on the portfolio's dividends and are the more conservative class, and class A shares, which carry most of the ups and downs. — *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:02:37], *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:03:41]
-- Adrian explained that split preferred shares typically pay a set dividend, often for about five years, and that holders usually have the option to hand shares back at the original price, typically about **$10**, at maturity. — *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:04:14], *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:04:46]
-- He described the preferred shares as not participating much in the capital gains or the declines of the underlying stocks in normal conditions, instead receiving a relatively fixed dividend. Using LBS as an example, he said its preferred shares are one of SPLT's holdings. — *"Split Share Funds 🇨🇦 High Income & Total Returns! Brompton CLSA ETF OUTPERFORMING🚀"* [00:05:20], *"Split Share Funds 🇨🇦 High Income & Total Returns! Brompton CLSA ETF OUTPERFORMING🚀"* [00:05:49]
-- Brompton's Chris Cullen said SPLT held **19** different split preferred holdings, and that buying one split preferred exposes an investor to fund-specific news, while SPLT spreads that risk. — *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:09:13]
-- He also said SPLT can offer better liquidity than some smaller split preferreds, plus professional management. — *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:09:41], *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:10:09]
-- Brompton said it included split preferreds from different providers rather than only its own, and described SPLT as a benchmark-like product for the split-corp preferred share market. — *"＂All In One＂ High Yield Split Fund ETF with NO DIVIDEND MISSES?! | Brompton CLSA ETF"* [00:07:50], *"＂All In One＂ High Yield Split Fund ETF with NO DIVIDEND MISSES?! | Brompton CLSA ETF"* [00:08:16]
+### 策略与管理人思路
 
-## Key Holdings or Composition
+- 拆分股份公司持有股票组合并发行两类股份：优先股对组合股息有优先权，较为保守；A 类股承担大部分涨跌。
+- 拆分股份优先股通常支付固定股息，期限常约为五年，持有人到期时通常可按原始价格（通常约 **$10**）交回股份。正常情况下，优先股不太参与底层股票的资本增值或下跌。主持人举的例子是 LBS 的优先股，也是 SPLT 的持仓之一。
+- Brompton 的 Chris Cullen 表示 SPLT 持有 **19** 只不同的拆分股份优先股；购买单只优先股会面临该基金特有的消息风险，而 SPLT 分散了这种风险。他还表示 SPLT 的流动性可能好于一些较小的优先股，并提供专业管理。
+- Brompton 选择不同发行商的拆分股份优先股，而不只是自家产品，并把 SPLT 描述为拆分股份优先股市场中类似基准的产品。
+- 主持人曾把 SPLT 称为指数 ETF，也曾说它是基于指数的组合；Brompton 表示 SPLT 是主动管理，主持人也说他已向 Brompton 确认这一点。
 
-- At launch, Adrian listed holdings including Dividend 15 Split Corp., North American Financial 15 Split Corp., Dividend Growth Split Corp. and Life & Banc Split Corp., from Quadravest and Brompton. — *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:15:21]
-- He said Dividend 15 Split Corp. made almost **15%** of the fund, and described its portfolio as big Canadian dividend companies, including the big six banks, Bell, insurers and pipelines. — *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:16:57], *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:17:27]
-- He described North American Financial 15 as purely financials, with 15 financial stocks in the U.S. and Canada, and Life & Banc as an equal-weight mix of the big six Canadian banks and four life insurers. — *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:17:57], *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:18:58]
-- His summary was that SPLT gives exposure to large, established dividend companies in Canada and the United States, with a big chunk in financials, through the more conservative preferred-share class. — *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:20:06]
-- In a later cash-parking video, Adrian again said the underlying exposure was typically high-quality blue-chip stocks, with a lot in Canadian financials, plus downside protection. — *"Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to ＂Lower＂ Risk!"* [00:11:26]
-- Adrian noted that holding several providers also brings some sector diversification, mentioning Middlefield's Enbridge and real estate split funds alongside financial-focused split funds. — *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:07:54], *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:08:19]
+### 持仓
 
-## Role in a Portfolio
+- 推出时提到的持仓包括 Quadravest 和 Brompton 的 Dividend 15 Split Corp.、North American Financial 15 Split Corp.、Dividend Growth Split Corp. 和 Life & Banc Split Corp.。
+- Dividend 15 Split Corp. 约占 **15%**，持有加拿大大型分红公司，包括六大银行、Bell、保险公司和管道公司。North American Financial 15 只持有美国和加拿大的 15 只金融股；Life & Banc 等权重持有加拿大六大银行和四家人寿保险公司。
+- 底层主要是加拿大和美国的大型成熟分红公司，金融占比很大。持有不同发行商也带来一定行业分散，例如 Middlefield 与 Enbridge 及房地产相关的拆分基金。
 
-- Adrian presented SPLT as an alternative to GICs, bonds and Canadian preferred shares, and as a place to park cash or hold part of an emergency or safety fund. — *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:24:15], *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:25:15]
-- In a 2023 cash-parking video, he called SPLT his top choice in Canada for parking cash, because it combines many split-share preferreds and can be bought and sold without a lock-in period. — *"Safe & Low Risk ETFs to Park CASH 2023 | Canadian & U.S. Markets - CASH Storage Options! GICs = CRAP"* [00:01:26], *"Safe & Low Risk ETFs to Park CASH 2023 | Canadian & U.S. Markets - CASH Storage Options! GICs = CRAP"* [00:02:16], *"Safe & Low Risk ETFs to Park CASH 2023 | Canadian & U.S. Markets - CASH Storage Options! GICs = CRAP"* [00:04:53]
-- For a new TFSA portfolio with a six-month to one-year horizon, he suggested something like SPLT or Quadravest's PREF, with about **5% to 6%** yield and very little volatility. — *"50+ Member Questions Answered! | BIGY⧸HHIS, Taxes, STRC, Risk, Panama etc."* [00:49:12]
-- He also said he personally found these funds too boring and did not keep an emergency fund in them, while still calling SPLT the most interesting option for someone who wants to set cash aside. — *"2024 Cash Parking “Safety” ETFs: LOW RISK & 6% Yield | Emergency Fund Options!"* [00:11:22]
-- SPLT is also held inside BMAX. Adrian said BMAX had about **10%** in SPLT as part of its fixed-income allocation. — *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:15:11]; later he said SPLT was **9%** of BMAX. — *"The PII Magnificent 10: CORE Foundational Income ETFs to BUY & HOLD Forever in 2026"* [00:17:38], *"Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"* [00:10:08]
+### 期权操作
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 视频没有讨论 SPLT 使用期权。
 
-- Adrian liked that one ETF gives access to many split-share preferreds, so investors do not have to pick individual split preferreds, and that Brompton handles maturity and retraction decisions. — *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:24:38], *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:24:45]
-- He highlighted tax efficiency: the distributions are mostly Canadian eligible dividends rather than interest income. — *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:24:38]; *"Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to ＂Lower＂ Risk!"* [00:11:00]
-- He compared SPLT with the iShares Canadian preferred share ETF CPD, saying CPD had a medium risk rating versus SPLT's low risk rating, and a yield under 6% versus a little over 6% for SPLT. — *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:22:15]
-- He cited Brompton charts showing that selected split-share preferreds had outperformed the S&P/TSX preferred share index over the previous 10 years, with lower volatility than that preferred-share market. — *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:23:09], *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:23:15]
-- In the cash-parking comparison, he said SPLT and PREF had more than double the total return of the cash ETF MCAD and the short-term government bond ETF shown. — *"Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to ＂Lower＂ Risk!"* [00:13:41]
-- Brompton's Michelle Tiraborelli said SPLT was classified by Morningstar as an alternative credit-focused ETF and had the top one-year total return in that group, **12.1%**, with the lowest volatility. — *"Split Share Funds BEATING the Market & Trading at Discounts!  Q&A w⧸Brompton + SPLT ETF Update"* [00:29:56], *"Split Share Funds BEATING the Market & Trading at Discounts!  Q&A w⧸Brompton + SPLT ETF Update"* [00:30:22], *"Split Share Funds BEATING the Market & Trading at Discounts!  Q&A w⧸Brompton + SPLT ETF Update"* [00:30:48]
+### 杠杆
 
-## History and Changes
+- 视频把不加杠杆的 SPLT 与使用 50% 杠杆的 Mulvihill SPFD 对比。官网允许最多使用净资产 15% 的杠杆；2025 年 3 月的 ETF Facts 表示基金目前无意使用杠杆。
 
-- Brompton said SPLT launched in June 2023 with a distribution of **6.25%** of the initial $10 price, or 62.5 cents per year, and later raised it to **6.6%**, or 66 cents per year, after several holdings reset to higher rates. — *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:02:34], *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:03:04]
-- Brompton explained that the roughly **45%** return of capital shown for the 2023 tax year was a timing mismatch between trust and corporate tax rules in the first year, and said every cent paid out had been funded by dividends. — *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:11:54], *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:13:52], *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:14:17]
-- Adrian reported SPLT assets approaching **320 million** in the Brompton Q&A, later more than **500 million**, more than **520 million**, and **737 million** in the cash-parking video. — *"Split Share Funds BEATING the Market & Trading at Discounts!  Q&A w⧸Brompton + SPLT ETF Update"* [00:29:30]; *"Split Share Funds: TOP 6 Concepts you NEED to Understand + 2 Reminders"* [00:19:25]; *"＂All In One＂ High Yield Split Fund ETF with NO DIVIDEND MISSES?! | Brompton CLSA ETF"* [00:01:24]; *"Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to ＂Lower＂ Risk!"* [00:11:55]
-- Competitors appeared: Quadravest launched PREF, which Adrian described as very similar, with the same **0.50%** management fee and a low risk rating. — *"PREF ETF: Great Alternative to GICs & HISAs | 6% Yield Cash Parking | Quadravest's First ETF!"* [00:10:29], *"PREF ETF: Great Alternative to GICs & HISAs | 6% Yield Cash Parking | Quadravest's First ETF!"* [00:11:20]
-- Mulvihill's SPFD was described as a similar split-preferred concept with **50%** leverage. — *"Split Share Funds: TOP 6 Concepts you NEED to Understand + 2 Reminders"* [00:19:53]; *"Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to ＂Lower＂ Risk!"* [00:14:38]
-- When asked why SPLT was down, Adrian said split preferreds can still fall about **5% to 10%** when more people sell than buy, and questioned calling a move from $10.10 to $11.32 and then $10.79 a decline. — *"50+ Member Questions Answered! | BIGY⧸HHIS, Taxes, STRC, Risk, Panama etc."* [00:50:10], *"50+ Member Questions Answered! | BIGY⧸HHIS, Taxes, STRC, Risk, Panama etc."* [00:50:35]
+### 再平衡与选股
 
-## Risks
+- 主动挑选拆分股份优先股，Brompton 负责处理到期和赎回决定。视频没有说明具体的再平衡频率。
 
-- Brompton's guest said SPLT is a good place to put cash but is **not a cash product**, and that any non-cash product involves investment risk. — *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:02:07]
-- Adrian warned that in a disaster SPLT could fall **5%, 10%, 15% or maybe 20%**, although he said it typically recovers quickly. — *"Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to ＂Lower＂ Risk!"* [00:13:11]
-- Split preferred dividend rates reset, often on a roughly five-year cycle, so future income depends on the rates set at those resets. — *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:02:34], *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:07:54]
-- The preferred-share structure gives up most of the upside of the underlying stocks. — *"Split Share Funds 🇨🇦 High Income & Total Returns! Brompton CLSA ETF OUTPERFORMING🚀"* [00:05:20]
-- Adrian said the yield is typically about **5.5% to 6%**, and not much more, because the holdings are preferred shares. — *"Split Share Funds: TOP 6 Concepts you NEED to Understand + 2 Reminders"* [00:19:25]
+### 派息政策
+
+- 每月派息。派息主要是加拿大合资格股息，而不是利息收入。
+
+### 费用
+
+- 主持人在一次访谈中说管理费为 **0.4**；官网管理费为 **0.50%**，另一些讨论也提到 0.50%。
+
+## 优点
+
+- 一只 ETF 即可持有多种拆分股份优先股，投资者不必逐只挑选。
+- 派息以加拿大合资格股息为主，税务效率较高。
+- 与 iShares 加拿大优先股 ETF CPD 相比，主持人说 CPD 为中等风险、收益率低于 6%，而 SPLT 为低风险、收益率略高于 6%。
+- 他引用 Brompton 图表称，过去 10 年所选拆分股份优先股跑赢 S&P/TSX 优先股指数，波动率低于该优先股市场。
+- 他表示 SPLT 和 PREF 的总回报是现金 ETF MCAD 和所展示短期政府债券 ETF 的两倍多。
+- Brompton 的 Michelle Tiraborelli 表示，Morningstar 将 SPLT 归类为另类信贷型 ETF，SPLT 在该组中一年总回报最高，为 **12.1%**，波动率最低。
+- 可以随时买卖，没有锁定期。
+
+## 缺点 / 风险
+
+- **不是现金产品**：Brompton 嘉宾表示 SPLT 适合停放现金，但**不是现金产品**，存在投资风险。
+- **价格下跌**：主持人说买卖力量不平衡时，拆分股份优先股仍可能下跌约 **5% 至 10%**；严重情况下 SPLT 可能下跌 **5%、10%、15% 甚至 20%**，不过他认为通常恢复较快。
+- **股息重置**：股息率通常约每五年重置一次，未来收入取决于重置后的利率。
+- **上涨有限**：优先股放弃了底层股票的大部分上涨空间；主持人说收益率通常约 **5.5% 至 6%**。
+
+## 视频内容总结
+
+### 历史变动
+
+- 2023 年 6 月推出时，按初始 $10 价格派息 **6.25%**，即每年 62.5 美分；一些持仓的股息率上调重置后，提高到 **6.6%**，即每年 66 美分。这与官网当前每月 $0.05500 的派息一致。
+- Brompton 解释，2023 纳税年度约 **45%** 的资本返还是第一年信托与公司税务规则之间的时间差造成的，所有派发的钱都来自股息。
+- 主持人报告的资产规模依次接近 **3.2 亿**、超过 **5 亿**、超过 **5.2 亿**和 **7.37 亿**。
+- 被问及 SPLT 为何下跌时，主持人质疑把从 $10.10 到 $11.32、再到 $10.79 的走势称为下跌。
+
+### 与其他基金的比较
+
+- **PREF**：Quadravest 推出的非常相似的产品，管理费同为 **0.50%**，风险评级低。
+- **SPFD**：Mulvihill 的类似概念产品，使用 **50%** 杠杆。
+- **BMAX**：主持人说 BMAX 约 **10%** 投资于 SPLT，作为其固定收益配置的一部分。
+
+### 主持人与嘉宾观点
+
+- 主持人把 SPLT 介绍为 GIC、债券和加拿大优先股的替代品，可用于停放现金或存放部分应急或安全资金。2023 年他称 SPLT 是他在加拿大停放现金的首选。
+- 对于期限六个月到一年的新 TFSA 组合，他建议 SPLT 或 PREF，收益率约 **5% 至 6%**，波动很小。
+- 他个人觉得这类基金太无聊，没有把应急资金放在其中，但仍称 SPLT 是想存放现金的人最有意思的选择。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -81,13 +104,7 @@ Official sources, checked December 28, 2026: [Brompton — SPLT](https://www.bro
 | Risk rating | Low |
 | Top holdings | See the holdings table below |
 
-### Disagreements between the videos and the official site
-
-- **Management fee**: in the Brompton interview, Adrian said the management fee was **0.4**. The official management fee is **0.50%**. — *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:10:38]
-- **Index or active**: Adrian once called SPLT an index ETF that captures the split preferreds, and elsewhere called it an index-based collection. Brompton describes SPLT as actively managed, and Adrian also said he had confirmed with Brompton that it is actively managed. — *"2024 Cash Parking “Safety” ETFs: LOW RISK & 6% Yield | Emergency Fund Options!"* [00:02:41]; *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:00:46]; *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:16:27]
-- **Current distribution**: the 66 cents per year (5.5 cents a month) described after the increase matches the current official monthly distribution of $0.05500. The launch yield of a little over 6% is consistent with the current official yield of about 6.06% to 6.1%. — *"BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"* [00:03:04]; *"BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"* [00:14:45]
-- **Launch date**: Brompton's statement that SPLT listed in June 2023 matches the official inception date of June 12, 2023. — *"Split Share Funds BEATING the Market & Trading at Discounts!  Q&A w⧸Brompton + SPLT ETF Update"* [00:29:56]
-- **Leverage**: the videos contrasted unleveraged SPLT with Mulvihill's 50% leveraged SPFD. The official documents permit leverage of up to 15% of NAV, while the March 2025 ETF Facts said the ETF did not currently intend to use leverage. — *"Best CASH Parking ETF?! Mulvihill SPFD ETF: 10% Yield & Stable Stock Price | SPFD vs SPLT"* [00:03:18]
+成立时间、当前派息和收益率与官网一致；管理费、主动管理方式以及杠杆的差异已在正文中说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -127,23 +144,7 @@ Source: [Brompton SPLT page](https://www.bromptongroup.com/product/brompton-spli
 - **Cash / T-bills**: cash **0.1%** as at November 30, 2026. Separate T-bill positions: 官网未列出.
 - **Leverage / borrowing**: permitted up to 15% of NAV. A current borrowing amount: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF" — conversation with Chris Cullen of Brompton [00:00:08]
-- "Split Share Funds 🇨🇦 High Income & Total Returns! Brompton CLSA ETF OUTPERFORMING🚀" — conversation with Chris Cullen of Brompton [00:00:15]
-- "Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to ＂Lower＂ Risk!" — sponsored by Brompton Funds [00:05:13]
-- "PREF ETF: Great Alternative to GICs & HISAs | 6% Yield Cash Parking | Quadravest's First ETF!" — sponsored by Quadravest [00:02:13]
-- "BEST GIC Alternative? Brompton SPLT ETF Review - Safe 6%+ Yield% Tax Efficient Monthly Dividends!"
-- "＂All In One＂ High Yield Split Fund ETF with NO DIVIDEND MISSES?! | Brompton CLSA ETF"
-- "Safe & Low Risk ETFs to Park CASH 2023 | Canadian & U.S. Markets - CASH Storage Options! GICs = CRAP"
-- "50+ Member Questions Answered! | BIGY⧸HHIS, Taxes, STRC, Risk, Panama etc."
-- "2024 Cash Parking “Safety” ETFs: LOW RISK & 6% Yield | Emergency Fund Options!"
-- "The PII Magnificent 10: CORE Foundational Income ETFs to BUY & HOLD Forever in 2026"
-- "Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"
-- "Split Share Funds BEATING the Market & Trading at Discounts!  Q&A w⧸Brompton + SPLT ETF Update"
-- "Split Share Funds: TOP 6 Concepts you NEED to Understand + 2 Reminders"
-- "Best CASH Parking ETF?! Mulvihill SPFD ETF: 10% Yield & Stable Stock Price | SPFD vs SPLT"
-
-Figures are as stated in the videos and may be out of date. Verify with Brompton's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

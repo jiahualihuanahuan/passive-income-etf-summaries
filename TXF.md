@@ -1,57 +1,75 @@
 # TXF - CI Tech Giants Covered Call ETF
 
-**Ticker**: TXF 🇨🇦  
-**Provider**: CI Global Asset Management  
-**Launch**: official inception date October 24, 2011 (see official-site fact check)  
-**Focus**: Equal-weighted portfolio of large North American technology companies with covered calls, no leverage  
+**代码 / Ticker**: TXF 🇨🇦  
+**发行商 / Provider**: CI Global Asset Management  
+**成立 / Launch**: 2011 年 10 月 24 日（官网成立日期）  
+**定位 / Focus**: 等权重持有大型北美科技公司，卖出备兑看涨期权，不加杠杆  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship**: the June and September 2026 monthly updates were sponsored by Harvest. — *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:02:41]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:01:29]
+TXF 是 CI 发行的科技备兑期权 ETF，等权重持有约 25 家大型北美科技公司，对约 25% 的组合卖出平价备兑看涨期权，不加杠杆。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- Adrian described TXF as CI's technology covered call ETF, holding approximately **25** technology stocks and writing covered calls on part of the portfolio. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:01:30], [00:02:00], [00:02:38]
-- CI writes **at-the-money** calls on about **25%** of the portfolio. Adrian called these aggressive calls, while noting that the other 75% fully participates in gains. — *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | April 2021 Stock Picks Reviewed | Ep. 13"* [00:04:29]; *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:04:22], [00:04:45]
-- He described TXF as **not leveraged**. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:04:22]
-- Its Canadian competitors were Harvest's HTA, BMO's ZWT and Brompton's TLF. — *"Top 3 Dividend Stock Picks of the Month + 1 Bonus Pick & Stock Market Update | Ep.23: February 2022"* [00:13:21]
-- Older videos described TXF's distributions as **quarterly and variable**; CI now lists monthly distributions (see official-site fact check). — *"Top 3 Dividend Stock Picks of the Month + 1 Bonus Pick & Stock Market Update | Ep.23: February 2022"* [00:13:21], [00:13:49]
+### 策略与持仓
 
-## Key Holdings or Composition
+- 主持人把 TXF 描述为 CI 的科技备兑期权 ETF，持有约 **25** 只科技股，全部是科技公司。官网描述为主动管理，等权重持有至少 25 家在北美上市的最大科技公司，主要投资美国。
+- 提到的持仓包括 Amazon、Nvidia、Apple、Accenture、Zoom、Google、Microsoft、Cisco、Facebook、Intel 和 IBM。
 
-- Holdings named by Adrian included Amazon, Nvidia, Apple, Accenture, Zoom, Google, Microsoft, Cisco, Facebook, Intel and IBM. — *"BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"* [00:06:03], [00:06:24]
-- He considered TXF's holdings very similar to those of the other pure technology covered call ETFs, with TXF holding 25 stocks and HTA 20. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:02:58], [00:05:49], [00:06:17]
-- Adrian listed TXF among the holdings of Hamilton's HYLD. Adrian said TXF was entirely technology. — *"HYLD: Bad Investment? Are the Dividends Sustainable? | Why I'm Investing 15k in HYLD!"* [00:03:16], [00:04:16], [00:04:38]
+### 期权操作
 
-## Role in a Portfolio
+- CI 对约 **25%** 的组合卖出**平价（at-the-money）**看涨期权。主持人称这些期权较为激进，同时指出另外 75% 完全参与上涨。
+- 视频没有说明期权期限。
 
-- Adrian called TXF a one-stop shop for technology and a way to get broad diversification within the technology sector. — *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | April 2021 Stock Picks Reviewed | Ep. 13"* [00:04:49]; *"BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"* [00:07:38]
-- He said Canadian investors could easily access these ETFs in an RRSP or TFSA. — *"BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"* [00:05:34]
-- He owned both TXF and HTA, preferring TXF slightly for its higher yield and larger number of stocks, while also liking HTA's consistent monthly distributions. — *"BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"* [00:09:48], [00:10:08]; *"Top 3 Dividend Stock Picks of the Month + 1 Bonus Pick & Stock Market Update | Ep.23: February 2022"* [00:13:21]
-- He referred to HYLD holding a large combined position in QYLD and TXF. — *"HYLD: Bad Investment? Are the Dividends Sustainable? | Why I'm Investing 15k in HYLD!"* [00:04:16], [00:04:38]
+### 杠杆
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 不加杠杆。官网未列出杠杆。
 
-- **Income from technology**: many technology companies pay little or no dividend, but their volatility allows the fund to generate large option premiums. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:02:00], [00:02:12]; *"Top 3 Dividend Stock Picks of the Month + 1 Bonus Pick & Stock Market Update | Ep.23: February 2022"* [00:14:15]
-- **Historical performance**: in the 2023 review, TXF had returned **11.1%** annualized since inception and **11.8%** over 10 years. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:05:01], [00:05:18]
-- **Long-term growth**: Adrian estimated that $10,000 invested at the end of 2011 would have grown to a little under $33,000 by the time of his technology giants video. — *"BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"* [00:07:21], [00:07:38]
-- **Lower fees**: he cited a management fee of **0.65%** and a MER of **0.71%**, lower than HTA's 0.85% management fee. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:02:12], [00:07:03], [00:07:15]
-- **Taxes**: most distributions were capital gains and return of capital, which he described as tax-efficient in Canada. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:04:06], [00:04:22]
-- **Recent performance**: in June 2026 he was surprised that TXF was performing well, and in September 2026 it ranked second among the funds he compared. — *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:22:07]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:17:28], [00:17:53]
+### 再平衡与选股
 
-## History and Changes
+- 视频没有讨论再平衡方法。
 
-- Adrian said the fund began in **2011**. He noted that its manager, CI First Asset, had changed its name to CI Global Asset Management. — *"BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"* [00:07:21]; *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:02:58]; *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | April 2021 Stock Picks Reviewed | Ep. 13"* [00:03:29], [00:03:49]
-- Distributions were very high in 2020 because of market volatility and remained high afterward, though not as high as in 2020. — *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | April 2021 Stock Picks Reviewed | Ep. 13"* [00:04:49]
-- Cited yields included an average of **8.07%** in the technology giants video, **12%** at the time of his April 2021 pick, **8.58%** in February 2022 and **13.23%** trailing in January 2023. — *"BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"* [00:06:24]; *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | April 2021 Stock Picks Reviewed | Ep. 13"* [00:03:49]; *"Top 3 Dividend Stock Picks of the Month + 1 Bonus Pick & Stock Market Update | Ep.23: February 2022"* [00:13:49], [00:14:15]; *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:03:17]
-- In the 2023 review, the last four quarterly distributions were 41, 39, 44 and 59 cents, and the fund had almost **$500 million**. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:03:48], [00:03:53], [00:02:38]
+### 派息政策
 
-## Risks
+- 较早的讨论把 TXF 的派息描述为**每季度、金额浮动**。CI 现在列出的是每月派息：2025 年 12 月派息之后，2026 年全年为每月派息；CI 较早的投资目标文字仍提到季度现金派息。
+- 派息大多是资本利得和资本返还，主持人认为这在加拿大具有税务效率。
 
-- **Technology concentration**: in one HYLD video, TXF was down **31%** year to date, the worst of the HYLD positions discussed, because it was entirely technology. — *"HYLD: Bad Investment? Are the Dividends Sustainable? | Why I'm Investing 15k in HYLD!"* [00:04:16], [00:04:38]
-- **Drawdowns**: in the 2023 review, Adrian said the fund was down **35%** over the previous year; he viewed this as a buying opportunity. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:05:37], [00:05:49]
-- **Capped upside**: the quarter of the portfolio covered by at-the-money calls does not participate in the same upside. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:04:45]
-- **Variable distributions**: CI's distributions changed from quarter to quarter, which Adrian considered a disadvantage compared with monthly payers. — *"Top 3 Dividend Stock Picks of the Month + 1 Bonus Pick & Stock Market Update | Ep.23: February 2022"* [00:13:21], [00:13:49]; *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:03:53], [00:06:17]
+### 费用与货币
+
+- 管理费 **0.65%**，MER **0.71%**，与官网一致；低于 HTA 的 0.85% 管理费。
+- 2026 年 9 月，主持人一方面说 TXF 不对冲至加元，另一方面又把 TXF.B 称为不对冲版本。CI 标明 **TXF** 对冲至加元，**TXF.B** 不对冲。
+
+## 优点
+
+- **从科技股获得收入**：许多科技公司很少或不派息，但其波动率能让基金获得较多期权费。
+- **行业内分散**：主持人称 TXF 是一站式科技投资，可以在科技行业内广泛分散，加拿大投资者可以方便地在 RRSP 或 TFSA 中持有。
+- **历史表现**：2023 年的回顾中，TXF 自成立以来年化回报 **11.1%**，10 年期年化回报 **11.8%**。主持人估计，2011 年底投资的 $10,000 增长到略低于 $33,000。
+- **近期表现**：2026 年 6 月，主持人对 TXF 的良好表现感到意外；2026 年 9 月，TXF 在他所比较的基金中排名第二。
+
+## 缺点 / 风险
+
+- **科技集中**：在一次关于 HYLD 的讨论中，TXF 年初至今回报为 **-31%**，是当时讨论的 HYLD 持仓中最差的，因为它全部是科技股。
+- **回撤**：2023 年的回顾中，主持人说基金过去一年下跌 **35%**；他把这视为买入机会。
+- **上涨受限**：被平价期权覆盖的四分之一组合无法获得同样的上涨空间。
+- **派息浮动**：派息每季度变化，主持人认为这相比每月派息的基金是一个缺点。
+
+## 视频内容总结
+
+### 历史变动
+
+- 基金始于 **2011 年**；管理人由 CI First Asset 更名为 CI Global Asset Management。
+- 2020 年因市场波动，派息非常高；之后仍保持较高水平，但不及 2020 年。
+- 提到的收益率包括：平均 **8.07%**、2021 年 4 月选为推荐时的 **12%**、2022 年 2 月的 **8.58%**，以及 2023 年 1 月的过去 12 个月收益率 **13.23%**。
+- 2023 年的回顾中，最近四次季度派息为 41、39、44 和 59 美分，基金资产接近 **5 亿美元**。截至 2026 年 12 月 24 日，CI 报告 TXF 系列资产为 8.2395 亿加元。
+
+### 与其他基金的比较
+
+- **HTA、ZWT、TLF**：加拿大的竞争对手。主持人认为 TXF 的持仓与其他纯科技备兑期权 ETF 非常相似，TXF 持有 25 只股票，HTA 持有 20 只。
+- 主持人同时持有 TXF 和 HTA，因 TXF 收益率较高、股票较多而略偏好 TXF，同时也喜欢 HTA 稳定的月度派息。
+- **HYLD**：TXF 曾是 Hamilton HYLD 的持仓之一，主持人提到 HYLD 合计大量持有 QYLD 和 TXF。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -71,12 +89,7 @@ Official sources, checked December 28, 2026: [CI — TXF](https://funds.cifinanc
 | Investment style | Active; equal-weighted portfolio of at least the 25 largest North American-listed technology companies, with covered calls, mainly U.S. exposure |
 | Top holdings | See the holdings table below |
 
-### Disagreements between the videos and the official site
-
-- **Distribution frequency**: the videos described TXF as paying quarterly. CI now lists **monthly** distributions; CI's profiles show monthly payments throughout 2026 after a December 2025 payment. CI's own objective wording still mentions quarterly distributions. — *"Top 3 Dividend Stock Picks of the Month + 1 Bonus Pick & Stock Market Update | Ep.23: February 2022"* [00:13:21], [00:13:49]; *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:03:32]
-- **Currency hedging**: in September 2026, Adrian said TXF was not hedged to the Canadian dollar and separately referred to TXF.B as the unhedged version. CI identifies **TXF** as CAD-hedged and **TXF.B** as unhedged. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:17:53], [00:18:13]
-- **Assets**: the 2023 video cited almost $500 million. CI reports $823.95 million for the TXF series alone as at December 24, 2026. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:02:38]
-- The 2011 launch, 0.65% management fee, 0.71% MER and focus on roughly 25 or more large technology companies agree with CI. — *"Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"* [00:02:12], [00:02:58], [00:07:15]
+2011 年成立、0.65% 管理费、0.71% MER 以及持有约 25 家或以上大型科技公司，与 CI 一致；派息频率、货币对冲和资产规模的差异已在正文中说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -100,16 +113,7 @@ Source: [CI — TXF.B monthly profile](https://funds.cifinancial.com/en/document
 - **Cash / T-bills**: cash and equivalents **0.07%**. Separate T-bill position: 官网未列出.
 - **Leverage / borrowing**: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-- "Tech Stocks in 2023: Big Opportunity! High Yield (12%+) Tech Covered Call ETFs Reviewed"
-- "My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | April 2021 Stock Picks Reviewed | Ep. 13"
-- "Top 3 Dividend Stock Picks of the Month + 1 Bonus Pick & Stock Market Update | Ep.23: February 2022"
-- "BEST WAY TO INVEST IN TECH GIANT ETFs FOR PASSIVE INCOME | HIGH DIVIDEND YIELD|BEST TECHNOLOGY ETFs"
-- "HYLD: Bad Investment? Are the Dividends Sustainable? | Why I'm Investing 15k in HYLD!"
-
-Figures are as stated in the videos and may be out of date. Verify with CI's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

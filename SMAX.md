@@ -1,84 +1,84 @@
 # SMAX - Hamilton U.S. Equity Yield Maximizer ETF
 
-**Ticker**: SMAX  
-**Provider**: Hamilton ETFs  
-**Launch**: October 2023; Adrian said the fund would begin trading on October 26 — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:09:36]; *"HYLD & HDIV: Lower Fees & Distribution Increase! FULL 2024 Update: Q&A w⧸Hamilton ETFs"* [00:21:50]  
-**Focus**: Actively managed, equal-weighted portfolio of 25 large-cap U.S. stocks, with at-the-money covered calls on about 30% of the portfolio and no leverage  
+**代码 / Ticker**: SMAX (TSX)  
+**发行商 / Provider**: Hamilton ETFs  
+**成立 / Launch**: 2023 年 10 月 25 日（官网成立日期）；主持人曾说基金将于 10 月 26 日开始交易  
+**定位 / Focus**: 主动管理、等权重持有 25 只美国大型股，对约 30% 的组合卖出平价备兑看涨期权，不加杠杆  
+**类别 / Category**: Concentrated diversified (集中型分散) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Fund-company guests**: the launch video included an interview with Patrick Somerville and Nick Picard of Hamilton ETFs. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:09:01] Other cited interviews featured Hamilton representatives Rob and Patrick, Louis Riberas, and Nick Picard, Hamilton's Chief Options Strategist. — *"Hamilton HYLD ETF 3 Year Anniversary: In Depth Review & Q&A: HYLD vs S&P 500, Dividend Policy etc."* [00:09:39]; *"HYLD & HDIV Raise Dividends (Again) | HYLD BEATING the S&P 500?! - Q&A w⧸ Hamilton ETFs"* [00:00:05]; *"HYLD & HDIV: Lower Fees & Distribution Increase! FULL 2024 Update: Q&A w⧸Hamilton ETFs"* [00:00:09]; *"In Depth Q&A w⧸Hamilton ETFs Nick Piquard | Covered Call ETFs During Volatility, Dividend Policy etc"* [00:00:06]
+SMAX 是 Hamilton 的美国股票 Yield Maximizer ETF，主动挑选并等权重持有 25 只美国大型股，对约 30% 的组合卖出平价备兑看涨期权，不加杠杆，每月派息。
 
-**Sponsorship**: the December 2023 and the April, July, September and October 2026 monthly updates were sponsored by Harvest ETFs. — *"December 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.45"* [00:01:43], [00:01:46]; *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:01:02]; *"Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"* [00:02:32]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:01:29]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:01:34] In the Bitcoin DayMax video, Adrian thanked Hamilton for sending him pizza and a preliminary prospectus. — *"BREAKING: Hamilton ETFs Launching NEW Bitcoin DAYMAX ETF! + HYLD & HDIV Raise Dividends"* [00:08:46] In the video about a possible HYLD dividend increase, Adrian explicitly said that video was not sponsored. — *"HYLD Dividend Increase Coming?"* [00:02:01]
+## 基金经理如何管理
 
-## Overview and Strategy
+### 策略与管理人思路
 
-- SMAX was Hamilton's first broad-based Yield Maximizer ETF; earlier funds in the series were sector-focused. Its objective was attractive monthly income from primarily large-cap U.S. equities, with an initial target yield of **over 12%**, compared with over 13% for QMAX. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:00:42], [00:05:19], [00:07:36]
-- **Active selection**: rather than owning the S&P 500 itself, Hamilton chose 25 sector leaders to create a concentrated basket highly correlated with large-cap U.S. stocks. Hamilton said these companies have very liquid options markets, reducing trading costs. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:17:25], [00:17:56]
-- **Covered calls**: at-the-money calls on approximately **30%** of the portfolio, the same approach as QMAX and lower coverage than the 50% used by HMAX and UMAX. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:07:36], [00:19:29], [00:20:06]
-- Hamilton writes options on individual stocks rather than an index because individual-stock options generate higher premiums. Options were mostly one-month expiries, with weekly options sometimes used around events such as earnings or dividends. Hamilton also diversified when it wrote options and the strikes used. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:18:37], [00:20:37], [00:21:09]; *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:04:40], [00:05:03]
-- **Rebalancing**: Hamilton planned to restore equal weights twice a year and adjust holdings to remain representative of U.S. large-cap leaders. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:21:53]
-- **No leverage**: Hamilton said it was not planning leveraged versions and described HYLD as a de facto leveraged alternative. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:24:06], [00:24:08], [00:24:26], [00:24:44]; *"2024 HOLD FOREVER Canadian High Yield Covered Call ETFs | Income Portfolio Building"* [00:06:47]
-- **Tax**: Hamilton said most distributions from QMAX and SMAX would come from covered call premiums, treated as capital gains in Canada. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:22:55], [00:23:23]
-- **Fees**: Adrian said most of HYLD's underlying ETFs, including SMAX, had a management fee of approximately **65 basis points**. — *"Hamilton HYLD ETF 3 Year Anniversary: In Depth Review & Q&A: HYLD vs S&P 500, Dividend Policy etc."* [00:03:41], [00:03:47], [00:03:53]
-- **Currency**: SMAX is not hedged to the Canadian dollar, unlike HYLD. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:05:42]; *"Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"* [00:05:23]
+- SMAX 是 Hamilton 第一只广泛投资的 Yield Maximizer ETF，该系列早先的基金都集中于单一行业。目标是主要从美国大型股获得有吸引力的月度收入，初始目标收益率 **超过 12%**，QMAX 则为超过 13%。
+- 面向希望获得广泛美国股票敞口、但不想承担 HYLD 杠杆的收入投资者。
 
-## Key Holdings or Composition
+### 期权操作
 
-- At launch, SMAX held **25** equal-weighted stocks at **4%** each, reducing the concentration in Apple and Microsoft found in market-cap-weighted indexes. Hamilton held more names in larger sectors such as technology. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:06:06], [00:18:49], [00:19:48]
-- At launch, technology was **32%** of the portfolio. Named holdings included Berkshire Hathaway, Cisco, Google, Adobe, Apple, Amazon, Broadcom, Home Depot, Honeywell, Johnson & Johnson, JPMorgan, Lilly, Procter & Gamble, Pepsi, Tesla and ExxonMobil, as well as a REIT. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:06:36], [00:06:53], [00:06:58], [00:18:59]
-- A later HYLD comparison named ExxonMobil, Costco, Visa, Berkshire, Johnson & Johnson, MasterCard and Apple among SMAX holdings. — *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:04:50]
+- **覆盖比例和行权价**：对约 **30%** 的组合卖出平价（at-the-money）看涨期权，与 QMAX 相同，低于 HMAX 和 UMAX 的 50%。Hamilton 认为这样既能保留较多上涨空间，又能提供不错的收益率。
+- **期权标的**：在个股而非指数上卖出期权，因为个股期权费更高。
+- **期限**：大多为一个月，在财报或派息等事件前后有时使用周期权。Hamilton 还会分散卖出期权的时间和所用的行权价。
 
-## Role in a Portfolio
+### 杠杆
 
-- An option for income investors who want broad U.S. equity exposure from Hamilton without HYLD's leverage. Adrian included it among potential core covered call ETFs. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:24:26], [00:24:44]; *"2024 HOLD FOREVER Canadian High Yield Covered Call ETFs | Income Portfolio Building"* [00:06:17], [00:06:34], [00:06:53]
-- **Core holding of HYLD**: SMAX was described as HYLD's largest position, at almost **67%** in the third-anniversary review and **66.4% of 125%** exposure in another video. — *"Hamilton HYLD ETF 3 Year Anniversary: In Depth Review & Q&A: HYLD vs S&P 500, Dividend Policy etc."* [00:03:53], [00:04:21]; *"HYLD Dividend Increase Coming?"* [00:04:31]
-- Because SMAX and QMAX generate most of HYLD's income, Adrian watched their distributions to anticipate changes to HYLD's payout. — *"Breaking News! HYLD & HDIV Declare Dividend Increases!"* [00:00:53], [00:01:03]; *"HYLD Dividend Increase Coming?"* [00:03:08], [00:04:12]
+- 不加杠杆。Hamilton 表示不打算推出杠杆版本，HYLD 实际上可作为杠杆替代品。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 再平衡与选股
 
-- **High income without leverage**: Hamilton contrasted this with leveraging a fund, which it said brings more volatility along with more growth potential. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:24:26], [00:24:44]
-- **Participation in growth**: with about 30% of the portfolio covered, Hamilton said SMAX and similar funds could capture more upside while still delivering a healthy yield. — *"HYLD & HDIV Raise Dividends (Again) | HYLD BEATING the S&P 500?! - Q&A w⧸ Hamilton ETFs"* [00:18:10], [00:18:16], [00:18:20]
-- **Familiar blue-chip companies across sectors**, with more diversification among individual stocks than a market-cap-weighted portfolio. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:05:42], [00:06:06], [00:06:58]; *"HYLD & HDIV: Lower Fees & Distribution Increase! FULL 2024 Update: Q&A w⧸Hamilton ETFs"* [00:27:20], [00:27:32]
-- **Performance**: in April 2026, Adrian said SMAX's total return was close to VFV without leverage. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:05:03], [00:05:42] In July and September 2026, SMAX outperformed HYLD; Adrian attributed this mainly to SMAX being unhedged, and in October 2026 he noted that SMAX did not beat the unhedged HYLD.U. — *"Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"* [00:05:17], [00:05:23]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:04:29], [00:04:35]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:08:32], [00:08:42]
-- Hamilton credited SMAX and QMAX with helping the performance of the revised HYLD. — *"Hamilton HYLD ETF 3 Year Anniversary: In Depth Review & Q&A: HYLD vs S&P 500, Dividend Policy etc."* [00:11:16], [00:11:22]
+- Hamilton 不直接持有标普 500，而是选择 25 家行业龙头，组成与美国大型股高度相关的集中组合。Hamilton 表示这些公司的期权市场流动性很好，可降低交易成本。
+- 推出时持有 **25** 只股票，每只 **4%**，以降低市值加权指数中对 Apple 和 Microsoft 的集中度；科技等较大行业持有的公司更多。
+- 推出时科技占 **32%**；提到的持仓包括 Berkshire Hathaway、Cisco、Google、Adobe、Apple、Amazon、Broadcom、Home Depot、Honeywell、Johnson & Johnson、JPMorgan、Lilly、Procter & Gamble、Pepsi、Tesla、ExxonMobil，以及一只 REIT。
+- 计划每年恢复两次等权重，并调整持仓以继续代表美国大型龙头公司。官网截至 2026 年 11 月 30 日仍持有 25 只股票，但权重从 2.3% 到 5.1%，科技占 34.1%。
 
-**Difference in currency description**: all cited videos described SMAX itself as unhedged. In the July 2026 update, the transcript first records Adrian saying HYLD.U was hedged, then later describing HYLD.U as HYLD unhedged to the Canadian dollar. — *"Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"* [00:05:23], [00:07:23]
+### 派息政策
 
-## History and Changes
+- 每月派息。Yield Maximizer 的派息是浮动的，可升可降。
+- Hamilton 表示 QMAX 和 SMAX 的大部分派息来自备兑期权费，在加拿大按资本利得处理。
+- Hamilton 以目标收益率为依据设定派息，因此股价下跌时难以维持固定派息。
 
-- Before launch, Hamilton said SMAX and QMAX were eligible to be added to HYLD to reduce fees paid to third-party managers and raise distributions. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:25:26], [00:25:43], [00:25:50]
-- By December 2023, HYLD had removed QYLD and XYLD and held large positions in SMAX and QMAX. Hamilton later said SMAX and QMAX replaced some ETFs that used much higher covered call coverage. — *"December 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.45"* [00:06:12], [00:06:20], [00:06:44]; *"HYLD & HDIV Raise Dividends (Again) | HYLD BEATING the S&P 500?! - Q&A w⧸ Hamilton ETFs"* [00:18:10], [00:18:20]
-- **First distribution**: **16 cents**, which Adrian estimated at about an **11%** yield at the time. Although the initial target had been over 12%, he explained that the yield had fallen because the U.S. market had risen. — *"December 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.45"* [00:07:42], [00:07:45]; *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:00:42]
-- **Subsequent distributions**: SMAX reached a then-record **17.5 cents** for February. — *"Breaking News! HYLD & HDIV Declare Dividend Increases!"* [00:01:25], [00:01:35], [00:01:41] Another video reported **18 cents** after some small preceding declines. — *"HYLD Dividend Increase Coming?"* [00:03:48], [00:04:03] Later videos reported an increase from **18.3 to 19 cents** and then from **$0.19 to $0.197**. — *"HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."* [00:01:16]; *"BREAKING: Hamilton ETFs Launching NEW Bitcoin DAYMAX ETF! + HYLD & HDIV Raise Dividends"* [00:08:10]
-- Hamilton described Yield Maximizer distributions as floating, able to rise or fall. In the third-anniversary review, it said SMAX distributions had been trending upward. — *"Hamilton HYLD ETF 3 Year Anniversary: In Depth Review & Q&A: HYLD vs S&P 500, Dividend Policy etc."* [00:16:14], [00:16:27]
+### 费用与货币
 
-## Risks
+- 管理费约 **65 个基点**，与官网的 0.65% 一致；官网 MER 为 0.76%。
+- SMAX 不对冲至加元，不同于 HYLD。
 
-- **Capped upside**: Hamilton acknowledged that achieving a high yield without leverage caps some upside. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:24:44]
-- **Concentration**: SMAX holds about 25 stocks and had substantial technology exposure at launch. Adrian noted that HYLD is more diversified than SMAX. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:06:36], [00:17:25]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:04:41]
-- **Tracking differences**: Hamilton said the portfolio would not necessarily move exactly with the S&P 500. — *"NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?"* [00:18:29]
-- **Currency**: because SMAX is unhedged, currency movements affect comparisons with hedged funds such as HYLD. — *"Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"* [00:05:23]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:08:32]
-- **Variable distributions**: after a spike in volatility, Adrian noted that SMAX and QMAX had slightly reduced distributions. Hamilton explained that it targets a yield, so falling stock prices would make a fixed distribution difficult to maintain. — *"In Depth Q&A w⧸Hamilton ETFs Nick Piquard | Covered Call ETFs During Volatility, Dividend Policy etc"* [00:11:40], [00:12:03], [00:12:26], [00:12:41] This contrasts with other periods in which distributions increased. — *"Hamilton HYLD ETF 3 Year Anniversary: In Depth Review & Q&A: HYLD vs S&P 500, Dividend Policy etc."* [00:16:27]; *"HYLD Dividend Increase Coming?"* [00:04:03]
+## 优点
 
-## Sources (Passive Income Investing transcripts)
+- **不加杠杆的高收入**：Hamilton 指出，使用杠杆在增加增长潜力的同时也会增加波动。
+- **参与增长**：约 30% 的组合卖出期权，其余部分保留上涨空间。
+- **跨行业知名蓝筹公司**：个股之间比市值加权组合更分散。
+- **表现**：2026 年 4 月，主持人说 SMAX 在不加杠杆的情况下总回报接近 VFV。
 
-- "NEW High Yield Covered Call ETFs: QMAX (13%+ Yield) & SMAX (12%+ Yield) HYLD Changes COMING?" — includes an interview with Patrick Somerville and Nick Picard of Hamilton ETFs [00:09:01]
-- "HYLD & HDIV: Lower Fees & Distribution Increase! FULL 2024 Update: Q&A w⧸Hamilton ETFs" — Q&A with Patrick Somerville and Louis Riberas of Hamilton ETFs [00:00:09]
-- "Hamilton HYLD ETF 3 Year Anniversary: In Depth Review & Q&A: HYLD vs S&P 500, Dividend Policy etc." — includes a Q&A with Patrick Somerville and Rob Wessel of Hamilton ETFs [00:09:39]
-- "HYLD & HDIV Raise Dividends (Again) | HYLD BEATING the S&P 500?! - Q&A w⧸ Hamilton ETFs" — Q&A with Rob and Patrick of Hamilton ETFs [00:00:05]
-- "In Depth Q&A w⧸Hamilton ETFs Nick Piquard | Covered Call ETFs During Volatility, Dividend Policy etc" — Q&A with Nick Picard of Hamilton ETFs [00:00:06]
-- "December 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.45" — sponsored by Harvest ETFs [00:01:46]
-- "Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72" — sponsored by Harvest ETFs [00:01:02]
-- "Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75" — sponsored by Harvest ETFs [00:02:32]
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77" — sponsored by Harvest ETFs [00:01:29]
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78" — sponsored by Harvest ETFs [00:01:34]
-- "BREAKING: Hamilton ETFs Launching NEW Bitcoin DAYMAX ETF! + HYLD & HDIV Raise Dividends"
-- "HYLD Dividend Increase Coming?" — Adrian said this video was not sponsored [00:02:01]
-- "HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"
-- "2024 HOLD FOREVER Canadian High Yield Covered Call ETFs | Income Portfolio Building"
-- "Breaking News! HYLD & HDIV Declare Dividend Increases!"
-- "HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."
+## 缺点 / 风险
+
+- **上涨受限**：Hamilton 承认，不加杠杆而实现高收益率会限制部分上涨空间。
+- **集中**：约 25 只股票，推出时科技敞口较大；主持人指出 HYLD 比 SMAX 更分散。
+- **与指数的差异**：Hamilton 表示组合不一定与标普 500 完全同步。
+- **汇率**：不对冲，汇率变动会影响与 HYLD 等对冲基金的比较。
+- **派息浮动**：一次波动率飙升后，主持人指出 SMAX 和 QMAX 的派息略有下降。
+
+## 视频内容总结
+
+### 历史变动与派息
+
+- 推出前，Hamilton 表示可以把 SMAX 和 QMAX 加入 HYLD，以减少支付给第三方管理人的费用并提高派息。
+- 到 2023 年 12 月，HYLD 已移除 QYLD 和 XYLD，并大量持有 SMAX 和 QMAX。Hamilton 后来表示，两者替换了一些覆盖比例高得多的 ETF。
+- **首次派息**为 **16 美分**，主持人估计当时收益率约 **11%**；初始目标为超过 12%，他解释收益率下降是因为美国市场上涨。
+- 之后 SMAX 的 2 月派息达到当时的最高纪录 **17.5 美分**。在 HYLD 三周年回顾中，Hamilton 表示 SMAX 的派息呈上升趋势。官网最新派息为 $0.2030（除息日 2026-11-30）。
+
+### 与其他基金的比较
+
+- **HYLD**：SMAX 是 HYLD 的最大持仓，三周年回顾中接近 **67%**；另一次讨论中为 125% 总敞口中的 **66.4%**。SMAX 和 QMAX 贡献 HYLD 的大部分收入，因此主持人观察两者的派息来预判 HYLD 的变化。Hamilton 认为 SMAX 和 QMAX 帮助了调整后的 HYLD。
+- 关于 HYLD.U，2026 年 7 月的讨论先说 HYLD.U 进行了对冲，后来说 HYLD.U 是不对冲加元的 HYLD；对 SMAX 本身的描述始终是不对冲。
+
+### 主持人与嘉宾观点
+
+- Hamilton 的 Patrick Somerville 和 Nick Picard 参与介绍了这只基金。主持人把 SMAX 列为可作为核心持仓的备兑期权 ETF 之一。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check (as of 2026-12-28)
 
@@ -94,6 +94,8 @@
 | 资产规模 / AUM | $1,194.9M CAD | [Hamilton SMAX](https://hamiltonetfs.com/etf/smax/) |
 | 杠杆 / Leverage | 无杠杆（官网：SMAX does not use leverage） | [Hamilton SMAX](https://hamiltonetfs.com/etf/smax/) |
 | 策略 / Strategy | 以美国大型股为主、行业分布接近 S&P 500 的组合，采用主动备兑策略以降低波动并增加收入；每半年再平衡。 | [Hamilton SMAX](https://hamiltonetfs.com/etf/smax/) |
+
+不加杠杆、不对冲、0.65% 管理费和 25 只持仓与官网一致；成立日期、当前权重、科技占比和派息金额的差异已在正文中说明。
 
 ### 持仓 / Holdings (as of 2026-11-30)
 
@@ -133,17 +135,7 @@
 - 行业 / Sectors：Technology 34.1%，Financials 14.0%，Healthcare 9.3%，Consumer Discretionary 9.1% 等。
 - 来源 / Source：[Hamilton SMAX](https://hamiltonetfs.com/etf/smax/)，持仓截至 November 30, 2026。
 
-### 与视频说法对比 / Discrepancies
+---
 
-- ⚠️ **成立日期**：文件写“would begin trading on October 26”；官网成立日期为 **October 25, 2023**。
-- ✅ **无杠杆**。
-- ✅ **不对冲**：官网 CAD-unhedged。
-- ✅ **管理费**：文件说约 65 个基点；官网管理费 0.65%，MER 0.76%。
-- ✅ **持仓数量**：官网 25 只股票。
-- ⚠️ **权重**：当前权重从 5.1% 到 2.3%，并非成立时的每只 4% 等权。
-- ⚠️ **科技占比**：成立时科技 32%；官网截至 November 30, 2026 为 34.1%。
-- ⚠️ **派息**：文件提到后期约 $0.197；官网最新派息为 **$0.2030**（除息日 2026-11-30）。
-
-Figures are as stated in the videos and may be out of date. Verify with Hamilton's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

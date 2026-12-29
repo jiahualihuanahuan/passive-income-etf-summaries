@@ -1,34 +1,77 @@
 # SPYI - NEOS S&P 500 High Income ETF
 
-**Ticker**: SPYI  
-**Provider**: NEOS  
-**Focus**: S&P 500 covered call strategy with tax-efficient distribution design  
+**代码 / Ticker**: SPYI（美国上市）  
+**发行商 / Provider**: NEOS  
+**成立 / Launch**: 2022 年 8 月底  
+**定位 / Focus**: 持有标普 500 成分股，叠加注重税务效率的指数看涨期权策略  
+**类别 / Category**: Diversified (分散型) · 🇺🇸  
 
-## Overview
+## 一句话概述
 
-SPYI is frequently compared to JEPI and praised for potentially better total returns and tax characteristics (especially for U.S. investors). One dedicated video asks "Better than JEPI?" and highlights its 12% yield.
+SPYI 是 NEOS 发行的美国上市 ETF，持有标普 500 成分股，并在标普 500 指数（SPX）上运用看涨期权策略，以获得较高的月度收入。
 
-## Strategy
+## 基金经理如何管理
 
-- Covered call overlay on S&P 500 exposure.
-- Designed for high monthly income with efforts to preserve more upside and manage tax efficiency (return of capital components).
+### 策略与管理人思路
 
-## Key Points
+- 基金通过投资标普 500 成分股并实施数据驱动的看涨期权策略，寻求较高的月度收入，并注重派息的税务效率。
+- NEOS 联合创始人兼投资组合经理 Troy Cates 表示，设计目标是参与标普 500 的大部分上涨空间，同时每年派发 10% 至 12%。
+- SPYI 是 NEOS 最初推出的三只收入 ETF 之一，另两只是固定收益基金 BNDI 和现金基金 CSHI。
 
-- Often shown outperforming JEPI in certain periods while delivering high income.
-- Popular alternative in high-yield discussions.
-- Part of the broader NEOS lineup (including BTCI for Bitcoin).
+### 期权操作
 
-## Role in a Portfolio
+- 使用 SPX 指数期权，可以既卖出也买入看涨期权。主持人推测，基金卖出略微价外的期权；他认为如果认为市场会上涨，基金可能买入价外看涨期权以获得更多上涨空间。
+- NEOS 表示，每月卖出价外看涨期权，通常为 **1% 至 4% 价外**，并以阶梯式结构卖出多组期权，目标是收取足够支持派息的期权费。
+- **覆盖比例**：不一定覆盖全部名义敞口，覆盖比例为组合的 **75% 至 90%**，其余部分不受卖出期权的限制。
 
-- U.S. listed high-income alternative to JEPI.
-- Attractive for non-registered accounts due to tax treatment discussions.
-- Benchmark for evaluating Canadian enhanced products.
+### 杠杆
 
-## Risks
+- NEOS 确认不使用杠杆。
 
-- Covered call upside limitation.
-- Market risk.
-- For Canadians: U.S. withholding tax.
+### 再平衡与选股
 
-**Sources**: Dedicated "Better than JEPI?" review video.
+- 持有标普 500 的 500 多家公司，跟随指数进行再平衡、添加和删除成分股，不主动挑选个股。
+
+### 派息政策
+
+- 每月派息，约每月 1%。收入来自标普 500 股票约每年 1% 的股息，加上期权收入。
+- 主持人指出，派息中很大一部分被归类为资本返还。
+
+### 费用
+
+- 费用率 68 个基点（0.68%）。
+
+## 优点
+
+- 持有完整的标普 500，包括权重大的 Apple、Microsoft、Amazon、NVIDIA、Google 和 Tesla。
+- 早期评测时，分配收益率为 12.29%，派息相当稳定，约在 46 至 48 美分附近。
+- 早期评测中，SPYI 在不加杠杆的情况下跑赢 JEPI 和标普 500。
+
+## 缺点 / 风险
+
+- **上涨受限**：备兑期权限制部分上涨空间，大部分回报来自收入；当时过去六个月股价只上涨 2.95%。
+- **费用**：费用高于 JEPI（35 个基点），也远高于普通标普 500 指数基金。
+- **科技股下跌**：主持人认为，如果标普 500 下跌、科技股波动加大，较防御性的 JEPI 可能跑赢 SPYI。
+
+## 视频内容总结
+
+### 市场表现
+
+- 早期评测时基金成立不到一年：三个月期 SPYI 为 6.8%，JEPI 为 2.82%；年初至今 SPYI 为 10.32%，JEPI 为 2.32%；过去六个月 JEPI 股价下跌 3%，SPYI 上涨 2.95%。
+
+### 与其他基金的比较
+
+- **JEPI**：主持人认为 SPYI 跑赢的主要原因是 SPYI 持有完整的标普 500，而 JEPI 只有约 100 至 130 只股票，当时的头部持仓中缺少 Tesla、NVIDIA 等；另一原因是 SPYI 可能买入看涨期权，而他认为 JEPI 只卖出价外看涨期权。
+- **XYLD**：XYLD 每月卖出平价看涨期权，期权收入通常高于每月 1%。
+- **QQQI**：NEOS 在纳斯达克 100 上运用相同策略的基金。
+
+### 主持人与嘉宾观点
+
+- 主持人认为，看好标普 500 的收入投资者可能更适合 SPYI，较保守的投资者可能更适合 JEPI。
+
+部分内容来自赞助视频或发行人访谈
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

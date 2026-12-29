@@ -1,31 +1,82 @@
 # TSPY - TappAlpha S&P 500 Covered Call ETF
 
-**Ticker**: TSPY  
-**Provider**: TappAlpha  
-**Focus**: S&P 500 covered call strategy, often highlighted with high yields (~14%) and leveraged versions  
+**代码 / Ticker**: TSPY（美国上市）  
+**发行商 / Provider**: TappAlpha  
+**成立 / Launch**: 2024 年 8 月 15 日  
+**定位 / Focus**: 直接持有 SPY，每天卖出当日到期的价外看涨期权，每月派息  
+**类别 / Category**: Diversified (分散型) · 🇺🇸  
 
-## Overview
+## 一句话概述
 
-TSPY is presented as a high-yield S&P 500 covered call ETF. Videos discuss 14% yields and leveraged versions (TSYX with 30% leverage).
+TSPY 是 TappAlpha 发行的美国上市 ETF，几乎全部持有标普 500 ETF SPY，并每天卖出当日到期（0DTE）的价外看涨期权，兼顾增长和月度收入。
 
-## Strategy
+## 基金经理如何管理
 
-- Covered calls on S&P 500 exposure.
-- Designed for high income while tracking the index more closely than some pure yield products.
+### 策略与管理人思路
 
-## Key Points
+- TappAlpha 创始人、CEO 兼投资组合经理的思路源于他自己的经历：2022 年离开公司后，他不想出售 SPY，于是在自己的 SPY 上每天卖出备兑期权；随后他把这套做法做成软件和 ETF。
+- 基金接近 100% 持有 SPY，另有少量现金及现金等价物。选择 SPY 是因为推出时 SPY 流动性最好；管理人表示以后可能会调整。
+- 管理人没有采用合成敞口，因为直接持有 SPY 更容易向投资者解释，也更有利于让净值随时间增长并积累长期资本利得。他认为使用合成敞口时，年末需要把资本利得分配给持有人。为了实现直接持股，基金晚了五个月推出。
+- 他把这种做法称为 "turtle strategy"：行权价离市场价格留出较多空间，收取较少期权费，以尽量保留上涨空间。他认为市场长期上涨时，这比更激进、容易被限制上涨的策略更好。
 
-- Compared favorably in some "best covered call ETFs" discussions.
-- Leveraged variants (TSYX, TDAX) also reviewed for enhanced returns.
+### 期权操作
 
-## Role in a Portfolio
+- **期限**：真正的当日到期期权，只覆盖交易日的六个半小时。隔夜和周末没有期权头寸，基金仍通过 SPY 承受隔夜的涨跌。
+- **行权价**：价外，每天早上根据模型重新设定。基金每天在网站上公布卖出的期权。
+- **覆盖比例**：没有给出具体百分比。
+- 管理人举例称，与每 30 天卖出一次、风险水平相同的期权相比，每天卖出期权累计的期权费约为前者的 4 至 4.5 倍。
 
-- U.S. high-income S&P 500 alternative.
-- Potential core or satellite income holding.
+### 杠杆
 
-## Risks
+- TSPY 本身不使用杠杆。另有相关产品 TSYX 和 TDAX，其中 TSYX 是使用 30% 杠杆的版本。
 
-- Covered call limitations.
-- Leverage on variants.
+### 再平衡与选股
 
-**Sources**: Dedicated TSPY review and leveraged versions video.
+- 直接持有 SPY，不挑选个股。视频没有讨论其他再平衡方法。
+
+### 派息政策
+
+- 每月派息，而不是部分竞争产品采用的每周派息。管理人表示收入投资者需要稳定的收入，基金努力把分配率维持在 13% 至 14%。
+- 派息来源包括 SPY 的季度股息、期权费、部分资本增值（并结合税务亏损收割）；最坏情况下也可能使用资本返还。
+- 派息的大部分预计会被归类为资本返还。管理人解释，这有时是因为长期资本利得要到年度结束时才能确定分类，之后会再调整。
+
+### 费用
+
+- 费用率 68 个基点，主持人认为不高于甚至低于大多数当日到期备兑期权 ETF。
+
+## 优点
+
+- 保留隔夜和周末的市场敞口，每天重置行权价，比 30 天期权更容易跟随底层资产。
+- 直接持有 SPY，结构简单易懂。
+- 派息较稳定，分配率约 14% 至 14.5%。
+- 管理人表示基金的 beta 为 0.83；主持人和管理人都认为不加杠杆的 TSPY 比直接持有 SPY 波动更小。
+
+## 缺点 / 风险
+
+- **单日大涨**：管理人指出，较激进的期权策略在市场上涨时可能限制收益，从而使基金落后于底层资产。
+- 另有杠杆版本的 TSPY 相关产品，这些版本带有杠杆风险。
+- **历史较短**：访谈时基金只成立了约六个月。
+
+## 视频内容总结
+
+### 历史变动
+
+- 2024 年 8 月 15 日推出，当时是 TappAlpha 唯一的 ETF。约六个月后资产约 3,100 万美元。
+- 管理人表示，TSPY 资产达到 5,000 万美元后，计划推出第二只 ETF，把相同策略用于纳斯达克 100。
+
+### 市场表现与比较
+
+- 主持人说，自成立以来 TSPY 跑赢标普 500（以 IVV 比较），也跑赢 Roundhill 的标普 500 当日到期基金 XDTE。他提醒这只有六个月的记录。
+- 主持人指出，TSPY 的收益率虽然仍有约 14%，但低于大多数其他当日到期期权 ETF，因为其期权更偏价外。
+
+### 主持人与嘉宾观点
+
+- 主持人对 TSPY 的早期表现印象深刻，也喜欢每日备兑期权，认为其择时风险低于 30 天期权。
+- 主持人强调总回报是判断基金的最终依据。
+
+部分内容来自赞助视频或发行人访谈
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
