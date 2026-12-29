@@ -35,12 +35,12 @@ PDIV 是 Purpose 在 TSX 上市的北美股息基金，持有加拿大和美国�
 
 ## 官网核实 / Official-site fact check
 
-Official sources, checked December 28, 2026: [Purpose — PDIV brochure (November 30, 2026)](https://documents.purposeinvest.com/Docs/PDIV/brochure/en/Purpose%20Enhanced%20Dividend%20Fund%20Brochure%202026-11-30.pdf), [Purpose — PDIV performance](https://www.purposeinvest.com/funds/purpose-enhanced-dividend-fund/performance) and, for the listing exchange, [Stock Analysis — TSX:PDIV](https://stockanalysis.com/quote/tsx/PDIV/holdings/).
+Official sources, checked December 28, 2026: [Purpose — PDIV brochure (November 30, 2026)](https://documents.purposeinvest.com/Docs/PDIV/brochure/en/Purpose%20Enhanced%20Dividend%20Fund%20Brochure%202026-11-30.pdf), [Purpose — PDIV performance](https://www.purposeinvest.com/funds/purpose-enhanced-dividend-fund/performance) and [Purpose — PDIV ETF Facts (October 31, 2025)](https://documents.purposeinvest.com/Docs/PDIV/etf_facts/en/Purpose%20Enhanced%20Dividend%20Fund%20ETF%20Facts%202025-10-31.pdf).
 
 | Item | Official information |
 |---|---|
 | Full fund name | Purpose Enhanced Dividend Fund |
-| Listing exchange and currency | Toronto Stock Exchange (TSX), per Stock Analysis; CAD |
+| Listing exchange and currency | Toronto Stock Exchange (TSX), per Purpose ETF Facts (October 31, 2025); CAD |
 | Inception date | October 18, 2017 in the brochure; Purpose performance page lists ETF inception date February 20, 2013 |
 | Management fee / MER | Management fee 0.65%; MER 0.79% in the November 30, 2026 brochure |
 | Distribution frequency | Monthly |
