@@ -52,10 +52,11 @@ Broad index or many-company funds, including broad fund-of-funds.
 16. **[ZWS](ZWS.md)** 🇨🇦 - BMO US High Dividend Covered Call Hedged to CAD ETF, U.S. dividend stocks across sectors through ZWH, hedged to CAD (29 mentions)
 17. **[USSX](USSX.md)** 🇨🇦 - Global X S&P 500 Index ETF, Canadian-listed unleveraged S&P 500 index ETF, no covered calls (29 mentions)
 18. **[ZPW](ZPW.md)** 🇨🇦 - BMO US Put Write ETF, U.S. large-cap stocks and cash with written put options, monthly income and no stated borrowing (28 mentions)
-19. **[HRIF](HRIF.md)** 🇨🇦 - Harvest Diversified Equity Income ETF, unleveraged all-in-one of Harvest equity covered call ETFs (22 mentions)
-20. **[IMAX](IMAX.md)** 🇨🇦 - Hamilton International Equity YIELD MAXIMIZER ETF, developed-market equities outside North America through EFA and IEFA with covered calls, no leverage (20 mentions)
-21. **[RSCC](RSCC.md)** 🇨🇦 - Global X Russell 2000 Covered Call ETF, U.S. small-cap Russell 2000 exposure with dynamic covered calls, no stated leverage (20 mentions)
-22. **[CMAX](CMAX.md)** 🇨🇦 - Hamilton Canadian Equity YIELD MAXIMIZER ETF, fund of Hamilton sector covered call ETFs predominantly focused on Canada, no leverage (19 mentions)
+19. **[ZWE](ZWE.md)** 🇨🇦 - BMO Europe High Dividend Covered Call Hedged to CAD ETF, European dividend stocks with covered calls, hedged to CAD (27 mentions)
+20. **[HRIF](HRIF.md)** 🇨🇦 - Harvest Diversified Equity Income ETF, unleveraged all-in-one of Harvest equity covered call ETFs (22 mentions)
+21. **[IMAX](IMAX.md)** 🇨🇦 - Hamilton International Equity YIELD MAXIMIZER ETF, developed-market equities outside North America through EFA and IEFA with covered calls, no leverage (20 mentions)
+22. **[RSCC](RSCC.md)** 🇨🇦 - Global X Russell 2000 Covered Call ETF, U.S. small-cap Russell 2000 exposure with dynamic covered calls, no stated leverage (20 mentions)
+23. **[CMAX](CMAX.md)** 🇨🇦 - Hamilton Canadian Equity YIELD MAXIMIZER ETF, fund of Hamilton sector covered call ETFs predominantly focused on Canada, no leverage (19 mentions)
 
 ## Diversified + leverage (分散型 + 杠杆)
 
@@ -300,6 +301,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [BDAY.md](BDAY.md)
 - [HBND.md](HBND.md)
 - [ZPAY.md](ZPAY.md)
+- [ZWE.md](ZWE.md)
 - [HRIF.md](HRIF.md)
 - [IMAX.md](IMAX.md)
 - [RSCC.md](RSCC.md)
