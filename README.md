@@ -48,7 +48,8 @@ Several stocks, concentrated in a few mega-caps, a narrow index such as the Nasd
 10. **[QQCC](QQCC.md)** 🇨🇦 - Global X Nasdaq-100 Covered Call ETF, Canadian-listed unleveraged Nasdaq-100 exposure with partial index calls (232 mentions)
 11. **[ECHI](ECHI.md)** 🇨🇦 - Ninepoint Enhanced Canadian HighShares ETF, yield-weighted portfolio of Canadian single-stock covered call ETFs with up to 25% leverage (206 mentions)
 12. **[SMAX](SMAX.md)** 🇨🇦 - Hamilton U.S. Equity Yield Maximizer ETF, 25 equal-weighted large-cap U.S. stocks with partial at-the-money covered calls and no leverage (102 mentions)
-13. **[PAYU](PAYU-PAYI.md)** 🇨🇦 - Brompton U.S. Equity HighPay ETF, leveraged active covered call fund paying twice monthly (57 mentions)
+13. **[QDAY](QDAY.md)** 🇨🇦 - Hamilton Enhanced Technology DayMAX ETF, U.S. big-tech stocks plus leveraged Nasdaq-100 exposure with daily call options and semi-monthly distributions (borderline: technology focused) (90 mentions)
+14. **[PAYU](PAYU-PAYI.md)** 🇨🇦 - Brompton U.S. Equity HighPay ETF, leveraged active covered call fund paying twice monthly (57 mentions)
 
 Also see **[QQQY (Defiance)](QQQY.md)** 🇺🇸 (Defiance), listed under Sector specific together with Evolve QQQY because both funds share the ticker. Defiance QQQY (U.S.) sells daily put options on the Nasdaq-100.
 
@@ -160,6 +161,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [GLCL.md](GLCL.md)
 - [HCAL.md](HCAL.md)
 - [CNCL.md](CNCL.md)
+- [QDAY.md](QDAY.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
