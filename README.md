@@ -15,7 +15,8 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 7. **[TSPY](TSPY.md)** - TappAlpha S&P 500 Covered Call ETF
 8. **[YTSL](YTSL.md)** - Purpose Tesla Yield Shares
 9. **[HHIS](HHIS.md)** - Harvest Diversified High Income Shares ETF (1,608 mentions)
-10. Additional funds: BMAX, PAYU/PAYI, KLIP, BIGY, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
+10. **[QQCL](QQCL.md)** - Global X Enhanced Nasdaq-100 Covered Call ETF (766 mentions)
+11. Additional funds: BMAX, PAYU/PAYI, KLIP, BIGY, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
 
 **How the added funds are ranked**: funds added after the original eight are ordered by case-insensitive ticker mention counts across all 867 Passive Income Investing transcripts. Weekly portfolio-update videos repeat holdings and therefore inflate these counts. The original top eight keep their earlier ordering.
 
@@ -40,5 +41,6 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 - [TSPY.md](TSPY.md)
 - [YTSL.md](YTSL.md)
 - [HHIS.md](HHIS.md)
+- [QQCL.md](QQCL.md)
 
 More summaries can be added as additional transcripts are processed.
