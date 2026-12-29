@@ -22,7 +22,8 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 14. **[MSTE](MSTE.md)** - Harvest Strategy Enhanced High Income Shares ETF, leveraged single-stock covered calls on MSTR (624 mentions)
 15. **[QQQY](QQQY.md)** - Two funds share this ticker: Evolve NASDAQ Technology Enhanced Yield Index Fund (Canada) and Defiance NASDAQ 100 Enhanced Option Income ETF (U.S.) (519 mentions)
 16. **[HDIF](HDIF.md)** - Harvest Diversified Monthly Income ETF, all-in-one of Harvest covered call ETFs, 25% leverage (428 mentions)
-17. Additional funds: BMAX, QDTE, PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
+17. **[BMAX](BMAX.md)** - Brompton Enhanced Multi-Asset Income ETF, about 70% covered call equity ETFs and 30% fixed income, 33% leverage (352 mentions)
+18. Additional funds: QDTE, PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
 
 **How the added funds are ranked**: funds added after the original eight are ordered by case-insensitive ticker mention counts across all 867 Passive Income Investing transcripts. Weekly portfolio-update videos repeat holdings and therefore inflate these counts. The original top eight keep their earlier ordering.
 
@@ -54,5 +55,6 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 - [MSTE.md](MSTE.md)
 - [QQQY.md](QQQY.md)
 - [HDIF.md](HDIF.md)
+- [BMAX.md](BMAX.md)
 
 More summaries can be added as additional transcripts are processed.
