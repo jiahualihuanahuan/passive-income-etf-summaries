@@ -4,44 +4,43 @@
 **Provider**: Harvest Portfolios Group Inc.  
 **Launch**: official inception date June 13, 2022  
 **Focus**: 30 equally weighted large-cap Canadian dividend leaders with active covered calls on up to 33%  
+**类别 / Category**: Diversified (分散型) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+HLIF 是 Harvest 的加拿大股息龙头收入 ETF，大致等权重持有 30 家加拿大大型股息公司，对最多 33% 的组合主动卖出备兑看涨期权。
 
-- HLIF is Harvest's Canadian covered call ETF focused on some of the best dividend companies in Canada. At launch Adrian said it was very comparable to BMO's ZWC, then the biggest diversified Canadian-focused covered call ETF. — *"HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"* [00:00:17], [00:00:35], [00:00:53]
-- He said HLIF holds 30 stocks, approximately equal weight, diversified Canadian companies that meet stringent dividend criteria, with monthly distributions. — *"HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"* [00:01:58], [00:02:17], [00:03:56], [00:04:14]
-- He said the ETF generally writes covered calls on up to 33% of the portfolio, Harvest's usual limit. — *"HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"* [00:03:40], [00:03:56]
-- Harvest's CEO said the covered call level is dynamic and decided monthly by the investment team; some months it could be 22%, some months 31%. — *"HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"* [00:15:41], [00:16:17]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- 选股：Harvest 按股息因素选择 30 家加拿大核心公司，等权重配置。主持人说这些公司符合严格的股息标准。
+- 推出时的行业分布具有典型的加拿大特点，集中于金融、公用事业、能源和电信，房地产约 3.4%，全部是加拿大公司。
+- 期权：通常对最多 33% 的组合卖出备兑期权，这是 Harvest 惯用的上限。Harvest 首席执行官说，覆盖比例是动态的，由投资团队每月决定，有些月份可能是 22%，有些月份是 31%。
+- 杠杆：不使用杠杆。
+- 派息：每月派息。
 
-- At launch Adrian described the sector mix as typically Canadian: heavy in financials, utilities, energy and telecom, with about 3.4% in real estate, and purely Canadian. — *"HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"* [00:04:46], [00:05:02], [00:05:18]
-- He noted HLIF had a bit less in financials and a bit more in utilities than ZWC, which he saw as a little more defensive, and that HLIF included a REIT. — *"HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"* [00:13:59], [00:14:08], [00:15:17]
-- Harvest said HLIF holds 30 core Canadian companies, set out equally weighted, selected with a dividend factor. — *"Canadian Stocks Resilient! HHIC Dividend Increas |  Q&A w/Harvest ETFs Paul MacDonald Pt2"* [00:08:19]
+## 优点
 
-## Role in a Portfolio
+- 推出时，主持人根据初始每月 5.83 美分的派息算出约 7.56% 的收益率，认为相当不错。
+- Harvest 首席执行官说 HLIF 的收益率高于 ZWC，主持人估计会高 0.5 至 1 个百分点。
+- 推出时 HLIF 的金融配置比 ZWC 略少、公用事业略多，还包含一只 REIT；主持人认为这使它稍微更防守。
+- 主持人认为 HLIF 比 HHIC 更平稳、覆盖面更广：HLIF 有 30 只股票且没有杠杆，HHIC 有 10 只股票和 25% 杠杆。
 
-- Adrian described HLIF as a competitor to ZWC for investors who want diversified Canadian exposure. — *"2022: Blockbuster Year for Income Investors | 20+ New High Yield Funds Created!"* [00:04:11]
-- He said HLIF is a more boring, stable, broad-based fund than HHIC, with 30 stocks instead of 10, and no leverage, while HHIC has 25% leverage. — *"NEW Harvest "All in One" ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:11:29], [00:11:52]
-- HLIF is one of the ETFs held inside Harvest's all-in-one HDIF, providing Canadian dividend stock exposure. — *"My Entire 992K Portfolio Unveiled: $10,800/Month of Passive Income ≈12% Yield | Update #16"* [00:30:39]; *"The GREAT 8: High Income ETFs to BUY & HOLD Forever (CORE Positions) 10-13% Yield - Canadian Market"* [00:13:15]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 备兑期权限制被覆盖部分的上涨空间。
+- 金融、公用事业、能源和电信占比较高。
+- Harvest 首席执行官说，加拿大期权市场比美国市场更窄，操作难度更大。
 
-- At launch Adrian calculated a yield of about 7.56% from the initial 5.83 cent monthly distribution, which he called a really nice yield. — *"HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"* [00:02:33], [00:02:52]
-- Harvest's CEO said HLIF had a higher yield than ZWC, and Adrian estimated it would be 0.5 to 1% higher. — *"HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"* [00:13:39], [00:15:26]
-- In September 2026 Adrian said HLIF was still near the top of his Canadian comparison and praised Harvest for HLIF doing really well. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:12:09], [00:12:14]
+## 视频内容总结
 
-## History and Changes
+- 官网成立日期为 June 13, 2022。推出时名为 Harvest Canadian Equity Income Leaders ETF，现在名为 Harvest Canadian Dividend Leaders Income ETF。
+- 推出时，主持人认为它可以与 BMO 的 ZWC 相比，ZWC 当时是最大的分散型加拿大备兑期权 ETF。他后来也把 HLIF 描述为面向分散型加拿大投资的 ZWC 竞争产品。
+- 主持人说 HLIF 曾有一个 25% 杠杆版本 HLFE，但购买的人不多，Harvest 因此关闭了该 ETF。
+- 2026 年 1 月，他提到 HLIF 的派息小幅提高。
+- 2026 年 9 月，他说 HLIF 仍位于其加拿大基金比较的前列，并称赞 HLIF 表现很好。
+- HLIF 是 Harvest 一体化基金 HDIF 的持仓之一，提供加拿大股息股敞口。
 
-- At launch the fund was called the Harvest Canadian Equity Income Leaders ETF. — *"HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"* [00:00:17]
-- Adrian said HLIF had a 25% leveraged version, HLFE, but not many people bought it, so Harvest closed that ETF. — *"Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."* [00:13:02]; *"Scared of Split Share Funds? (Missing Dividends) High Yield ALTERNATIVES to Popular Split Funds!"* [00:04:42]
-- In January 2026 he noted HLIF's distribution was among those increased a little. — *"Harvest High Income Shares January 2026 Update + Multiple  Distribution Increases! (HDIF, HTA etc.)"* [00:04:00]
-
-## Risks
-
-- Covered calls limit upside on the portion of the portfolio written on. — *"HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"* [00:03:56]
-- Harvest's CEO said the Canadian options market is tighter and more challenging than the U.S. market. — *"HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"* [00:15:59], [00:17:17]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -60,12 +59,7 @@ Official sources, checked December 28, 2026: [Harvest HLIF fund page](https://ha
 | Leverage | No fund-level borrowing is mentioned on the Harvest fund page or in the ETF Facts (June 5, 2026) |
 | Risk rating | Medium (ETF Facts, June 5, 2026) |
 
-### Disagreements between the videos and the official site
-
-- **Name**: videos from 2022 use the launch name Harvest Canadian Equity Income Leaders ETF. Harvest's ETF Facts now name it Harvest Canadian Dividend Leaders Income ETF, formerly Harvest Canadian Equity Income Leaders ETF. — *"HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"* [00:00:17]
-- **Leverage**: consistent. Videos said HLIF has no leverage, and neither Harvest document checked mentions borrowing. — *"NEW Harvest \"All in One\" ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:11:29]
-- **Holdings**: consistent. Videos described 30 stocks, and Harvest lists 30 equity securities as at November 30, 2026. — *"HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"* [00:01:58]
-- **Transcription note**: in the HDIF one-year review, captions write \"HLIF\" where the context (\"six ETFs within\", \"all-in-one covered call solution with 25% leverage\") refers to HDIF. Those passages were not used as statements about HLIF. — *"HDIF: Harvest Diversified Monthly Income ETF - 1 Year Review | 10%+ Dividend Yield - Beat Inflation!"* [00:19:00], [00:22:38]
+除基金名称由推出时的 Harvest Canadian Equity Income Leaders ETF 更改为现在的名称外，与官网没有实质性分歧：不使用杠杆和 30 只股票均与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -89,19 +83,7 @@ Source: [Harvest HLIF fund page](https://harvestportfolios.com/etf/hlif/), holdi
 - **Cash / T-bills**: cash and other assets and liabilities 0.02% as at November 30, 2026.
 - **Leverage / borrowing**: no fund-level borrowing is mentioned on the Harvest fund page or in the ETF Facts (June 5, 2026).
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "HLIF:Harvest Canadian Equity Income Leaders ETF-Canadian Dividend Stocks, 7% Yield. Better than ZWC?"
-- "Canadian Stocks Resilient! HHIC Dividend Increas |  Q&A w/Harvest ETFs Paul MacDonald Pt2"
-- "2022: Blockbuster Year for Income Investors | 20+ New High Yield Funds Created!"
-- "NEW Harvest "All in One" ETF HONE Announced! | HHIC 1 Year Performance Review"
-- "My Entire 992K Portfolio Unveiled: $10,800/Month of Passive Income ≈12% Yield | Update #16"
-- "The GREAT 8: High Income ETFs to BUY & HOLD Forever (CORE Positions) 10-13% Yield - Canadian Market"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-- "Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."
-- "Scared of Split Share Funds? (Missing Dividends) High Yield ALTERNATIVES to Popular Split Funds!"
-- "Harvest High Income Shares January 2026 Update + Multiple  Distribution Increases! (HDIF, HTA etc.)"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

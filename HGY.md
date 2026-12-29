@@ -4,42 +4,38 @@
 **Provider**: Global X Investments Canada Inc.  
 **Launch**: official inception date December 14, 2010  
 **Focus**: Physical gold exposure hedged to the Canadian dollar, with covered calls; monthly distributions  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+HGY 是 Global X 的黄金收益 ETF，通过对冲加元的实物黄金敞口卖出备兑看涨期权，每月派息，不使用杠杆。
 
-- Adrian identified HGY as the Global X Gold Yield ETF, which holds the large physical gold ETF GLDM and writes covered calls on it. — *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:08:01], [00:08:14]
-- He said Global X Canada confirmed that its silver fund AGCC would use a very similar strategy, writing covered calls on up to 33% of the portfolio, as HGY does. — *"Canada's First SILVER Covered Call ETF: AGCC | Monthly Cash Flow | Gold & Silver SOARING!"* [00:02:25], [00:02:46], [00:02:57]
-- He read from the fund description that HGY provides exposure to gold bullion, hedged to the Canadian dollar, with monthly distributions. — *"Bitcoin vs. Gold. Which Should You Buy?. Infinite Passive Income-Physical GOLD. 5%-6% Dividend Yield"* [00:08:07], [00:08:17]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- HGY 持有一只大型实物黄金 ETF GLDM，并对它卖出备兑期权。官网说明通过 SPDR Gold MiniShares Trust 获得实物黄金敞口。
+- 持有的是实物黄金敞口，不是黄金生产商。
+- 期权：主持人以 HGY 为例，说明 Global X Canada 的白银基金 AGCC 也会采用非常相似的策略，对最多 33% 的组合卖出备兑期权。
+- 基金说明称，HGY 提供对冲加元的黄金敞口，每月派息。主持人也确认它不使用杠杆。
+- 费用：较早提到管理费 0.60%、MER 1.07%。官网管理费仍为 0.60%，MER 为 0.83%（截至 June 30, 2026）。
 
-- HGY holds exposure to physical gold, not gold producers. He later again described it as covered calls on physical gold without leverage. — *"Income-Oriented Fund Managers EP7: Horizons ETFs | Refreshed Covered Call ETFs QQCC = QYLD?!"* [00:13:41]; *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:17:19]
-- He said the fund holds one large physical gold ETF. — *"Top “Safety” ETFs - Canadian Stock Market | HIGH 6%+ Yield with Lower Volatility, Less Risk!"* [00:21:24], [00:21:34]
+## 优点
 
-## Role in a Portfolio
+- 主持人称 HGY 非常独特，当时他不知道还有其他在实物黄金上卖出看涨期权的加拿大 ETF，并提到收益率约 6% 至 7%。官网年化分配收益率为 9.41%（截至 December 24, 2026）。
+- 他认为 HGY 是防守型的行业备兑期权 ETF，与持有金条不同，它支付每月收入。
 
-- He presented HGY as an option for someone who wants physical gold rather than gold producers. — *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:08:01]
-- In a video about safer ETFs, he described HGY as a defensive, sector-specific covered call ETF that pays monthly income, unlike holding gold bars. — *"Top “Safety” ETFs - Canadian Stock Market | HIGH 6%+ Yield with Lower Volatility, Less Risk!"* [00:21:24], [00:21:34], [00:21:46], [00:21:58]
-- In later monthly comparisons he included HGY as a benchmark for spot gold against gold producers. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:45:12]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:28:45]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 在 2025 年和 2026 年的多次比较中，HGY 落后于黄金生产商基金。
+- 2026 年 1 月，他认为黄金波动率低，对 HGY 不利。
+- 2026 年 10 月的比较中，包括 HGY 在内的三只现货黄金基金排在最后。
 
-- He called HGY very unique at a time when he knew of no other Canadian covered call ETF writing calls on physical gold, and cited a yield of about 6% to 7%. — *"Income-Oriented Fund Managers EP7: Horizons ETFs | Refreshed Covered Call ETFs QQCC = QYLD?!"* [00:13:29], [00:13:41], [00:13:54]
-- He contrasted HGY with HUG, Horizons' physical gold ETF without covered calls, for investors who do not need income. — *"How Canadians can Invest in GOLD & get 11%+ Yield?! | Horizons Gold ETFs GLCC HGY & HUG Reviewed"* [00:10:07], [00:10:21], [00:10:32]
+## 视频内容总结
 
-## History and Changes
+- 主持人向想要实物黄金而不是黄金生产商的投资者介绍 HGY。对不需要收入的投资者，他提到不卖备兑期权的 Horizons 实物黄金 ETF HUG。
+- Horizons 更新并重命名大部分其他备兑期权 ETF 时，HGY 保留了原来的名称。主持人早期称发行人为 Horizons，后来称 Global X。
+- 在月度比较中，他把 HGY 作为现货黄金基准，与黄金生产商对比。到 2026 年，他也把 HGY 与其他现货黄金备兑期权基金比较，包括 ZWGD。
 
-- He noted that HGY kept its name when Horizons refreshed and renamed most of its other covered call ETFs. — *"Income-Oriented Fund Managers EP7: Horizons ETFs | Refreshed Covered Call ETFs QQCC = QYLD?!"* [00:14:24], [00:14:35]
-- He first referred to the fund under the Horizons name and later under the Global X name. — *"How Canadians can Invest in GOLD & get 11%+ Yield?! | Horizons Gold ETFs GLCC HGY & HUG Reviewed"* [00:08:41]; *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:08:01]
-- By 2026 he was comparing HGY with other spot gold covered call funds, including ZWGD. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:45:12]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:29:27]
-
-## Risks
-
-- In several 2025 and 2026 comparisons, HGY underperformed gold producer funds. — *"November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (Canada)"* [00:24:21]; *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:17:31]
-- In January 2026 he suggested that gold's low volatility does not work well with HGY. — *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:26:49]
-- In October 2026 the three spot gold funds in his comparison, which included HGY, were in last place. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:45:12], [00:46:05], [00:46:18]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -58,12 +54,7 @@ Official sources, checked December 28, 2026: [Global X Canada — HGY](https://w
 | Leverage | 官网未列出 |
 | Risk rating | Medium |
 
-### Disagreements between the videos and the official site
-
-- **Yield**: earlier videos cited about 6% to 7%. Global X reports an annualized distribution yield of **9.41%** as at December 24, 2026. — *"How Canadians can Invest in GOLD & get 11%+ Yield?! | Horizons Gold ETFs GLCC HGY & HUG Reviewed"* [00:08:41]; *"Income-Oriented Fund Managers EP7: Horizons ETFs | Refreshed Covered Call ETFs QQCC = QYLD?!"* [00:13:54]
-- **MER**: an earlier video cited a management fee of 0.60% and an MER of 1.07%. Global X still shows a 0.60% management fee, with an MER of **0.83%** as at June 30, 2026. — *"Bitcoin vs. Gold. Which Should You Buy?. Infinite Passive Income-Physical GOLD. 5%-6% Dividend Yield"* [00:07:36], [00:07:51]
-- **Name**: in one video Adrian appeared to call it "gold premium yield"; Global X's name is **Global X Gold Yield ETF**. — *"NEW 2026 Covered Call ETFs I WANT! + Upgrade Ideas for my Favorites | CLSA HDIV HYLD HDIF HHIS TDAQ"* [00:08:41]
-- Physical gold exposure through SPDR Gold MiniShares Trust, Canadian-dollar hedging and coverage below 33% agree with Global X. — *"Canada's First SILVER Covered Call ETF: AGCC | Monthly Cash Flow | Gold & Silver SOARING!"* [00:02:46], [00:02:57]
+早期约 6% 至 7% 的收益率与官网 9.41% 来自不同日期。早期 MER 1.07% 与官网截至 2026 年 6 月 30 日的 0.83% 不同，0.60% 管理费未变。实物黄金敞口、加元对冲和低于 33% 的覆盖与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -79,21 +70,7 @@ Source: [Global X Canada — HGY](https://www.globalx.ca/product/hgy), as at Nov
 - **Cash / T-bills**: CASH & CASH EQUIVALENTS **0.20%**.
 - **Leverage / borrowing**: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"
-- "Canada's First SILVER Covered Call ETF: AGCC | Monthly Cash Flow | Gold & Silver SOARING!"
-- "Bitcoin vs. Gold. Which Should You Buy?. Infinite Passive Income-Physical GOLD. 5%-6% Dividend Yield"
-- "Income-Oriented Fund Managers EP7: Horizons ETFs | Refreshed Covered Call ETFs QQCC = QYLD?!"
-- "Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"
-- "Top “Safety” ETFs - Canadian Stock Market | HIGH 6%+ Yield with Lower Volatility, Less Risk!"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-- "How Canadians can Invest in GOLD & get 11%+ Yield?! | Horizons Gold ETFs GLCC HGY & HUG Reviewed"
-- "November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (Canada)"
-- "Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"
-- "NEW 2026 Covered Call ETFs I WANT! + Upgrade Ideas for my Favorites | CLSA HDIV HYLD HDIF HHIS TDAQ"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

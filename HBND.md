@@ -4,42 +4,40 @@
 **Provider**: Hamilton Capital Partners Inc.  
 **Launch**: official inception date September 14, 2023  
 **Focus**: Long-term U.S. Treasury ETFs with covered calls, hedged to CAD  
+**类别 / Category**: Diversified (分散型) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+HBND 是 Hamilton 在加拿大上市的美国国债备兑看涨期权 ETF，主要持有长期美国国债 ETF，并对冲加元汇率风险。
 
-- HBND, which Adrian also calls HBond, is Hamilton's Canadian-listed U.S. Bond Yield Maximizer ETF. He described it as Canada's first covered call bond ETF. Transcript forms "H bond", "H-Bond" and "HBond" are counted together with "HBND". — *"Hamilton U.S. Bond Yield Maximizer ETF: 10%+ Yield on Fixed Income?! Safety & Tax Efficiency!"* [00:00:31], [00:01:03], [00:01:16]
-- The fund holds U.S. government bond ETFs and uses an active covered call strategy to increase monthly income and reduce volatility. Adrian confirmed with Hamilton that the calls would be written on TLT. — *"Hamilton U.S. Bond Yield Maximizer ETF: 10%+ Yield on Fixed Income?! Safety & Tax Efficiency!"* [00:01:16], [00:01:25], [00:01:40], [00:02:31]
-- Hamilton said the strategy writes at-the-money options on approximately 50% of the portfolio, leaving some upside in the bond portfolio, and targeted a 10% yield. — *"Hamilton U.S. Bond Yield Maximizer ETF: 10%+ Yield on Fixed Income?! Safety & Tax Efficiency!"* [00:15:01], [00:15:14]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- 主持人把 HBND 描述为加拿大第一只备兑期权债券 ETF。基金持有美国国债 ETF，通过主动卖出备兑期权提高每月收入并降低波动。主持人向 Hamilton 确认，看涨期权会卖在 TLT 上。
+- 期权：Hamilton 说，对约 50% 的组合卖出平价（at-the-money）期权，保留债券组合的一部分上涨空间，目标收益率为 10%。
+- 最初展示的组合包括五只美国上市的国债 ETF，其中 TLT 最大，占 50%，另外还有 VGLT、VGIT 和两只期限较短的基金，约 80% 是长期债券。
+- 后来的比较把配置描述为 80% 长期、10% 中期和 10% 短期债券，久期为 13.7 年。官网截至 2026 年 11 月 30 日显示持有三只长期美国国债 ETF：TLT、VGLT 和 EDV，久期为 15.3 年。
+- 杠杆与费用：官网说明 HBND 不使用杠杆。管理费为 45 个基点。
 
-- Before launch, Adrian showed five U.S.-listed Treasury ETFs, with TLT as the largest at 50%, plus VGLT, VGIT and two shorter-term funds. About 80% was in long-term bonds. — *"Hamilton U.S. Bond Yield Maximizer ETF: 10%+ Yield on Fixed Income?! Safety & Tax Efficiency!"* [00:02:21], [00:02:31], [00:02:55], [00:03:06], [00:03:20], [00:03:27]
-- In a later comparison, he described the mix as 80% long-term, 10% medium-term and 10% short-term bonds, and gave HBND's duration as 13.7 years. — *"Covered Call U.S. Government Bond ETFs Compared: HBND vs HPYT vs BOND vs LPAY vs MPAY vs SPAY"* [00:06:12], [00:11:32]
+## 优点
 
-## Role in a Portfolio
+- Hamilton 把 HBND 介绍为比普通债券收益率更高的替代品，信用风险远低于高收益公司债。主持人喜欢它提高收益率而不需要承担额外信用风险。
+- 主持人强调税务效率：大部分分配来自备兑期权费，通常按资本利得征税，只有少量外国收入。
+- Hamilton 报告，在基金一周年前后，HBND 自推出以来的总回报约 13%，收益率约 10%。
 
-- Hamilton's Nick Piquard said he personally owned HBND for the fixed-income portion of his portfolio, to balance equities and bonds. — *"Hamilton ETFs Covered Call Strategy Deep Dive + Member Questions | Q&A w/ Nick Piquard"* [00:57:52]
-- Adrian compared HBND with HPYT, Evolve's BOND and Horizons' LPAY, describing these long-term bond covered call ETFs as very similar. — *"Covered Call U.S. Government Bond ETFs Compared: HBND vs HPYT vs BOND vs LPAY vs MPAY vs SPAY"* [00:03:55], [00:15:41]; *"IDEAL High Yield Funds to “LIVE OFF” Forever! | U.S. & Canadian Stock Market"* [00:18:23]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- HBND 的久期风险远大于 Hamilton 的短期债券基金 HBIL。主持人说 HBND 收益率更高，但风险也更大。
+- 主持人后来提到，持有美国债券的加拿大 ETF（如 HBND）通常会在基金内部对美国来源收入缴纳一些预扣税。
+- HPYT 卖出更多备兑期权，因此收益率高于 HBND。以收益为先的主持人个人选择 HPYT，同时指出 HPYT 的升值空间可能较小。
 
-- Hamilton presented HBND as a higher-yielding alternative to ordinary bonds with much less credit risk than higher-yielding corporate debt. Adrian liked that the higher yield did not require taking additional credit risk. — *"Hamilton U.S. Bond Yield Maximizer ETF: 10%+ Yield on Fixed Income?! Safety & Tax Efficiency!"* [00:13:19], [00:14:14]
-- Adrian highlighted tax efficiency: most distributions would come from covered call premiums, generally taxed as capital gains, with a small amount of foreign income. — *"Hamilton U.S. Bond Yield Maximizer ETF: 10%+ Yield on Fixed Income?! Safety & Tax Efficiency!"* [00:01:40], [00:01:51], [00:02:13]
-- He later said a Canadian ETF holding U.S. bonds, such as HBND, usually pays some withholding tax on U.S.-source income within the fund. — *"15% Withholding Tax Explained for Canadian Investors | U.S. Listed vs Canadian Listed Stocks & ETFs"* [00:06:55]
-- Hamilton reported that, around the fund's first anniversary, HBND had delivered a total return of about 13% since launch with a yield of about 10%. — *"Hamilton ETFs Covered Call Strategy Deep Dive + Member Questions | Q&A w/ Nick Piquard"* [00:01:39]
+## 视频内容总结
 
-## History and Changes
+- 推出前，主持人宣布将于 9 月 15 日推出；官网成立日期为 September 14, 2023。
+- Hamilton 的 Nick Piquard 说，他自己在组合的固定收益部分持有 HBND，用于平衡股票和债券。
+- 主持人比较了 HBND、HPYT、Evolve 的 BOND 和 Horizons 的 LPAY，认为这些长期债券备兑期权 ETF 非常相似。
+- HYLD 和 HDIV 曾少量持有 HBND 以分散风险，Hamilton 后来把它从这两只基金中移除。Piquard 解释，债券基金的期权费和派息较低，股票上涨时可能拖累回报。
 
-- Before launch, Adrian announced a September 15 launch. — *"Hamilton U.S. Bond Yield Maximizer ETF: 10%+ Yield on Fixed Income?! Safety & Tax Efficiency!"* [00:01:03]
-- HYLD and HDIV previously held a small amount of HBND as a diversifier. Hamilton later removed it from both funds; Piquard explained that bond funds offered lower option premiums and distributions and could detract from returns when stocks rose. — *"January 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.46"* [00:05:39]; *"Hamilton DayMax ETFs  + HYLD & HDIV Updates | Dividend Investing Meets Covered Calls!"* [00:24:11], [00:25:07], [00:25:39]; *"Hamilton HYLD ETF: Outperforming the S&P 500 since 2024... and it Just got BETTER!"* [00:10:40]
-
-## Risks
-
-- HBND has much more duration risk than Hamilton's short-term HBIL. Adrian said HBND provided more yield but carried more risk. — *"NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"* [00:09:30], [00:09:46]; *"Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to "Lower" Risk!"* [00:07:47]
-- HPYT offered a higher yield than HBND because it wrote more covered calls. Adrian personally chose HPYT as a yield-first investor, while noting that HPYT might appreciate less. — *"Covered Call U.S. Government Bond ETFs Compared: HBND vs HPYT vs BOND vs LPAY vs MPAY vs SPAY"* [00:07:24], [00:17:34]; *"October 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.43"* [00:05:35]
-- The management fee is 45 basis points. — *"Covered Call U.S. Government Bond ETFs Compared: HBND vs HPYT vs BOND vs LPAY vs MPAY vs SPAY"* [00:03:35]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -58,12 +56,7 @@ Official sources, checked December 28, 2026: [Hamilton ETFs — HBND](https://ha
 | Leverage | Hamilton states that HBND does not use leverage. |
 | Risk rating | Low to Medium |
 
-### Disagreements between the videos and the official site
-
-- **Launch date**: before launch, Adrian said September 15. Hamilton lists the inception date as **September 14, 2023**. — *"Hamilton U.S. Bond Yield Maximizer ETF: 10%+ Yield on Fixed Income?! Safety & Tax Efficiency!"* [00:01:03]
-- **Holdings**: the videos described five or a mix of long-, medium- and short-term bond ETFs. As at November 30, 2026, Hamilton shows three long-term Treasury ETFs: TLT, VGLT and EDV. — *"Hamilton U.S. Bond Yield Maximizer ETF: 10%+ Yield on Fixed Income?! Safety & Tax Efficiency!"* [00:02:21]; *"Covered Call U.S. Government Bond ETFs Compared: HBND vs HPYT vs BOND vs LPAY vs MPAY vs SPAY"* [00:06:12]
-- **Yield and duration**: earlier videos cited a target yield of 10% or more and a duration of 13.7 years. Hamilton now lists a current annualized yield of **9.65%** and a duration of **15.3 years** (as at November 30, 2026). — *"Hamilton U.S. Bond Yield Maximizer ETF: 10%+ Yield on Fixed Income?! Safety & Tax Efficiency!"* [00:01:03]; *"Covered Call U.S. Government Bond ETFs Compared: HBND vs HPYT vs BOND vs LPAY vs MPAY vs SPAY"* [00:11:32]
-- **Consistent points**: Canadian listing, U.S. Treasury exposure and the 0.45% management fee agree with Hamilton. — *"Hamilton U.S. Bond Yield Maximizer ETF: 10%+ Yield on Fixed Income?! Safety & Tax Efficiency!"* [00:00:31]; *"Covered Call U.S. Government Bond ETFs Compared: HBND vs HPYT vs BOND vs LPAY vs MPAY vs SPAY"* [00:03:35]
+推出前宣布的 9 月 15 日与官网成立日期 2023 年 9 月 14 日不同。早期描述的长短期限混合债券组合与当前官网的三只长期美国国债 ETF 不同。早期目标收益率和久期与当前官网数字来自不同日期。加拿大上市、美国国债敞口和 0.45% 管理费与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -80,20 +73,7 @@ Source: [Hamilton ETFs — HBND](https://hamiltonetfs.com/etf/hbnd/), as at Nove
 - **Cash / T-bills**: cash and other assets/liabilities **−0.1%** as at November 30, 2026.
 - **Leverage / borrowing**: Hamilton states that HBND does not use leverage.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Hamilton U.S. Bond Yield Maximizer ETF: 10%+ Yield on Fixed Income?! Safety & Tax Efficiency!"
-- "Covered Call U.S. Government Bond ETFs Compared: HBND vs HPYT vs BOND vs LPAY vs MPAY vs SPAY"
-- "Hamilton ETFs Covered Call Strategy Deep Dive + Member Questions | Q&A w/ Nick Piquard"
-- "IDEAL High Yield Funds to “LIVE OFF” Forever! | U.S. & Canadian Stock Market"
-- "15% Withholding Tax Explained for Canadian Investors | U.S. Listed vs Canadian Listed Stocks & ETFs"
-- "January 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.46"
-- "Hamilton DayMax ETFs  + HYLD & HDIV Updates | Dividend Investing Meets Covered Calls!"
-- "Hamilton HYLD ETF: Outperforming the S&P 500 since 2024... and it Just got BETTER!"
-- "NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"
-- "Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to "Lower" Risk!"
-- "October 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.43"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

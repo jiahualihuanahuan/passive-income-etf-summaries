@@ -4,68 +4,47 @@
 **Provider**: Harvest ETFs  
 **Launch**: August 2025  
 **Focus**: Concentrated portfolio of large Canadian companies, with 25% leverage and covered calls; monthly distributions  
+**类别 / Category**: Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+HHIC 是 Harvest 的加拿大高收入股票 ETF，直接持有一组加拿大大型公司，使用 25% 杠杆和备兑看涨期权，每月派息。
 
-- HHIC is the Canadian counterpart to Harvest's U.S.-focused HHIS. Harvest planned an initial 10 Canadian stocks, leverage, writing options and monthly income. — *"HHIS ETF Questions Answered + Canadian High Income Shares Launch HHIC | Q&A w⧸Harvest ETFs"* [00:01:30], [00:02:05]
-- **Structure**: unlike HHIS, HHIC buys the underlying stocks directly rather than holding Harvest's single-stock ETFs. It leverages the portfolio, writes calls and charges a **40 basis point** management fee directly, with no layered fee. — *"HHIS ETF Questions Answered + Canadian High Income Shares Launch HHIC | Q&A w⧸Harvest ETFs"* [00:02:39], [00:03:10], [00:03:42]
-- **Selection**: large Canadian companies with a minimum market capitalization of $20 billion, in many cases also listed in the U.S., giving Harvest access to both U.S. and Canadian options markets. — *"HHIS ETF Questions Answered + Canadian High Income Shares Launch HHIC | Q&A w⧸Harvest ETFs"* [00:04:13], [00:04:47]
-- **Leverage and options**: 25% leverage. Harvest said it could write options on up to 50% in some cases; Adrian later said Harvest could go up to 50% but was more comfortable around 33%. — *"HHIS ETF Questions Answered + Canadian High Income Shares Launch HHIC | Q&A w⧸Harvest ETFs"* [00:06:21]; *"Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."* [00:20:36]
-- **Income sources**: the underlying Canadian stocks often pay substantial dividends themselves, on top of which the fund collects option premiums and uses leverage. — *"HHIS ETF Questions Answered + Canadian High Income Shares Launch HHIC | Q&A w⧸Harvest ETFs"* [00:08:51], [00:09:21]
-- Harvest explained that distributions are supported by the gap between the cash it wants to distribute and the dividends received, filled by option premiums. Premiums depend on stock prices and volatility. — *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:03:38], [00:04:11], [00:14:29]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- HHIC 是以美国为主的 HHIS 的加拿大对应产品。与持有 Harvest 单股 ETF 的 HHIS 不同，HHIC 直接买入底层股票，使用杠杆并卖出看涨期权。管理费为 40 个基点，没有叠加的费用层级。
+- 选股：市值至少 200 亿美元的加拿大大型公司，其中许多也在美国上市，使 Harvest 可以使用美国和加拿大两个期权市场。
+- 杠杆与期权：25% 杠杆。Harvest 说某些情况下可以对最多 50% 的组合卖出期权；主持人后来转述，Harvest 最多可到 50%，但更倾向于 33% 左右。
+- 派息：底层加拿大股票本身往往支付可观股息，加上期权费和杠杆带来的收益。Harvest 解释，计划分配的现金与收到的股息之间的差额由期权费补足，期权费取决于股价和波动率。
+- 权重：推出时 Harvest 说 10 只股票等权重。一周年时，Harvest 说一些增长较低的公司按风险降低了权重，而且从一开始权重就相对较低。
 
-- At launch, Harvest and Adrian named Royal Bank, TD, Cameco, Agnico Eagle, Canadian Natural Resources, Bell, Telus, Enbridge, and Shopify, which Harvest expected to be a major performance driver. — *"HHIS ETF Questions Answered + Canadian High Income Shares Launch HHIC | Q&A w⧸Harvest ETFs"* [00:04:47], [00:05:21], [00:09:21]
-- A later list also included Suncor: Telus, Bell, RBC, Suncor, Shopify, TD, Canadian Natural, Enbridge, Cameco and Agnico Eagle. — *"Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."* [00:21:12]
-- After one year, Adrian noted that the two banks made up almost 40% of HHIC, while telecoms, which had performed poorly, had much lower weights. Harvest said it had shifted some allocation away from telecoms and would like more diversification within the banks. — *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:08:59], [00:09:29], [00:07:59], [00:09:59]
-- **Weighting descriptions differ**: at launch Harvest said the 10 stocks would be equal-weighted. At the one-year review, Harvest said some lower-growth names had been risk-weighted down and had relatively low weights since the start. — *"HHIS ETF Questions Answered + Canadian High Income Shares Launch HHIC | Q&A w⧸Harvest ETFs"* [00:02:05]; *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:06:55], [00:07:28]
+## 优点
 
-## Role in a Portfolio
+- 推出时 Harvest 说 HHIC 接近一只分散的加拿大基金，覆盖银行、电信和石油天然气，不同于加密货币和科技较多的 HHIS。
+- 初始每月派息 16 美分，起始价格 12 美元：16 美分 × 12 个月 = 1.92 美元，1.92 ÷ 12 = 16%，接近主持人预测的约 15%。主持人预期，把多家公司组合在一起的 HHIC 会比单只加拿大股票产品更稳定。
+- 主持人引用 Harvest 网站上的一年总回报 32.92%，说 HHIC 跑赢 XIU 和 ZCN 等更广泛的加拿大基金，但也提醒自己不能确定比较数据是否准确。Harvest 主要把表现归因于银行、材料和能源。
 
-- Presented as an all-in-one Canadian solution, as opposed to buying Harvest's separate single-stock Canadian ETFs. — *"Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."* [00:20:36]; *"Harvest High Income Shares ＂All in One＂ ETF HONE Review: High Yield% & Global Diversification"* [00:01:13]
-- Harvest described HHIC as a one-ticket solution with more growth and considerably more income than its broader Canadian funds. It contrasted HHIC with HLIF, an unleveraged, more conservative fund of 30 Canadian dividend stocks, and agreed the two could complement each other. — *"Canadian Stocks Resilient! HHIC Dividend Increas |  Q&A w⧸Harvest ETFs Paul MacDonald Pt2"* [00:10:09]; *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:10:59], [00:11:29], [00:12:59]
-- Adrian grouped HHIC, ECHI and similar funds as concentrated versions of the TSX 60. — *"The PII Magnificent 10: CORE Foundational Income ETFs to BUY & HOLD Forever in 2026"* [00:39:35], [00:40:05]
-- HHIC is the Canadian component of HONE, which combines HHIS (U.S.), HHIC (Canada) and HHI (international). — *"Harvest High Income Shares ＂All in One＂ ETF HONE Review: High Yield% & Global Diversification"* [00:01:13], [00:02:19]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 持仓集中。2026 年 4 月时，HHIC 约 10 只股票，HHIS 为 20 只，因此单只持仓对 HHIC 的影响更大。
+- 一年后，两家银行几乎占 HHIC 的 40%。
+- 25% 杠杆放大波动。Harvest 首席执行官在谈到相关的 HHIS 时警告，这类杠杆产品波动较大，市场回调时可能跌得更快。
+- 一周年时，Shopify 年初至今表现落后，管道、公用事业尤其是电信股拖累了表现。
+- 主持人承认加拿大市场波动率较低、期权流动性较差，这回应了观众对收益率可能受限的疑问。
+- Ninepoint 的 ECHI 概念相似，许多公司相同，费用更低，并在一次比较中跑赢 HHIC。
+- 派息可能变动。
 
-- **Sector diversification within Canada**: at launch Harvest said HHIC was almost a diversified Canadian fund, spanning banks, telecoms and oil and gas, and was different from HHIS, which had more crypto and technology. — *"HHIS ETF Questions Answered + Canadian High Income Shares Launch HHIC | Q&A w⧸Harvest ETFs"* [00:01:30], [00:04:13]
-- **Income**: the initial distribution was 16 cents a month on a $12 starting price, or 16%, close to Adrian's prediction of about 15%. Adrian expected HHIC to be more stable than the individual Canadian single-stock products because it combines them. — *"Harvest High Income Shares August 2025 Update: HHIC Dividend Revealed! MSTE & LLHE Reductions"* [00:00:33], [00:02:36]
-- **First-year performance**: Adrian cited a one-year total return of 32.92% from Harvest's website and said HHIC was outperforming broader Canadian funds such as XIU and ZCN, while cautioning that he was not certain the comparison data were accurate. Harvest attributed results mainly to banks, materials and energy. — *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:05:16], [00:05:51], [00:06:23], [00:07:59], [00:08:29]
-- In Adrian's 2026 list of core income ETFs, he chose Ninepoint's ECHI for the Canadian slot because it had the highest total return, but said HHIC and CDAY could also be considered; HHIC and CDAY were beating XIU in that comparison. — *"The PII Magnificent 10: CORE Foundational Income ETFs to BUY & HOLD Forever in 2026"* [00:41:05], [00:41:35]
+## 视频内容总结
 
-## History and Changes
+- 2025 年 8 月以 10 只股票推出。提到的持仓包括 Royal Bank、TD、Cameco、Agnico Eagle、Canadian Natural Resources、Bell、Telus、Enbridge、Shopify，后来的名单还包括 Suncor。Harvest 当时预期 Shopify 会成为主要表现驱动力。
+- 推出一两天后，主持人说资产已接近 500 万美元。当时 Harvest 保留了增加持仓的可能，没有设定上限。
+- 派息提高两次：从 16 美分到 18 美分，再到 20 美分。后一次在 2026 年 4 月报告。Harvest 说主要原因是股价上涨，波动率略有上升也有帮助。同一次更新中，HHIS 和 MSTE 的派息保持不变。
+- 一周年时，表现较差的电信股权重已低得多。Harvest 说它减少了部分电信配置，并希望在银行之间更加分散。当时 HHIC 仍有 10 只股票，Harvest 给出的目标范围为 10 至 15 只。官网截至 2026 年 11 月 30 日持有 15 只股票。
+- 一周年时，Harvest 把 HHIC 描述为更侧重加拿大市场增长、相对集中的组合。主持人称它是更集中、弹性更大的组合。
+- Harvest 比较了 HHIC 与 HLIF：HLIF 无杠杆、更保守，持有 30 只加拿大股息股，两者可以互补。HHIC 也是 HONE 的加拿大部分，HONE 组合了 HHIS（美国）、HHIC（加拿大）和 HHI（国际）。
+- 在 2026 年的核心收入 ETF 名单中，主持人因总回报最高而选择 ECHI 作为加拿大配置，但说 HHIC 和 CDAY 也可以考虑；在那次比较中，HHIC 和 CDAY 都跑赢 XIU。
 
-- Launched in August 2025 with 10 stocks. Harvest left open the possibility of adding names and had not set a cap, unlike the cap on HHIS at that time. Within a day or two Adrian said HHIC already had almost $5 million in assets. — *"HHIS ETF Questions Answered + Canadian High Income Shares Launch HHIC | Q&A w⧸Harvest ETFs"* [00:08:21], [00:08:51]; *"Harvest High Income Shares August 2025 Update: HHIC Dividend Revealed! MSTE & LLHE Reductions"* [00:00:33], [00:02:36], [00:03:07]
-- **Distributions rose twice**: from 16 cents initially to 18 cents, then to 20 cents. The increase from 18 to 20 cents was reported in April 2026. Harvest said rising share prices were the primary driver, with somewhat higher volatility also helping. — *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:03:08], [00:04:45]; *"HHIC Increases Dividend MSTE & HHIS HOLD FIRM! | Harvest High Income Shares Update April 2026"* [00:06:36]
-- The same April 2026 video reported that HHIS and MSTE held their distributions unchanged. — *"HHIC Increases Dividend MSTE & HHIS HOLD FIRM! | Harvest High Income Shares Update April 2026"* [00:08:43], [00:09:14]
-- **Description shifted**: at launch Harvest emphasized that HHIC was diversified and different from HHIS. At the one-year review it said the premise was to focus more on growth in the Canadian market with a relatively concentrated portfolio, and Adrian called HHIC a more concentrated, higher-torque portfolio. — *"HHIS ETF Questions Answered + Canadian High Income Shares Launch HHIC | Q&A w⧸Harvest ETFs"* [00:01:30]; *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:02:03], [00:10:59]
-- After one year the fund still held 10 stocks; （⚠️ 官网截至 2026/11/30 持有 15 只股票，见下方核实） Harvest described a target range of 10 to 15 and said it was watching candidates that could add growth and diversification. — *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:08:29], [00:09:59]
-- HONE later became available as a global combination including HHIC. — *"Harvest High Income Shares ＂All in One＂ ETF HONE Review: High Yield% & Global Diversification"* [00:01:13]
-
-## Risks
-
-- **Concentration**: about 10 stocks, compared with 20 in HHIS at the time of the April 2026 update. Adrian noted that individual holdings therefore have a bigger impact on HHIC. — *"HHIC Increases Dividend MSTE & HHIS HOLD FIRM! | Harvest High Income Shares Update April 2026"* [00:07:07]
-- **Bank concentration**: almost 40% in two banks after the first year. — *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:08:59]
-- **Leverage and market declines**: HHIC uses 25% leverage. Speaking about the related HHIS, Harvest's CEO warned that these leveraged products are volatile and can fall faster when the market pulls back. — *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:11:29]; *"HHIS ETF Questions Answered + Canadian High Income Shares Launch HHIC | Q&A w⧸Harvest ETFs"* [00:11:21]
-- **Lagging holdings**: Shopify was lagging year to date at the one-year review, and pipelines, utilities and especially telecoms were a drag. — *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:06:55], [00:08:29]
-- **Canadian options market**: viewers questioned whether lower volatility and less liquid options would limit yield. Adrian later said the Canadian market has lower volatility and a less liquid options market. — *"HHIS ETF Questions Answered + Canadian High Income Shares Launch HHIC | Q&A w⧸Harvest ETFs"* [00:05:51], [00:06:21]; *"The PII Magnificent 10: CORE Foundational Income ETFs to BUY & HOLD Forever in 2026"* [00:40:05]
-- **Competition**: Ninepoint's ECHI followed a similar concept with many of the same companies and a lower fee; it outperformed HHIC in one comparison. — *"Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."* [00:22:18]; *"The PII Magnificent 10: CORE Foundational Income ETFs to BUY & HOLD Forever in 2026"* [00:37:35], [00:41:05]
-- **Payout variability**: Adrian reminded viewers that distributions can fluctuate. — *"Harvest High Income Shares August 2025 Update: HHIC Dividend Revealed! MSTE & LLHE Reductions"* [00:02:36]
-
-## Sources (Passive Income Investing transcripts)
-
-- "HHIS ETF Questions Answered + Canadian High Income Shares Launch HHIC | Q&A w⧸Harvest ETFs"
-- "Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."
-- "NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"
-- "Harvest High Income Shares ＂All in One＂ ETF HONE Review: High Yield% & Global Diversification"
-- "Canadian Stocks Resilient! HHIC Dividend Increas |  Q&A w⧸Harvest ETFs Paul MacDonald Pt2"
-- "The PII Magnificent 10: CORE Foundational Income ETFs to BUY & HOLD Forever in 2026"
-- "Harvest High Income Shares August 2025 Update: HHIC Dividend Revealed! MSTE & LLHE Reductions"
-- "HHIC Increases Dividend MSTE & HHIS HOLD FIRM! | Harvest High Income Shares Update April 2026"
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check (as of 2026-12-28)
 
@@ -81,6 +60,8 @@
 | 资产规模 / AUM | $323.31M（截至 2026/12/24） | [Harvest HHIC](https://harvestportfolios.com/high-income-shares/hhic/) |
 | 杠杆 / Leverage | 适度杠杆，整体杠杆敞口约 25% | [Harvest HHIC](https://harvestportfolios.com/high-income-shares/hhic/) |
 | 策略 / Strategy | 直接持有一组 TSX 上市股票，采用主动备兑策略并使用约 25% 杠杆，追求高额每月收入和增长潜力。 | [Harvest HHIC](https://harvestportfolios.com/high-income-shares/hhic/) |
+
+一周年时仍为 10 只股票，官网截至 2026 年 11 月 30 日为 15 只股票。成立时间、0.40% 管理费、约 25% 杠杆、直接持股和 20 美分派息与官网一致。
 
 ### 持仓 / Holdings (as of 2026-11-30)
 
@@ -110,15 +91,7 @@
 - 现金与杠杆 / Cash & leverage：现金及其他资产/负债 (24.57)%，与约 25% 杠杆一致。
 - 来源 / Source：[Harvest HHIC](https://harvestportfolios.com/high-income-shares/hhic/) 及官网持仓文件 [HHIC.xlsx](https://harvestportfolios.com/wp-content/uploads/monthly_perf/holdings/HHIC.xlsx)，截至 2026/11/30。
 
-### 与视频说法对比 / Discrepancies
+---
 
-- ✅ **成立日期**：官网 2025/08/21，与文件“August 2025”一致。
-- ✅ **管理费 40 个基点**：官网 0.40%；MER 1.38%（截至 June 30, 2026）。
-- ✅ **约 25% 杠杆**。
-- ✅ **直接持股**：官网写持有 TSX 上市股票组合。
-- ⚠️ **持仓数量**：文件说一年后仍持有 10 只股票；官网截至 2026/11/30 持有 **15** 只股票。
-- ✅ **派息 20 美分**：官网最新 $0.20。
-
-Figures are as stated in the videos and may be out of date. Verify with Harvest's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

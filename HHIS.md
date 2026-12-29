@@ -4,76 +4,52 @@
 **Provider**: Harvest ETFs  
 **Launch**: January 2025 (described as "end of January 2025" and "mid-January 2025")  
 **Focus**: All-in-one basket of Harvest's leveraged single-stock covered call ETFs ("High Income Shares"), U.S. names, monthly distributions  
+**类别 / Category**: Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+HHIS 是 Harvest 的一体化高收入股票 ETF，持有一篮子 Harvest 以美国个股为主的杠杆备兑看涨期权 ETF，每月派息。
 
-- HHIS is described as the "all-in-one" for Harvest's leveraged single-stock covered call ETFs: a flow-through fund that holds other Harvest ETFs ("Harvest Diversified High Income Shares ETF"). — *"HHIS: How RISKY is it? Dividend Sustainable? Complete Breakdown"* [00:01:06]; *"HHIS: Can you Hold it FOREVER?"* [00:02:06]
-- Each underlying High Income Share holds a single stock, writes covered calls, and uses about 25% leverage ("enhanced"). — *"HHIS: Can you Hold it FOREVER?"* [00:02:54], [00:11:35]
-- Leverage sits at the underlying level: Harvest said overall leverage is approximately 25%, coming from underlying holdings that each have between 23%, 24% and 25% leverage; the figure can drift above 125% exposure when the underlying moves. — *"HHIS & MSTE Total Return Performance Review (HHIS & MSTE Holders Should Watch This)"* [00:09:22], [00:09:45]
-- Covered calls: maximum write level is 50% of the portfolio, but Adrian says actual coverage is typically in the mid-30s (roughly 33–35%, up to about 40%), with calls possibly slightly out of the money. — *"HHIS: Can you Hold it FOREVER?"* [00:13:05], [00:13:32], [00:14:19]. In the comparison with BIGY he says HHIS coverage "could go up to 50 but it's typically 33 to low 40s" and is more actively managed. — *"HHIS vs BIGY: Highest Income Covered Call ETFs in Canada | 30%+ Yield"* [00:17:09]
-- At launch, Harvest's CEO described the call strategy for the new High Income Shares as covered calls on a maximum of 50% of the portfolio, typically 1–4% out of the money. — *"Harvest Launches 5 NEW High Income Shares including \"All in One\" HHIS + MicroStrategy! MSTY"* [00:04:08]
-- **Management fee**: 0.40% (40 basis points). There is no extra fee on the top fund; （⚠️ 官网显示 HHIS 本身管理费 0.00%，底层 ETF 各 0.40%，见下方核实） it flows through the underlying funds, which are each 0.40%. MER is higher because it includes leverage costs, which depend on interest rates. — *"HHIS: How RISKY is it? Dividend Sustainable? Complete Breakdown"* [00:01:14]; *"Harvest Launches 5 NEW High Income Shares including \"All in One\" HHIS + MicroStrategy! MSTY"* [00:18:57], [00:19:21]; *"HHIS: Can you Hold it FOREVER?"* [00:04:49], [00:05:18]
-- **Currency**: traded and paid in CAD but **not hedged** to the Canadian dollar. A weaker CAD / stronger USD helps; a stronger CAD hurts. HHIS.U is the USD version. — *"HHIS: Can you Hold it FOREVER?"* [00:06:51]; *"Harvest Launches 5 NEW High Income Shares including \"All in One\" HHIS + MicroStrategy! MSTY"* [00:03:19]; *"Harvest High Income Shares September 2025 Update: 4 NEW ETFs + HHIS Changes Coming!"* [00:02:35]
-- **Distributions**: monthly. — *"HHIS: Can you Hold it FOREVER?"* [00:06:24]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- 基金中的基金，每只底层 High Income Shares 持有单只股票、卖出备兑期权，并使用约 25% 杠杆。
+- 杠杆：位于底层基金。Harvest 说整体杠杆约 25%，底层各基金的杠杆在 23%、24% 到 25% 之间；底层资产变动时，敞口可能超过 125%。
+- 期权：最多对 50% 的组合卖出看涨期权。主持人说实际覆盖通常在 33% 至 40% 左右，可能略微价外。推出时 Harvest 首席执行官说新的 High Income Shares 最多覆盖 50%，通常价外 1% 至 4%。与 BIGY 比较时，主持人说 HHIS 的管理更主动。
+- 选股与再平衡：推出时持有 9 只等权重的杠杆单股基金，计划每季度再平衡。后来约 20 只持仓，不再等权重，采用主动管理。主持人说权重通常约 2% 至 7%，超过约 7% 会减持；Harvest 说大致保持在 3% 至 7%，卖出部分上涨较多的持仓（例如从 8% 降至 7%），并增加落后的持仓。
+- Harvest 说持仓数量定为 20 只，增加新公司需要移除一只，增加到 25 只需修改招股说明书。
+- 费用：官网显示 HHIS 本身管理费为 0.00%，底层单股 ETF 各收取 0.40%。MER 还包括取决于利率的杠杆成本。
+- 货币：以加元交易和派息，但不对冲加元。加元贬值有利，加元升值不利。HHIS.U 是美元版本。
+- 派息：每月派息。
 
-- At launch it held 9 leveraged High Income Shares, equal-weighted, with quarterly rebalancing planned; Harvest said it might eventually have 15 or 20 and would "probably just limit it somewhere around 15". The mandate is single stocks, not ETFs. — *"Harvest Launches 5 NEW High Income Shares including \"All in One\" HHIS + MicroStrategy! MSTY"* [00:05:18], [00:05:56], [00:07:53], [00:08:24]
-- By May 2025 (filmed May 13), Apple was about to become stock number 15, completing the "up to 15" design from a March 7 press release. Names listed included Eli Lilly, Amazon, Microsoft, Nvidia, Netflix, Palantir, Alphabet, Meta, Tesla, AMD and Broadcom. They started equal-weighted, but weights drifted with performance (Palantir and MicroStrategy higher; Google and AMD lower, as of April 30). — *"HHIS: How RISKY is it? Dividend Sustainable? Complete Breakdown"* [00:00:35], [00:01:42], [00:03:13], [00:05:41]
-- Adrian noted 13 of the 15 were among the top names in the Nasdaq 100; Coinbase (classed as financials, so excluded from the Nasdaq 100) and Eli Lilly (S&P 500) were the exceptions. He estimated those 13 stocks made up about 55% of the Nasdaq 100. — *"HHIS: How RISKY is it? Dividend Sustainable? Complete Breakdown"* [00:06:49], [00:07:26], [00:10:29]
-- Later (filmed September 29; the video says the ETF had then been out more than a year and a half): about 20 holdings, **not equal weight**, actively managed. Adrian said weights typically range between about 2% and 7%, with names trimmed above about 7%. Sector split shown: about 60% tech, 22% communication services, plus consumer discretionary, financials (e.g., Coinbase), health care (Lilly) and consumer staples (Costco). — *"HHIS: Can you Hold it FOREVER?"* [00:09:29], [00:10:25], [00:10:49]
-- Harvest described the rebalancing as keeping weights roughly between 3% on the low end and 7% on the high end, trimming winners (e.g., names at 8% back to 7%) and topping up laggards. — *"HHIS & MSTE Total Return Performance Review (HHIS & MSTE Holders Should Watch This)"* [00:19:43], [00:20:04]
-- Harvest said the number of names "is set at 20"; adding more would require removing a name, and going to 25 would need a prospectus amendment. — *"HHIS & MSTE Total Return Performance Review (HHIS & MSTE Holders Should Watch This)"* [00:21:26]
+## 优点
 
-## Role in a Portfolio
+- 主持人认为持仓是大型知名公司，而不是投机性股票。Harvest 首席执行官说，组合消除了单只股票的单点风险。
+- 他认为 0.40% 的管理费较低，相比之下 QQCL 为 0.85%。
+- 他对高收益率的解释是，基金在波动较大的个股上卖出期权，而不是指数期权。他估计持仓的平均波动率约为纳斯达克 100 的两倍，因此收益率约为 QQCL 的两倍。
+- 他认为备兑期权加约 25% 杠杆，使总回报接近直接持有底层股票。
+- 自 2025 年 1 月中旬推出以来，展示过的总回报领先纳斯达克 100 和标普 500，但并非一直如此。从 2025 年 2 月 28 日到 2026 年 4 月底，他说 HHIS 大幅跑赢这两个指数；Harvest 提到一年约 +36%。
 
-- Adrian views HHIS as a concentrated version of the Nasdaq 100 (a "concentrated Nasdaq" / concentrated QQCL). — *"HHIS: How RISKY is it? Dividend Sustainable? Complete Breakdown"* [00:09:26], [00:16:38]
-- On whether it can be held "forever", his answer was a solid yes, thinking of it as a concentrated Nasdaq, but not the only thing in a portfolio: "a great complement to a S&P 500 or Nasdaq 100". He said it was the biggest position in his portfolio. — *"HHIS: Can you Hold it FOREVER?"* [00:37:00], [00:37:59]
-- At launch, Adrian described it as a way to get diversification in one fund instead of picking individual single-stock funds; Harvest's CEO said it removes the "single point of failure" of one stock. — *"Harvest Launches 5 NEW High Income Shares including \"All in One\" HHIS + MicroStrategy! MSTY"* [00:18:29], [00:18:57]
-- HHIS.U was presented as useful for investors holding USD who want USD income in a TFSA, cash account or RRSP without converting. — *"Harvest High Income Shares September 2025 Update: 4 NEW ETFs + HHIS Changes Coming!"* [00:03:04]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 主持人说应预期比纳斯达克 100 更大的波动；市场不好时，HHIS 落后于这些指数。杠杆会放大两个方向的波动。
+- 集中于科技：一次展示约为科技 60%、通信服务 22%，还包括 Strategy、Coinbase、Circle 和 SoFi 等高波动公司，不过这些持仓权重较小。
+- 强劲上涨时，备兑期权限制上涨空间。
+- 不做货币对冲，加元走强会降低加元回报。
+- 派息取决于净值和波动率。MSTE 等同系列单股基金曾下调派息，主持人认为这说明 Harvest 会在必要时下调。
+- 杠杆成本使 MER 高于管理费。
 
-- Holdings are large, well-known companies rather than speculative names, in Adrian's view. — *"HHIS: How RISKY is it? Dividend Sustainable? Complete Breakdown"* [00:08:33], [00:09:01]
-- Low management fee: 0.40% versus 0.85% for QQCL. — *"HHIS: How RISKY is it? Dividend Sustainable? Complete Breakdown"* [00:09:58], [00:10:19]
-- High yield explained by writing calls on individual, higher-volatility stocks rather than index calls; Adrian estimated the average volatility of the holdings was roughly double the Nasdaq 100's, supporting roughly double QQCL's yield. — *"HHIS: How RISKY is it? Dividend Sustainable? Complete Breakdown"* [00:15:17], [00:16:11]; *"HHIS: Can you Hold it FOREVER?"* [00:34:59]
-- Adrian argues that covered calls plus about 25% leverage give total returns similar to simply holding the underlying stocks. — *"HHIS: Can you Hold it FOREVER?"* [00:16:37], [00:17:25]
-- Performance shown: since inception (mid-January 2025) HHIS was ahead of the Nasdaq 100 and the S&P 500 on total return, though not always. — *"HHIS: Can you Hold it FOREVER?"* [00:19:34], [00:20:02]. In a Harvest Q&A, from Feb 28, 2025 to end of April 2026, Adrian said it outperformed both the Nasdaq 100 and the S&P 500 "by quite a lot"; Harvest cited roughly +36% over one year. — *"HHIS & MSTE Total Return Performance Review (HHIS & MSTE Holders Should Watch This)"* [00:06:33], [00:07:01], [00:07:47]
-- Distribution rose over time (25¢ → 26¢ → 27¢). Harvest said it had "never overdone it" and was comfortable with the level. — *"MSTE Shutting Down!? | HPYG Gold Income ETF | SpaceX in HHIS! Distribution Sustainable? Harvest Q&A"* [00:24:37], [00:25:01]
+## 视频内容总结
 
-## History and Changes
+- 2025 年 1 月推出，初始价格约 12 美元，初始每月派息 25 美分，收益率约 25%（25 美分 × 12 个月 = 3 美元；3 ÷ 12 = 25%）。
+- 到 2025 年 5 月，Apple 即将成为第 15 只持仓，资产接近 3 亿美元。列出的公司包括 Eli Lilly、Amazon、Microsoft、Nvidia、Netflix、Palantir、Alphabet、Meta、Tesla、AMD 和 Broadcom。持仓从等权重开始，随后随表现变化，截至 4 月 30 日 Palantir 和 MicroStrategy 权重上升，Google 和 AMD 下降。
+- 主持人指出这 15 只中有 13 只是纳斯达克 100 的主要公司，例外是 Coinbase 和 Eli Lilly。
+- 2025 年 10 月，资产接近 10 亿美元；Harvest 宣布推出 HHIS.U，取消 15 只股票的上限，并预计在 2025 年 10 月 31 日或之前加入 Circle、Reddit、Robinhood 和 SoFi。
+- 派息从 25 美分在 2025 年 10 月提高到 26 美分，11 月再提高到 27 美分。11 月时持有 19 只单股基金；HHIS.U 从 24 美分提高到 26 美分。Harvest 说从未过度分配，对当前水平感到满意。
+- 后来 Netflix 被移除，由 SpaceX 取代，持仓仍为 20 只，当时 SpaceX 约 3.5%。之后每月派息 27 美分，价格 $11.90 时收益率约 27%，资产超过 20 亿美元。
+- 主持人把 HHIS 看作集中版的纳斯达克 100。他认为可以长期持有，但不能作为组合中唯一的资产，它很适合补充标普 500 或纳斯达克 100。他曾说 HHIS 是自己组合中最大的持仓。
+- HHIS.U 被介绍给持有美元、希望在 TFSA、现金账户或 RRSP 中直接获得美元收入而无需兑换的投资者。
 
-- **January 2025**: launched; initial price about $12; initial distribution 25¢/month, about a 25% yield. — *"HHIS: Can you Hold it FOREVER?"* [00:04:49], [00:15:02]; *"HHIS vs BIGY: Highest Income Covered Call ETFs in Canada | 30%+ Yield"* [00:18:03]
-- **May 2025**: Apple expected to become the 15th holding; AUM almost $300 million, not yet four months old. — *"HHIS: How RISKY is it? Dividend Sustainable? Complete Breakdown"* [00:00:57], [00:01:29]
-- **October 3, 2025 press release** (September update video): HHIS unchanged at $0.25; AUM almost $1 billion; HHIS.U announced; the 15-stock cap removed; Circle, Reddit, Robinhood and SoFi expected to be added on or before October 31, 2025. — *"Harvest High Income Shares September 2025 Update: 4 NEW ETFs + HHIS Changes Coming!"* [00:00:20], [00:03:30], [00:03:58]
-- **October 2025 distributions**: HHIS raised from 25¢ to 26¢. — *"Harvest High Income Shares October 2025 Update: Multiple Dividend Increases + MSTE Decrease"* [00:00:16]
-- **November 2025 distributions**: raised again from 26¢ to 27¢; HHIS then held 19 High Income Shares; HHIS.U raised from 24¢ to 26¢. — *"HHIS Distribution Increase + MSTE Decrease | Harvest High Income Shares November 2025 Update"* [00:00:00], [00:00:26], [00:01:56]
-- **Later**: Netflix removed and replaced by SpaceX; still 20 holdings; SpaceX about a 3.5% position. — *"MSTE Shutting Down!? | HPYG Gold Income ETF | SpaceX in HHIS! Distribution Sustainable? Harvest Q&A"* [00:20:45], [00:21:12], [00:24:10]
-- **By the "hold forever" video** (filmed September 29): distribution 27¢/month, about 27% yield at $11.90; AUM over $2 billion; capped at 20 stocks. — *"HHIS: Can you Hold it FOREVER?"* [00:04:49], [00:06:24], [00:06:51], [00:36:00]
-
-## Risks
-
-- **More volatile than the Nasdaq 100**: Adrian says to expect more volatility than the Nasdaq 100; in bad periods HHIS fell behind the indexes. — *"HHIS: Can you Hold it FOREVER?"* [00:20:41], [00:21:02]
-- **Leverage** amplifies moves in both directions; Harvest noted leverage adds "a little bit of movement either way". — *"HHIS & MSTE Total Return Performance Review (HHIS & MSTE Holders Should Watch This)"* [00:01:44]
-- **Concentration**: tech-heavy (about 60% tech, 22% communication services) and includes higher-volatility names such as Strategy, Coinbase, Circle and SoFi, though at smaller weights. — *"HHIS: Can you Hold it FOREVER?"* [00:09:29], [00:32:12]
-- **Covered calls cap upside** in strong rallies (maximum 50% coverage). — *"HHIS: Can you Hold it FOREVER?"* [00:12:06], [00:13:05]
-- **Currency**: unhedged, so a stronger Canadian dollar hurts CAD returns. — *"HHIS: Can you Hold it FOREVER?"* [00:07:51]
-- **Distributions can change**: they depend on NAV and volatility; single-stock siblings such as MSTE had cuts, which Adrian said shows Harvest reduces when it has to. — *"Harvest High Income Shares October 2025 Update: Multiple Dividend Increases + MSTE Decrease"* [00:05:09], [00:05:44]
-- Leverage costs raise the MER above the 0.40% management fee. — *"HHIS: Can you Hold it FOREVER?"* [00:05:18]
-
-## Sources (Passive Income Investing transcripts)
-
-- "Harvest Launches 5 NEW High Income Shares including \"All in One\" HHIS + MicroStrategy! MSTY"
-- "HHIS: How RISKY is it? Dividend Sustainable? Complete Breakdown"
-- "Harvest High Income Shares September 2025 Update: 4 NEW ETFs + HHIS Changes Coming!"
-- "Harvest High Income Shares October 2025 Update: Multiple Dividend Increases + MSTE Decrease"
-- "HHIS Distribution Increase + MSTE Decrease | Harvest High Income Shares November 2025 Update"
-- "HHIS vs BIGY: Highest Income Covered Call ETFs in Canada | 30%+ Yield"
-- "HHIS & MSTE Total Return Performance Review (HHIS & MSTE Holders Should Watch This)"
-- "MSTE Shutting Down!? | HPYG Gold Income ETF | SpaceX in HHIS! Distribution Sustainable? Harvest Q&A"
-- "HHIS: Can you Hold it FOREVER?"
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check (as of 2026-12-28)
 
@@ -89,6 +65,8 @@
 | 资产规模 / AUM | $2,398.33M（截至 2026/12/24） | [Harvest HHIS](https://harvestportfolios.com/high-income-shares/hhis/) |
 | 杠杆 / Leverage | 底层单股 ETF 使用适度杠杆，整体杠杆敞口约 25% | [Harvest HHIS](https://harvestportfolios.com/high-income-shares/hhis/) |
 | 策略 / Strategy | 持有一组 Harvest 单股 ETF，这些底层 ETF 采用备兑策略并使用适度杠杆，追求高额每月收入和增长潜力。 | [Harvest HHIS](https://harvestportfolios.com/high-income-shares/hhis/) |
+
+讨论中的 0.40% 管理费来自底层单股 ETF；官网显示 HHIS 本身管理费为 0.00%。推出时的等权重说法只适用于早期，当前官网权重不同。成立时间、不对冲、约 25% 杠杆、20 只持仓和 27 美分派息与官网一致。
 
 ### 持仓 / Holdings (as of 2026-11-30)
 
@@ -121,16 +99,7 @@
 - 期权头寸 / Option positions：备兑期权和杠杆在底层单股 ETF 内，HHIS 持仓表未列出期权行权价或到期日。
 - 来源 / Source：[Harvest HHIS](https://harvestportfolios.com/high-income-shares/hhis/) 及官网持仓文件 [HHIS.xlsx](https://harvestportfolios.com/wp-content/uploads/monthly_perf/holdings/HHIS.xlsx)，截至 2026/11/30。
 
-### 与视频说法对比 / Discrepancies
+---
 
-- ✅ **成立日期**：官网 2025/01/16，与文件“January 2025”一致。
-- ⚠️ **管理费**：文件写管理费 0.40%，并说顶层基金没有额外费用。官网 Fund Details 显示 HHIS 本身管理费 **0.00%**；底层单股 ETF 管理费各为 0.40%。MER 为 1.72%（截至 June 30, 2026）。
-- ✅ **不对冲**：官网 CAD-Unhedged。
-- ✅ **每月派息**；最新 $0.27，与文件“27¢”一致。
-- ✅ **约 25% 杠杆**：官网写底层 ETF 的适度杠杆使整体杠杆敞口约 25%。
-- ✅ **20 只持仓**：官网截至 2026/11/30 持有 20 只 Harvest 单股 ETF，含 SpaceX（5.28%）和 Anthropic（1.26%），没有 Netflix。
-- ⚠️ **权重**：当前权重从 7.30% 到 1.26%，与文件后期“非等权”的描述一致；成立时的等权说法只适用于早期。
-
-Figures are as stated in the videos and may be out of date. Verify with Harvest's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

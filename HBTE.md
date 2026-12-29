@@ -4,52 +4,45 @@
 **Provider**: Harvest ETFs  
 **Launch**: official inception date April 30, 2025 (see official-site fact check)  
 **Focus**: Bitcoin-ecosystem companies plus some direct Bitcoin exposure, with covered calls and approximately 25% leverage  
+**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship and fund-company guests**: the launch review was an interview with Michael Kovacs, CEO of Harvest. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:00:00] The July 2025 monthly update was sponsored by Harvest ETFs. — *"July 2025 High Yield Income Funds Overview & Stock Market Update | Ep.63 (Canada)"* [00:02:03]
+HBTE 是 Harvest 的比特币生态增强收入 ETF，持有比特币相关上市公司和部分直接比特币敞口，卖出备兑看涨期权，并使用约 25% 杠杆。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- HBTE holds publicly traded companies in the Bitcoin ecosystem: companies that hold Bitcoin, miners, and companies providing trading or custody services. It also held IBIT. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:03:51], [00:04:26]; *"UNDERRATED 25%+ Yield AI ETF: Ditching Bitcoin Mining for AI Infrastructure | Harvest HBTE ETF"* [00:00:36]
-- Harvest writes covered calls across the holdings, generally **33% to 50%**, varying coverage by stock and volatility, and could write more on larger positions such as MicroStrategy. IBIT could also have calls written on it. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:05:30], [00:08:14], [00:08:47]
-- Management is active. Fifteen companies were the starting point, with no fixed maximum; Harvest reviews the names quarterly and does not necessarily rebalance to equal weights. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:07:06], [00:07:42], [00:09:54], [00:10:24]
-- **Leverage and fee**: 25% leverage and a management fee of **75 basis points**. HBIX's management fee was given as 65 basis points. — *"The Bitcoin TRIFORCE for Income Investors: Top BITCOIN Income ETFs Reviewed (Canadian Market)"* [00:07:09]; *"UNDERRATED 25%+ Yield AI ETF: Ditching Bitcoin Mining for AI Infrastructure | Harvest HBTE ETF"* [00:00:20]
-- **Currency**: Adrian confirmed with Harvest that HBTE is not hedged to the Canadian dollar. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:11:56]
+- 持仓包括持有比特币的公司、矿商，以及提供交易或托管服务的公司，另外还持有 IBIT。
+- 期权：Harvest 在持仓上卖出备兑期权，覆盖比例一般为 33% 至 50%，按个股和波动率调整；MicroStrategy 等较大持仓可能卖出更多。IBIT 上也可以卖出看涨期权。
+- 选股：主动管理。最初以 15 家公司为起点，没有固定的数量上限；Harvest 每季度审查名单，不一定再平衡为等权重。
+- 杠杆与费用：25% 杠杆，管理费 75 个基点。主持人给出的 HBIX 管理费为 65 个基点。
+- 货币：主持人向 Harvest 确认，HBTE 不对冲加元。
+- 派息：官网说明每月派息，每单位分配金额可变。
 
-## Key Holdings or Composition
+## 优点
 
-- At launch, IBIT, MicroStrategy, Block, Galaxy and Coinbase were each about **10%**, and the miners were about **5%** each, according to Adrian's description. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:04:26], [00:05:00], [00:09:24]
-- In a later portfolio update, Adrian estimated that Strategy and IBIT together were about **25%** of HBTE, alongside Block, Coinbase and Robinhood. — *"No More Weekly MSTE BUYS! Strategy (MSTR) Weekly Update #17: MSCI Index Exclusion FUD"* [00:12:06], [00:12:26]
-- In a dedicated later review, he counted **15 companies plus IBIT**, including Robinhood, Strategy, Block, Coinbase and several miners, and estimated that Strategy and IBIT were then less than 20%. — *"UNDERRATED 25%+ Yield AI ETF: Ditching Bitcoin Mining for AI Infrastructure | Harvest HBTE ETF"* [00:01:09], [00:02:15], [00:02:45]
+- 让不愿直接持有比特币的投资者接触上市的比特币相关公司，不需要加密货币钱包或交易所账户。
+- Harvest 首席执行官认为，其中许多公司可以跑赢比特币本身。Harvest 认为，一篮子公司比单只比特币财库公司更分散，也提供更多可以卖出期权的标的。
+- 部分覆盖期权旨在保留上涨空间的同时产生每月收入，适度杠杆进一步增加收入。
+- 主持人认为 HBTE 被低估，因为当时它的总回报不错，收益率也高，接近 HHIS。他把大部分表现归因于矿商转向 AI 基础设施。
 
-## Role in a Portfolio
+## 缺点 / 风险
 
-- Adrian held HBTE, HBIX and MSTE together as his Bitcoin "triforce", all Harvest funds with covered calls and 25% leverage. — *"The Bitcoin TRIFORCE for Income Investors: Top BITCOIN Income ETFs Reviewed (Canadian Market)"* [00:13:50]
-- He compared HBTE and its companies with gold miners, and HBIX with Bitcoin itself (digital gold). HBTE can complement direct Bitcoin holdings. — *"July 2025 High Yield Income Funds Overview & Stock Market Update | Ep.63 (Canada)"* [00:03:23]; *"The Bitcoin TRIFORCE for Income Investors: Top BITCOIN Income ETFs Reviewed (Canadian Market)"* [00:08:12]; *"UNDERRATED 25%+ Yield AI ETF: Ditching Bitcoin Mining for AI Infrastructure | Harvest HBTE ETF"* [00:08:43]
-- Harvest described a basket as more diversified than owning a single Bitcoin treasury company and as providing more names on which to write calls. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:11:24]
-- Later, Adrian moved HBTE out of his Bitcoin holdings and into his equity holdings because he saw it as increasingly an AI infrastructure and technology fund. He still saw it as a complement for investors holding pure Bitcoin exposure. — *"UNDERRATED 25%+ Yield AI ETF: Ditching Bitcoin Mining for AI Infrastructure | Harvest HBTE ETF"* [00:07:33], [00:08:43], [00:10:21]
-- Some holdings overlap with HHIS, including Strategy, Coinbase and Robinhood. — *"UNDERRATED 25%+ Yield AI ETF: Ditching Bitcoin Mining for AI Infrastructure | Harvest HBTE ETF"* [00:09:18]
+- Harvest 预计 HBTE 比 HBIX 更波动，因为个股会受市场情绪和公司公告影响。主持人指出杠杆会加大波动。
+- 加密货币相关股票可能承压，派息也可能下调，例如 HBTE 从 $0.43 降至 $0.40。
+- 主持人曾报告每单位账面成本约 16 美元，当时 HBTE 交易价格约 12 至 13 美元。
+- 实际敞口可能与名称给人的印象不同：主持人认为大部分组合与比特币的直接联系已经减弱。部分持仓与 HHIS 重叠，包括 Strategy、Coinbase 和 Robinhood。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+## 视频内容总结
 
-- It gives access to listed Bitcoin-related companies for investors hesitant to hold Bitcoin directly, without needing a crypto wallet or exchange account. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:10:24], [00:15:37]
-- Harvest's CEO thought many of these companies could outperform Bitcoin itself. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:10:54]
-- Partial option coverage aims to retain upside while generating monthly income, with modest leverage adding to that income. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:12:26], [00:16:37]
-- Adrian called it underrated because of its total returns at the time and its high yield, which he said was close to HHIS. He attributed much of that performance to miners moving into AI infrastructure. — *"UNDERRATED 25%+ Yield AI ETF: Ditching Bitcoin Mining for AI Infrastructure | Harvest HBTE ETF"* [00:06:30], [00:07:00], [00:07:33], [00:09:18]
+- Harvest 同时推出 HBIX 和 HBTE，两者都只有杠杆版本，没有无杠杆版本。
+- 推出时，按主持人的描述，IBIT、MicroStrategy、Block、Galaxy 和 Coinbase 各占约 10%，矿商各占约 5%。后来他估计 Strategy 和 IBIT 合计约占 25%。再后来的专门介绍中，他数出 15 家公司加 IBIT，包括 Robinhood、Strategy、Block、Coinbase 和几家矿商，并估计 Strategy 和 IBIT 当时不到 20%。
+- 每月派息最初为 $0.33，加密货币上涨期间提高到 $0.43，2026 年 3 月报告降至 $0.40。主持人认为这次下调是为了避免过度分配、侵蚀净值。
+- 主持人把 HBTE、HBIX 和 MSTE 一起作为自己的三只比特币相关持仓，三者都是 Harvest 的备兑期权基金，使用 25% 杠杆。
+- 他把 HBTE 及其持有的公司比作金矿商，把 HBIX 比作比特币本身。后来他把 HBTE 从比特币持仓归类到股票持仓，因为他认为它越来越像 AI 基础设施和科技基金，但仍可作为纯比特币敞口的补充。
+- 他建议 Harvest 更名，后来又表示希望 Harvest 加入 BitMine，或把基金改名为区块链龙头基金。这些只是他个人的建议。
 
-## History and Changes
-
-- Harvest launched both HBIX and HBTE together as leveraged funds only, without unleveraged versions. HBTE started with 15 companies. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:00:00], [00:07:06], [00:16:07]
-- The monthly distribution started at **$0.33**, rose to **$0.43** during a crypto rally, and was reduced to **$0.40**, as reported in March 2026. Adrian saw the reduction as a way to avoid overpaying and eroding NAV. — *"MSTE Dividend Holds! but some Reduce... Harvest High Income Shares Update: March 2026"* [00:05:14], [00:05:44], [00:06:01]
-- Adrian said miners had shifted toward AI infrastructure and suggested Harvest rename the fund. He later said he would like Harvest to add BitMine or rename it as a blockchain leaders fund; these were his own suggestions. — *"UNDERRATED 25%+ Yield AI ETF: Ditching Bitcoin Mining for AI Infrastructure | Harvest HBTE ETF"* [00:05:55], [00:08:43]; *"My $2.6 Million Covered Call ETF Income Portfolio Unveiled: 50k⧸Month - Sept. 2026 Update #64"* [00:07:19], [00:07:31]
-
-## Risks
-
-- Harvest expected HBTE to be more volatile than HBIX because individual stocks react to sentiment and company announcements. Adrian noted that leverage increases volatility. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:05:30], [00:12:26]
-- Crypto-related stocks can come under pressure, and distributions can be cut, as happened when HBTE went from $0.43 to $0.40. — *"MSTE Dividend Holds! but some Reduce... Harvest High Income Shares Update: March 2026"* [00:05:14], [00:05:44]
-- Adrian reported a book cost of about $16 per unit while HBTE was trading around $12–$13. — *"No More Weekly MSTE BUYS! Strategy (MSTR) Weekly Update #17: MSCI Index Exclusion FUD"* [00:11:11], [00:11:38], [00:13:53]
-- Its exposure may differ from what the name suggests: Adrian argued that most of the portfolio had become less directly tied to Bitcoin. — *"UNDERRATED 25%+ Yield AI ETF: Ditching Bitcoin Mining for AI Infrastructure | Harvest HBTE ETF"* [00:02:45], [00:05:55]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -68,10 +61,7 @@ Official sources, checked December 28, 2026: [Harvest — HBTE](https://harvestp
 | Leverage | Approximately **25%** |
 | Top holdings | See the holdings table below |
 
-### Disagreements between the videos and the official site
-
-- No material disagreement was found on the main features checked: the 0.75% management fee, 25% leverage, unhedged currency exposure, and the distribution changes discussed in March 2026. — *"The Bitcoin TRIFORCE for Income Investors: Top BITCOIN Income ETFs Reviewed (Canadian Market)"* [00:07:09]; *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:11:56]; *"MSTE Dividend Holds! but some Reduce... Harvest High Income Shares Update: March 2026"* [00:05:14]
-- Note on timing: videos described earlier performance and holdings. They do not describe the current official returns or distribution yield.
+主要已核实项目没有实质性分歧：0.75% 管理费、25% 杠杆、不做货币对冲，以及 2026 年 3 月讨论的派息变化，均与官网一致。讨论中的表现和持仓反映较早时期。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -103,16 +93,7 @@ Source: [Harvest — HBTE](https://harvestportfolios.com/etf/hbte/), as at 2026/
 - **Cash**: cash and other assets and liabilities **−22.85%**. A separate T-bill position: 官网未列出.
 - **Leverage / borrowing**: approximately **25%**. Individual borrowing positions: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!" — interview with Michael Kovacs, CEO of Harvest [00:00:00]
-- "July 2025 High Yield Income Funds Overview & Stock Market Update | Ep.63 (Canada)" — sponsored by Harvest ETFs [00:02:03]
-- "UNDERRATED 25%+ Yield AI ETF: Ditching Bitcoin Mining for AI Infrastructure | Harvest HBTE ETF"
-- "The Bitcoin TRIFORCE for Income Investors: Top BITCOIN Income ETFs Reviewed (Canadian Market)"
-- "No More Weekly MSTE BUYS! Strategy (MSTR) Weekly Update #17: MSCI Index Exclusion FUD"
-- "MSTE Dividend Holds! but some Reduce... Harvest High Income Shares Update: March 2026"
-- "My $2.6 Million Covered Call ETF Income Portfolio Unveiled: 50k⧸Month - Sept. 2026 Update #64" — sponsored by Hamilton ETFs [00:10:55]
-
-Figures are as stated in the videos and may be out of date. Verify with Harvest's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

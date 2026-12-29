@@ -4,74 +4,50 @@
 **Provider**: Harvest ETFs  
 **Launch**: began as a structured product / closed-end fund and was later converted into an ETF; Harvest described it as approaching its 10th anniversary at the time of the distribution-increase interview  
 **Focus**: 20 actively selected large healthcare companies with a partial covered call overlay, monthly distributions  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship**: three of the videos cited here were sponsored by Harvest: *"Income-Oriented Fund Managers EP2: Harvest | High Yield Covered Call ETFs: HHL HTA HBF HDIF"* [00:01:19]; *"Should I Sell My Single Covered Call ETFs for “All In One” ETFs (HDIF, HYLD)? 6 Points to Consider!"* [00:01:48]; *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:01:02]. The two Q&A videos feature Harvest executives as guests.
+HHL 是 Harvest 的医疗保健龙头收入 ETF，主动选择 20 家大型医疗保健公司，在部分组合上卖出备兑看涨期权，每月派息。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- HHL is Harvest's flagship healthcare income ETF, holding well-established large healthcare companies rather than small speculative ones. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:00:32], [00:02:39], [00:05:58]
-- **Stock selection is active**: Harvest starts with healthcare stocks, requires a market capitalization of at least $10 billion and options listed in North America (about 90 candidates), then selects 20 using financial metrics and diversification criteria. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:07:01], [00:07:32]
-- **Options**: an active covered call overlay, with a maximum of 33% of HHL written. Harvest said that for several years this had generated more than the required cash flow each month. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:03:43]
-- Harvest formally reviews holdings quarterly and tracks upcoming company catalysts every month, which informs its option writing. The portfolio is formally rebalanced every quarter. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:10:05], [00:12:41]
-- **Distributions**: monthly and intended to stay stable. Harvest said it reviews the annual distribution amount each year and rarely changes it; at that time HHL paid 70 cents a year, or 5.83 cents a month. — *"Q&A Featuring Harvest CEO Michael Kovacs | Discussion on Covered Call ETFs & Split Funds! HHL, HDIF"* [00:16:52]
-- In an earlier video Adrian described Harvest as selling enough covered calls to produce the same dividend every month, unchanged since 2015. — *"Top 3 HEALTHCARE Covered Call ETFs. Analyzed & Compared |HIGH Passive Income|SAFE 9% Dividend Yield!"* [00:06:22]
-- **Versions**: HHL is hedged to the Canadian dollar; HHL.B is unhedged and trades in Canadian dollars; HHL.U trades and pays distributions in U.S. dollars. HHLE is the 25% leveraged version. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:04:49], [00:17:49], [00:18:20]
-- **Fees**: the earlier comparison gave 0.85% for HHL, versus 0.45% for Evolve's LIFE and 0.65% for CI First Asset's FHI. Adrian later cited 85 basis points for HHL and HTA, compared with 65 basis points for BMO. — *"Top 3 HEALTHCARE Covered Call ETFs. Analyzed & Compared |HIGH Passive Income|SAFE 9% Dividend Yield!"* [00:04:13], [00:04:47], [00:06:22]; *"Q&A Featuring Harvest CEO Michael Kovacs | Discussion on Covered Call ETFs & Split Funds! HHL, HDIF"* [00:19:24]
-- **Yield (differs by video)**: a little over 9% in the early healthcare comparison; more than 8% for HHL and more than 10% for HHLE in the later interview, before the announced increase. — *"Top 3 HEALTHCARE Covered Call ETFs. Analyzed & Compared |HIGH Passive Income|SAFE 9% Dividend Yield!"* [00:06:54]; *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:17:49]
-- **Tax**: Adrian showed 2023 distributions of about 70 cents, mostly capital gains and return of capital, with only about 12–13% foreign income. Harvest said investors should generally expect predominantly capital gains, driven by option premiums. Adrian also said that because all three versions are TSX-listed, investors would not have to worry about the 15% withholding tax. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:15:49], [00:16:19], [00:17:19], [00:18:20]
+- 选股：持有成熟的大型医疗保健公司，而不是小型投机公司。Harvest 从医疗保健股票中筛选市值至少 100 亿美元、并在北美有上市期权的公司（约 90 个候选），再根据财务指标和分散标准选出 20 家。
+- 权重：20 只股票大致等权重，每只约 5%。细分行业包括制药、生命科学工具与服务、医疗服务、医疗设备和用品以及生物技术。Harvest 也在细分行业内部做分散，例如避免过度集中于某一类药物适应症。
+- 期权与调仓：最多对 HHL 的 33% 主动卖出备兑期权。Harvest 说多年来这样产生的现金流每月都超过所需。每季度正式审查持仓并再平衡，每月跟踪即将发生的公司事件，以决定期权操作。通常每年只更换一两家公司。
+- 派息：每月派息，目标是保持稳定。Harvest 每年审查年度派息金额，很少调整；当时每年 70 美分，即每月 5.83 美分。
+- 版本：HHL 对冲加元；HHL.B 不对冲，以加元交易；HHL.U 以美元交易和派息。HHLE 是 25% 杠杆版本。
+- 费用：管理费 0.85%。
+- 税务：Harvest 说投资者通常应预期大部分分配是期权费带来的资本利得。主持人展示的 2023 年分配约 70 美分，主要是资本利得和资本返还，外国收入仅约 12% 至 13%。
 
-## Key Holdings or Composition
+## 优点
 
-- 20 stocks, approximately equal-weighted at about 5% each. Harvest said the combined size of these 20 companies was about twice that of the entire S&P/TSX. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:10:37], [00:12:41]
-- Examples named by Adrian: AbbVie, AstraZeneca, UnitedHealth Group, Abbott, Johnson & Johnson and Eli Lilly. Harvest noted that Eli Lilly had been held since the beginning. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:05:58], [00:11:09]
-- Subsectors include pharmaceuticals, life sciences tools and services, healthcare providers, healthcare equipment and supplies, and biotechnology. Harvest also tries to diversify within subsectors, for example by avoiding overexposure to one pharmaceutical indication. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:11:39], [00:12:11], [00:13:13]
-- The fund holds no Canadian stocks; the major healthcare companies are primarily in the U.S. and Europe. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:15:49]; *"Top 3 HEALTHCARE Covered Call ETFs. Analyzed & Compared |HIGH Passive Income|SAFE 9% Dividend Yield!"* [00:00:00]
-- Related funds: PRM, Harvest's healthcare split fund, held 10 large pharmaceutical companies rather than HHL's 20. — *"Q&A Featuring Harvest CEO Michael Kovacs | Discussion on Covered Call ETFs & Split Funds! HHL, HDIF"* [00:27:38]
+- 为加拿大投资者提供加拿大市场基本缺少的医疗保健敞口，减少对金融和能源的依赖。基金不持有加拿大股票，主要医疗保健公司在美国和欧洲。
+- 主持人认为医疗保健是防守型行业；Harvest 同意它有一些防守特点，但更强调人口老龄化、发展中市场和技术创新等长期驱动因素，例如 AI、机器人和个性化医疗。
+- 主持人早期在 HHL、Evolve 的 LIFE 和 CI First Asset 的 FHI 中选择 HHL，因为 HHL 每月派息保持不变，而 FHI 每季度派息且金额变化。他后来称其派息是他见过最好的之一。
+- 规模和记录：主持人称 HHL 是加拿大最大的备兑期权 ETF 之一。Harvest 曾说累计派发约 4 亿至 4.5 亿美元，并在一年到五年期间属于表现靠前的基金。
+- Harvest 说这 20 家公司的合计规模约为整个标普/TSX 的两倍。
 
-## Role in a Portfolio
+## 缺点 / 风险
 
-- Presented as a way for Canadian investors to add healthcare exposure, which is largely absent from the Canadian market, and thereby diversify away from financials and energy. — *"Top 3 HEALTHCARE Covered Call ETFs. Analyzed & Compared |HIGH Passive Income|SAFE 9% Dividend Yield!"* [00:00:00]; *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:20:21]; *"Q&A Featuring Harvest CEO Michael Kovacs | Discussion on Covered Call ETFs & Split Funds! HHL, HDIF"* [00:04:33]
-- Adrian called healthcare a defensive sector because people need healthcare all the time. Harvest agreed it has some defensive characteristics, but emphasized long-term drivers: aging populations, developing markets and technological innovation. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:03:13], [00:07:01]
-- It was the first Harvest fund Adrian invested in, according to his comment in the CEO Q&A. In the early comparison he said he had invested $20,000 in HHL, giving him about $150 a month, and planned to invest more. — *"Q&A Featuring Harvest CEO Michael Kovacs | Discussion on Covered Call ETFs & Split Funds! HHL, HDIF"* [00:04:33]; *"Top 3 HEALTHCARE Covered Call ETFs. Analyzed & Compared |HIGH Passive Income|SAFE 9% Dividend Yield!"* [00:08:26]
-- Investors also hold HHL indirectly through HDIF, which originally combined five Harvest ETFs at 20% each, including HHL. — *"HDIF: Harvest Diversified Monthly Income ETF Review | 8.5%+ Yield “All in One” Covered Call Solution"* [00:04:16]; *"Income-Oriented Fund Managers EP2: Harvest | High Yield Covered Call ETFs: HHL HTA HBF HDIF"* [00:13:57]
-- Harvest suggested younger investors who do not need the income could reinvest distributions through a DRIP. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:20:56]
+- 单一行业，只持有 20 家公司。主持人说，把 HHL 这类行业基金换成一体化基金，可能提高分散程度。
+- 个别公司的基本面可能恶化，Harvest 替换 Pfizer 就是一例。
+- 费用高于被比较的基金：HHL 0.85%，Evolve 的 LIFE 0.45%，FHI 0.65%；主持人另一次提到 HHL 和 HTA 为 85 个基点，BMO 为 65 个基点。
+- 货币：HHL.B 不对冲，主持人把它介绍给担心加元对美元贬值的投资者。HHLE 通过借款增加 25% 杠杆。
+- HHL 并不总是领先医疗保健同类基金。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+## 视频内容总结
 
-- **Consistent monthly income**: in the early comparison Adrian picked HHL over Evolve's LIFE and CI First Asset's FHI because its monthly distribution had stayed the same, whereas FHI paid quarterly and its payouts varied. — *"Top 3 HEALTHCARE Covered Call ETFs. Analyzed & Compared |HIGH Passive Income|SAFE 9% Dividend Yield!"* [00:06:22], [00:06:54], [00:08:26], [00:08:56]
-- Adrian later called HHL's distribution one of the best he had seen, at 5.83 cents a month since the beginning. — *"Income-Oriented Fund Managers EP2: Harvest | High Yield Covered Call ETFs: HHL HTA HBF HDIF"* [00:06:57], [00:07:27]
-- **Scale and track record**: Adrian described HHL as one of Canada's largest covered call ETFs, with almost $1.5 billion in assets. Harvest said it had paid out about $400–450 million in total and had been among the top performers over one through five years. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:01:35], [00:04:49], [00:10:05]
-- **Long-term healthcare demand**: Harvest pointed to aging populations and innovation such as AI, robotics and personalized medicine. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:19:20], [00:19:51]
+- 基金最初是一只封闭式基金，募集约 1 亿美元，交易价格高于净值；Harvest 将其转为 ETF，作为开展 ETF 业务的起点。Harvest 称它是最早的加拿大医疗保健 ETF 之一，并认为它是加拿大第一只使用备兑期权策略的医疗保健 ETF。
+- 主持人提到的持仓包括 AbbVie、AstraZeneca、UnitedHealth Group、Abbott、Johnson & Johnson 和 Eli Lilly；Harvest 说 Eli Lilly 从一开始就在持仓中。Harvest 认为 Pfizer 前景转差，并希望增加工具和诊断业务敞口，因此用 Agilent Technologies 替换了 Pfizer。
+- 资产规模在疫情初期略高于 4 亿美元，提高派息时接近 15 亿美元，2026 年 4 月主持人估计约 17 亿美元。官网 HHL 净资产为 $2,163.77M（截至 2026/12/24）。
+- 早期医疗保健比较中收益率略高于 9%。后来提高派息前，HHL 超过 8%，HHLE 超过 10%。
+- Harvest 宣布近 10 年来首次提高派息，从 7 月起每月由 5.83 美分提高到 6 美分。主持人先说 HHL 的增幅略低于 3%，后来说约 2%；HHLE 的增幅略高于 2%。官网最新 HHL 派息为 $0.0600。
+- HHL 是主持人投资的第一只 Harvest 基金。早期他说在 HHL 投入 20,000 美元，每月约获得 150 美元，并计划继续投资。投资者也可以通过 HDIF 间接持有 HHL。Harvest 建议不需要收入的年轻投资者通过股息再投资计划再投资。
+- 主持人还提到 Harvest 的医疗保健拆分基金 PRM，它持有 10 家大型制药公司，而 HHL 持有 20 家。
+- 2026 年 4 月的医疗保健比较中，Hamilton 的 LMAX 排第一，Evolve 的 LIFE 第二，都在 HHLE 和 HHL 之前，这让主持人感到意外；他说这些医疗保健基金整体差距很小。
 
-## History and Changes
-
-- The fund started as a closed-end fund that raised about $100 million. It traded above its NAV, and Harvest converted it into an ETF as the launch of its ETF business. Harvest described it as one of the first Canadian healthcare ETFs and thought it was the first Canadian healthcare ETF with a covered call strategy. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:02:06], [00:02:39]
-- **Distribution increase**: Harvest announced the first increase in nearly 10 years, starting in July, from 5.83 to 6 cents a month. Adrian first described the HHL increase as just under 3%, then as approximately 2%; HHLE's increase was a little over 2%. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:01:05], [00:03:43], [00:04:16]
-- **Holdings turnover**: usually only one or two names a year. Harvest replaced Pfizer with Agilent Technologies after deciding Pfizer's outlook had deteriorated and it wanted more exposure to tools and diagnostics. An earlier video had listed Pfizer among HHL's holdings. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:08:35], [00:09:05], [00:09:35]; *"HDIF: Harvest Diversified Monthly Income ETF Review | 8.5%+ Yield “All in One” Covered Call Solution"* [00:08:05]
-- **Assets**: a little over $400 million in the early pandemic-era comparison, almost $1.5 billion at the distribution-increase interview, and about $1.7 billion (Adrian's estimate) in the April 2026 update. — *"Top 3 HEALTHCARE Covered Call ETFs. Analyzed & Compared |HIGH Passive Income|SAFE 9% Dividend Yield!"* [00:06:54]; *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:01:35]; *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:20:02]
-- In the April 2026 healthcare comparison, Adrian was surprised that Hamilton's LMAX ranked first, followed by Evolve's LIFE, ahead of HHLE and HHL; he said the healthcare funds were quite close overall. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:20:02], [00:20:33]
-
-## Risks
-
-- **Single-sector concentration**: HHL holds only 20 healthcare companies, so holding it directly is less diversified than holding an all-in-one fund. Adrian said swapping sector funds such as HHL for all-in-one funds would probably improve diversification. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:12:41]; *"Should I Sell My Single Covered Call ETFs for “All In One” ETFs (HDIF, HYLD)? 6 Points to Consider!"* [00:03:24]
-- **Individual company risk**: fundamentals can deteriorate, as Harvest concluded for Pfizer before replacing it. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:09:05], [00:09:35]
-- **Higher fee** than the comparable Evolve, CI and BMO funds cited in the videos. — *"Top 3 HEALTHCARE Covered Call ETFs. Analyzed & Compared |HIGH Passive Income|SAFE 9% Dividend Yield!"* [00:04:13], [00:04:47], [00:06:22]; *"Q&A Featuring Harvest CEO Michael Kovacs | Discussion on Covered Call ETFs & Split Funds! HHL, HDIF"* [00:19:24]
-- **Currency**: HHL.B is unhedged, which Adrian presented as the choice for investors worried that the Canadian dollar would weaken against the U.S. dollar. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:18:20]
-- **Leverage**: HHLE adds 25% leverage. Speaking generally about leveraged covered call funds, Adrian explained that this leverage is borrowed money. — *"HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"* [00:17:49]; *"Should I Sell My Single Covered Call ETFs for “All In One” ETFs (HDIF, HYLD)? 6 Points to Consider!"* [00:03:59]
-- **Competing funds**: HHL has not always led its healthcare peers, as shown in the April 2026 comparison. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:20:02]
-- In the early comparison Adrian called covered calls a "zero-risk way" to enhance yield. This was his wording at the time and is recorded as stated, not as an assessment of the fund's risk. — *"Top 3 HEALTHCARE Covered Call ETFs. Analyzed & Compared |HIGH Passive Income|SAFE 9% Dividend Yield!"* [00:02:34]
-
-## Sources (Passive Income Investing transcripts)
-
-- "Income-Oriented Fund Managers EP2: Harvest | High Yield Covered Call ETFs: HHL HTA HBF HDIF" — sponsored by Harvest Portfolios Group [00:01:19]
-- "Should I Sell My Single Covered Call ETFs for “All In One” ETFs (HDIF, HYLD)? 6 Points to Consider!" — sponsored by Harvest Portfolios Group [00:01:48]
-- "Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72" — sponsored by Harvest ETFs [00:01:02]
-- "HHL Increases Dividend! High Yield Stable Healthcare Stocks | DOUBLE Q&A w⧸ Harvest"
-- "Q&A Featuring Harvest CEO Michael Kovacs | Discussion on Covered Call ETFs & Split Funds! HHL, HDIF"
-- "Top 3 HEALTHCARE Covered Call ETFs. Analyzed & Compared |HIGH Passive Income|SAFE 9% Dividend Yield!"
-- "HDIF: Harvest Diversified Monthly Income ETF Review | 8.5%+ Yield “All in One” Covered Call Solution"
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check (as of 2026-12-28)
 
@@ -87,6 +63,8 @@
 | 资产规模 / AUM | $2,163.77M（HHL，截至 2026/12/24） | [Harvest HHL](https://harvestportfolios.com/etf/hhl/) |
 | 杠杆 / Leverage | 官网未列出（HHL 本身未标注杠杆；杠杆版本为 HHLE） | [Harvest HHL](https://harvestportfolios.com/etf/hhl/) |
 | 策略 / Strategy | 等权持有 20 家大型全球医疗保健公司，采用主动备兑策略以提高每月派息。 | [Harvest HHL](https://harvestportfolios.com/etf/hhl/) |
+
+2026 年 4 月估计的约 17 亿美元资产与官网截至 2026 年 12 月 24 日的净资产来自不同日期。20 家医疗保健公司、0.85% 管理费、6 美分派息、Pfizer 已被替换以及货币对冲安排与官网一致。
 
 ### 持仓 / Holdings (as of 2026-11-30)
 
@@ -122,15 +100,7 @@
 - 期权头寸 / Option positions：卖出期权合计 (0.71)%；官网持仓表未列出各期权的行权价和到期日。
 - 来源 / Source：[Harvest HHL](https://harvestportfolios.com/etf/hhl/)，持仓截至 2026/11/30。
 
-### 与视频说法对比 / Discrepancies
+---
 
-- ✅ **20 家医疗保健公司**：官网 Number of Equity Securities: 20。
-- ✅ **管理费 0.85%**：官网 0.85%；MER 0.97%（截至 June 30, 2026）。
-- ✅ **派息 6 美分**：官网最新 $0.0600。
-- ✅ **Pfizer 已被替换**：官网持仓含 Agilent Technologies（5.22%），没有 Pfizer。
-- ⚠️ **资产规模**：文件提到约 $1.7 billion（2026 年 4 月估计）；官网 HHL 净资产 $2,163.77M（截至 2026/12/24）。
-- ✅ **对冲**：官网 HHL 为 CAD hedged，HHL.B 为 unhedged。
-
-Figures are as stated in the videos and may be out of date. Verify with Harvest's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
