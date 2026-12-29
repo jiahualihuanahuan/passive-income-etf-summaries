@@ -58,7 +58,8 @@ Broad index or many-company funds, including broad fund-of-funds.
 22. **[RSCC](RSCC.md)** 🇨🇦 - Global X Russell 2000 Covered Call ETF, U.S. small-cap Russell 2000 exposure with dynamic covered calls, no stated leverage (20 mentions)
 23. **[PDIV](PDIV.md)** 🇨🇦 - Purpose Enhanced Dividend Fund, Canadian and U.S. dividend stocks with covered calls and cash-backed puts, no leverage (20 mentions)
 24. **[CMAX](CMAX.md)** 🇨🇦 - Hamilton Canadian Equity YIELD MAXIMIZER ETF, fund of Hamilton sector covered call ETFs predominantly focused on Canada, no leverage (19 mentions)
-25. **[CNDX](CNDX.md)** 🇨🇦 - Global X S&P/TSX 60 Index ETF, unleveraged Canadian large-cap index fund with quarterly distributions (15 mentions)
+25. **[HVOI](HVOI.md)** 🇨🇦 - Harvest Low Volatility Canadian Equity Income ETF, about 40 Canadian low-volatility stocks with active covered calls (16 mentions)
+26. **[CNDX](CNDX.md)** 🇨🇦 - Global X S&P/TSX 60 Index ETF, unleveraged Canadian large-cap index fund with quarterly distributions (15 mentions)
 
 ## Diversified + leverage (分散型 + 杠杆)
 
@@ -313,6 +314,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [CMAX.md](CMAX.md)
 - [RSCL.md](RSCL.md)
 - [LPAY.md](LPAY.md)
+- [HVOI.md](HVOI.md)
 - [CNDX.md](CNDX.md)
 - [GRCC.md](GRCC.md)
 - [TSLY.md](TSLY.md)
