@@ -4,59 +4,56 @@
 **Provider**: Global X Investments Canada Inc.  
 **Launch**: official inception date May 13, 2026 on the product page (ETF Facts says May 14, 2026; see official-site fact check)  
 **Focus**: All-in-one basket of commodity-producer covered call ETFs and related holdings (Canadian oil and gas, gold, copper, silver, lithium, natural gas, uranium), with approximately 25% leverage  
+**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship**: the video explaining why Adrian added CMCL thanked Global X Canada as its sponsor. — *"Why I'm Adding PAYG & CMCL to my Portfolio | Is my Portfolio 100% COMPLETE?!"* [00:09:25] The launch video said a fully sponsored in-depth video on the new funds would follow. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:13:49]
+CMCL 是 Global X Canada 的增强型一体化商品生产商备兑看涨期权 ETF，覆盖石油天然气、黄金、铜、白银、锂、天然气和铀等生产商，并使用约 25% 杠杆。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- Adrian introduced CMCL as the approximately 25% leveraged version of Global X Canada's CMCC, the all-in-one commodity producers covered call ETF; COMX is the all-in-one producers version without covered calls. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:01:14]; *"Commodity Producers "ALL IN ONE" Covered Call ETFs: CMCC CMCL | FULL Overview! Global-X Canada 🇨🇦"* [00:08:33]
-- He described it as a one-stop shop for commodity producers with covered calls, covering gold, silver, copper, lithium, oil and gas, natural gas and uranium. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:02:48]; *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:03:27]
-- CMCL holds the unleveraged covered call versions such as ENCC and GLCC, but at higher weights, so total exposure is approximately 125%. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:06:22]; *"Commodity Producers "ALL IN ONE" Covered Call ETFs: CMCC CMCL | FULL Overview! Global-X Canada 🇨🇦"* [00:19:00]
-- Global X Canada's Jean-Christian Daigle said the fund uses equity producers rather than futures, because the options market for covered calls is more sustainable and easier to manage in equities, and producers add operational leverage. — *"PII Event Panel #3: Global-X Canada Featuring Jean-Christian Daigle | Toronto 2026"* [00:11:51]
-- He also said the allocation follows the weightings of the Bloomberg Commodity Index (BCOM), applied to Global X's equity producer funds, and is rebalanced quarterly to those targets. — *"PII Event Panel #3: Global-X Canada Featuring Jean-Christian Daigle | Toronto 2026"* [00:12:38]; *"PII Event Panel #3: Global-X Canada Featuring Jean-Christian Daigle | Toronto 2026"* [00:12:54]
+- 主持人把 CMCL 介绍为 Global X Canada 一体化商品生产商备兑期权 ETF CMCC 的约 25% 杠杆版本。COMX 是不卖备兑期权的一体化生产商版本。
+- 它被描述为商品生产商备兑期权的一站式选择，覆盖黄金、白银、铜、锂、石油天然气、天然气和铀。
+- CMCL 持有 ENCC、GLCC 等无杠杆备兑期权基金，但权重更高，因此总敞口约 125%。
+- Global X Canada 的 Jean-Christian Daigle 说，基金使用股票生产商而不是期货，因为股票上的备兑期权市场更可持续、更容易管理，而且生产商本身有经营杠杆。
+- 他说配置跟随 Bloomberg Commodity Index（BCOM）的权重，应用到 Global X 的股票生产商基金，并每季度再平衡到这些目标。
+- 推出时，主持人拆解底层 CMCC 约为：加拿大石油天然气（ENCC）25%，黄金生产商（GLCC）25%，铜生产商（CPCC）约 20%，白银生产商（SVCC）9%，铀（URCC）、锂和电池技术（LIT）、天然气各约 7%。
+- 关于天然气，他说基金持有 Antero、Devon 和 EQT 三家公司，而不是 LNGX ETF，并对这些公司卖出期权。当前持仓列表显示的是 Global X US Natural Gas ETF（LNGX）6.82%，不是这三家公司。
+- 他说 Global X Canada 确认对 LIT ETF 本身卖出期权，因此即使并不只持有备兑期权 ETF，基金整体仍是备兑期权策略。
+- 他喜欢配置不是在各商品之间等权重，黄金和能源占比更高。
+- 主持人说 Global X 的做法是从不对超过 50% 的组合卖出期权，并使用不同的行权价。
+- 派息：后来说明为每月两次。推出时他说将按月派息。
+- 费用：杠杆版本管理费 85 个基点，无杠杆的 CMCC 为 65 个基点。
 
-## Key Holdings or Composition
+## 优点
 
-- At launch, Adrian broke down the underlying CMCC holdings as approximately 25% Canadian oil and gas (ENCC), 25% gold producers (GLCC), about 20% copper producers (CPCC), 9% silver producers (SVCC), and about 7% each in uranium (URCC), lithium and battery tech (LIT) and natural gas. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:08:35]; *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:11:55]
-- For natural gas, he said the fund holds three companies, Antero, Devon and EQT, instead of the LNGX ETF, and writes calls on them. — *"Commodity Producers "ALL IN ONE" Covered Call ETFs: CMCC CMCL | FULL Overview! Global-X Canada 🇨🇦"* [00:16:41]; *"Commodity Producers "ALL IN ONE" Covered Call ETFs: CMCC CMCL | FULL Overview! Global-X Canada 🇨🇦"* [00:17:04]
-- He said Global X Canada confirmed that calls are written on the LIT ETF itself, so the fund is fully covered call even though it does not hold only covered call ETFs. — *"Commodity Producers "ALL IN ONE" Covered Call ETFs: CMCC CMCL | FULL Overview! Global-X Canada 🇨🇦"* [00:15:45]; *"Commodity Producers "ALL IN ONE" Covered Call ETFs: CMCC CMCL | FULL Overview! Global-X Canada 🇨🇦"* [00:17:20]
-- He liked that the allocation is not equal-weighted across the commodities, with more in gold and energy. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:05:52]; *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:12:12]
-- In August 2026 he said ENCC and GLCC make up about half of CMCL; the transcript renders the gold fund as "GLCL" in that sentence. — *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 48k/Month - Aug. 2026 Update #63"* [00:21:48]
+- 一只 ETF 覆盖多种商品生产商，不必在黄金、白银、铜等之间单独选择。
+- 主持人说生产商比实物商品波动更大，但长期总回报更好，备兑期权费也更高。
+- 他说 Global X 的 ENCC 和 GLCC 是表现最好的加拿大石油天然气和黄金生产商备兑期权 ETF，并且是最大持仓。
+- 每月两次派息。
+- 他把它看作股票组合的补充，以及通过商品生产商获得的通胀对冲。
 
-## Role in a Portfolio
+## 缺点 / 风险
 
-- Adrian added CMCL to fill the commodities gap in his portfolio, saying he did not want to hold energy, gold, copper or silver producers separately. — *"Why I'm Adding PAYG & CMCL to my Portfolio | Is my Portfolio 100% COMPLETE?!"* [00:11:23]; *"Why I'm Adding PAYG & CMCL to my Portfolio | Is my Portfolio 100% COMPLETE?!"* [00:12:54]
-- He grouped HDIV, Class A and CMCL as a non-U.S. unit that counterbalances his U.S. exposure, with CMCL as the commodity producers position. — *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 48k/Month - Aug. 2026 Update #63"* [00:18:47]; *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 48k/Month - Aug. 2026 Update #63"* [00:22:31]
-- In October 2026 he said he saw a suitable CMCL allocation of about 3% to 4%, with a minimum of about 3% and a maximum of 5%, partly because HDIV already holds commodities. — *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Oct. 2026 Update #65"* [00:31:41]; *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Oct. 2026 Update #65"* [00:32:05]
-- He described CMCL as a complement to an equity portfolio and an inflation hedge through commodity producers. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:14:52]; *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 48k/Month - Aug. 2026 Update #63"* [00:22:08]
-- In a podcast he said commodities typically do well during a crash, and suggested a couple of percent in CMCL for diversification. — *"PII Uncensored Podcast Episode #4: Overcoming Market Crash FEAR "This Time is Different""* [01:21:16]
+- 约 25% 杠杆会放大亏损。主持人个人总是更偏好杠杆版本。
+- 杠杆版本的管理费比 CMCC 高 20 个基点，主持人把这看作缺点。
+- 商品具有周期性，股市强时商品可能偏弱。他说自己仍会在这些时期每月买入 CMCL。
+- 派息会调整。他说随着净值变化，CMCL 的派息曾小幅下调。
+- 加入时基金还很新。他说自己放心，是因为了解底层持仓以及 ENCC 和 GLCC 的表现。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+## 视频内容总结
 
-- **Convenience**: one ETF gives exposure to all the commodity producers, so investors do not have to choose between gold, silver, copper and the others. — *"Commodity Producers "ALL IN ONE" Covered Call ETFs: CMCC CMCL | FULL Overview! Global-X Canada 🇨🇦"* [00:13:34]; *"My $2.4 Million Covered Call Income Stock Portfolio Unveiled: 47k/Month - May 2026 Update #60"* [00:18:37]
-- **Producers rather than spot commodities**: Adrian said producers have more volatility and better long-term total returns than physical commodities, and generate higher covered call premiums. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:04:27]; *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:04:48]; *"9 Assets I Will NEVER Invest In (As a Long Term Investor)"* [00:25:35]
-- **Strong underlying funds**: he said Global X's ENCC and GLCC are the top-performing Canadian oil and gas and gold producer covered call ETFs, and they are the largest holdings. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:06:22]; *"Why I'm Adding PAYG & CMCL to my Portfolio | Is my Portfolio 100% COMPLETE?!"* [00:11:43]
-- **Yield**: he described the yield as in the high 13s to 14%. — *"Why I'm Adding PAYG & CMCL to my Portfolio | Is my Portfolio 100% COMPLETE?!"* [00:12:18] In October 2026 he said he expected a yield in the 15% to 16% range. — *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Oct. 2026 Update #65"* [00:33:42]
-- **Covered call approach**: he described Global X's strategy as never writing calls on more than 50% of the portfolio, with different strike prices. — *"Why I'm Adding PAYG & CMCL to my Portfolio | Is my Portfolio 100% COMPLETE?!"* [00:12:36]
-- **Semi-monthly income**: CMCL pays twice a month. — *"My $2.6 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Sept. 2026 Update #64"* [00:30:35]
+- 介绍新商品基金的新闻稿日期为 5 月 13 日。官网产品页成立日期为 May 13, 2026，ETF Facts 为 May 14, 2026。
+- 推出时尚未公布首次派息，主持人说将按月派息。后来他说 CMCL 每月派息两次，而 CMCC 是每月派息。
+- 收益率方面，他说在 13% 后段到 14%。2026 年 10 月，他预期收益率在 15% 至 16%。官网没有列出 CMCL 的收益率，无法对照。
+- 2026 年 10 月他说派息曾小幅下调。官方历史显示从 2026 年 10 月 30 日记录日起，每单位从 $0.11600 降至 $0.11000。
+- 2026 年 6 月，他称 CMCL “definitely Global X's product of the year”。
+- 2026 年 8 月，他说 ENCC 和 GLCC 约占 CMCL 的一半；该句字幕把黄金基金写成 “GLCL”。
+- 他加入 CMCL 是为了补上组合中的商品缺口，不想分别持有能源、黄金、铜或白银生产商。
+- 他把 HDIV、Class A 和 CMCL 看作非美国部分，用来平衡美国敞口，其中 CMCL 是商品生产商持仓。
+- 2026 年 10 月，他认为合适的 CMCL 配置约 3% 至 4%，最低约 3%，最高 5%，部分因为 HDIV 已经持有商品。播客中他说商品在崩盘时通常表现较好，并建议用百分之几的 CMCL 做分散。
 
-## History and Changes
-
-- The overview video cited Global X Canada's press release dated May 13th for the new commodity launches. — *"Commodity Producers "ALL IN ONE" Covered Call ETFs: CMCC CMCL | FULL Overview! Global-X Canada 🇨🇦"* [00:00:31]
-- At launch, the first distribution had not been declared, and Adrian said it was going to be a monthly distribution. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:13:30]; *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:13:47]
-- In the later overview, he said CMCL pays semi-monthly, unlike CMCC, which he described as monthly. — *"Commodity Producers "ALL IN ONE" Covered Call ETFs: CMCC CMCL | FULL Overview! Global-X Canada 🇨🇦"* [00:17:53]; *"Commodity Producers "ALL IN ONE" Covered Call ETFs: CMCC CMCL | FULL Overview! Global-X Canada 🇨🇦"* [00:18:38]
-- The leveraged version's management fee is 85 basis points, versus 65 basis points for the unleveraged CMCC, which Adrian called a negative. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:01:35]; *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:01:58]
-- In June 2026 he called CMCL "definitely Global X's product of the year". — *"My $2.3 Million Covered Call Income Stock Portfolio Unveiled: 47k/Month - June 2026 Update #61"* [00:17:36]
-
-## Risks
-
-- **Leverage**: CMCL is the approximately 25% leveraged version of CMCC. Adrian said he personally always prefers the leveraged version. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:01:14]; *"Commodity Producers "ALL IN ONE" Covered Call ETFs: CMCC CMCL | FULL Overview! Global-X Canada 🇨🇦"* [00:18:38]
-- **Higher fee**: the leveraged version charges 20 basis points more than CMCC. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:01:35]
-- **Commodity cyclicality**: Adrian noted that commodities can be weak when stocks are strong, and said he keeps buying CMCL monthly through such periods. — *"Strategy (MSTR & MSTE) Weekly Update | 50K MSTE Shares Milestone! No Bitcoin Buys in 3 WEEKS?! 😔"* [00:11:31]
-- **Distribution changes**: he said CMCL's distribution had been adjusted slightly lower as its NAV moved, while still expecting a 15% to 16% yield. — *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Oct. 2026 Update #65"* [00:33:34]; *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Oct. 2026 Update #65"* [00:33:42]
-- **New fund**: CMCL was a new ETF when he added it; he said he was comfortable because he knew the underlying holdings and how ENCC and GLCC had performed. — *"PII Pioneers Podcast #5 | YOUNG GUNS | Early Access to PII | Income vs Growth Debate = OUTDATED"* [01:19:28]; *"PII Pioneers Podcast #5 | YOUNG GUNS | Early Access to PII | Income vs Growth Debate = OUTDATED"* [01:19:48]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -76,13 +73,7 @@ Official sources, checked December 28, 2026: [Global X Canada — CMCL](https://
 | Risk rating | High |
 | Top holdings | See the holdings table below |
 
-### Disagreements between the videos and the official site
-
-- **Distribution frequency at launch**: the launch video said CMCL was going to pay monthly. The official frequency is semi-monthly, which matches the later overview. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:13:47]; *"Commodity Producers "ALL IN ONE" Covered Call ETFs: CMCC CMCL | FULL Overview! Global-X Canada 🇨🇦"* [00:18:13]
-- **Distribution level**: in October 2026 Adrian said the distribution had been adjusted slightly lower. The official history shows a reduction from $0.11600 to $0.11000 per unit starting with the October 30, 2026 record date. — *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Oct. 2026 Update #65"* [00:33:42]
-- **Yield**: videos cited yields in the high 13s to 14% and 15% to 16%. Global X does not list a yield for CMCL, so these cannot be checked against an official figure. — *"Why I'm Adding PAYG & CMCL to my Portfolio | Is my Portfolio 100% COMPLETE?!"* [00:12:18]; *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Oct. 2026 Update #65"* [00:33:42]
-- **Natural gas holdings**: the videos said natural gas exposure comes from Antero, Devon and EQT. The current holdings list shows Global X US Natural Gas ETF (LNGX) at 6.82%, not individual companies. — *"Commodity Producers "ALL IN ONE" Covered Call ETFs: CMCC CMCL | FULL Overview! Global-X Canada 🇨🇦"* [00:16:41]; *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:12:58]
-- **Leverage, fee and structure**: the approximately 25% leverage, 0.85% management fee and all-in-one producer structure agree with Global X. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:01:14]; *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:01:35]
+推出时曾说按月派息，官网和后来的说明是每月两次。讨论中的天然气个股与当前持仓中的 LNGX 不同。约 25% 杠杆、0.85% 管理费和一体化生产商结构与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -105,22 +96,7 @@ Source: [Global X Canada — CMCL](https://www.globalx.ca/product/cmcl), Top Hol
 - **Leverage / borrowing**: approximately 125% target leverage through cash borrowing. The September 30, 2026 summary shows other assets less liabilities of -26.54% of net asset value.
 - **Earlier snapshot**, [Summary of Investment Portfolio](https://www.globalx.ca/wp-content/uploads/2026/11/CMCL-SOI-Summary-2026_Q3.pdf) as at September 30, 2026: Global X Canadian Oil and Gas Equity Covered Call ETF 32.05%, Global X Gold Producer Equity Covered Call ETF 31.61%, Global X Copper Producer Equity Covered Call ETF 25.87%, Global X Silver Miners Covered Call ETF 11.67%, Global X Lithium & Battery Tech ETF 8.81%, Global X Uranium Covered Call ETF 8.38%, Global X U.S. Natural Gas ETF 7.59%, cash and cash equivalents 0.56%.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Why I'm Adding PAYG & CMCL to my Portfolio | Is my Portfolio 100% COMPLETE?!"
-- "BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"
-- "Commodity Producers "ALL IN ONE" Covered Call ETFs: CMCC CMCL | FULL Overview! Global-X Canada 🇨🇦"
-- "PII Event Panel #3: Global-X Canada Featuring Jean-Christian Daigle | Toronto 2026"
-- "My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 48k/Month - Aug. 2026 Update #63"
-- "My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Oct. 2026 Update #65"
-- "PII Uncensored Podcast Episode #4: Overcoming Market Crash FEAR "This Time is Different""
-- "My $2.4 Million Covered Call Income Stock Portfolio Unveiled: 47k/Month - May 2026 Update #60"
-- "9 Assets I Will NEVER Invest In (As a Long Term Investor)"
-- "My $2.6 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Sept. 2026 Update #64"
-- "My $2.3 Million Covered Call Income Stock Portfolio Unveiled: 47k/Month - June 2026 Update #61"
-- "Strategy (MSTR & MSTE) Weekly Update | 50K MSTE Shares Milestone! No Bitcoin Buys in 3 WEEKS?! 😔"
-- "PII Pioneers Podcast #5 | YOUNG GUNS | Early Access to PII | Income vs Growth Debate = OUTDATED"
-
-Figures are as stated in the videos and may be out of date. Verify with Global X Canada's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

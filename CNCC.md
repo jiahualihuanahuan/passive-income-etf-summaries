@@ -4,45 +4,46 @@
 **Provider**: Global X Investments Canada Inc. (formerly Horizons ETFs)  
 **Launch**: official inception date March 15, 2011 (see official-site fact check)  
 **Focus**: S&P/TSX 60 large-cap Canadian equity exposure with a dynamic covered call program and no leverage; monthly distributions  
+**类别 / Category**: Diversified (分散型) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+CNCC 是 Global X Canada 的 S&P/TSX 60 备兑看涨期权 ETF，跟踪加拿大 60 家大型公司，使用动态备兑期权，不使用杠杆，每月派息。
 
-- Adrian described CNCC as Global X Canada's index-based covered call ETF on the TSX 60, which he compared to the S&P 500 for Canada, except that it holds 60 companies. — *"Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."* [00:03:52], [00:04:07]
-- He said it is not geared only toward dividend stocks, but toward the top 60 companies in Canada, and that it writes index calls. — *"Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."* [00:04:07], [00:04:20]
-- He said that for Global X's index-based covered call ETFs, leveraged or not, the approach is active, and they typically do not go over 50% coverage, usually near or a little below 50%, with calls pretty much at the money or slightly out of the money. — *"Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."* [00:04:41], [00:04:54]
-- He called CNCC the unleveraged version, and CNCL the leveraged version. — *"2024 HOLD FOREVER Canadian High Yield Covered Call ETFs | Income Portfolio Building"* [00:12:22]; *"DIY Investing Education: S&P TSX 60 Index - Top Canadian Stocks | Episode 14"* [00:05:44], [00:05:56]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- 以指数为基础，投资 TSX 60。主持人把 TSX 60 比作加拿大的标普 500，只是包含 60 家公司。它不只面向股息股，而是加拿大最大的 60 家公司。
+- 底层持仓：部分讨论说持有 HXT，也就是 Horizons S&P/TSX 60 Index ETF；也有一次称为 CNDX。官网截至 2026 年 11 月 30 日的持仓为 Global X S&P/TSX 60 Index ETF（CNDX）。
+- 期权：主持人对指数卖出看涨期权。他说 Global X 的指数型备兑期权 ETF，无论是否杠杆，都采用主动方式，覆盖比例通常不超过 50%，一般接近或略低于 50%，期权大致平价或略微价外。官网截至 2026 年 11 月 30 日的平均覆盖比例为 47.78%。
+- 杠杆：CNCC 是无杠杆版本，CNCL 是杠杆版本。
+- 派息：每月派息。
+- 费用：主持人说管理费已降至 39 个基点。
+- 策略变化：Global X 说明，自 2022 年 6 月 24 日起，CNCC（原名 Horizons Canadian Large Cap Equity Covered Call ETF）把目标改为加拿大大型股票敞口加动态备兑期权。此前它寻求等权重股票组合敞口，并且通常对大约 100% 的组合证券卖出备兑期权。这里整理的讨论描述的是后来的指数做法。
 
-- Adrian said CNCC holds the Global X TSX 60 ETF, which he called CNDX in one video and HXT in others, and writes covered calls on that holding. — *"Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."* [00:04:07]; *"2024 HOLD FOREVER Canadian High Yield Covered Call ETFs | Income Portfolio Building"* [00:11:54]; *"WORRIED of Split Share Funds?! ETF Replacements for DFN DGS FTN FFN LBS etc."* [00:04:42], [00:04:56]
-- He said the TSX 60 is the top 60 Canadian companies, including banks, and named companies such as TD, Enbridge, Royal Bank and Shopify as part of that index. — *"2024 HOLD FOREVER Canadian High Yield Covered Call ETFs | Income Portfolio Building"* [00:12:09], [00:12:22]
-- He contrasted CNCC with ZWC: CNCC is a TSX 60 index with about 60 stocks, including dividend and non-dividend stocks, while ZWC focuses on Canadian dividend stocks. — *"2024 HOLD FOREVER Canadian High Yield Covered Call ETFs | Income Portfolio Building"* [00:15:49], [00:16:01]
+## 优点
 
-## Role in a Portfolio
+- 主持人喜欢 Horizons 把这些基金做成指数型，并称 CNCC 通过 TSX 60 提供分散的加拿大整体敞口。
+- 不想使用杠杆的投资者，他认为 CNCC 是不错的选择，可以用备兑期权获得加拿大整体市场。
+- 管理费降至 0.39%。
+- 与 Evolve 的 ETSX 比较时，他说 ETSX 只略微领先 CNCC，两只指数型备兑期权 ETF 竞争很接近。
 
-- Adrian presented CNCC as the overall Canadian exposure in the Horizons index covered-call lineup, alongside USCC for the S&P 500 and QQCC for the Nasdaq-100. — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:07:53], [00:08:07]; *"Global X (Canada) Income ETFs Reviewed: Index, Sector & Bond Covered Call ETFs Lineup - Pt. 2"* [00:04:26], [00:07:04]
-- He said that if an investor does not want leverage, CNCC is a good option, and described it as a way to capture the overall Canadian market with covered calls. He was mainly discussing CNCL as a replacement for split-share funds such as DGS. — *"WORRIED of Split Share Funds?! ETF Replacements for DFN DGS FTN FFN LBS etc."* [00:05:26], [00:05:31], [00:05:46]
-- He described CNCC as a covered-call income option for the TSX 60, with a monthly distribution, and CNCL as the enhanced 25% leveraged version. — *"DIY Investing Education: S&P TSX 60 Index - Top Canadian Stocks | Episode 14"* [00:05:14], [00:05:26], [00:06:14]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 备兑期权会限制上涨。主持人说 Global X 通常覆盖约 50% 或略低。
+- 派息可能下调。他报告月度派息从 $0.10 降至 $0.09，降幅 10%。
+- 2026 年 9 月，他说在加拿大，更集中或选股的做法似乎优于指数，同时指出排名可能变化。
+- 没有杠杆，收益率低于 CNCL。他引用截至 10 月 10 日的年化分配收益率：CNCC 7.5%，CNCL 9.19%。
 
-- Adrian said he liked Horizons for making these funds index-based, and described CNCC as diversified overall Canadian exposure through the TSX 60. — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:07:42], [00:07:53], [00:08:07]
-- He said the management fee had been lowered to 39 basis points. — *"WORRIED of Split Share Funds?! ETF Replacements for DFN DGS FTN FFN LBS etc."* [00:05:31]
-- Comparing CNCC with Evolve's ETSX, he said ETSX was beating CNCC by a tiny bit, and called the two index-based covered call ETFs very competitive. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:15:22], [00:15:59], [00:16:15]
+## 视频内容总结
 
-## History and Changes
+- 主持人把 CNCC 放在 Horizons 指数备兑期权系列中，作为加拿大整体敞口，另外 USCC 对应标普 500，QQCC 对应纳斯达克 100。
+- 与 ZWC 相比：CNCC 是约 60 只股票的 TSX 60 指数，包括派息和不派息的股票；ZWC 侧重加拿大股息股。
+- 他提到 TSX 60 包括银行，并点名 TD、Enbridge、Royal Bank 和 Shopify。
+- 月度派息从 $0.10 降至 $0.09，CNCL 从 $0.20 降至 $0.18。他说那次更新中明显的下调与加拿大股票有关。官网历史显示 $0.10000 持续到 2025 年 6 月，2025 年 7 月起为 $0.09000，从 2025 年 7 月 31 日起为 $0.08250，但 2025 年 12 月 31 日为 $0.08229。
+- 讨论中出现过超过 10%、约 10%、7.5% 的收益率，以及 2023 年 10 月一段不清楚的字幕中的接近 14%。官网年化分配收益率为 6.79%（截至 December 24, 2026），12 个月 trailing 收益率为 6.92%（截至 November 30, 2026）。
+- 较早内容称它为 Horizons 产品，后来称为 Global X。
 
-- Adrian said CNCC's monthly distribution went from $0.10 to $0.09, a decrease of 10%, and that CNCL went from $0.20 to $0.18. He noted that the notable decreases in that update were tied to Canadian equity. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:02:10], [00:02:12], [00:02:26], [00:02:39]
-- He referred to the fund as a Horizons product in earlier videos and as Global X in later ones. — *"2024 HOLD FOREVER Canadian High Yield Covered Call ETFs | Income Portfolio Building"* [00:11:54]; *"DIY Investing Education: S&P TSX 60 Index - Top Canadian Stocks | Episode 14"* [00:05:14]
-
-## Risks
-
-- Covered calls can limit upside. Adrian said Global X typically covers around or a little below 50% of the portfolio. — *"Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."* [00:04:41], [00:04:54]
-- Distributions can be cut. He reported a 10% decrease in the monthly distribution, from $0.10 to $0.09. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:02:12]
-- In September 2026 he said that, for Canada, more concentrated or stock-picking approaches seemed to be doing better than the indexes, while noting that the ranking could change. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:13:17], [00:13:31]
-- Without leverage, CNCC has a lower yield than CNCL. Adrian cited an annual distribution yield of 7.5% for CNCC versus 9.19% for CNCL, as of October 10. — *"DIY Investing Education: S&P TSX 60 Index - Top Canadian Stocks | Episode 14"* [00:05:38], [00:05:56], [00:06:14]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -61,13 +62,7 @@ Official source, checked December 28, 2026: [Global X Canada — CNCC](https://w
 | Leverage | No leverage stated. Direct holdings are about 100% of the underlying ETF plus cash |
 | Risk rating | Medium |
 
-### Disagreements between the videos and the official site
-
-- **Underlying ticker**: some videos say CNCC holds HXT, the Horizons S&P/TSX 60 Index ETF. Global X's November 30, 2026 holdings show **Global X S&P/TSX 60 Index ETF (CNDX)**. One video does call the holding CNDX. — *"2024 HOLD FOREVER Canadian High Yield Covered Call ETFs | Income Portfolio Building"* [00:11:54]; *"WORRIED of Split Share Funds?! ETF Replacements for DFN DGS FTN FFN LBS etc."* [00:04:56]; *"Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."* [00:04:07]
-- **Yield**: videos cited yields of over 10%, about 10%, 7.5%, and, in a garbled October 2023 passage, almost 14%. Global X shows an annualized distribution yield of **6.79%** as at December 24, 2026 and a 12-month trailing yield of **6.92%** as at November 30, 2026. — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:08:07]; *"WORRIED of Split Share Funds?! ETF Replacements for DFN DGS FTN FFN LBS etc."* [00:04:42]; *"DIY Investing Education: S&P TSX 60 Index - Top Canadian Stocks | Episode 14"* [00:05:38]; *"October 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.43"* [00:06:54]
-- **Distribution**: Adrian reported a cut from $0.10 to $0.09. Global X's history shows $0.10000 through June 2025, $0.09000 from July 2025, and **$0.08250** from July 31, 2025 onward, apart from $0.08229 on December 31, 2025. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:02:12]
-- **Strategy history**: Global X states that effective June 24, 2022, CNCC, formerly Horizons Canadian Large Cap Equity Covered Call ETF, changed its objective to large-cap Canadian equity exposure with a dynamic covered call program. Previously it sought exposure to an equal-weight equity portfolio and generally wrote covered calls on generally 100% of portfolio securities. The videos reviewed here describe the later index approach.
-- The 0.39% management fee, TSX 60 exposure, monthly distributions and coverage typically below 50% agree with Global X. Average coverage was **47.78%** as at November 30, 2026. — *"WORRIED of Split Share Funds?! ETF Replacements for DFN DGS FTN FFN LBS etc."* [00:05:31]; *"Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."* [00:04:54]
+底层指数基金的代码在讨论中不完全一致。收益率和派息与官网当前数字不同，部分来自不同日期。2022 年策略变更前的做法与后来讨论的指数做法不同。管理费、TSX 60 敞口、每月派息和通常低于 50% 的覆盖比例与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -101,19 +96,7 @@ Source: [Global X Canada — CNCC](https://www.globalx.ca/product/cncc), as at N
 - **Cash / T-bills**: cash and cash equivalents **0.21%**. Separate T-bill position: 官网未列出.
 - **Leverage / borrowing**: none stated.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Covered Call ETF Battle #1 Best of CANADA🇨🇦: HDIV ZWC CNCL ETSX CDAY HHIC CANY ECHI | OHHH Canada..."
-- "2024 HOLD FOREVER Canadian High Yield Covered Call ETFs | Income Portfolio Building"
-- "WORRIED of Split Share Funds?! ETF Replacements for DFN DGS FTN FFN LBS etc."
-- "Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"
-- "Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."
-- "Global X (Canada) Income ETFs Reviewed: Index, Sector & Bond Covered Call ETFs Lineup - Pt. 2"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-- "October 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.43"
-- "Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."
-- "DIY Investing Education: S&P TSX 60 Index - Top Canadian Stocks | Episode 14"
-
-Figures are as stated in the videos and may be out of date. Verify with Global X's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

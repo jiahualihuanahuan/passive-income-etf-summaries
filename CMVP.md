@@ -4,41 +4,45 @@
 **Provider**: Hamilton Capital Partners Inc.  
 **Launch**: official inception date January 24, 2025  
 **Focus**: Equal-weight index portfolio of Canadian blue-chip dividend growers, without covered calls or stated borrowing  
+**类别 / Category**: Concentrated diversified (集中型分散) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+CMVP 是 Hamilton 的加拿大股息冠军指数 ETF，等权重持有长期提高股息的加拿大蓝筹公司，不卖备兑期权，也没有说明使用借款。
 
-- CMVP is Hamilton's Canadian Champions dividend ETF. Adrian described it as holding no covered calls and focusing on blue-chip Canadian dividend champions. — *"HDIV: The GREATEST Canadian ETF of ALL TIME? Growth Investors will be SHOCKED!"* [00:12:50]
-- He said it is an equally weighted portfolio of blue-chip Canadian companies with a long history of rising dividends, tracking an index compared against the TSX 60. — *"NEW: HAMILTON CHAMPIONS™ ETFs | Dividend Growth All-Stars | CMVP CWIN SMVP SWIN"* [00:01:29], [00:02:56]
-- CWIN is a separate fund holding CMVP with 25% leverage. — *"NEW: HAMILTON CHAMPIONS™ ETFs | Dividend Growth All-Stars | CMVP CWIN SMVP SWIN"* [00:00:58]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:17:24]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- 等权重持有长期提高股息的加拿大蓝筹公司，追踪一个与 TSX 60 比较的指数。
+- 不卖备兑期权。
+- 没有说明基金层面借款。CWIN 是另一只持有 CMVP 并使用 25% 杠杆的基金。
+- 推出时主持人描述行业分布是典型的加拿大结构，金融和能源占比较高，并有一些必需消费品。他点名 Loblaw、TC Energy、Enbridge、金矿、Waste Connections、公用事业和铁路。
+- Hamilton 说 CMVP 和 SMVP 背后的指数波动低于宽基基准，CMVP 的波动低于 TSX 指数。
+- 费用：推广期管理费为零，直到 2026 年 1 月 31 日，之后为 19 个基点。官网管理费 0.19% 与此一致。
+- 再平衡规则：现有资料没有说明。
 
-- At launch he described the sector mix as typically Canadian, high in financials and energy, with some consumer staples. He named Loblaw, TC Energy, Enbridge, gold miners, Waste Connections, utilities and railroads. — *"NEW: HAMILTON CHAMPIONS™ ETFs | Dividend Growth All-Stars | CMVP CWIN SMVP SWIN"* [00:04:04], [00:04:35], [00:04:56]
-- Hamilton said the indexes underlying CMVP and SMVP have lower volatility than the broad benchmarks, and that CMVP is less volatile than the TSX index. — *"Hamilton DayMax ETFs  + HYLD & HDIV Updates | Dividend Investing Meets Covered Calls!"* [00:16:58], [00:17:11]
+## 优点
 
-## Role in a Portfolio
+- 成本低。
+- 主持人说大部分收入会是加拿大合资格股息，税务效率较高，尤其是在较低税率档。
+- 与 VDY 相比，他说 CMVP 的行业更分散，因为 VDY 近 90% 在金融和能源。
+- 他说 CMVP 追踪的指数曾优于 TSX 60。Hamilton 说明，2024 年 12 月 31 日之前的指数数据是假设性回测数据。
 
-- Hamilton said CMVP and SMVP are designed for dividend investors who want high-quality dividend stocks, while CDAY offers higher income. — *"Hamilton DayMAX 0DTE Covered Call ETFs FULL Q&A w/Nick Piquard - Everything you Need to Know!"* [00:21:43]; *"Hamilton DayMax ETFs  + HYLD & HDIV Updates | Dividend Investing Meets Covered Calls!"* [00:40:51]
-- CDAY holds CMVP as its core position and uses the leveraged portion for daily covered calls on the S&P 500. — *"HDIV: The GREATEST Canadian ETF of ALL TIME? Growth Investors will be SHOCKED!"* [00:12:18]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:17:15], [00:17:28]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 收入低于备兑期权基金。Hamilton 把想要更高收入的投资者指向 CDAY。
+- 只限于加拿大公司。
+- 成立较晚，业绩记录较短。
 
-- Adrian highlighted the low cost: a promotional zero management fee until January 31, 2026, then 19 basis points. — *"NEW: HAMILTON CHAMPIONS™ ETFs | Dividend Growth All-Stars | CMVP CWIN SMVP SWIN"* [00:01:29], [00:01:44]
-- He said most of the income would be Canadian eligible dividends, which are tax efficient, especially in lower tax brackets. — *"NEW: HAMILTON CHAMPIONS™ ETFs | Dividend Growth All-Stars | CMVP CWIN SMVP SWIN"* [00:01:59], [00:02:23]
-- Comparing CMVP with VDY, he said CMVP was much more diversified by sector, because VDY had almost 90% in financials and energy. — *"NEW: HAMILTON CHAMPIONS™ ETFs | Dividend Growth All-Stars | CMVP CWIN SMVP SWIN"* [00:14:27], [00:14:46], [00:15:06]
-- He noted that the index tracked by CMVP had outperformed the TSX 60. — *"FIRST LOOK: Hamilton DAYMAX 0DTE Covered Call ETFs (CDAY SDAY QDAY)"* [00:06:41]
+## 视频内容总结
 
-## History and Changes
+- 官网成立日期为 January 24, 2025。
+- Hamilton 说 CMVP 和 SMVP 面向想要高质量股息股的股息投资者，而 CDAY 提供更高收入。
+- CDAY 以 CMVP 为核心持仓，并用杠杆部分对标普 500 卖出日度备兑期权。
+- 主持人指出 CDAY 和 CMVP 比 HDIV 晚很多推出，因此业绩数据较少。
+- 他在组合更新中确认，四只 Champions 基金在 2026 年 1 月底之前没有管理费。
+- 推出时他把 CMVP 与 VDY 比较，并预期 CMVP 的 MER 大约等于 VDY 的 22 个基点。Hamilton 日期为 January 8, 2026 的 ETF Facts 显示 MER 为 0.04%，当时仍处于讨论中的推广期费用减免。
 
-- He noted that CDAY and CMVP launched much later than HDIV, so less performance data was available. — *"HDIV Celebrates 5 Years! BEATING XEQT VDY & VFV (S&P 500) | 15 Dividend Increases, 10% Yield"* [00:24:18]
-- He confirmed in a portfolio update that the four Champions funds had no management fee until the end of January 2026. — *"My $1.67 Million Stock Portfolio Unveiled | $30,225/Month Passive Income - UPDATE #45"* [00:11:34]
-
-## Risks
-
-- CMVP pays a lower income than covered call funds; Hamilton pointed investors wanting higher income toward CDAY. — *"Hamilton DayMax ETFs  + HYLD & HDIV Updates | Dividend Investing Meets Covered Calls!"* [00:40:51]
-- The fund is limited to Canadian companies. — *"NEW: HAMILTON CHAMPIONS™ ETFs | Dividend Growth All-Stars | CMVP CWIN SMVP SWIN"* [00:02:23]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -57,10 +61,7 @@ Official sources, checked December 28, 2026: [Hamilton ETFs — CMVP](https://ha
 | Leverage | No fund-level borrowing is mentioned on the Hamilton fund page or in the ETF Facts (January 8, 2026). CWIN is a separate leveraged version. |
 | Risk rating | Medium |
 
-### Disagreements between the videos and the official site
-
-- **MER**: at launch Adrian compared CMVP with VDY and expected CMVP's MER to be approximately VDY's 22 basis points. Hamilton's ETF Facts dated January 8, 2026 report an MER of **0.04%**, during which period the promotional fee waiver described in the videos applied. The 0.19% management fee agrees with Hamilton. — *"NEW: HAMILTON CHAMPIONS™ ETFs | Dividend Growth All-Stars | CMVP CWIN SMVP SWIN"* [00:14:06], [00:14:27]
-- **Index history**: Adrian referred to index outperformance since 2006. Hamilton states that index data before December 31, 2024 is hypothetical back-tested data. — *"NEW: HAMILTON CHAMPIONS™ ETFs | Dividend Growth All-Stars | CMVP CWIN SMVP SWIN"* [00:02:56], [00:03:11]
+推广期内的 MER 与推出时的预期不完全相同。主持人提到的 2006 年以来指数表现，官网说明 2024 年 12 月 31 日之前属于假设性回测。管理费 0.19% 与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -84,17 +85,7 @@ Source: [Hamilton ETFs — CMVP](https://hamiltonetfs.com/etf/cmvp/), as at Nove
 - **Cash / T-bills**: Cash And Other Assets/Liabilities **0.1%**.
 - **Leverage / borrowing**: no fund-level borrowing is mentioned on the Hamilton fund page or in the ETF Facts (January 8, 2026).
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "HDIV: The GREATEST Canadian ETF of ALL TIME? Growth Investors will be SHOCKED!"
-- "NEW: HAMILTON CHAMPIONS™ ETFs | Dividend Growth All-Stars | CMVP CWIN SMVP SWIN"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-- "Hamilton DayMax ETFs  + HYLD & HDIV Updates | Dividend Investing Meets Covered Calls!"
-- "Hamilton DayMAX 0DTE Covered Call ETFs FULL Q&A w/Nick Piquard - Everything you Need to Know!"
-- "FIRST LOOK: Hamilton DAYMAX 0DTE Covered Call ETFs (CDAY SDAY QDAY)"
-- "HDIV Celebrates 5 Years! BEATING XEQT VDY & VFV (S&P 500) | 15 Dividend Increases, 10% Yield"
-- "My $1.67 Million Stock Portfolio Unveiled | $30,225/Month Passive Income - UPDATE #45"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

@@ -4,61 +4,56 @@
 **Provider**: Global X Canada (formerly Horizons)  
 **Launch**: official inception date April 10, 2011; previously traded as HEE, the Horizons Enhanced Income Energy ETF, and changed to ENCC in mid-2022 (see official-site fact check)  
 **Focus**: Equal-weighted large Canadian oil and gas producers and pipelines, with a dynamic covered call program and no leverage  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship and fund-company guests**: the dedicated ENCC & HXE review was sponsored by Horizons ETFs. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:03:41] Adrian said he deliberately took no sponsors for the energy comparison series. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:14:07]
+ENCC 是 Global X Canada 的加拿大石油天然气股票备兑看涨期权 ETF，等权重持有大型加拿大石油天然气生产商和管道公司，使用动态备兑期权，不使用杠杆。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- ENCC is the Horizons / Global X Canadian oil and gas equity covered call ETF. It uses covered calls on the volatile energy sector, which Adrian said tends to follow oil prices. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:00:29], [00:01:43], [00:01:49]
-- It follows an equal-weight index of Canadian oil and gas companies. Adrian called it the "Selected equal weight Canada oil and gas index" in the dedicated review; this is the name as transcribed. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:02:24], [00:02:26]
-- **Covered call program**: Horizons told Adrian that its covered call ETFs, including ENCC, use an active or dynamic option-writing program, covering between **25% and 50%** of the portfolio, with options that can be out of the money or at the money. He said they will not write calls on more than 50%, so at least half of the portfolio keeps full upside. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:03:52], [00:04:02], [00:04:10], [00:04:26]
-- In the later energy comparison, Adrian again said Global X never covers more than **50%**, and showed coverage of about **43%** with calls averaging about **0.5% out of the money**. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:06:13], [00:06:18], [00:06:19], [00:06:25]
-- Income comes from the companies' dividends plus call premiums. Adrian estimated the average dividend yield of the 10 companies at about **4% to 4.5%** before option income. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:03:21], [00:03:26]
-- ENCC is the unleveraged fund; ENCL is its **25% leveraged** version. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:09:40]; *"BREAKING: Global-X Launches CMCL: ＂All In One＂ Commodity Producer Covered Call ETF!"* [00:01:09]
+- 跟踪加拿大石油天然气公司的等权重指数。专门回顾中，字幕把指数写成 “Selected equal weight Canada oil and gas index”。其他字幕还有 “Selective” 或 “Murray Asset”。官方基准是 Mirae Asset Equal Weight Canadian Oil & Gas Index，页面免责声明则写 Solactive 指数。
+- 期权：Horizons 告诉主持人，包括 ENCC 在内的备兑期权 ETF 使用主动或动态卖出期权，覆盖组合的 25% 至 50%，期权可以价外或平价。他说不会对超过 50% 卖出期权，因此至少一半组合保留完整上涨空间。
+- 后来的能源比较中，主持人再次说 Global X 覆盖比例从不超过 50%，并展示约 43% 的覆盖比例，期权平均约价外 0.5%。
+- 收入来自公司股息加期权费。他估计这 10 家公司在计入期权收入之前的平均股息率约 4% 至 4.5%。
+- ENCC 是无杠杆基金，ENCL 是其 25% 杠杆版本。
+- 派息：每月派息。
+- 费用：专门回顾给出管理费 0.65%、MER 0.84%。管理费仍为 0.65%；当前官方 MER 为 0.76%。
 
-## Key Holdings or Composition
+## 优点
 
-- In the dedicated review, Adrian said the index held **10** large Canadian energy companies: **6** oil and gas producers and **4** pipeline / midstream companies (Enbridge, Pembina, TC Energy and Keyera). He named Suncor and Canadian Natural Resources as the two biggest producers, and said there were no junior producers. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:02:36], [00:02:51], [00:03:07], [00:03:11], [00:04:44], [00:06:21]
-- He described the pipelines as a little more stable and less volatile than the producers. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:06:26]
-- In the energy comparison, Adrian said ENCC had about **12 to 13** Canadian oil and gas producers and pipelines, and that a large share was held through the Global X Equal Weight Canadian Oil and Gas Index ETF, held passively because calls are not written on that part. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:07:06], [00:07:19], [00:07:26]
-- In June 2024, he said **MEG Energy** had been added, taking the index from 10 to **11** companies, with four pipelines (Pembina, TC Energy, Keyera and Enbridge). — *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:20:09], [00:20:17], [00:20:31]
-- Adrian described ENCC as holding only Canadian companies, unlike NXF, the BMO energy covered call ETF and Harvest's HPF, which he said held mostly non-Canadian energy stocks. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:08:31], [00:10:21], [00:10:37], [00:10:51], [00:11:03]
+- 专门回顾中，主持人按 5 月 4 日价格 $10.38、假设每月 13 美分派息持续，算出收益率约 15%。他此前展示截至 4 月 28 日超过 14%。
+- 他说在四只加拿大市场能源备兑期权 ETF 中，ENCC 收益率最高；NXF 约 12.5%，BMO 的基金低于 9%，HPF 低于 10%。
+- 因为只持有加拿大公司，他预期分配包括加拿大合资格股息、资本利得，有时还有资本返还，没有外国收入。他说这在非注册账户中重要，在 TFSA 或 RRSP 中不重要。2022 年约 $1.43 的总分配中，接近 $0.33 是加拿大合资格股息。
+- 2024 年，他报告 ENCC 的分配为 20% 加拿大合资格股息、52% 资本利得，以及约 26% 至 27% 资本返还。
+- 他更喜欢 ENCC 的每月派息，而不是 NXF 和其他 CI 备兑期权 ETF 变动的季度派息。
+- 能源比较中，他说在所示无杠杆基金里，ENCC 一年和三年的总回报最高，并称 ENCC 和 ENCL 按资产最受欢迎，表现最好、收益率最高。
+- 专门回顾中，短期表现与 NXF 接近：一个月 4.25% 对 4.7%，三个月 −1.18% 对 −3.2%，六个月 −2.9% 对 −3.13%，年初至今 0.62% 对 −0.7%。
+- 他说大型公司意味着公司质量方面风险较低，尽管行业本身波动大。
 
-## Role in a Portfolio
+## 缺点 / 风险
 
-- A sector-specific Canadian energy income position. In portfolio update #25, Adrian opened ENCC as a new position by selling part of ENS (leveraged Enbridge), noting ENCC holds the top 10 Canadian energy stocks including Enbridge. — *"My $1.14 Million Dividend Stock Portfolio Unveiled | $13,573⧸Month Passive Income Update #25"* [00:12:45]
-- In update #27, he added $2,000 to ENCC and said he planned to build it toward $25,000, possibly by trimming ENS, because ENS is only one company and Enbridge is already inside ENCC. — *"BIG UPDATE! My $1.22 Million High Yield Stock Portfolio Unveiled! | $15k⧸Month Passive Income - #27"* [00:17:27], [00:19:21], [00:19:49]
-- In update #28, he trimmed ENS again and added to ENCC, saying he finally held more ENCC than ENS. He grouped ENCC with ENS under sector-specific energy. — *"My $1.2 Million High Yield Stock Portfolio Unveiled | $15k⧸Month Passive Income - UPDATE #28"* [00:14:40], [00:20:51], [00:21:23]
-- ENCC is also an underlying holding of Global X's commodity producer fund of funds. Adrian said CMCL holds the non-leveraged ENCC and GLCC rather than the leveraged versions. — *"BREAKING: Global-X Launches CMCL: ＂All In One＂ Commodity Producer Covered Call ETF!"* [00:06:08], [00:06:34]
+- 能源行业波动很大，通常跟随油价。
+- 只持有加拿大公司提高了税务效率，但也增加地区风险。主持人说如果加拿大石油天然气行业出问题，ENCC、ENCL 和 OILY 会跌得更重。
+- 派息会变。从 $0.13 降至 $0.12 说明这一点，他也指出备兑期权收入取决于波动率。
+- 2026 年 10 月，没有备兑期权的基准 NRGY 和 XEG 在能源比较中排第一和第二。
+- 部分组合卖出备兑期权，因此用部分上涨空间换取期权收入。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+## 视频内容总结
 
-- **High yield**: in the dedicated review, Adrian calculated a yield of about **15%** on May 4 at a price of $10.38, assuming the 13-cent monthly distribution continued. He had shown over 14% as of April 28. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:01:54], [00:06:56], [00:08:03]
-- **Highest yield among peers**: he said ENCC had the highest yield of the four Canadian-market energy covered call ETFs, compared with about 12.5% for NXF, under 9% for the BMO fund and under 10% for HPF. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:08:56], [00:09:56], [00:10:51], [00:12:39]
-- **Tax efficiency**: because it holds only Canadian companies, he expected distributions of Canadian eligible dividends, capital gains and sometimes return of capital, with no foreign income, which he said matters in a non-registered account but not in a TFSA or RRSP. In 2022, almost $0.33 of the roughly $1.43 total distribution was Canadian eligible dividends. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:11:07], [00:11:48], [00:12:20], [00:12:32]
-- For 2024, he reported ENCC's distribution as **20%** Canadian eligible dividends, **52%** capital gains and about **26–27%** return of capital. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:12:25], [00:12:52]
-- **Monthly payouts**: he preferred ENCC's monthly distributions to the varying quarterly payouts of NXF and the other CI covered call ETFs. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:09:05], [00:09:13]
-- **Total return**: in the energy comparison, he said ENCC had the top total return after one year and after three years among the unleveraged funds shown, and called ENCC and ENCL the most popular by assets, with the best performance and highest yield. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:08:57], [00:09:40], [00:13:49]
-- **Competitive with NXF**: in the dedicated review, short-term performance was similar to NXF: one month 4.25% vs 4.7%, three months −1.18% vs −3.2%, six months −2.9% vs −3.13%, year to date 0.62% vs −0.7%. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:15:45], [00:15:59], [00:16:08], [00:16:14], [00:16:19]
-- **Quality of holdings**: he said the large-cap companies meant less risk in terms of company quality, even though the sector is volatile. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:04:50], [00:05:01]
+- 主持人说基金自 2011 年 4 月起以 HEE（Horizons Enhanced Income Energy ETF）存在，并在 6 月 27 日或 2022 年年中改为 ENCC，当时 Horizons 重新命名其备兑期权 ETF。官网成立日期为 April 10, 2011。官方免责声明说投资目标自 June 24, 2022 起变更，并把原基金称为 “Horizons Canadian Oil and Gas Equity Covered Call ETF”，没有称为 HEE。
+- 他说 HEE 主要持有石油天然气生产商，包括较小的公司，而 ENCC 跟踪大型公司指数。官方免责声明说此前寻求等权重股票组合敞口，并且通常对 100% 的组合证券卖出备兑期权。
+- 能源比较中，他说他认为更名在 2023 年年中，但年份可能记错，并且改为只持有加拿大资产之前的长期回报不可比。
+- 专门回顾中，他说指数持有 10 家大型加拿大能源公司：6 家石油天然气生产商和 4 家管道或中游公司（Enbridge、Pembina、TC Energy 和 Keyera）。他点名 Suncor 和 Canadian Natural Resources 是最大的两家生产商，并说没有初级生产商。他认为管道比生产商更稳定、波动更小。
+- 能源比较中，他说 ENCC 约有 12 至 13 家加拿大石油天然气生产商和管道，其中很大一部分通过 Global X Equal Weight Canadian Oil and Gas Index ETF 持有，这部分被动持有，因为不对这部分卖出期权。
+- 2024 年 6 月，他说加入了 MEG Energy，指数从 10 家变为 11 家，管道仍是四家（Pembina、TC Energy、Keyera 和 Enbridge）。
+- 他说 ENCC 只持有加拿大公司，而 NXF、BMO 能源备兑期权 ETF 和 Harvest 的 HPF 主要持有非加拿大能源股。
+- 2022 年派息有变动，从 2022 年 12 月到专门回顾中展示的 2023 年派息，稳定在每月 13 美分。他提醒备兑期权派息仍可能变化。
+- 在 Global X 派息更新中，他说 ENCC 月度派息从 $0.13 降至 $0.12，并说在加拿大石油天然气上、没有杠杆却有 14% 收益率，他觉得有点高。他还说 ENCC 是 Global X 最大的备兑期权 ETF，约 5 亿美元。官网最新月度派息为 $0.12000。
+- 组合更新中，他卖出部分 ENS（杠杆 Enbridge）新建 ENCC，指出 ENCC 持有包括 Enbridge 在内的加拿大前 10 大能源股。之后他加仓 2,000 美元，并计划做到 25,000 美元，可能继续减持 ENS，因为 ENS 只是一家公司，而 Enbridge 已在 ENCC 中。再后来他再次减持 ENS 并加仓 ENCC，说终于持有的 ENCC 多于 ENS。
+- ENCC 也是 Global X 商品生产商基金中的基金的底层持仓。主持人说 CMCL 持有无杠杆的 ENCC 和 GLCC，而不是杠杆版本。
 
-## History and Changes
-
-- Adrian said the fund had been around since April 2011 as HEE, the Horizons Enhanced Income Energy ETF, and changed to ENCC on June 27 or in mid-2022, when Horizons rebranded its covered call ETFs. He said HEE held mostly oil and gas producers, including smaller ones, while ENCC follows the index of large companies. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:05:26], [00:05:37], [00:05:43], [00:06:04], [00:06:14]
-- In the energy comparison, he said he believed the rebrand was in mid-2023 but might have the year wrong, and that long-term returns before the change to Canadian-only holdings would not be comparable. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:08:57], [00:09:11]
-- Distributions varied in 2022 and stabilized at **13 cents** a month from December 2022 through the 2023 payments shown in the dedicated review. Adrian warned that covered call distributions can still vary. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:06:56], [00:07:10], [00:07:26], [00:07:32]
-- In a Global X distribution update, Adrian said ENCC's monthly distribution was being reduced from **$0.13 to $0.12**. He said a 14% yield with no leverage on Canadian oil and gas had seemed a bit rich to him. He also said ENCC was Global X's biggest covered call ETF, at about $500 million. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:00:47], [00:00:51], [00:01:03], [00:01:19]
-- MEG Energy was added in 2024 (see holdings above). — *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:20:09]
-
-## Risks
-
-- **Sector volatility**: energy is a very volatile sector that typically follows oil prices. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:00:29], [00:00:36]
-- **Canada concentration**: Adrian said being Canadian-only improves tax efficiency but adds geographic risk, so ENCC, ENCL and OILY would fall harder if something went wrong with the Canadian oil and gas sector. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:12:52], [00:13:19]
-- **Distribution changes**: the cut from $0.13 to $0.12 shows the payout can change, and Adrian noted covered call income depends on volatility. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:00:51]; *"My $1.14 Million Dividend Stock Portfolio Unveiled | $13,573⧸Month Passive Income Update #25"* [00:20:16]
-- **Lagging the underlying index**: in October 2026, the benchmarks without covered calls, NRGY and XEG, ranked first and second in the energy comparison. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:39:00], [00:39:07]
-- **Upside cap**: covered calls are written on part of the portfolio, so part of the upside is given up in exchange for premium income. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:04:16], [00:04:26]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -79,14 +74,7 @@ Official source, checked December 28, 2026: [Global X Canada — ENCC](https://w
 | Risk rating | High |
 | Top holdings | See the holdings table below |
 
-### Disagreements between the videos and the official site
-
-- **Ticker change date**: Adrian said the ticker changed from HEE to ENCC on June 27 or in mid-2022. The official disclaimer says ENCC's investment objectives changed effective **June 24, 2022**, and names the former fund "Horizons Canadian Oil and Gas Equity Covered Call ETF", not HEE. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:05:37], [00:05:43]
-- **Strategy before the change**: the official disclaimer says the ETF previously sought exposure to an equal-weight equity portfolio and generally wrote covered calls on **100%** of portfolio securities. Adrian recalled the earlier HEE as mostly oil and gas producers, including smaller ones. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:06:04], [00:06:10]
-- **Underlying index name**: the videos transcribed the index as "Selected", "Selective" or "Murray Asset" equal weight Canada oil and gas index. The official benchmark is the **Mirae Asset** Equal Weight Canadian Oil & Gas Index, while the page disclaimer names the Solactive index. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:02:26]; *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:07:36]
-- **Yield**: the dedicated review calculated about 15% (May 2023), and the energy comparison showed a yield under 14%. The current official annualized distribution yield is 11.45%. These are different dates. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:08:03]; *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:06:57]
-- **Fees**: the dedicated review gave a management fee of 0.65% and an MER of 0.84%. The management fee still matches 0.65%; the current official MER is 0.76%. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:05:05], [00:05:17]
-- **Distribution**: the reduction from $0.13 to $0.12 matches the latest official monthly distribution of $0.12000. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:00:51]
+代码变更日期、变更前策略和指数名称的说法与官网不完全一致。收益率和 MER 与当前官网数字不同，部分来自不同日期。管理费和后来的派息下调与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -127,18 +115,7 @@ Source: [Global X Canada — ENCC](https://www.globalx.ca/product/encc), as at N
 - **Cash / T-bills**: cash and cash equivalents **0.33%** in the sector allocation, as at November 30, 2026. A separate T-bill position: 官网未列出.
 - **Leverage / borrowing**: no leverage stated for ENCC on the official page.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!" — sponsored by Horizons ETFs [00:03:41]
-- "Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…" — Adrian said he took no sponsors for this series [00:14:07]
-- "June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"
-- "Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."
-- "My $1.14 Million Dividend Stock Portfolio Unveiled | $13,573⧸Month Passive Income Update #25"
-- "BIG UPDATE! My $1.22 Million High Yield Stock Portfolio Unveiled! | $15k⧸Month Passive Income - #27"
-- "My $1.2 Million High Yield Stock Portfolio Unveiled | $15k⧸Month Passive Income - UPDATE #28"
-- "BREAKING: Global-X Launches CMCL: ＂All In One＂ Commodity Producer Covered Call ETF!"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-
-Figures are as stated in the videos and may be out of date. Verify with Global X Canada's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

@@ -4,44 +4,43 @@
 **Provider**: Hamilton Capital Partners Inc.  
 **Launch**: official inception date February 6, 2024  
 **Focus**: Equal-weight North American energy companies with covered calls; monthly distributions  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+EMAX 是 Hamilton 的能源 Yield Maximizer ETF，等权重持有北美能源公司并卖出备兑看涨期权，每月派息，不使用杠杆。
 
-- Adrian identified EMAX as the Hamilton Energy Yield Maximizer ETF, using Hamilton's classic strategy of writing at-the-money calls on about 30% of the portfolio. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:03:12], [00:03:24]
-- He distinguished EMAX from ENCC and ENCL: EMAX holds oil and gas producers, mostly in the U.S., and no pipelines, whereas the Horizons funds are Canadian and include pipelines. — *"February 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.47"* [00:17:26]
-- He explained that most of EMAX's income comes from writing covered calls rather than from dividends, and characterized those distributions as mainly capital gains and return of capital. — *"15% Withholding Tax Explained for Canadian Investors | U.S. Listed vs Canadian Listed Stocks & ETFs"* [00:12:09], [00:12:19], [00:12:30]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- 主持人说 EMAX 使用 Hamilton 的经典做法，对约 30% 的组合卖出平价看涨期权。官网描述为灵活调整覆盖比例，以达到目标收益率并保留上涨空间。
+- 与 ENCC、ENCL 不同：EMAX 持有石油天然气生产商，多数在美国，不含管道；Horizons 的基金是加拿大公司，并包含管道。
+- 大部分收入来自备兑期权，而不是股息。主持人把这些分配主要归为资本利得和资本返还。
+- 推出时他估计约 75% 美国、25% 加拿大，大约 15 家公司，并点名 Canadian Natural、Suncor、Exxon 和 Chevron。后来讨论 HDIV 时，他说约 80% 美国、20% 加拿大，大约 15 至 20 家大型生产商。官网截至 2026 年 11 月 30 日为美国 80.1%、加拿大 19.9%，页面显示 20 家公司；日期为 January 8, 2026 的 ETF Facts 则报告截至 November 30, 2025 有 60 项投资。
+- 派息：每月派息。
+- 杠杆：描述为不使用杠杆，与官网一致。
+- 再平衡规则：现有资料没有说明。
 
-- At launch he estimated about 75% U.S. and 25% Canada, and roughly 15 companies, naming Canadian Natural, Suncor, Exxon and Chevron. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:08:30], [00:08:49], [00:09:13], [00:09:25]
-- In a later HDIV video he described 80% U.S. and 20% Canada, with about 15 to 20 large-cap producers. — *"HDIV Celebrates 5 Years! BEATING XEQT VDY & VFV (S&P 500) | 15 Dividend Increases, 10% Yield"* [00:11:25], [00:12:05]
-- He listed EMAX among the four new Hamilton Yield Maximizers alongside FMAX, LMAX and AMAX, with initial prices expected to start at about $16. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:01:47], [00:02:01]
+## 优点
 
-## Role in a Portfolio
+- 2024 年 2 月油价下跌时，主持人把新推出的 EMAX 介绍为值得关注的能源备兑期权选择。
+- 他说石油天然气生产商通常比管道波动更大，因此 EMAX 不用杠杆也能产生两位数收益率。
+- 适合看好石油、并希望直接持有能源生产商的投资者。
+- 2026 年 5 月，他说 NXF 和 EMAX 的总回报非常接近，并把表现归因于油价上涨对生产商的帮助大于对管道的帮助。
 
-- He said EMAX would suit an investor bullish on oil who wanted direct exposure to energy producers. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:08:58]
-- EMAX is a sizable holding of HDIV and provides part of HDIV's energy exposure. — *"HDIV 3 Years Later...UNIQUE Income & Growth ETF Beating the Competition! | Hamilton ETFs"* [00:08:21], [00:09:01]; *"BREAKING! Hamilton ETFs Multiple Distribution Increases: HYLD HDIV CDAY SDAY QDAY"* [00:05:54]
-- In HDIV, Adrian noted that pipelines are instead available through other holdings such as UMAX and HUTS. — *"HDIV Celebrates 5 Years! BEATING XEQT VDY & VFV (S&P 500) | 15 Dividend Increases, 10% Yield"* [00:12:15]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 不含管道，因此管道表现更好时，可能落后于同时持有生产商和管道的基金。
+- 油价下跌可能压低派息。
+- 海外敞口可能使 EMAX 的税务效率低于只持有加拿大资产的基金。主持人说 2024 年 EMAX 的 $1.82 分配中有 15 美分是外国收入。
 
-- In February 2024, with oil prices down, he presented the newly launched EMAX as an interesting additional energy covered call option. — *"February 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.47"* [00:17:16], [00:17:26], [00:17:39]
-- He said oil and gas producers tend to be more volatile than pipelines, allowing EMAX to generate a double-digit yield without leverage. — *"HDIV Celebrates 5 Years! BEATING XEQT VDY & VFV (S&P 500) | 15 Dividend Increases, 10% Yield"* [00:12:26], [00:12:36]
-- In May 2026 he said NXF and EMAX were very close in total returns, attributing their performance to rising oil prices helping producers more than pipelines. — *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:20:55], [00:21:05], [00:21:18]
+## 视频内容总结
 
-## History and Changes
+- 2024 年 2 月，EMAX 作为四只新的 Hamilton Yield Maximizer ETF 之一推出，另外三只是 FMAX、LMAX 和 AMAX。最初价格预计约 $16。官网成立日期为 February 6, 2024。
+- 他报告派息从 14.2 美分小幅降至 14.1 美分，当时油价下跌，并预期如果低油价持续，派息可能继续下降。
+- 2026 年 1 月，EMAX 在他展示的能源比较中排在最后，他归因于没有管道。到 2026 年 9 月，EMAX 领先 ENCC，ENCC 排在最后。
+- EMAX 是 HDIV 的较大持仓，提供 HDIV 的部分能源敞口。主持人指出，HDIV 中的管道敞口来自 UMAX 和 HUTS 等其他持仓。
 
-- In February 2024 Adrian introduced EMAX as one of four new Hamilton Yield Maximizer ETFs. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:01:47]
-- He reported a small distribution decrease from 14.2 to 14.1 cents as oil prices fell, and expected further decreases if lower oil prices persisted. — *"BREAKING! Hamilton ETFs Multiple Distribution Increases: HYLD HDIV CDAY SDAY QDAY"* [00:05:54], [00:06:08], [00:06:20]
-- In January 2026 EMAX was last in the energy comparison he showed, and he attributed this to the absence of pipelines. By September 2026 he had EMAX ahead of ENCC, which was last. — *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:25:13], [00:25:26]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:27:57]
-
-## Risks
-
-- Because EMAX excludes pipelines, its results can lag funds that combine producers and pipelines when pipelines do better. — *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:25:13], [00:25:26], [00:25:40]
-- Lower oil prices can put pressure on distributions. — *"BREAKING! Hamilton ETFs Multiple Distribution Increases: HYLD HDIV CDAY SDAY QDAY"* [00:06:08], [00:06:20]
-- Foreign exposure can make EMAX less tax efficient than a Canadian-only fund. Adrian said 15 cents of EMAX's $1.82 in 2024 distributions was foreign income. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:11:44], [00:11:55]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -60,12 +59,7 @@ Official sources, checked December 28, 2026: [Hamilton ETFs — EMAX](https://ha
 | Leverage | EMAX does not use leverage. |
 | Risk rating | Medium to High |
 
-### Disagreements between the videos and the official site
-
-- **Number of holdings**: at launch Adrian estimated roughly 15 companies, and later about 15 to 20. Hamilton's November 30, 2026 page displays 20 companies, while its January 8, 2026 ETF Facts reports 60 investments as at November 30, 2025. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:08:30], [00:08:49]; *"HDIV Celebrates 5 Years! BEATING XEQT VDY & VFV (S&P 500) | 15 Dividend Increases, 10% Yield"* [00:12:05]
-- **Geographic mix**: videos cited about 75/25 and 80/20 between the U.S. and Canada. Hamilton reports **80.1% United States and 19.9% Canada** as at November 30, 2026. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:08:30]; *"HDIV Celebrates 5 Years! BEATING XEQT VDY & VFV (S&P 500) | 15 Dividend Increases, 10% Yield"* [00:11:25]
-- **Coverage**: Adrian described a fixed 30% at-the-money approach. Hamilton describes a **flexible coverage ratio** adjusted to achieve the target yield and preserve upside. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:03:24]
-- The focus on large North American energy companies and the description of EMAX as unleveraged agree with Hamilton. — *"HDIV Celebrates 5 Years! BEATING XEQT VDY & VFV (S&P 500) | 15 Dividend Increases, 10% Yield"* [00:12:05], [00:12:36]
+持仓数量和覆盖方式的描述与官网不完全相同。地区比例与官网接近。大型北美能源公司和不用杠杆的描述与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -89,19 +83,7 @@ Source: [Hamilton ETFs — EMAX](https://hamiltonetfs.com/etf/emax/), as at Nove
 - **Cash / T-bills**: Cash And Other Assets/Liabilities **-0.5%**.
 - **Leverage / borrowing**: EMAX does not use leverage.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"
-- "February 2024 High Yield Dividend Income Stocks Overview & Stock Market Update | Ep.47"
-- "15% Withholding Tax Explained for Canadian Investors | U.S. Listed vs Canadian Listed Stocks & ETFs"
-- "4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"
-- "HDIV Celebrates 5 Years! BEATING XEQT VDY & VFV (S&P 500) | 15 Dividend Increases, 10% Yield"
-- "HDIV 3 Years Later...UNIQUE Income & Growth ETF Beating the Competition! | Hamilton ETFs"
-- "BREAKING! Hamilton ETFs Multiple Distribution Increases: HYLD HDIV CDAY SDAY QDAY"
-- "Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"
-- "Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
