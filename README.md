@@ -26,8 +26,9 @@ Broad index, multi-asset, or many-company funds, including broad fund-of-funds.
 8. **[USCC](USCC.md)** 🇨🇦 - Global X S&P 500 Covered Call ETF, Canadian-listed unleveraged U.S. large-cap exposure with index calls (194 mentions)
 9. **[SPLT](SPLT.md)** 🇨🇦 - Brompton Split Corp. Preferred Share ETF, actively managed split-share preferreds across providers, lower-risk monthly income (borderline: diversified preferreds, heavy in financials) (168 mentions)
 10. **[ESPX](ESPX.md)** 🇨🇦 - Evolve S&P 500 Enhanced Yield Fund, Canadian-listed S&P 500 exposure with active covered calls on up to 33% and no leverage (164 mentions)
-11. **[SPYI](SPYI.md)** 🇺🇸 - NEOS S&P 500 High Income ETF (118 mentions)
-12. **[TSPY](TSPY.md)** 🇺🇸 - TappAlpha S&P 500 Covered Call ETF (76 mentions)
+11. **[ZWC](ZWC.md)** 🇨🇦 - BMO Canadian High Dividend Covered Call ETF, diversified Canadian high-dividend companies across sectors with dynamic covered calls (158 mentions)
+12. **[SPYI](SPYI.md)** 🇺🇸 - NEOS S&P 500 High Income ETF (118 mentions)
+13. **[TSPY](TSPY.md)** 🇺🇸 - TappAlpha S&P 500 Covered Call ETF (76 mentions)
 
 ## Concentrated diversified (集中型分散)
 
@@ -130,6 +131,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [PAYU-PAYI.md](PAYU-PAYI.md)
 - [ESPX.md](ESPX.md)
 - [HTA.md](HTA.md)
+- [ZWC.md](ZWC.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
