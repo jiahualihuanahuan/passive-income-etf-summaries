@@ -68,10 +68,11 @@ Funds focused on a single sector, industry, or asset theme.
 12. **[GLCC](GLCC.md)** 🇨🇦 - Global X Gold Producer Equity Covered Call ETF, large North American-listed gold producers with dynamic covered calls and no leverage (148 mentions)
 13. **[ZWU](ZWU.md)** 🇨🇦 - BMO Covered Call Utilities ETF, North American utilities, telecom and pipeline companies with dynamic covered calls (146 mentions)
 14. **[NXF](NXF.md)** 🇨🇦 - CI Energy Giants Covered Call ETF, equal-weighted large global oil and gas producers with covered calls (144 mentions)
-15. **[KLIP](KLIP.md)** 🇺🇸 - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (135 mentions)
-16. **[UMAX](UMAX.md)** 🇨🇦 - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
-17. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
-18. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
+15. **[ZWB](ZWB.md)** 🇨🇦 - BMO Covered Call Canadian Banks ETF, six major Canadian banks with partial out-of-the-money covered calls and no leverage (144 mentions)
+16. **[KLIP](KLIP.md)** 🇺🇸 - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (135 mentions)
+17. **[UMAX](UMAX.md)** 🇨🇦 - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
+18. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
+19. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 
@@ -140,6 +141,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [GLCC.md](GLCC.md)
 - [ZWU.md](ZWU.md)
 - [NXF.md](NXF.md)
+- [ZWB.md](ZWB.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
