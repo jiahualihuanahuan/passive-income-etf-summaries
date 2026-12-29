@@ -57,6 +57,7 @@ Several stocks, concentrated in a few mega-caps, a narrow index such as the Nasd
 5. **[QQCC](QQCC.md)** 🇨🇦 - Global X Nasdaq-100 Covered Call ETF, Canadian-listed unleveraged Nasdaq-100 exposure with partial index calls (232 mentions)
 6. **[SMAX](SMAX.md)** 🇨🇦 - Hamilton U.S. Equity Yield Maximizer ETF, 25 equal-weighted large-cap U.S. stocks with partial at-the-money covered calls and no leverage (102 mentions)
 7. **[QQCI](QQCI.md)** 🇨🇦 - Invesco NASDAQ 100 Income Advantage ETF, now managed by CI; Nasdaq-100 income strategy with no stated borrowing leverage (55 mentions)
+8. **[CMVP](CMVP.md)** 🇨🇦 - Hamilton Champions Canadian Dividend Index ETF, 25 equally weighted Canadian dividend growers, without covered calls or stated borrowing (borderline: multi-sector, but 25 holdings) (31 mentions)
 
 Also see **[QQQY (Defiance)](QQQY.md)** 🇺🇸 (Defiance), listed under Sector specific together with Evolve QQQY because both funds share the ticker. Defiance QQQY (U.S.) sells daily put options on the Nasdaq-100. — 杠杆未核实（美国上市，不再跟进）
 
@@ -235,6 +236,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [FMAX.md](FMAX.md)
 - [LMAX.md](LMAX.md)
 - [BKCC.md](BKCC.md)
+- [CMVP.md](CMVP.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
