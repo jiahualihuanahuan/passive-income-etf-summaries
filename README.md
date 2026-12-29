@@ -30,7 +30,8 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 22. **[HHL](HHL.md)** - Harvest Healthcare Leaders Income ETF, 20 large healthcare companies with partial covered calls (251 mentions)
 23. **[QQQI](QQQI.md)** - NEOS Nasdaq-100 covered call ETF, U.S.-listed, rules-based monthly index calls (244 mentions)
 24. **[HHIC](HHIC.md)** - Harvest Canadian High Income Shares ETF, concentrated Canadian stocks with covered calls and 25% leverage (240 mentions)
-25. Additional funds: PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
+25. **[HMAX](HMAX.md)** - Hamilton Canadian Financials Yield Maximizer ETF, at-the-money covered calls with no leverage (237 mentions)
+26. Additional funds: PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
 
 **How the added funds are ranked**: funds added after the original eight are ordered by case-insensitive ticker mention counts across all 867 Passive Income Investing transcripts. Weekly portfolio-update videos repeat holdings and therefore inflate these counts. The original top eight keep their earlier ordering.
 
@@ -70,5 +71,6 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 - [HHL.md](HHL.md)
 - [QQQI.md](QQQI.md)
 - [HHIC.md](HHIC.md)
+- [HMAX.md](HMAX.md)
 
 More summaries can be added as additional transcripts are processed.
