@@ -2,7 +2,7 @@
 
 **Ticker**: HPYG 🇨🇦  
 **Provider**: Harvest Portfolios Group Inc.  
-**Launch**: official inception date June 10, 2026  
+**Launch**: June 10, 2026 per ETF Details and ETF Facts; the fund page header shows July 7, 2026  
 **Focus**: Gold miners and a smaller allocation to physical gold, with calls and puts and monthly distributions  
 **类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
@@ -45,7 +45,7 @@ Official sources, checked December 28, 2026: [Harvest — HPYG](https://harvestp
 |---|---|
 | Full fund name | Harvest Premium Yield Gold ETF |
 | Listing exchange and currency | Toronto Stock Exchange (TSX); CAD |
-| Inception date | June 10, 2026 |
+| Inception date | June 10, 2026 in the ETF Details table of the [Harvest HPYG page](https://harvestportfolios.com/etf/hpyg/) and in the [ETF Facts](https://harvestportfolios.com/wp-content/uploads/fund_facts/HPYG_Fund_Facts_EN.pdf). The INCEPTION DATE field at the top of the same Harvest page shows July 7, 2026, and its performance section says performance cannot be displayed until 2027/07/07, one year after inception. |
 | Management fee / MER | Management fee 0.65%; current MER 官网未列出 |
 | Distribution frequency | Monthly |
 | Latest distribution and yield | $0.14 per unit as shown in key facts on December 24, 2026; yield 官网未列出 |
