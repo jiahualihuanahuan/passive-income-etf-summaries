@@ -88,7 +88,8 @@ Funds focused on a single sector, industry, or asset theme.
 27. **[CBNK](CBNK.md)** 🇨🇦 - Mulvihill Canadian Bank Enhanced Yield ETF, Big Six Canadian banks with about 25% leverage and option writing mainly on the leveraged portion (84 mentions)
 28. **[ZWK](ZWK.md)** 🇨🇦 - BMO Covered Call US Banks ETF, covered calls on a portfolio of U.S. banks (82 mentions)
 29. **[EMAX](EMAX.md)** 🇨🇦 - Hamilton Energy Yield Maximizer ETF, covered calls mainly on U.S. oil and gas producers, without leverage (77 mentions)
-30. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
+30. **[MREL](MREL.md)** 🇨🇦 - Middlefield Real Estate Dividend ETF, actively managed real estate companies without covered calls (74 mentions)
+31. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 
@@ -174,6 +175,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [ZWG.md](ZWG.md)
 - [ZWK.md](ZWK.md)
 - [EMAX.md](EMAX.md)
+- [MREL.md](MREL.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
