@@ -30,8 +30,9 @@ Broad index, multi-asset, or many-company funds, including broad fund-of-funds.
 12. **[SPYI](SPYI.md)** 🇺🇸 - NEOS S&P 500 High Income ETF (118 mentions)
 13. **[CNCL](CNCL.md)** 🇨🇦 - Global X Enhanced S&P/TSX 60 Covered Call ETF, Canadian large-cap index with covered calls and about 25% leverage (borderline: 40.4% financial services) (92 mentions)
 14. **[CNCC](CNCC.md)** 🇨🇦 - Global X S&P/TSX 60 Covered Call ETF, Canadian large-cap index with dynamic covered calls and no leverage (borderline: 40.47% financial services) (84 mentions)
-15. **[HPYT](HPYT.md)** 🇨🇦 - Harvest Premium Yield Treasury ETF, portfolio of longer-dated U.S. Treasury bond ETFs with covered calls on up to 100% and no leverage (borderline: single asset class, long Treasuries) (82 mentions)
-16. **[TSPY](TSPY.md)** 🇺🇸 - TappAlpha S&P 500 Covered Call ETF (76 mentions)
+15. **[ZWG](ZWG.md)** 🇨🇦 - BMO Global High Dividend Covered Call ETF, global dividend stocks with a large U.S. weighting (83 mentions)
+16. **[HPYT](HPYT.md)** 🇨🇦 - Harvest Premium Yield Treasury ETF, portfolio of longer-dated U.S. Treasury bond ETFs with covered calls on up to 100% and no leverage (borderline: single asset class, long Treasuries) (82 mentions)
+17. **[TSPY](TSPY.md)** 🇺🇸 - TappAlpha S&P 500 Covered Call ETF (76 mentions)
 
 ## Concentrated diversified (集中型分散)
 
@@ -168,6 +169,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [CNCC.md](CNCC.md)
 - [CNCL.md](CNCL.md)
 - [QDAY.md](QDAY.md)
+- [ZWG.md](ZWG.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
