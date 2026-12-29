@@ -1,8 +1,24 @@
 # Passive Income Investing ETF Summaries
 
-This repository contains detailed summaries of high-yield and covered call ETFs discussed across the transcripts in the "Passive Income Investing" Google Drive folder. The summaries are derived from the YouTube channel content focused on income-oriented investing, primarily for Canadian investors, covering funds from Hamilton, YieldMax, NEOS, Purpose, Brompton, Harvest, JPMorgan, and others.
+This repository contains detailed summaries of high-yield and covered call ETFs, primarily for Canadian investors, covering funds from Hamilton, YieldMax, NEOS, Purpose, Brompton, Harvest, JPMorgan, and others.
 
 The channel emphasizes total return (income + capital appreciation), NAV stability, distribution sustainability, leverage strategies (often 25%), and comparisons to pure index ETFs like the S&P 500 or TSX.
+
+## 文件格式 / File Format
+
+内容整理自 Passive Income Investing 频道的视频，部分来自赞助视频或发行人访谈。文件以中文为主，开头为基金标题和基本信息，包括类别行。
+
+每个文件的结构如下：
+
+1. **一句话概述**
+2. **基金经理如何管理**：投资策略、期权、杠杆、选股与再平衡、派息政策等。
+3. **优点**
+4. **缺点 / 风险**
+5. **视频内容总结**：市场表现、派息变化、基金比较、主持人和嘉宾的观点，以及历史变化。
+6. **官网核实 / Official-site fact check**：官方数据、链接和日期。
+7. **持仓 / Holdings（截至日期）**
+
+文件末尾注明「信息整理，不是买卖建议」。
 
 ## Funds by Category
 
@@ -158,7 +174,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - **Portfolio Role**: Core income generators for passive income, complementary to growth holdings, with monthly or weekly payouts.
 - **Risks**: Concentration in tech/single stocks for some, leverage amplifies downside, options strategies underperform in strong bull markets.
 
-**Disclaimer**: These summaries are educational extractions from public transcripts. Not financial advice. Always verify with official fund documents, prospectus, and consult a qualified advisor. Data is as discussed in the videos (circa 2021-2025).
+**Disclaimer**: These summaries are educational compilations from videos on the Passive Income Investing channel. Not financial advice. Always verify with official fund documents, prospectus, and consult a qualified advisor. Data is as discussed in the videos (circa 2021-2025).
 
 > 信息整理，不是买卖建议
 
