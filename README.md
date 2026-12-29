@@ -73,8 +73,9 @@ Funds focused on a single sector, industry, or asset theme.
 17. **[UMAX](UMAX.md)** 🇨🇦 - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
 18. **[CMCL](CMCL.md)** 🇨🇦 - Global X Enhanced All-In-One Commodity Producers Equity Covered Call ETF, commodity-producer covered call ETFs across oil and gas, gold, copper, silver, lithium, natural gas and uranium with about 25% leverage (borderline: multi-commodity theme) (129 mentions)
 19. **[CGXF](CGXF.md)** 🇨🇦 - CI Gold+ Giants Covered Call ETF, equal-weighted large gold and precious-metals companies with covered calls (124 mentions)
-20. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
-21. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
+20. **[BKCL](BKCL.md)** 🇨🇦 - Global X Enhanced Equal Weight Canadian Banks Covered Call ETF, six major Canadian banks with covered calls and approximately 25% leverage (114 mentions)
+21. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
+22. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 
@@ -146,6 +147,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [ZWB.md](ZWB.md)
 - [CMCL.md](CMCL.md)
 - [CGXF.md](CGXF.md)
+- [BKCL.md](BKCL.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
