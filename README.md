@@ -71,6 +71,7 @@ Concentrated diversified funds whose official site or ETF Facts states fund-leve
 8. **[USHI](USHI.md)** 🇨🇦 - Ninepoint Enhanced U.S. Equity HighShares ETF, about 25 large-cap U.S. stocks with covered calls, more S&P 500-like than Nasdaq-like — leverage up to 33%, [Ninepoint USHI fund page](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/) (64 mentions)
 9. **[PAYU](PAYU-PAYI.md)** 🇨🇦 - Brompton U.S. Equity HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYU fund page](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) (57 mentions)
 10. **[YMAG](YMAG.md)** 🇨🇦 - Purpose Tech Innovators Yield Shares ETF, Canadian-listed technology and innovation basket with covered calls (separate from the U.S. YieldMax fund with the same ticker) — leverage up to 25%, [Purpose YMAG fund page](https://www.purposeinvest.com/funds/tech-innovators-yield-shares-purpose-etf) (52 mentions)
+11. **[PAYG](PAYG.md)** 🇨🇦 - Brompton Global Equity HighPay ETF, about 20 leading global companies with covered calls and semi-monthly distributions (borderline: global and multi-sector, but concentrated in about 20 stocks) — leverage ~25% of NAV, [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/) (50 mentions)
 
 ## Sector specific (行业型)
 
@@ -221,6 +222,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [QQCI.md](QQCI.md)
 - [ZWT.md](ZWT.md)
 - [BCCC.md](BCCC.md)
+- [PAYG.md](PAYG.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
