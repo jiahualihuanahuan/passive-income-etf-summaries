@@ -77,8 +77,9 @@ Funds focused on a single sector, industry, or asset theme.
 20. **[BKCL](BKCL.md)** 🇨🇦 - Global X Enhanced Equal Weight Canadian Banks Covered Call ETF, six major Canadian banks with covered calls and approximately 25% leverage (114 mentions)
 21. **[HUTL](HUTL.md)** 🇨🇦 - Harvest Utilities Leaders Income ETF, 30 equal-weighted global utilities, telecom and pipeline companies with covered calls (105 mentions)
 22. **[ETHY](ETHY.md)** 🇨🇦 - Purpose Ether Yield ETF, Ether exposure through Purpose Ether ETFs with covered calls and leverage up to 25% (99 mentions)
-23. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
-24. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
+23. **[GLCL](GLCL.md)** 🇨🇦 - Global X Enhanced Gold Producer Equity Covered Call ETF, leveraged gold producer covered calls through GLCC (96 mentions)
+24. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
+25. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 
@@ -154,6 +155,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [HUTL.md](HUTL.md)
 - [HPYT.md](HPYT.md)
 - [ETHY.md](ETHY.md)
+- [GLCL.md](GLCL.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
