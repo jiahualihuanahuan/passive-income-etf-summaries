@@ -65,7 +65,7 @@ Official sources, checked December 28, 2026: [Harvest ETFs — HUTL](https://har
 
 ### Disagreements between the videos and the official site
 
-- **Distribution stability**: in January 2024, Adrian said HUTL had never changed its monthly distribution. Harvest's history shows the distribution later increased to $0.1216 from the August 2024 distribution and to **$0.13** from the January 2026 distribution. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:11:09], [00:11:16]
+- **Distribution stability**: in January 2024, Adrian said HUTL had never changed its monthly distribution. Harvest's history shows the distribution later increased to $0.1216 from the July 2024 distribution and to **$0.13** from the January 2026 distribution. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:11:09], [00:11:16]
 - **Yield**: the video cited 8.36% as of January 2024; Harvest lists a current yield of **7.88%** as at December 24, 2026. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:06:38], [00:06:45]
 - **Name**: the videos used the former name, Harvest Equal Weight Global Utilities Income ETF; Harvest now calls it Harvest Utilities Leaders Income ETF. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:06:13]
 - **Holdings**: Brookfield Renewable and Telus, named in the 2024 review, are not among the 30 equity holdings listed by Harvest as at November 30, 2026. — *"Utilities Stocks Undervalued? Defensive Sector, Stable Income: Harvest HUTL & HUTE ETFs 10%+ Yield?!"* [00:08:21], [00:08:37]
