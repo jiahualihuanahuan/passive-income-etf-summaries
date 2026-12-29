@@ -14,7 +14,7 @@
 - Leverage sits at the underlying level: Harvest said overall leverage is approximately 25%, coming from underlying holdings that each have between 23%, 24% and 25% leverage; the figure can drift above 125% exposure when the underlying moves. — *"HHIS & MSTE Total Return Performance Review (HHIS & MSTE Holders Should Watch This)"* [00:09:22], [00:09:45]
 - Covered calls: maximum write level is 50% of the portfolio, but Adrian says actual coverage is typically in the mid-30s (roughly 33–35%, up to about 40%), with calls possibly slightly out of the money. — *"HHIS: Can you Hold it FOREVER?"* [00:13:05], [00:13:32], [00:14:19]. In the comparison with BIGY he says HHIS coverage "could go up to 50 but it's typically 33 to low 40s" and is more actively managed. — *"HHIS vs BIGY: Highest Income Covered Call ETFs in Canada | 30%+ Yield"* [00:17:09]
 - At launch, Harvest's CEO described the call strategy for the new High Income Shares as covered calls on a maximum of 50% of the portfolio, typically 1–4% out of the money. — *"Harvest Launches 5 NEW High Income Shares including \"All in One\" HHIS + MicroStrategy! MSTY"* [00:04:08]
-- **Management fee**: 0.40% (40 basis points). There is no extra fee on the top fund; it flows through the underlying funds, which are each 0.40%. MER is higher because it includes leverage costs, which depend on interest rates. — *"HHIS: How RISKY is it? Dividend Sustainable? Complete Breakdown"* [00:01:14]; *"Harvest Launches 5 NEW High Income Shares including \"All in One\" HHIS + MicroStrategy! MSTY"* [00:18:57], [00:19:21]; *"HHIS: Can you Hold it FOREVER?"* [00:04:49], [00:05:18]
+- **Management fee**: 0.40% (40 basis points). There is no extra fee on the top fund; （⚠️ 官网显示 HHIS 本身管理费 0.00%，底层 ETF 各 0.40%，见下方核实） it flows through the underlying funds, which are each 0.40%. MER is higher because it includes leverage costs, which depend on interest rates. — *"HHIS: How RISKY is it? Dividend Sustainable? Complete Breakdown"* [00:01:14]; *"Harvest Launches 5 NEW High Income Shares including \"All in One\" HHIS + MicroStrategy! MSTY"* [00:18:57], [00:19:21]; *"HHIS: Can you Hold it FOREVER?"* [00:04:49], [00:05:18]
 - **Currency**: traded and paid in CAD but **not hedged** to the Canadian dollar. A weaker CAD / stronger USD helps; a stronger CAD hurts. HHIS.U is the USD version. — *"HHIS: Can you Hold it FOREVER?"* [00:06:51]; *"Harvest Launches 5 NEW High Income Shares including \"All in One\" HHIS + MicroStrategy! MSTY"* [00:03:19]; *"Harvest High Income Shares September 2025 Update: 4 NEW ETFs + HHIS Changes Coming!"* [00:02:35]
 - **Distributions**: monthly. — *"HHIS: Can you Hold it FOREVER?"* [00:06:24]
 
@@ -74,6 +74,62 @@
 - "HHIS & MSTE Total Return Performance Review (HHIS & MSTE Holders Should Watch This)"
 - "MSTE Shutting Down!? | HPYG Gold Income ETF | SpaceX in HHIS! Distribution Sustainable? Harvest Q&A"
 - "HHIS: Can you Hold it FOREVER?"
+
+## 官网核实 / Official-site fact check (as of 2026-12-28)
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Harvest Diversified High Income Shares ETF | [Harvest HHIS](https://harvestportfolios.com/high-income-shares/hhis/) |
+| 发行商 / Provider | Harvest ETFs (Harvest Portfolios Group Inc.) | [Harvest HHIS](https://harvestportfolios.com/high-income-shares/hhis/) |
+| 交易所 / 货币 / Exchange & currency | TSX，CAD，CAD-Unhedged（另有 HHIS.U，USD） | [Harvest HHIS](https://harvestportfolios.com/high-income-shares/hhis/) |
+| 成立日期 / Inception | 2025/01/16 | [Harvest HHIS](https://harvestportfolios.com/high-income-shares/hhis/) |
+| 管理费 / MER | HHIS 本身管理费 0.00%（底层 ETF 收取管理费，底层各 0.40%）；MER 1.72%（High Income Shares MERs，截至 June 30, 2026）；ETF Facts（May 27, 2026）列 MER 1.85% | [HHIS MERs](https://harvestportfolios.com/wp-content/uploads/hhis/pdf/mers/HHIS_MERs.pdf)；[HHIS ETF Facts](https://harvestportfolios.com/wp-content/uploads/hhis/pdf/fund-facts/en/hhis_ff.pdf) |
+| 派息频率 / Distribution frequency | Monthly（官网标注 Monthly Variable） | [Harvest HHIS](https://harvestportfolios.com/high-income-shares/hhis/) |
+| 最新派息与收益率 / Latest distribution & yield | $0.27 / 月（除息日 2026/11/30）；Current Yield 31.36%（Fund Details 截至 2026/12/24） | [Harvest HHIS](https://harvestportfolios.com/high-income-shares/hhis/) |
+| 资产规模 / AUM | $2,398.33M（截至 2026/12/24） | [Harvest HHIS](https://harvestportfolios.com/high-income-shares/hhis/) |
+| 杠杆 / Leverage | 底层单股 ETF 使用适度杠杆，整体杠杆敞口约 25% | [Harvest HHIS](https://harvestportfolios.com/high-income-shares/hhis/) |
+| 策略 / Strategy | 持有一组 Harvest 单股 ETF，这些底层 ETF 采用备兑策略并使用适度杠杆，追求高额每月收入和增长潜力。 | [Harvest HHIS](https://harvestportfolios.com/high-income-shares/hhis/) |
+
+### 持仓 / Holdings (as of 2026-11-30)
+
+全部持仓（基金中的基金）：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight |
+|---|---|---|
+| AMHE | Harvest Amazon Enhanced High Income Shares ETF | 7.30% |
+| LLHE | Harvest Eli Lilly Enhanced High Income Shares ETF | 7.24% |
+| APLE | Harvest Apple Enhanced High Income Shares ETF | 7.03% |
+| MSHE | Harvest Microsoft Enhanced High Income Shares ETF | 6.92% |
+| TSLY | Harvest Tesla Enhanced High Income Shares ETF | 6.77% |
+| COSY | Harvest Costco Enhanced High Income Shares ETF | 6.43% |
+| GOGY | Harvest Alphabet Enhanced High Income Shares ETF | 6.42% |
+| CRWY | Harvest CrowdStrike Enhanced High Income Shares ETF | 6.16% |
+| AVGY | Harvest Broadcom Enhanced High Income Shares ETF | 5.95% |
+| NVHE | Harvest NVIDIA Enhanced High Income Shares ETF | 5.87% |
+| PLTE | Harvest Palantir Enhanced High Income Shares ETF | 5.84% |
+| METE | Harvest Meta Enhanced High Income Shares ETF | 5.57% |
+| SPXE | Harvest SpaceX Enhanced High Income Shares ETF | 5.28% |
+| AMDY | Harvest AMD Enhanced High Income Shares ETF | 4.75% |
+| SOFY | Harvest SoFi Enhanced High Income Shares ETF | 2.88% |
+| HODY | Harvest Robinhood Enhanced High Income Shares ETF | 2.76% |
+| RDDY | Harvest Reddit Enhanced High Income Shares ETF | 2.05% |
+| CNYE | Harvest Coinbase Enhanced High Income Shares ETF | 1.83% |
+| MSTE | Harvest Strategy Inc. Enhanced High Income Shares ETF | 1.70% |
+| ANTE | Harvest Anthropic Enhanced High Income Shares ETF | 1.26% |
+| — | Cash and other assets and liabilities | (0.03)% |
+
+- 期权头寸 / Option positions：备兑期权和杠杆在底层单股 ETF 内，HHIS 持仓表未列出期权行权价或到期日。
+- 来源 / Source：[Harvest HHIS](https://harvestportfolios.com/high-income-shares/hhis/) 及官网持仓文件 [HHIS.xlsx](https://harvestportfolios.com/wp-content/uploads/monthly_perf/holdings/HHIS.xlsx)，截至 2026/11/30。
+
+### 与视频说法对比 / Discrepancies
+
+- ✅ **成立日期**：官网 2025/01/16，与文件“January 2025”一致。
+- ⚠️ **管理费**：文件写管理费 0.40%，并说顶层基金没有额外费用。官网 Fund Details 显示 HHIS 本身管理费 **0.00%**；底层单股 ETF 管理费各为 0.40%。MER 为 1.72%（截至 June 30, 2026）。
+- ✅ **不对冲**：官网 CAD-Unhedged。
+- ✅ **每月派息**；最新 $0.27，与文件“27¢”一致。
+- ✅ **约 25% 杠杆**：官网写底层 ETF 的适度杠杆使整体杠杆敞口约 25%。
+- ✅ **20 只持仓**：官网截至 2026/11/30 持有 20 只 Harvest 单股 ETF，含 SpaceX（5.28%）和 Anthropic（1.26%），没有 Netflix。
+- ⚠️ **权重**：当前权重从 7.30% 到 1.26%，与文件后期“非等权”的描述一致；成立时的等权说法只适用于早期。
 
 Figures are as stated in the videos and may be out of date. Verify with Harvest's official fund documents.
 

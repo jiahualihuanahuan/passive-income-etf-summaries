@@ -43,7 +43,7 @@
 - **Distributions rose twice**: from 16 cents initially to 18 cents, then to 20 cents. The increase from 18 to 20 cents was reported in April 2026. Harvest said rising share prices were the primary driver, with somewhat higher volatility also helping. — *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:03:08], [00:04:45]; *"HHIC Increases Dividend MSTE & HHIS HOLD FIRM! | Harvest High Income Shares Update April 2026"* [00:06:36]
 - The same April 2026 video reported that HHIS and MSTE held their distributions unchanged. — *"HHIC Increases Dividend MSTE & HHIS HOLD FIRM! | Harvest High Income Shares Update April 2026"* [00:08:43], [00:09:14]
 - **Description shifted**: at launch Harvest emphasized that HHIC was diversified and different from HHIS. At the one-year review it said the premise was to focus more on growth in the Canadian market with a relatively concentrated portfolio, and Adrian called HHIC a more concentrated, higher-torque portfolio. — *"HHIS ETF Questions Answered + Canadian High Income Shares Launch HHIC | Q&A w⧸Harvest ETFs"* [00:01:30]; *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:02:03], [00:10:59]
-- After one year the fund still held 10 stocks; Harvest described a target range of 10 to 15 and said it was watching candidates that could add growth and diversification. — *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:08:29], [00:09:59]
+- After one year the fund still held 10 stocks; （⚠️ 官网截至 2026/11/30 持有 15 只股票，见下方核实） Harvest described a target range of 10 to 15 and said it was watching candidates that could add growth and diversification. — *"NEW Harvest ＂All in One＂ ETF HONE Announced! | HHIC 1 Year Performance Review"* [00:08:29], [00:09:59]
 - HONE later became available as a global combination including HHIC. — *"Harvest High Income Shares ＂All in One＂ ETF HONE Review: High Yield% & Global Diversification"* [00:01:13]
 
 ## Risks
@@ -66,6 +66,58 @@
 - "The PII Magnificent 10: CORE Foundational Income ETFs to BUY & HOLD Forever in 2026"
 - "Harvest High Income Shares August 2025 Update: HHIC Dividend Revealed! MSTE & LLHE Reductions"
 - "HHIC Increases Dividend MSTE & HHIS HOLD FIRM! | Harvest High Income Shares Update April 2026"
+
+## 官网核实 / Official-site fact check (as of 2026-12-28)
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Harvest Canadian High Income Shares ETF | [Harvest HHIC](https://harvestportfolios.com/high-income-shares/hhic/) |
+| 发行商 / Provider | Harvest ETFs (Harvest Portfolios Group Inc.) | [Harvest HHIC](https://harvestportfolios.com/high-income-shares/hhic/) |
+| 交易所 / 货币 / Exchange & currency | TSX，CAD | [Harvest HHIC](https://harvestportfolios.com/high-income-shares/hhic/) |
+| 成立日期 / Inception | 2025/08/21 | [Harvest HHIC](https://harvestportfolios.com/high-income-shares/hhic/) |
+| 管理费 / MER | 管理费 0.40%；MER 1.38%（High Income Shares MERs，截至 June 30, 2026）；ETF Facts（August 14, 2026）列 MER 1.45% | [HHIS MERs](https://harvestportfolios.com/wp-content/uploads/hhis/pdf/mers/HHIS_MERs.pdf)；[HHIC ETF Facts](https://harvestportfolios.com/wp-content/uploads/hhis/pdf/fund-facts/en/hhic_ff.pdf) |
+| 派息频率 / Distribution frequency | Monthly（官网标注 Monthly Variable） | [Harvest HHIC](https://harvestportfolios.com/high-income-shares/hhic/) |
+| 最新派息与收益率 / Latest distribution & yield | $0.20 / 月（除息日 2026/11/30）；Current Yield 18.79%（截至 2026/12/24） | [Harvest HHIC](https://harvestportfolios.com/high-income-shares/hhic/) |
+| 资产规模 / AUM | $323.31M（截至 2026/12/24） | [Harvest HHIC](https://harvestportfolios.com/high-income-shares/hhic/) |
+| 杠杆 / Leverage | 适度杠杆，整体杠杆敞口约 25% | [Harvest HHIC](https://harvestportfolios.com/high-income-shares/hhic/) |
+| 策略 / Strategy | 直接持有一组 TSX 上市股票，采用主动备兑策略并使用约 25% 杠杆，追求高额每月收入和增长潜力。 | [Harvest HHIC](https://harvestportfolios.com/high-income-shares/hhic/) |
+
+### 持仓 / Holdings (as of 2026-11-30)
+
+全部持仓：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight |
+|---|---|---|
+| TD | The Toronto-Dominion Bank | 15.00% |
+| RY | Royal Bank of Canada | 14.86% |
+| SHOP | Shopify Inc. | 10.18% |
+| BN | Brookfield Corporation | 9.85% |
+| AEM | Agnico Eagle Mines Limited | 9.70% |
+| LUN | Lundin Mining Corporation | 8.11% |
+| CNQ | Canadian Natural Resources Limited | 7.77% |
+| CCO | Cameco Corporation | 7.23% |
+| NTR | Nutrien Ltd. | 7.06% |
+| ENB | Enbridge Inc. | 6.92% |
+| SU | Suncor Energy Inc. | 6.87% |
+| ATD | Alimentation Couche-Tard Inc. | 6.79% |
+| T | TELUS Corporation | 5.82% |
+| CLS | Celestica Inc. | 5.18% |
+| BCE | BCE Inc. | 4.78% |
+| — | Written Options | (1.54)% |
+| — | Cash and other assets and liabilities | (24.57)% |
+
+- 期权头寸 / Option positions：卖出期权合计 (1.54)%；官网持仓表未列出各期权的行权价和到期日。
+- 现金与杠杆 / Cash & leverage：现金及其他资产/负债 (24.57)%，与约 25% 杠杆一致。
+- 来源 / Source：[Harvest HHIC](https://harvestportfolios.com/high-income-shares/hhic/) 及官网持仓文件 [HHIC.xlsx](https://harvestportfolios.com/wp-content/uploads/monthly_perf/holdings/HHIC.xlsx)，截至 2026/11/30。
+
+### 与视频说法对比 / Discrepancies
+
+- ✅ **成立日期**：官网 2025/08/21，与文件“August 2025”一致。
+- ✅ **管理费 40 个基点**：官网 0.40%；MER 1.38%（截至 June 30, 2026）。
+- ✅ **约 25% 杠杆**。
+- ✅ **直接持股**：官网写持有 TSX 上市股票组合。
+- ⚠️ **持仓数量**：文件说一年后仍持有 10 只股票；官网截至 2026/11/30 持有 **15** 只股票。
+- ✅ **派息 20 美分**：官网最新 $0.20。
 
 Figures are as stated in the videos and may be out of date. Verify with Harvest's official fund documents.
 

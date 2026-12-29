@@ -73,6 +73,64 @@
 - "Top 3 HEALTHCARE Covered Call ETFs. Analyzed & Compared |HIGH Passive Income|SAFE 9% Dividend Yield!"
 - "HDIF: Harvest Diversified Monthly Income ETF Review | 8.5%+ Yield “All in One” Covered Call Solution"
 
+## 官网核实 / Official-site fact check (as of 2026-12-28)
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Harvest Healthcare Leaders Income ETF | [Harvest HHL](https://harvestportfolios.com/etf/hhl/) |
+| 发行商 / Provider | Harvest ETFs (Harvest Portfolios Group Inc.) | [Harvest HHL](https://harvestportfolios.com/etf/hhl/) |
+| 交易所 / 货币 / Exchange & currency | TSX；HHL（CAD，Hedged）、HHL.B（CAD，Unhedged）、HHL.U（USD） | [Harvest HHL](https://harvestportfolios.com/etf/hhl/) |
+| 成立日期 / Inception | Class A 2014/12/18；Class B 2020/03/12；Class U 2017/02/09 | [Harvest HHL](https://harvestportfolios.com/etf/hhl/) |
+| 管理费 / MER | 管理费 0.85%；MER 0.97%（Harvest ETFs MERs，截至 June 30, 2026） | [Harvest ETFs MERs](https://harvestportfolios.com/wp-content/uploads/mers/Harvest_ETFs_MERs.pdf) |
+| 派息频率 / Distribution frequency | Monthly | [Harvest HHL](https://harvestportfolios.com/etf/hhl/) |
+| 最新派息与收益率 / Latest distribution & yield | $0.0600（除息日 2026/11/30）；Current Yield 9.46%（HHL，截至 2026/12/24） | [Harvest HHL](https://harvestportfolios.com/etf/hhl/) |
+| 资产规模 / AUM | $2,163.77M（HHL，截至 2026/12/24） | [Harvest HHL](https://harvestportfolios.com/etf/hhl/) |
+| 杠杆 / Leverage | 官网未列出（HHL 本身未标注杠杆；杠杆版本为 HHLE） | [Harvest HHL](https://harvestportfolios.com/etf/hhl/) |
+| 策略 / Strategy | 等权持有 20 家大型全球医疗保健公司，采用主动备兑策略以提高每月派息。 | [Harvest HHL](https://harvestportfolios.com/etf/hhl/) |
+
+### 持仓 / Holdings (as of 2026-11-30)
+
+全部持仓：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight |
+|---|---|---|
+| SYK | Stryker Corporation | 5.64% |
+| BSX | Boston Scientific Corporation | 5.28% |
+| BMY | Bristol-Myers Squibb Company | 5.26% |
+| A | Agilent Technologies, Inc. | 5.22% |
+| ABT | Abbott Laboratories | 5.20% |
+| AZN | AstraZeneca PLC | 5.20% |
+| LLY | Eli Lilly and Company | 5.11% |
+| ABBV | AbbVie Inc. | 4.99% |
+| DHR | Danaher Corporation | 4.99% |
+| TMO | Thermo Fisher Scientific Inc. | 4.97% |
+| MDT | Medtronic PLC | 4.95% |
+| JNJ | Johnson & Johnson | 4.94% |
+| MRK | Merck & Co., Inc. | 4.91% |
+| ISRG | Intuitive Surgical, Inc. | 4.89% |
+| UNH | UnitedHealth Group Incorporated | 4.86% |
+| NVS | Novartis AG | 4.78% |
+| VRTX | Vertex Pharmaceuticals Incorporated | 4.75% |
+| ELV | Elevance Health, Inc. | 4.66% |
+| REGN | Regeneron Pharmaceuticals, Inc. | 4.48% |
+| AMGN | Amgen Inc. | 3.71% |
+| — | Cash and other assets and liabilities | 3.15% |
+| TBIL | Harvest Canadian T-Bill ETF | 0.41% |
+| — | Written Options | (0.71)% |
+| — | Foreign currency forwards | (1.65)% |
+
+- 期权头寸 / Option positions：卖出期权合计 (0.71)%；官网持仓表未列出各期权的行权价和到期日。
+- 来源 / Source：[Harvest HHL](https://harvestportfolios.com/etf/hhl/)，持仓截至 2026/11/30。
+
+### 与视频说法对比 / Discrepancies
+
+- ✅ **20 家医疗保健公司**：官网 Number of Equity Securities: 20。
+- ✅ **管理费 0.85%**：官网 0.85%；MER 0.97%（截至 June 30, 2026）。
+- ✅ **派息 6 美分**：官网最新 $0.0600。
+- ✅ **Pfizer 已被替换**：官网持仓含 Agilent Technologies（5.22%），没有 Pfizer。
+- ⚠️ **资产规模**：文件提到约 $1.7 billion（2026 年 4 月估计）；官网 HHL 净资产 $2,163.77M（截至 2026/12/24）。
+- ✅ **对冲**：官网 HHL 为 CAD hedged，HHL.B 为 unhedged。
+
 Figures are as stated in the videos and may be out of date. Verify with Harvest's official fund documents.
 
 信息整理，不是买卖建议

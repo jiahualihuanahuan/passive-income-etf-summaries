@@ -52,7 +52,7 @@ Note: the one-year review video was sponsored by Harvest Portfolios Group, as Ad
 - **After about one year** (key facts dated March 8, 2023): yield 10.50% at a market price of 8.09, assets about $285 million, distributions a little over seven cents a month. Adrian said the yield was higher because the price was lower than at launch. — *"HDIF: Harvest Diversified Monthly Income ETF - 1 Year Review | 10%+ Dividend Yield - Beat Inflation!"* [00:02:34], [00:02:42], [00:02:48], [00:03:09], [00:03:33], [00:03:39]
 - **Holdings grew** from five ETFs at launch to six by the one-year review, and later videos mention travel, industrials, REITs, HHIH and HPYG (see holdings). — sources above
 - **Later size and yield**: over $300 million, with a yield of over 10%; HDIF at 10.5% versus about an 8% target yield for HRIF. — *"NEW Travel & “All In One” Harvest Covered Call ETFs: TRVI & HRIF + U.S. Banks & ROC Discussed w/CEO"* [00:05:25], [00:05:33], [00:06:26]
-- **Distribution increase**: from $0.0741 to $0.09. In the January 2026 update Adrian said it was going to 9 cents a month, with a yield "just under 12", after sitting at the high 9s to 10%. — *"The Four Defensemen of PII: Top 4 Covered Call Income + Defense ETFs of ALL TIME?"* [00:13:11], [00:13:17]; *"Harvest High Income Shares January 2026 Update + Multiple  Distribution Increases! (HDIF, HTA etc.)"* [00:04:28], [00:04:30], [00:04:33], [00:04:35]
+- **Distribution increase**: from $0.0741 to $0.09. In the January 2026 update Adrian said it was going to 9 cents a month, with a yield "just under 12", after sitting at the high 9s to 10%. （⚠️ 官网显示 2026/11/30 除息起派息升至 $0.1000，见下方核实） — *"The Four Defensemen of PII: Top 4 Covered Call Income + Defense ETFs of ALL TIME?"* [00:13:11], [00:13:17]; *"Harvest High Income Shares January 2026 Update + Multiple  Distribution Increases! (HDIF, HTA etc.)"* [00:04:28], [00:04:30], [00:04:33], [00:04:35]
 - In that later video the yield was "approximately just under 12%", from $0.09 a month on a price of about $9.06. — *"The Four Defensemen of PII: Top 4 Covered Call Income + Defense ETFs of ALL TIME?"* [00:13:36], [00:13:42]
 
 ## Risks
@@ -73,6 +73,53 @@ Note: the one-year review video was sponsored by Harvest Portfolios Group, as Ad
 - "The Four Defensemen of PII: Top 4 Covered Call Income + Defense ETFs of ALL TIME?"
 - "Top High Yield Covered Call Income ETFs Canada Monthly Update: August 2026 - Ep.76"
 - "Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72" (caption ambiguous between HDIF and HDIV)
+
+## 官网核实 / Official-site fact check (as of 2026-12-28)
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Harvest Diversified Monthly Income ETF | [Harvest HDIF](https://harvestportfolios.com/etf/hdif/) |
+| 发行商 / Provider | Harvest ETFs (Harvest Portfolios Group Inc.) | [Harvest HDIF](https://harvestportfolios.com/etf/hdif/) |
+| 交易所 / 货币 / Exchange & currency | TSX，CAD，CAD-Hedged（底层 A 类 ETF） | [Harvest HDIF](https://harvestportfolios.com/etf/hdif/) |
+| 成立日期 / Inception | 2022/02/16 | [Harvest HDIF](https://harvestportfolios.com/etf/hdif/) |
+| 管理费 / MER | 管理费 0%（另付底层 ETF 费用）；MER 1.82%（Harvest ETFs MERs，截至 June 30, 2026）；ETF Facts（January 8, 2026）列 MER 2.08% | [Harvest ETFs MERs](https://harvestportfolios.com/wp-content/uploads/mers/Harvest_ETFs_MERs.pdf)；[HDIF ETF Facts](https://harvestportfolios.com/wp-content/uploads/fund_facts/HDIF_Fund_Facts_EN.pdf) |
+| 派息频率 / Distribution frequency | Monthly | [Harvest HDIF](https://harvestportfolios.com/etf/hdif/) |
+| 最新派息与收益率 / Latest distribution & yield | $0.1000（除息日 2026/11/30）；Current Yield 13.19%（截至 2026/12/24） | [Harvest HDIF](https://harvestportfolios.com/etf/hdif/) |
+| 资产规模 / AUM | $566.73M（截至 2026/12/24） | [Harvest HDIF](https://harvestportfolios.com/etf/hdif/) |
+| 杠杆 / Leverage | 适度杠杆，约 1.25 倍 | [Harvest HDIF](https://harvestportfolios.com/etf/hdif/) |
+| 策略 / Strategy | 持有一组 Harvest ETF，多行业、大型全球公司；在底层组合所持股票的最多 33% 上采用主动备兑策略；至少每季度重构和再平衡。 | [Harvest HDIF](https://harvestportfolios.com/etf/hdif/) |
+
+### 持仓 / Holdings (as of 2026-11-30)
+
+全部持仓（基金中的基金）：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight |
+|---|---|---|
+| HBF | Harvest US Equity Leaders Income ETF | 22.78% |
+| HTA | Harvest Tech Leaders Income ETF | 21.70% |
+| HLIF | Harvest Canadian Dividend Leaders Income ETF | 14.69% |
+| HHL | Harvest Healthcare Leaders Income ETF | 14.35% |
+| HHIH | Harvest High Income Equity Shares ETF | 12.56% |
+| HUTL | Harvest Utilities Leaders Income ETF | 10.59% |
+| TRVI | Harvest Travel & Leisure Income ETF | 8.78% |
+| HIND | Harvest Industrial Leaders Income ETF | 8.37% |
+| HUBL | Harvest US Bank Leaders Income ETF | 7.75% |
+| HPYG | Harvest Premium Yield Gold ETF | 4.59% |
+| — | Cash and other assets and liabilities | (26.15)% |
+
+- 期权头寸 / Option positions：备兑期权由底层 ETF 卖出；HDIF 持仓表未列出期权行权价或到期日。
+- 现金与杠杆 / Cash & leverage：现金及其他资产/负债 (26.15)%，与约 1.25 倍杠杆一致。
+- 来源 / Source：[Harvest HDIF](https://harvestportfolios.com/etf/hdif/) 及官网持仓文件 [HDIF.xlsx](https://harvestportfolios.com/wp-content/uploads/monthly_perf/holdings/HDIF.xlsx)，截至 2026/11/30。
+
+### 与视频说法对比 / Discrepancies
+
+- ✅ **顶层零管理费**：官网 Zero Management Fee（另付底层 ETF 费用）。
+- ⚠️ **MER**：文件引用一年后 MER 1.58%；官网最新 MER 为 **1.82%**（截至 June 30, 2026），ETF Facts（January 8, 2026）为 2.08%。
+- ✅ **约 1.25 倍杠杆**。
+- ✅ **备兑最多 33%**：官网写在底层组合所持股票的最多 33% 上采用主动备兑。
+- ✅ **CAD 对冲**：官网 CAD-Hedged。
+- ✅ **持仓含 HHIH 和 HPYG**：官网 HHIH 12.56%，HPYG 4.59%。官网截至 2026/11/30 没有 REIT ETF（HGR）。
+- ⚠️ **派息**：文件最新提到 $0.09；官网 2026 年 1–10 月除息为 $0.0900，**2026/11/30 除息起升至 $0.1000**。
 
 Figures are as stated in the videos and may be out of date. Verify with Harvest's official fund documents.
 
