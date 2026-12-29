@@ -106,6 +106,7 @@ Concentrated diversified funds whose official site or ETF Facts states fund-leve
 10. **[PAYU](PAYU-PAYI.md)** 🇨🇦 - Brompton U.S. Equity HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYU fund page](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) (57 mentions)
 11. **[YMAG](YMAG.md)** 🇨🇦 - Purpose Tech Innovators Yield Shares ETF, Canadian-listed technology and innovation basket with covered calls (separate from the U.S. YieldMax fund with the same ticker) — leverage up to 25%, [Purpose YMAG fund page](https://www.purposeinvest.com/funds/tech-innovators-yield-shares-purpose-etf) (52 mentions)
 12. **[PAYG](PAYG.md)** 🇨🇦 - Brompton Global Equity HighPay ETF, about 20 leading global companies with covered calls and semi-monthly distributions (borderline: global and multi-sector, but concentrated in about 20 stocks) — leverage ~25% of NAV, [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/) (50 mentions)
+13. **[HPYE](HPYE.md)** 🇨🇦 - Harvest Premium Yield Enhanced ETF, 20 large-cap U.S. blue chips with calls and puts and twice-monthly distributions — moderate leverage, [Harvest HPYE fund page](https://harvestportfolios.com/etf/hpye/) (13 mentions)
 
 ## Sector specific (行业型)
 
@@ -163,6 +164,7 @@ Sector-specific funds whose official site or ETF Facts states fund-level borrowi
 16. **[HUTE](HUTE.md)** 🇨🇦 - Harvest Utilities Leaders Enhanced Income ETF, leveraged global utilities covered call fund holding HUTL — leverage 约 25%, [Harvest HUTE fund page](https://harvestportfolios.com/etf/hute/) (60 mentions)
 17. **[BCCL](BCCL.md)** 🇨🇦 - Global X Enhanced Bitcoin Covered Call ETF, leveraged Bitcoin exposure through BCCC with semi-monthly distributions — leverage 约 25% (1.25x), [Global X BCCL fund page](https://www.globalx.ca/product/bccl) (55 mentions)
 18. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYI fund page](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) (23 mentions)
+19. **[HPYB](HPYB.md)** 🇨🇦 - Harvest Premium Yield Canadian Bank ETF, Big Six Canadian banks with calls and puts and twice-monthly distributions — moderate leverage, [Harvest HPYB fund page](https://harvestportfolios.com/etf/hpyb/) (14 mentions)
 
 ## Multi-asset (多资产)
 
@@ -318,6 +320,8 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [HVOI.md](HVOI.md)
 - [CNDX.md](CNDX.md)
 - [EQLI.md](EQLI.md)
+- [HPYB.md](HPYB.md)
+- [HPYE.md](HPYE.md)
 - [GRCC.md](GRCC.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
