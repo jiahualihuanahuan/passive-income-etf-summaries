@@ -42,7 +42,7 @@
 - **2023**: launched around mid-2023 (July 6, 2023 used as a start date). Yield calculated at just under 14% from a 0.23 monthly distribution and a price of 19.82. — *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:11:02]; *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:06:12], [00:06:36]
 - **January 2025 announcement**: USCL raised from 23¢ to 25.5¢/month, an 11% increase. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:05:41]
 - **Later**: reduced from 25.5¢ to 23.5¢; Adrian noted it had started at 23¢, risen to 25.5¢, and was then at 23.5¢, with yield just under 14%. — *"HYLD vs USCL: Who is the S&P 500 Covered Call King of Canada? (with 25% Leverage)"* [00:12:49], [00:13:18]
-- **Still later**: the cut to 23.5¢ applied to the April declaration / May payout, and it was raised back to 25.5¢. — *"What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:04:09], [00:04:38]
+- **Still later**: the cut to 23.5¢ applied to the April declaration / May payout, and it was raised back to 25.5¢. （⚠️ 官网显示 2026 年 7 月除息起为 $0.25000，最新 $0.25000，见下方核实） — *"What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:04:09], [00:04:38]
 
 ## Risks
 
@@ -61,6 +61,57 @@
 - "The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"
 - "What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"
 - "What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"
+
+## 官网核实 / Official-site fact check (as of 2026-12-28)
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Global X Enhanced S&P 500 Covered Call ETF | [Global X USCL](https://www.globalx.ca/product/uscl) |
+| 发行商 / Provider | Global X Investments Canada Inc. | [Global X USCL](https://www.globalx.ca/product/uscl) |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange，CAD，Currency Hedging: N/A | [Global X USCL](https://www.globalx.ca/product/uscl) |
+| 成立日期 / Inception | July 5, 2023 | [Global X USCL](https://www.globalx.ca/product/uscl) |
+| 管理费 / MER | 管理费 0.65%（另加销售税）；MER 1.49%（截至 June 30, 2026） | [Global X USCL](https://www.globalx.ca/product/uscl) |
+| 派息频率 / Distribution frequency | Monthly | [Global X USCL](https://www.globalx.ca/product/uscl) |
+| 最新派息与收益率 / Latest distribution & yield | $0.25000（除息日 November 30, 2026）；Distribution Yield 12.53%（截至 December 24, 2026）；12 个月 trailing yield 12.40%（截至 November 30, 2026） | [Global X USCL](https://www.globalx.ca/product/uscl) |
+| 资产规模 / AUM | Net Assets $244,365,958（截至 December 24, 2026） | [Global X USCL](https://www.globalx.ca/product/uscl) |
+| 杠杆 / Leverage | 轻度杠杆，约 125% 敞口 | [Global X USCL](https://www.globalx.ca/product/uscl) |
+| 策略 / Strategy | 通过持有 Global X S&P 500 Covered Call ETF（USCC）获得美国大型股备兑敞口，并用约 125% 的轻度杠杆提高增长潜力和收益。 | [Global X USCL](https://www.globalx.ca/product/uscl) |
+
+### 持仓 / Holdings (as of 2026-11-30)
+
+基金层面持仓：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight |
+|---|---|---|
+| USCC | Global X S&P 500 Covered Call ETF | 99.95% |
+| — | Cash & Cash Equivalents | 0.05% |
+
+底层持仓前 10（Top Underlying Holdings）：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight |
+|---|---|---|
+| 官网未列出 | Apple Inc | 8.18% |
+| 官网未列出 | NVIDIA Corp | 5.85% |
+| 官网未列出 | Microsoft Corp | 5.74% |
+| 官网未列出 | Alphabet Inc | 4.94% |
+| 官网未列出 | Amazon.com Inc | 4.02% |
+| 官网未列出 | Broadcom Inc | 2.44% |
+| 官网未列出 | Meta Platforms Inc | 2.21% |
+| 官网未列出 | Tesla Inc | 1.85% |
+| 官网未列出 | Eli Lilly & Co | 1.77% |
+| 官网未列出 | Berkshire Hathaway Inc | 1.69% |
+
+- 期权头寸 / Option positions：备兑期权在底层 USCC 内卖出。官网组合指标（截至 November 30, 2026）：平均覆盖率 44.84%，平均价外程度（Average Moneyness）2.06%。未列出各期权的行权价和到期日。
+- 杠杆 / Leverage：官网描述约 125% 敞口；持仓表本身显示 USCC 99.95%。
+- 来源 / Source：[Global X USCL](https://www.globalx.ca/product/uscl)，持仓截至 November 30, 2026。
+
+### 与视频说法对比 / Discrepancies
+
+- ⚠️ **成立日期**：文件写比较时使用 July 6, 2023 作为起点；官网成立日期为 **July 5, 2023**。
+- ✅ **管理费 65 个基点**：官网 0.65%；MER 1.49%（截至 June 30, 2026）。
+- ✅ **持有 USCC**：官网 USCC 99.95%。
+- ✅ **约 25% 杠杆 / 125% 敞口**。
+- ⚠️ **派息**：文件说从 25.5¢ 降到 23.5¢，之后又升回 25.5¢。官网记录：2025 年多数月份 $0.25500，2026 年 4–6 月除息 $0.23500，**2026 年 7 月除息起为 $0.25000**，最新 $0.25000，不是 25.5¢。
 
 Figures are as stated in the videos and may be out of date. Verify with Global X's official fund documents.
 

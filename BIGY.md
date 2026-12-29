@@ -1,4 +1,4 @@
-# BIGY - Evolve US Equity Ultra Yield Index ETF
+# BIGY - Evolve US Equity Ultra Yield Index ETF （⚠️ 官网名称为 Evolve US Equity UltraYield ETF，见下方核实）
 
 **Ticker**: BIGY (Evolve; Adrian calls it "Biggie")  
 **Provider**: Evolve ETFs, Ultra Yield series (BIGY was the first Ultra Yield ETF)  
@@ -71,6 +71,65 @@ Note: transcript "YieldMax NEW Target 12% Yield ETFs: BIGY SOXY" discusses a dif
 - "BIGY Dividend CUT! Should you Sell?"
 - "BIGY Dividend CUT Explained + 2 New ETFs: TECY & CAMO | Full Q&A w/Evolve ETFs"
 - "BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"
+
+## 官网核实 / Official-site fact check (as of 2026-12-28)
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Evolve US Equity UltraYield ETF | [Evolve BIGY](https://evolveetfs.com/product/bigy/) |
+| 发行商 / Provider | Evolve ETFs (Evolve Funds Group Inc.) | [Evolve BIGY](https://evolveetfs.com/product/bigy/) |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange (TSX)，Hedged to CAD | [Evolve BIGY](https://evolveetfs.com/product/bigy/) |
+| 成立日期 / Inception | 基金页：September 9, 2025；ETF Facts（September 16, 2026）Hedged ETF Units：September 10, 2025 | [Evolve BIGY](https://evolveetfs.com/product/bigy/) |
+| 管理费 / MER | 管理费 0.40%（另加税费）；MER 0.61%（ETF Facts，September 16, 2026） | [Evolve BIGY](https://evolveetfs.com/product/bigy/) |
+| 派息频率 / Distribution frequency | Twice per month（Semi-Monthly） | [Evolve BIGY](https://evolveetfs.com/product/bigy/) |
+| 最新派息与收益率 / Latest distribution & yield | $0.20000（除息日 December 30, 2026）；Trailing 12-month Yield 48.22%（截至 November 30, 2026） | [Evolve BIGY](https://evolveetfs.com/product/bigy/) |
+| 资产规模 / AUM | Net Assets $345.40M（基金总额） | [Evolve BIGY](https://evolveetfs.com/product/bigy/) |
+| 杠杆 / Leverage | 最高 33%（up to 33% leverage，up to 1.33x） | [Evolve BIGY](https://evolveetfs.com/product/bigy/) |
+| 策略 / Strategy | 主动管理的美国领先公司组合，对约 50% 的组合采用备兑策略，并使用最高 33% 杠杆，每月两次派发现金。 | [Evolve BIGY](https://evolveetfs.com/product/bigy/) |
+
+### 持仓 / Holdings (as of 2026-12-23)
+
+全部股票持仓（22 只）：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight |
+|---|---|---|
+| AMZN | Amazon.com Inc | 7.74% |
+| GOOG | Alphabet Inc | 7.71% |
+| AAPL | Apple Inc | 7.63% |
+| MSFT | Microsoft Corp | 7.63% |
+| NVDA | NVIDIA Corp | 7.57% |
+| META | Meta Platforms Inc | 7.15% |
+| AVGO | Broadcom Inc | 6.84% |
+| SPCX | Space Exploration Technologies Corp | 5.52% |
+| TSLA | Tesla Inc | 5.17% |
+| BRK/B | Berkshire Hathaway Inc | 4.78% |
+| LLY | Eli Lilly & Co | 4.59% |
+| MU | Micron Technology Inc | 3.83% |
+| V | Visa Inc | 3.20% |
+| JPM | JPMorgan Chase & Co | 3.17% |
+| AMD | Advanced Micro Devices Inc | 2.64% |
+| COIN | Coinbase Global Inc | 2.61% |
+| MSTR | Strategy Inc | 2.60% |
+| XOM | ExxonMobil Holdings Corp | 2.54% |
+| ANT | Anthropic PBC | 1.96% |
+| MA | Mastercard Inc | 1.93% |
+| WMT | Walmart Inc | 1.91% |
+| JNJ | Johnson & Johnson | 1.89% |
+
+- 期权头寸 / Option positions：23 笔卖出认购期权，合计 −0.601%，全部 2026-12-31 到期：AAPL C350、AMD C517.5、AMZN C275、ANT C150、AVGO C375、AVGO C405、BRKB C587.5、COIN C100、GOOG C300、JNJ C260、JPM C312.5、LLY C1335、MA C680、META C755、MSFT C477.5、MSTR C61.5、MU C815、NVDA C148、SPCX C157.5、TSLA C407.5、V C440、WMT C124、XOM C160。
+- 现金与杠杆 / Cash & leverage：持仓文件未单列现金或借款；官网说明最高 33% 杠杆。
+- 来源 / Source：[Evolve BIGY](https://evolveetfs.com/product/bigy/) 及官网持仓文件 [BIGY.csv](https://evolveetfs.com/wp-content/uploads/holdings/BIGY.csv)，截至 December 23, 2026。
+
+### 与视频说法对比 / Discrepancies
+
+- ⚠️ **名称**：文件标题写“Evolve US Equity Ultra Yield Index ETF”；官网名称为 **Evolve US Equity UltraYield ETF**。
+- ✅ **成立**：2025 年 9 月（官网基金页 September 9, 2025）。
+- ✅ **管理费 0.40%**；MER 0.61%。
+- ✅ **CAD 对冲**。
+- ✅ **每月两次派息**。
+- ✅ **最高 33% 杠杆**；备兑约 50%。
+- ✅ **派息削减**：官网从 2026/08/31 除息起由 $0.31250 降至 $0.20000，之后维持 $0.20000。
+- ⚠️ **持仓数量**：文件后期说约 22–23 只、Palantir 换成 Mastercard 后 23 只；官网截至 December 23, 2026 为 **22** 只股票，含 Anthropic（1.96%），没有 Palantir。
 
 Figures are as stated in the videos and may be out of date. Verify with Evolve's official fund documents.
 

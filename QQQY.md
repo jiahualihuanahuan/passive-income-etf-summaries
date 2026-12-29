@@ -64,6 +64,54 @@
 - **Upside capped** on the portion of the portfolio that is written (up to 50%). — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:07:50]
 - **No leverage**, so the yield depends on call premiums and the technology holdings rather than on borrowed exposure. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:08:34]
 
+## 官网核实 / Official-site fact check (as of 2026-12-28)
+
+本节只核实 **Evolve QQQY（加拿大上市）**。Defiance QQQY（美国上市）按优先级不在本次核实范围内，Part 2 原文未改动。
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Evolve NASDAQ Technology Enhanced Yield Index Fund | [Evolve QQQY](https://evolveetfs.com/product/qqqy/) |
+| 发行商 / Provider | Evolve ETFs (Evolve Funds Group Inc.) | [Evolve QQQY](https://evolveetfs.com/product/qqqy/) |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange (TSX)，QQQY Hedged to CAD（另有 QQQY.U，USD） | [Evolve QQQY](https://evolveetfs.com/product/qqqy/) |
+| 成立日期 / Inception | October 3, 2023（QQQY，CAD hedged）；QQQY.U October 6, 2025 | [Evolve QQQY](https://evolveetfs.com/product/qqqy/) |
+| 管理费 / MER | 管理费 0.50%（另加销售税）；MER 0.72%（ETF Facts，July 16, 2026，Evolve 豁免了部分费用） | [Evolve QQQY](https://evolveetfs.com/product/qqqy/) |
+| 派息频率 / Distribution frequency | Monthly | [Evolve QQQY](https://evolveetfs.com/product/qqqy/) |
+| 最新派息与收益率 / Latest distribution & yield | QQQY $0.32000（除息日 December 30, 2026）；Trailing 12-Month Yield 15.38%（截至 November 30, 2026） | [Evolve QQQY](https://evolveetfs.com/product/qqqy/) |
+| 资产规模 / AUM | Net Assets $145.81M（基金总额） | [Evolve QQQY](https://evolveetfs.com/product/qqqy/) |
+| 杠杆 / Leverage | 官网未列出 | [Evolve QQQY](https://evolveetfs.com/product/qqqy/) |
+| 策略 / Strategy | 投资 Nasdaq-100 中被归类为“科技”的公司，对最多 50% 的组合采用主动备兑策略以增加收益；跟踪 Nasdaq-100 Technology Sector Adjusted Market-Cap Weighted™ Index。 | [Evolve QQQY](https://evolveetfs.com/product/qqqy/) |
+
+### 持仓 / Holdings (as of 2026-12-23)
+
+前 10 大持仓（共 46 只股票）：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight |
+|---|---|---|
+| AVGO | Broadcom Inc | 11.40% |
+| META | Meta Platforms Inc | 9.56% |
+| AAPL | Apple Inc | 9.06% |
+| MSFT | Microsoft Corp | 8.80% |
+| NVDA | NVIDIA Corp | 8.71% |
+| MU | Micron Technology Inc | 6.35% |
+| GOOGL | Alphabet Inc | 4.81% |
+| AMD | Advanced Micro Devices Inc | 4.79% |
+| GOOG | Alphabet Inc | 4.49% |
+| ANT | Anthropic PBC | 3.66% |
+
+- 期权头寸 / Option positions：45 笔卖出认购期权，合计 −0.56%，全部 2027-01-15 到期。按权重较大的几笔：ANT C150（−0.102%）、AVGO C415（−0.092%）、NVDA C157.5（−0.038%）、META C775（−0.035%）、MU C870（−0.032%）、PANW C510（−0.027%）、AMD C550（−0.026%）、INTC C62（−0.021%）、SHOP C177.5（−0.021%）。
+- 现金与杠杆 / Cash & leverage：持仓文件未单列现金；官网未列出杠杆。
+- 来源 / Source：[Evolve QQQY](https://evolveetfs.com/product/qqqy/) 及官网持仓文件 [QQQY.csv](https://evolveetfs.com/wp-content/uploads/holdings/QQQY.csv)，截至 December 23, 2026。
+
+### 与视频说法对比 / Discrepancies
+
+- ✅ **名称**：Evolve NASDAQ Technology Enhanced Yield Index Fund。
+- ✅ **管理费 0.50%**：官网 0.50%；MER 0.72%，与视频读到的 0.72% 一致。视频中“45”的说法与官网 0.50% 不符。
+- ✅ **CAD 对冲**。
+- ✅ **备兑最多 50%**。
+- ✅ **每月派息**：官网最新 $0.32000。
+- ⚠️ **持仓数量**：视频说 38、43 或 45 家；官网截至 December 23, 2026 为 **46** 只股票，含 Anthropic（3.66%）。
+- ⚠️ **收益率**：视频提到约 17.65%；官网 Trailing 12-Month Yield 15.38%（截至 November 30, 2026）。
+
 ---
 
 # Part 2: Defiance QQQY (U.S.-listed)

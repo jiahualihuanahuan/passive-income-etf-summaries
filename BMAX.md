@@ -20,7 +20,7 @@
 
 ## Key Holdings or Composition
 
-- **Seven covered call ETFs, 10% each (70%)**: sustainable real assets, North American financials, global healthcare and technology (the four sector funds), plus global dividend growth, European dividend growth and North American low volatility dividend. — *"BMAX: Brompton Enhanced Multi-Asset Income ETF Review - NEW “All in one” Income ETF | 9-10% Yield"* [00:03:13], [00:03:19], [00:03:26], [00:03:28], [00:03:33], [00:03:40], [00:10:50], [00:10:55]
+- **Seven covered call ETFs, 10% each (70%)**: sustainable real assets, North American financials, （⚠️ 官网截至 November 30, 2026 的持仓已无可持续真实资产 ETF，见下方核实） global healthcare and technology (the four sector funds), plus global dividend growth, European dividend growth and North American low volatility dividend. — *"BMAX: Brompton Enhanced Multi-Asset Income ETF Review - NEW “All in one” Income ETF | 9-10% Yield"* [00:03:13], [00:03:19], [00:03:26], [00:03:28], [00:03:33], [00:03:40], [00:10:50], [00:10:55]
 - **Fixed income, 30%**:
   - 20% in the Brompton Flaherty & Crumrine Investment Grade Preferred ETF, mostly U.S. preferred shares, yielding 5.9% at the launch review and just under 6% in the later review. — *"BMAX: Brompton Enhanced Multi-Asset Income ETF Review - NEW “All in one” Income ETF | 9-10% Yield"* [00:04:06], [00:11:01], [00:11:08], [00:11:31]; *"BMAX ETF: SAFEST “All in one” Covered Call ETF? | Yield Sustainable? DEFENSIVE Income ETF"* [00:03:40], [00:03:55], [00:04:00]
   - 10% in preferred shares of Brompton split share funds. At launch Adrian named four: SBC, DGS, LBS and GDV (captioned "gdb"). — *"BMAX: Brompton Enhanced Multi-Asset Income ETF Review - NEW “All in one” Income ETF | 9-10% Yield"* [00:04:18], [00:11:40], [00:11:55]
@@ -69,6 +69,53 @@
 - "BMAX & SPLT ETFs UPDATE: High Income & Lower Risk! | BMAX vs HDIV & HDIF"
 - "Hamilton & Brompton Dividend Increases for HYLD HDIV CLSA BMAX (I was Right!)"
 - "MSTE: No DIVIDEND CUT?! + Distribution Increases on CLSA BMAX QQCL USCL HYLD HDIV CRAZY"
+
+## 官网核实 / Official-site fact check (as of 2026-12-28)
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Brompton Enhanced Multi-Asset Income ETF | [Brompton BMAX](https://www.bromptongroup.com/product/brompton-enhanced-multi-asset-income-etf/) |
+| 发行商 / Provider | Brompton Funds Limited | [Brompton BMAX](https://www.bromptongroup.com/product/brompton-enhanced-multi-asset-income-etf/) |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange，CAD | [Brompton BMAX](https://www.bromptongroup.com/product/brompton-enhanced-multi-asset-income-etf/) |
+| 成立日期 / Inception | October 18, 2022 | [Brompton BMAX](https://www.bromptongroup.com/product/brompton-enhanced-multi-asset-income-etf/) |
+| 管理费 / MER | 管理费 0.00%（另付底层 ETF 费用）；MER 官网页面未列出 | [Brompton BMAX](https://www.bromptongroup.com/product/brompton-enhanced-multi-asset-income-etf/) |
+| 派息频率 / Distribution frequency | Monthly | [Brompton BMAX](https://www.bromptongroup.com/product/brompton-enhanced-multi-asset-income-etf/) |
+| 最新派息与收益率 / Latest distribution & yield | $0.13000（记录日 November 30, 2026；另已公布记录日 December 31, 2026 的 $0.13000）；Yield 10.99%（Dec 24, 2026）；基金简报 Distribution Rate 11.2%（截至 November 30, 2026） | [Brompton BMAX](https://www.bromptongroup.com/product/brompton-enhanced-multi-asset-income-etf/) |
+| 资产规模 / AUM | 基金简报 Total Assets $232 million（截至 November 30, 2026）；网页 TOTAL ASSETS $180M（Dec 25, 2026） | [BMAX Fund Profile](https://www.bromptongroup.com/wp-content/uploads/2018/11/Brompton_Funds_BMAX_FundProfile.pdf) |
+| 杠杆 / Leverage | 目标为 NAV 的 33% | [Brompton BMAX](https://www.bromptongroup.com/product/brompton-enhanced-multi-asset-income-etf/) |
+| 策略 / Strategy | 一站式组合，持有 Brompton 的股票备兑 ETF 和固定收益 ETF，按地域、行业和资产类别分散，并用目标 33% 的杠杆提高收入和资本增值潜力。 | [Brompton BMAX](https://www.bromptongroup.com/product/brompton-enhanced-multi-asset-income-etf/) |
+
+### 持仓 / Holdings (as of 2026-11-30)
+
+全部持仓（基金中的基金）：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight（% of Portfolio） |
+|---|---|---|
+| 官网未列出 | Brompton North American Financials Dividend ETF | 12.6% |
+| 官网未列出 | Brompton Tech Leaders Income ETF | 12.0% |
+| 官网未列出 | Brompton Global Infrastructure ETF | 11.8% |
+| 官网未列出 | Brompton Global Dividend Growth ETF | 11.1% |
+| 官网未列出 | Brompton North American Low Volatility Dividend ETF | 10.8% |
+| 官网未列出 | Brompton Global Healthcare Income & Growth ETF | 10.2% |
+| 官网未列出 | Brompton European Dividend Growth ETF | 10.2% |
+| 官网未列出 | Brompton Split Corp. Preferred Share ETF | 9.5% |
+| 官网未列出 | Brompton Flaherty & Crumrine Investment Grade Preferred ETF | 6.8% |
+| 官网未列出 | Brompton Wellington Square Investment Grade CLO ETF | 5.0% |
+
+- 资产配置 / Asset allocation：Fixed Income 21.0%（截至 November 30, 2026，基金简报）。
+- 杠杆 / Leverage：季度投资组合摘要（截至 September 30, 2026）列 Loans payable (28.3%)，投资合计为净资产的 129.4%。
+- 期权头寸 / Option positions：备兑期权由底层 ETF 卖出；BMAX 持仓表未列出期权。
+- 来源 / Source：[Brompton BMAX](https://www.bromptongroup.com/product/brompton-enhanced-multi-asset-income-etf/)，持仓截至 November 30, 2026；[BMAX Portfolio Summary](https://www.bromptongroup.com/wp-content/uploads/2018/11/BMAX_Portfolio_Summary.pdf)，截至 September 30, 2026。
+
+### 与视频说法对比 / Discrepancies
+
+- ✅ **成立年份 2022**：官网 October 18, 2022。
+- ✅ **顶层管理费 0%**。
+- ✅ **杠杆目标 33%**。
+- ✅ **每月派息**；最新 $0.13000，与文件后期“升至 13 美分”一致。
+- ⚠️ **持仓已变化**：成立时的“可持续真实资产”ETF 已不在持仓中；官网截至 November 30, 2026 持有 Brompton Global Infrastructure ETF 11.8% 和 Brompton Wellington Square Investment Grade CLO ETF 5.0%。
+- ⚠️ **固定收益比例**：文件说约 30% 属于固定收益；基金简报截至 November 30, 2026 为 Fixed Income 21.0%。优先股 ETF 权重合计 16.3%（Split Corp. Preferred 9.5% + Flaherty & Crumrine 6.8%），不再是文件所说的约 30%。
+- ⚠️ **MER**：文件引用 2.59%；官网页面未列出当前 MER，无法用官网确认。
 
 Figures are as stated in the videos and may be out of date. Verify with Brompton's official fund documents.
 

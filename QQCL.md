@@ -2,7 +2,7 @@
 
 **Ticker**: QQCL (TSX)  
 **Provider**: Global X Canada (formerly Horizons ETFs)  
-**Launch**: End of 2023, per the "Four Horsemen" video; described as "very very new" in a Horizons overview filmed in late 2023  
+**Launch**: End of 2023, per the "Four Horsemen" video; （⚠️ 官网显示成立日期为 October 10, 2023，见下方核实） described as "very very new" in a Horizons overview filmed in late 2023  
 **Focus**: Nasdaq-100 index with covered calls and 25% leverage  
 
 > 信息整理，不是买卖建议
@@ -63,6 +63,58 @@
 - "The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"
 - "What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"
 - "What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"
+
+## 官网核实 / Official-site fact check (as of 2026-12-28)
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Global X Enhanced Nasdaq-100 Covered Call ETF | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
+| 发行商 / Provider | Global X Investments Canada Inc. | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange，CAD，Currency Hedging: No | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
+| 成立日期 / Inception | October 10, 2023 | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
+| 管理费 / MER | 管理费 0.85%（另加销售税）；MER 1.71%（截至 June 30, 2026） | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
+| 派息频率 / Distribution frequency | Monthly | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
+| 最新派息与收益率 / Latest distribution & yield | $0.31500（除息日 November 30, 2026）；Distribution Yield 15.07%（截至 December 24, 2026）；12 个月 trailing yield 15.63%（截至 November 30, 2026） | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
+| 资产规模 / AUM | Net Assets $385,963,493（截至 December 24, 2026） | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
+| 杠杆 / Leverage | 轻度杠杆，约 125% 敞口 | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
+| 策略 / Strategy | 通过持有 Global X Nasdaq 100 Covered Call ETF（QQCC）获得 Nasdaq-100 备兑敞口，并用约 125% 的轻度杠杆提高增长潜力和收益。 | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
+
+### 持仓 / Holdings (as of 2026-11-30)
+
+基金层面持仓：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight |
+|---|---|---|
+| QQCC | Global X Nasdaq 100 Covered Call ETF/Canada | 99.93% |
+| — | Cash & Cash Equivalents | 0.07% |
+
+底层持仓前 10（Top Underlying Holdings）：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight |
+|---|---|---|
+| 官网未列出 | Apple Inc | 8.84% |
+| 官网未列出 | NVIDIA Corp | 6.29% |
+| 官网未列出 | Microsoft Corp | 6.20% |
+| 官网未列出 | Alphabet Inc | 5.72% |
+| 官网未列出 | Amazon.com Inc | 4.77% |
+| 官网未列出 | Tesla Inc | 3.72% |
+| 官网未列出 | Micron Technology Inc | 3.68% |
+| 官网未列出 | Advanced Micro Devices Inc | 3.30% |
+| 官网未列出 | Meta Platforms Inc | 3.22% |
+| 官网未列出 | Walmart Inc | 2.99% |
+
+- 期权头寸 / Option positions：备兑期权在底层 QQCC 内卖出。官网组合指标（截至 November 30, 2026）：平均覆盖率 45.42%，平均价外程度（Average Moneyness）3.12%。未列出各期权的行权价和到期日。
+- 杠杆 / Leverage：官网描述约 125% 敞口；持仓表本身显示 QQCC 99.93%，杠杆通过借款实现，持仓表未单列借款。
+- 来源 / Source：[Global X QQCL](https://www.globalx.ca/product/qqcl)，持仓截至 November 30, 2026。
+
+### 与视频说法对比 / Discrepancies
+
+- ⚠️ **成立日期**：文件写“End of 2023”；官网为 **October 10, 2023**。
+- ✅ **管理费 85 个基点**：官网 0.85%；MER 1.71%（截至 June 30, 2026）。文件引用的视频 MER 1.88 已过时。
+- ✅ **不对冲**：官网 Currency Hedging: No。
+- ✅ **持有 QQCC**：官网 QQCC 99.93%。
+- ✅ **覆盖率最多 50%**：官网平均覆盖率 45.42%（截至 November 30, 2026）。
+- ✅ **最新派息 31.5¢**：官网 $0.31500。
 
 Figures are as stated in the videos and may be out of date. Verify with Global X's official fund documents.
 

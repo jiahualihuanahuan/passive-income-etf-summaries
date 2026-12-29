@@ -71,6 +71,101 @@
 - "PII Pioneers Podcast #6 | Passive Income Investing Strategy, Mindset & Legacy" — podcast with income-investing content creators, including Jordan [00:00:28]
 - "NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"
 
+## 官网核实 / Official-site fact check (as of 2026-12-28)
+
+### PAYU - Brompton U.S. Equity HighPay ETF
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Brompton U.S. Equity HighPay ETF | [Brompton PAYU](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) |
+| 发行商 / Provider | Brompton Funds Limited | [Brompton PAYU](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange，CAD-Hedged | [Brompton PAYU](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) |
+| 成立日期 / Inception | July 17, 2026 | [Brompton PAYU](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) |
+| 管理费 / MER | 管理费 0.60%；MER 官网未列出 | [Brompton PAYU](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) |
+| 派息频率 / Distribution frequency | Semi Monthly（每月两次） | [Brompton PAYU](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) |
+| 最新派息与收益率 / Latest distribution & yield | $0.200 / 每半月（记录日 December 15, 2026；另已公布记录日 December 31, 2026 的 $0.20000）；收益率官网未列出 | [Brompton PAYU](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) |
+| 资产规模 / AUM | 官网未列出当前资产规模（季度摘要：截至 September 30, 2026 净资产 $3,301,413） | [PAYU Portfolio Summary](https://www.bromptongroup.com/wp-content/uploads/2018/11/PAYU_Portfolio_Summary.pdf) |
+| 杠杆 / Leverage | 约 25% of NAV | [Brompton PAYU](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) |
+| 策略 / Strategy | 主动管理的美国领先公司股票组合，通过股息和备兑策略提供高收入，每月两次派息，使用约 25% 的适度杠杆。 | [Brompton PAYU](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) |
+
+### PAYI - Brompton Utilities & Infrastructure HighPay ETF
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Brompton Utilities & Infrastructure HighPay ETF | [Brompton PAYI](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) |
+| 发行商 / Provider | Brompton Funds Limited | [Brompton PAYI](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange，CAD-Hedged | [Brompton PAYI](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) |
+| 成立日期 / Inception | July 17, 2026 | [Brompton PAYI](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) |
+| 管理费 / MER | 管理费 0.60%；MER 官网未列出 | [Brompton PAYI](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) |
+| 派息频率 / Distribution frequency | Semi Monthly（每月两次） | [Brompton PAYI](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) |
+| 最新派息与收益率 / Latest distribution & yield | $0.160 / 每半月（记录日 December 15, 2026；另已公布记录日 December 31, 2026 的 $0.16000）；收益率官网未列出 | [Brompton PAYI](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) |
+| 资产规模 / AUM | 官网未列出当前资产规模（季度摘要：截至 September 30, 2026 净资产 $6,728,824） | [PAYI Portfolio Summary](https://www.bromptongroup.com/wp-content/uploads/2018/11/PAYI_Portfolio_Summary.pdf) |
+| 杠杆 / Leverage | 约 25% of NAV | [Brompton PAYI](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) |
+| 策略 / Strategy | 主动管理的领先公用事业和基础设施公司股票组合，通过股息和备兑策略提供高收入，每月两次派息，使用适度杠杆。 | [Brompton PAYI](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) |
+
+### 持仓 / Holdings (as of 2026-11-30)
+
+**PAYU** 全部持仓：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight（% of Portfolio） |
+|---|---|---|
+| 官网未列出 | The Walt Disney Company | 7.4% |
+| 官网未列出 | Eli Lilly and Company | 6.6% |
+| 官网未列出 | Estee Lauder Companies Inc. | 6.2% |
+| 官网未列出 | Amazon.com Inc. | 5.7% |
+| 官网未列出 | Exxonmobil Holdings Corp. | 5.7% |
+| 官网未列出 | Apollo Global Management, Inc. | 5.5% |
+| 官网未列出 | Tapestry, Inc. | 5.1% |
+| 官网未列出 | Citigroup Inc. | 5.0% |
+| 官网未列出 | Trane Technologies PLC | 4.8% |
+| 官网未列出 | Freeport-McMoRan Inc. | 4.7% |
+| 官网未列出 | UnitedHealth Group Incorporated | 4.6% |
+| 官网未列出 | Microsoft Corporation | 4.6% |
+| 官网未列出 | Alphabet Inc. | 4.5% |
+| 官网未列出 | The Goldman Sachs Group, Inc. | 4.3% |
+| 官网未列出 | NVIDIA Corporation | 4.1% |
+| 官网未列出 | NRG Energy Inc. | 4.1% |
+| 官网未列出 | GE Vernova Inc. | 3.9% |
+| 官网未列出 | Corning Incorporated | 3.7% |
+| 官网未列出 | Marriott International, Inc. | 3.7% |
+| 官网未列出 | Caterpillar Inc. | 3.6% |
+| — | Cash | 2.3% |
+
+**PAYI** 全部持仓：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight（% of Portfolio） |
+|---|---|---|
+| 官网未列出 | Valero Energy Corp. | 8.1% |
+| 官网未列出 | Linde PLC | 7.6% |
+| 官网未列出 | Targa Resources Corp. | 7.6% |
+| 官网未列出 | Union Pacific Corporation | 7.4% |
+| 官网未列出 | NextEra Energy, Inc. | 7.1% |
+| 官网未列出 | Quanta Services Inc. | 6.9% |
+| 官网未列出 | TC Energy Corporation | 6.8% |
+| 官网未列出 | The Williams Companies, Inc. | 6.7% |
+| 官网未列出 | Capital Power Corp. | 6.6% |
+| 官网未列出 | Equinix, Inc. | 6.6% |
+| 官网未列出 | T-Mobile US Inc. | 6.6% |
+| 官网未列出 | Eaton Corporation PLC | 6.0% |
+| 官网未列出 | NRG Energy Inc. | 5.4% |
+| 官网未列出 | Enbridge Inc. | 4.9% |
+| 官网未列出 | Caterpillar Inc. | 4.7% |
+| — | Cash | 1.0% |
+
+- 期权头寸 / Option positions：官网持仓表未列出卖出期权的明细、行权价或到期日。
+- 杠杆 / Leverage：季度投资组合摘要（截至 September 30, 2026）列 Loans Payable：PAYU (22.6%)，PAYI (26.3%)。
+- 来源 / Source：[Brompton PAYU](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/)、[Brompton PAYI](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/)，持仓截至 November 30, 2026。
+
+### 与视频说法对比 / Discrepancies
+
+- ✅ **成立时间**：文件写“mid-July”；官网两只均为 July 17, 2026。
+- ✅ **管理费 0.6%**：官网 PAYU 和 PAYI 均为 0.60%。
+- ✅ **25% 杠杆**：官网约 25% of NAV。
+- ✅ **每月两次派息**。
+- ✅ **CAD 对冲**：官网两只均为 CAD-Hedged。
+- ✅ **PAYU 持仓**：视频提到的 Eli Lilly、Estee Lauder、Walt Disney、Freeport-McMoRan、ExxonMobil 均在官网截至 November 30, 2026 的持仓中。
+- ✅ **PAYI 持仓**：视频提到的 Enbridge、TC Energy、Capital Power、NextEra、Williams、NRG、Targa、Linde、Equinix、T-Mobile、Valero 均在官网持仓中。
+
 Figures are as stated in the videos and may be out of date. Verify with Brompton's official fund documents.
 
 信息整理，不是买卖建议
