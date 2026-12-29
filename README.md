@@ -33,7 +33,8 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 25. **[QMAX](QMAX.md)** - Hamilton Technology Yield Maximizer ETF, equal-weighted U.S. technology stocks with partial at-the-money covered calls (169 mentions)
 26. **[KLIP](KLIP.md)** - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (151 mentions)
 27. **[UMAX](UMAX.md)** - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
-28. Additional funds: PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
+28. **[PAYU / PAYI](PAYU-PAYI.md)** - Brompton U.S. Equity HighPay ETF and Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call funds paying twice monthly (77 mentions: 54 PAYU + 23 PAYI)
+29. Additional funds: PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
 
 **How the added funds are ranked**: funds added after the original eight are ordered by case-insensitive ticker mention counts across all 867 Passive Income Investing transcripts. Weekly portfolio-update videos repeat holdings and therefore inflate these counts. The original top eight keep their earlier ordering.
 
@@ -76,5 +77,6 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 - [QMAX.md](QMAX.md)
 - [KLIP.md](KLIP.md)
 - [UMAX.md](UMAX.md)
+- [PAYU-PAYI.md](PAYU-PAYI.md)
 
 More summaries can be added as additional transcripts are processed.
