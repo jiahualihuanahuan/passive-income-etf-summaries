@@ -31,7 +31,8 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 23. **[HHIC](HHIC.md)** - Harvest Canadian High Income Shares ETF, concentrated Canadian stocks with covered calls and 25% leverage (240 mentions)
 24. **[HMAX](HMAX.md)** - Hamilton Canadian Financials Yield Maximizer ETF, at-the-money covered calls with no leverage (237 mentions)
 25. **[QMAX](QMAX.md)** - Hamilton Technology Yield Maximizer ETF, equal-weighted U.S. technology stocks with partial at-the-money covered calls (169 mentions)
-26. Additional funds: PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
+26. **[KLIP](KLIP.md)** - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (151 mentions)
+27. Additional funds: PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
 
 **How the added funds are ranked**: funds added after the original eight are ordered by case-insensitive ticker mention counts across all 867 Passive Income Investing transcripts. Weekly portfolio-update videos repeat holdings and therefore inflate these counts. The original top eight keep their earlier ordering.
 
@@ -72,5 +73,6 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 - [HHIC.md](HHIC.md)
 - [HMAX.md](HMAX.md)
 - [QMAX.md](QMAX.md)
+- [KLIP.md](KLIP.md)
 
 More summaries can be added as additional transcripts are processed.
