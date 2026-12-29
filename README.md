@@ -142,6 +142,7 @@ Funds focused on a single sector, industry, or asset theme.
 28. **[HPF](HPF.md)** 🇨🇦 - Harvest Energy Leaders Income ETF, 20 large global energy companies with covered calls and no stated borrowing leverage (37 mentions)
 29. **[RMAX](RMAX.md)** 🇨🇦 - Hamilton REITs YIELD MAXIMIZER ETF, unleveraged Canadian and U.S. REITs with active covered calls (35 mentions)
 30. **[HMMJ](HMMJ.md)** 🇨🇦 - Global X Marijuana Life Sciences Index ETF, North American cannabis industry index with no stated borrowing leverage (29 mentions)
+31. **[CMCC](CMCC.md)** 🇨🇦 - Global X All-In-One Commodity Producers Equity Covered Call ETF, unleveraged basket of energy, metals and uranium producers; unleveraged counterpart of CMCL (25 mentions)
 
 ## Sector + leverage (行业型 + 杠杆)
 
@@ -313,6 +314,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [HBND.md](HBND.md)
 - [ZPAY.md](ZPAY.md)
 - [ZWE.md](ZWE.md)
+- [CMCC.md](CMCC.md)
 - [HRIF.md](HRIF.md)
 - [IMAX.md](IMAX.md)
 - [RSCC.md](RSCC.md)
