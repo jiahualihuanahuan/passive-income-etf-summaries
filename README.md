@@ -97,6 +97,7 @@ Funds focused on a single sector, industry, or asset theme.
 19. **[MREL](MREL.md)** 🇨🇦 - Middlefield Real Estate Dividend ETF, actively managed real estate companies without covered calls (74 mentions)
 20. **[AMAX](AMAX.md)** 🇨🇦 - Hamilton Gold Producer Yield Maximizer ETF, covered calls on large gold producers and royalty companies, without leverage (66 mentions)
 21. **[HGY](HGY.md)** 🇨🇦 - Global X Gold Yield ETF, physical gold exposure hedged to Canadian dollars with covered calls (66 mentions)
+22. **[ZWT](ZWT.md)** 🇨🇦 - BMO Covered Call Technology ETF, North American technology stocks with dynamic covered calls and no stated borrowing leverage (52 mentions)
 
 ## Sector + leverage (行业型 + 杠杆)
 
@@ -217,6 +218,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [HUTE.md](HUTE.md)
 - [BCCL.md](BCCL.md)
 - [QQCI.md](QQCI.md)
+- [ZWT.md](ZWT.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
