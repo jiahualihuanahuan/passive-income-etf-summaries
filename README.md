@@ -30,10 +30,11 @@ Broad index, multi-asset, or many-company funds, including broad fund-of-funds.
 10. **[HPYT](HPYT.md)** 🇨🇦 - Harvest Premium Yield Treasury ETF, portfolio of longer-dated U.S. Treasury bond ETFs with covered calls on up to 100% and no leverage — 「美国国债备兑，非股票」 (82 mentions)
 11. **[TSPY](TSPY.md)** 🇺🇸 - TappAlpha S&P 500 Covered Call ETF — 杠杆未核实（美国上市，不再跟进） (76 mentions)
 12. **[ZWQT](ZWQT.md)** 🇨🇦 - BMO Global Enhanced Income Fund, all-in-one global fund of funds predominantly using BMO covered call ETFs (70 mentions)
-13. **[HPYM](HPYM.md)** 🇨🇦 - Harvest Premium Yield 7-10 Year Treasury ETF, intermediate 7-10 year U.S. Treasury bond ETFs with covered calls and no leverage — 「美国国债备兑，非股票」 (49 mentions)
-14. **[HLIF](HLIF.md)** 🇨🇦 - Harvest Canadian Dividend Leaders Income ETF, 30 equally weighted large-cap Canadian dividend stocks with covered calls and no leverage (borderline: diversified across Canadian sectors, like ZWC) (48 mentions)
-15. **[EQCC](EQCC.md)** 🇨🇦 - Global X All-Equity Asset Allocation Covered Call ETF, global index covered call fund of funds with monthly distributions and no leverage (42 mentions)
-16. **[ZWS](ZWS.md)** 🇨🇦 - BMO US High Dividend Covered Call Hedged to CAD ETF, U.S. dividend stocks across sectors through ZWH, hedged to CAD (29 mentions)
+13. **[HBND](HBND.md)** 🇨🇦 - Hamilton U.S. Bond YIELD MAXIMIZER ETF, long-term U.S. Treasury ETFs with covered calls, CAD-hedged and no leverage (65 mentions)
+14. **[HPYM](HPYM.md)** 🇨🇦 - Harvest Premium Yield 7-10 Year Treasury ETF, intermediate 7-10 year U.S. Treasury bond ETFs with covered calls and no leverage — 「美国国债备兑，非股票」 (49 mentions)
+15. **[HLIF](HLIF.md)** 🇨🇦 - Harvest Canadian Dividend Leaders Income ETF, 30 equally weighted large-cap Canadian dividend stocks with covered calls and no leverage (borderline: diversified across Canadian sectors, like ZWC) (48 mentions)
+16. **[EQCC](EQCC.md)** 🇨🇦 - Global X All-Equity Asset Allocation Covered Call ETF, global index covered call fund of funds with monthly distributions and no leverage (42 mentions)
+17. **[ZWS](ZWS.md)** 🇨🇦 - BMO US High Dividend Covered Call Hedged to CAD ETF, U.S. dividend stocks across sectors through ZWH, hedged to CAD (29 mentions)
 
 ## Diversified + leverage (分散型 + 杠杆)
 
@@ -251,6 +252,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [QMVP.md](QMVP.md)
 - [SDAY.md](SDAY.md)
 - [BDAY.md](BDAY.md)
+- [HBND.md](HBND.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
