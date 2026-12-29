@@ -17,7 +17,8 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 9. **[HHIS](HHIS.md)** - Harvest Diversified High Income Shares ETF (1,608 mentions)
 10. **[QQCL](QQCL.md)** - Global X Enhanced Nasdaq-100 Covered Call ETF (766 mentions)
 11. **[USCL](USCL.md)** - Global X Enhanced S&P 500 Covered Call ETF (711 mentions)
-12. Additional funds: BMAX, PAYU/PAYI, KLIP, BIGY, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
+12. **[BIGY](BIGY.md)** - Evolve Ultra Yield U.S. covered call ETF, 33% leverage (651 mentions)
+13. Additional funds: BMAX, PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
 
 **How the added funds are ranked**: funds added after the original eight are ordered by case-insensitive ticker mention counts across all 867 Passive Income Investing transcripts. Weekly portfolio-update videos repeat holdings and therefore inflate these counts. The original top eight keep their earlier ordering.
 
@@ -44,5 +45,6 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 - [HHIS.md](HHIS.md)
 - [QQCL.md](QQCL.md)
 - [USCL.md](USCL.md)
+- [BIGY.md](BIGY.md)
 
 More summaries can be added as additional transcripts are processed.
