@@ -4,56 +4,57 @@
 **Provider**: Purpose Investments  
 **Launch**: official inception date November 30, 2021 in the brochure; ETHY ETF series inception December 1, 2021 (see official-site fact check)  
 **Focus**: Ether exposure through Purpose Ether ETFs, with covered calls  
+**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship**: in his early review, Adrian announced an upcoming collaboration with Purpose Investments, the creator of BTCY and ETHY. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:02:23]
+ETHY 是 Purpose Investments 在加拿大上市的以太坊收益 ETF，通过 Purpose 的以太坊 ETF 获得以太坊敞口，并卖出备兑看涨期权以提供月度收入。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- ETHY is Purpose Investments' Ether Yield ETF. Adrian stressed that BTCY and ETHY are Canadian-listed securities. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:02:07]
-- ETHY uses the same approach as BTCY: it captures Ether's price movements and writes covered calls on 10% to 50% of the portfolio for monthly income. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:05:15], [00:05:26], [00:06:14], [00:06:50]
-- Adrian said the management fee was 1.10%. At the time he described both funds as high-yield funds that did not use leverage. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:07:15], [00:07:47]
-- The .U units are US-dollar versions that also trade on the Canadian stock market. — *"Top 3 (+1 Bonus) Stock Picks of the Month for Passive Income + Stock Market Update | Ep.27 June 2022"* [00:06:03], [00:06:15]
-- The very volatile Ether market allowed far out-of-the-money calls to produce higher yields than BTCY, with a more volatile price. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:09:09], [00:09:32], [00:09:39]
+- ETHY 与 BTCY 使用相同方法：捕捉以太坊价格变动，并对组合的 10% 至 50% 卖出备兑期权，提供每月收入。
+- Purpose 的嘉宾解释，ETHY 持有 Purpose 以太坊 ETF ETHH 的单位，并对这些底层单位卖出备兑期权；期权在蒙特利尔交易所交易。最新公布的持仓权重同时显示 Purpose Ether ETF 和 Purpose Core Ether ETF。
+- 主持人把 BTCY 和 ETHY 描述为 Purpose 比特币和以太坊 ETF 的备兑期权收入对应产品。
+- 早期回顾中，他说 ETHY 的期权全部价外超过 12%，给以太坊增长留下空间。截至 2026 年 12 月 24 日，Purpose 报告 41.18% 为价内，只有 29.41% 落在最价外的类别（≤-12%）。
+- 波动很大的以太坊市场，使深度价外期权能产生高于 BTCY 的收益率，但价格也更波动。
+- 杠杆：早期回顾称 ETHY 和 BTCY 不使用杠杆。Purpose 现在描述杠杆最高 25%。2026 年 8 月 31 日的官方持仓权重也反映了杠杆。2025 年 10 月讨论的 33% 杠杆，对应的是单位持有人批准的上限，而 Purpose 当前页面和说明书描述为最高 25%。
+- 费用：管理费 1.10%，与 Purpose 一致。
+- .U 单位是美元版本，也在加拿大股市交易。
+- 派息：每月派息，金额随波动率和期权费变化。
 
-## Key Holdings or Composition
+## 优点
 
-- Purpose's guest explained that ETHY holds units of ETHH, Purpose's Ether ETF, and writes covered calls on those underlying units; the calls trade on the Montreal Exchange. — *"FTX Collapse: Are the Purpose Crypto ETFs SAFE? - BTCC/BTCY & ETHH/ETHY - Q&A w/Purpose ETFs Part 2"* [00:06:23], [00:06:35], [00:06:57]
-- Adrian described BTCY and ETHY as the covered-call income counterparts of Purpose's Bitcoin and Ether ETFs. — *"BITCOIN ETFs for INCOME & GROWTH Reviewed: BITO MAXI BTCC BTCY | U.S. & Canadian Stocks Markets"* [00:10:59]
-- In the early review, Adrian said ETHY's calls were all more than 12% out of the money, leaving room to capture Ether's growth. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:06:50], [00:07:02]
+- 早期回顾中，主持人展示 ETHY 收益率 18%，并把这两只基金介绍为日常收入投资者获得加密货币敞口的更稳妥、更防守的方式。
+- 他称 BTCY 和 ETHY 是投资比特币或以太坊最稳妥的方式，因为它们用备兑期权支付每月收入，并把这两种加密货币称为加密货币中的“蓝筹”。
+- 他看好以太坊，因为它是 NFT 的网络。
+- 回到 ETHY.B 时，他提到计划投票加入 33% 杠杆，以及证券将在以太坊上代币化的想法。
 
-## Role in a Portfolio
+## 缺点 / 风险
 
-- Adrian viewed these crypto funds as a separate asset class for diversification and suggested a maximum of 5% to 10% of a portfolio, or 2% to 3% for investors starting gradually. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:08:10], [00:08:31], [00:10:30]
-- He initially invested $25,000 in the Ether fund and $20,000 in the Bitcoin fund. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:08:21]
-- Covered-call versions suit income investors willing to give up some upside; he held both BTCY and ETHY. — *"BITCOIN ETFs for INCOME & GROWTH Reviewed: BITO MAXI BTCC BTCY | U.S. & Canadian Stocks Markets"* [00:09:49], [00:10:03]
-- He used ETHY.U to keep his RRSP holdings in US currency. — *"My Entire 967K Portfolio Unveiled: $10,651/Month of Passive Income 12% Yield | Update #17"* [00:15:16], [00:15:24]
-- Later he called ETHY a small, secondary, opportunistic position. — *"7 Dividend Increases?! $2.4 Million Covered Call Stock Portfolio Unveiled - October 2025 UPDATE #53"* [00:12:04], [00:12:18]
+- 以太坊基金可以随以太坊价格大幅波动，而且以太坊比比特币更波动。
+- 每月派息随波动率和期权费变化很大。
+- 他报告某一时点 ETHY 下跌约 25% 至 30%。
+- 他说把 ETHY 放在 TFSA 是疏忽，因为它风险更高，而作为非居民，TFSA 额度对他很宝贵。
+- 在没有预期杠杆的情况下重新买入后，他处于亏损，并说如果不加入杠杆，他可能会失去兴趣。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+## 视频内容总结
 
-- Adrian showed an 18% yield for ETHY in his early review and presented the two funds as a safer, more defensive way for everyday income investors to get crypto exposure. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:06:14], [00:06:26], [00:07:47], [00:07:58]
-- He called BTCY and ETHY the safest way to invest in Bitcoin or Ether because they pay monthly income from covered calls, describing the two cryptocurrencies as the "blue chips" of crypto. — *"Top 3 (+1 Bonus) Stock Picks of the Month for Passive Income + Stock Market Update | Ep.27 June 2022"* [00:05:58], [00:06:44]
-- He was positive about Ether because it is the network for NFTs. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:09:39], [00:09:58]
-- When he returned to ETHY.B, he cited a planned vote to add 33% leverage and the idea that securities would be tokenized on Ethereum. — *"7 Dividend Increases?! $2.4 Million Covered Call Stock Portfolio Unveiled - October 2025 UPDATE #53"* [00:11:49], [00:12:04]
+- 主持人强调 BTCY 和 ETHY 是加拿大上市证券。
+- 他把这些加密货币基金视为用于分散的单独资产类别，并建议最多占组合的 5% 至 10%，逐步开始的投资者为 2% 至 3%。
+- 他最初在以太坊基金投入 25,000 美元，在比特币基金投入 20,000 美元。
+- 备兑期权版本适合愿意放弃部分上涨的收入投资者；他同时持有 BTCY 和 ETHY。
+- 他用 ETHY.U 让 RRSP 持仓保持美元。
+- 后来他把 ETHY 称为小的、次要的、机会性持仓。
+- 早期 ETHY 派息有变化：最近一次 10 美分，前一次 14 美分。
+- 接近基金一周年时，他说随着加密货币价格下跌，派息逐渐下降。Purpose 解释收益率取决于净值和期权费，而期权费主要取决于波动率。
+- ETHY 成为他按金额计算的最大亏损；后来价格和波动率上升时，BTCY 和 ETHY 都宣布提高派息。
+- 他减持 8,000 美元的 ETHY，实现 2,307 美元资本损失，并卖出 TFSA 中的全部 ETHY。
+- 2024 年 12 月，他说后悔卖出 ETHY，并注意到随着以太坊上涨，ETHY 和 ETHY.B 提高了派息。
+- 后来他用 10,000 美元不对冲的 ETHY.B 重新引入以太坊。
+- 早期回顾的 18% 收益率，与 Purpose 现在显示的 ETHY 24.08% 来自不同日期；期间派息从 2026 年 8 月的 $0.0350 降至 $0.0160。
+- 说明书中的官方成立日期为 November 30, 2021；ETHY ETF 系列成立日期为 December 1, 2021。
 
-## History and Changes
-
-- Early ETHY distributions varied: the latest was 10 cents and the previous one 14 cents. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:06:26], [00:06:39]
-- Near the funds' first anniversary, Adrian noted that distributions had gradually declined as crypto prices fell. Purpose explained that yield depends on NAV and option premiums, which depend largely on volatility. — *"FTX Collapse: Are the Purpose Crypto ETFs SAFE? - BTCC/BTCY & ETHH/ETHY - Q&A w/Purpose ETFs Part 2"* [00:12:19], [00:12:38], [00:13:31], [00:13:55]
-- ETHY became Adrian's biggest loser by value; later both BTCY and ETHY announced distribution increases as prices and volatility rose. — *"My $1.37 Million Stock Portfolio Unveiled | $25,122/Month of Passive Income - UPDATE #33"* [00:22:23], [00:22:34]; *"My $1.43 Million Stock Portfolio Unveiled | $25,921/Month of Passive Income - UPDATE #34"* [00:22:38]
-- Adrian trimmed $8,000 of ETHY, realizing a $2,307 capital loss, and sold all of his TFSA holding of ETHY. — *"My $1.63 Million Stock Portfolio Unveiled | $27,125/Month Passive Income - Monthly UPDATE #40"* [00:12:16], [00:12:41], [00:12:55]
-- In December 2024 he said he regretted selling ETHY and noted distribution increases for ETHY and ETHY.B as Ethereum rose. — *"December 2024 High Yield Income Funds Overview & Stock Market Update | Ep.56 (Canada)"* [00:13:33], [00:13:47]
-- He later reintroduced Ethereum with $10,000 of unhedged ETHY.B. — *"7 Dividend Increases?! $2.4 Million Covered Call Stock Portfolio Unveiled - October 2025 UPDATE #53"* [00:07:13], [00:12:18]
-
-## Risks
-
-- Ether funds can swing sharply with the price of Ether, and Ether is more volatile than Bitcoin. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:08:42], [00:09:32]
-- Monthly distributions vary considerably with volatility and option premiums. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:06:26], [00:06:39]; *"BITCOIN ETFs for INCOME & GROWTH Reviewed: BITO MAXI BTCC BTCY | U.S. & Canadian Stocks Markets"* [00:09:34]
-- Adrian reported being down about 25% to 30% on ETHY at one point. — *"My $1.37 Million Stock Portfolio Unveiled | $25,122/Month of Passive Income - UPDATE #33"* [00:22:34]
-- He said putting ETHY in his TFSA was an oversight because it is riskier and TFSA room is precious to him as a non-resident. — *"My $1.63 Million Stock Portfolio Unveiled | $27,125/Month Passive Income - Monthly UPDATE #40"* [00:14:03], [00:14:07]
-- After rebuying without the expected leverage, he was down and said he might lose interest if leverage was not added. — *"7 Dividend Increases?! $2.4 Million Covered Call Stock Portfolio Unveiled - October 2025 UPDATE #53"* [00:12:18], [00:12:35], [00:12:53]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -72,13 +73,7 @@ Official sources, checked December 28, 2026: [Purpose — ETHY](https://www.purp
 | Leverage | Current fund page and November 2026 brochure: moderate leverage **up to 25%**. Fund facts: unitholders approved, on October 31, 2025, permitting cash-borrowing leverage **up to 33%** of unlevered net asset value, effective on or about December 15 |
 | Performance and risk | High risk. ETHY (FX hedged): 1-year return **-58.80%**, 3-year **-20.97%**, since inception **-27.18%**, as at 2026-11-30 |
 
-### Disagreements between the videos and the official site
-
-- **Leverage**: the early review described ETHY and BTCY as not using leverage; Purpose now describes leverage of up to 25%. The official holding weights on August 31, 2026 also reflect leverage. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:07:15], [00:07:47]
-- **Underlying holdings**: the 2022 Q&A described ETHY as holding ETHH; the latest published holding weights show both Purpose Ether ETF and Purpose Core Ether ETF. — *"FTX Collapse: Are the Purpose Crypto ETFs SAFE? - BTCC/BTCY & ETHH/ETHY - Q&A w/Purpose ETFs Part 2"* [00:06:35]
-- **Covered calls**: Adrian said in the early review that all ETHY calls were more than 12% out of the money. As at December 24, 2026, Purpose reported 41.18% in the money; only 29.41% were in its most out-of-the-money category (≤-12%). — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:06:50], [00:07:02]
-- **Yield**: the early review showed 18%; Purpose now shows 24.08% for ETHY, after distributions fell from $0.0350 (August 2026) to $0.0160. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:06:26], [00:06:39]
-- The 1.10% management fee, monthly distributions and Canadian listing agree with Purpose. The 33% leverage discussed in October 2025 corresponds to the maximum approved by unitholders, while Purpose's current page and brochure describe up to 25%. — *"BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"* [00:07:15]; *"7 Dividend Increases?! $2.4 Million Covered Call Stock Portfolio Unveiled - October 2025 UPDATE #53"* [00:11:49]
+早期回顾称不使用杠杆，Purpose 现在描述杠杆最高 25%。早期持有 ETHH 的说法与最新持仓中的两只以太坊 ETF 不完全相同。早期价外程度与 2026 年 12 月 24 日的期权状态不同。早期收益率与当前收益率来自不同日期。1.10% 管理费、每月派息和加拿大上市与官网一致。
 
 ### 持仓 / Holdings（截至 2026-08-31）
 
@@ -94,19 +89,7 @@ Source for holding weights: [Purpose fund facts, September 25, 2026](https://doc
 - **Cash**: cash and equivalents **0.6%** as at August 31, 2026. A separate T-bill position: 官网未列出.
 - **Leverage / borrowing**: leverage **-22.2%** in the asset allocation as at August 31, 2026; current described leverage is up to 25%.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "BTCY & ETHY: Purpose Bitcoin & Ether Yield ETFs | Covered Calls on Crypto | 18% Dividend Yield?!"
-- "Top 3 (+1 Bonus) Stock Picks of the Month for Passive Income + Stock Market Update | Ep.27 June 2022"
-- "FTX Collapse: Are the Purpose Crypto ETFs SAFE? - BTCC/BTCY & ETHH/ETHY - Q&A w/Purpose ETFs Part 2"
-- "BITCOIN ETFs for INCOME & GROWTH Reviewed: BITO MAXI BTCC BTCY | U.S. & Canadian Stocks Markets"
-- "My Entire 967K Portfolio Unveiled: $10,651/Month of Passive Income 12% Yield | Update #17"
-- "7 Dividend Increases?! $2.4 Million Covered Call Stock Portfolio Unveiled - October 2025 UPDATE #53"
-- "My $1.37 Million Stock Portfolio Unveiled | $25,122/Month of Passive Income - UPDATE #33"
-- "My $1.43 Million Stock Portfolio Unveiled | $25,921/Month of Passive Income - UPDATE #34"
-- "My $1.63 Million Stock Portfolio Unveiled | $27,125/Month Passive Income - Monthly UPDATE #40"
-- "December 2024 High Yield Income Funds Overview & Stock Market Update | Ep.56 (Canada)"
-
-Figures are as stated in the videos and may be out of date. Verify with Purpose's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

@@ -4,45 +4,47 @@
 **Provider**: Harvest Portfolios Group Inc.  
 **Launch**: official inception date 2024-04-15  
 **Focus**: Leveraged balanced (about 60/40) all-in-one portfolio of Harvest equity income ETFs and fixed income ETFs  
+**类别 / Category**: Diversified + leverage (分散型 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+HBIE 是 Harvest 的平衡收入与增长增强 ETF，以约 60% 股票、40% 债券的经典平衡配置，持有 Harvest 股票收入 ETF 和固定收益 ETF，并使用杠杆。
 
-- Adrian described HBIE as a leveraged all-in-one from Harvest for investors who want a classic 60/40 mix, about 60% stocks and 40% bonds, calling it a kind of 60/40 version of HDIF. — *"The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 2 (2025)"* [00:11:35], [00:11:41], [00:11:49], [00:12:01]; *"December 2024 High Yield Income Funds Overview & Stock Market Update | Ep.56 (Canada)"* [00:03:20]
-- He said it uses covered calls and 25% leverage, like HDIF, and that most of the fixed income assets have covered calls on them as well. — *"The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 3 (2025)"* [00:25:11], [00:25:13], [00:25:36]
-- Harvest explained that someone choosing between the balanced funds and HDIF comes down to personal choice: HDIF suits a straight long equity positioning, while the balanced funds suit a balanced approach with fixed income and equity growth. — *"NEW Harvest High Yield ETFs: HBIG & HBIE Balanced "All in One" ETFs + HIND: Industrial Stocks"* [00:21:17], [00:21:25], [00:21:37]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- 主持人把 HBIE 描述为 Harvest 的杠杆一体化基金，面向想要经典 60/40 配置的投资者，约 60% 股票和 40% 债券，并称它是 HDIF 的一种 60/40 版本。
+- 他说它像 HDIF 一样使用备兑期权和 25% 杠杆，并且大部分固定收益资产上也有备兑期权。
+- Harvest 解释，在平衡基金和 HDIF 之间选择取决于个人偏好：HDIF 适合纯多头股票定位，平衡基金适合固定收益加股票增长的平衡方法。
+- 他说 HBIE 和 BMAX 是他列表中仅有的含有一些固定收益的基金。
+- 他说 HBIE 持有其他 Harvest ETF，使用 25% 杠杆，并且在该组基金中固定收益敞口最高，为 40%。
+- 他指出 HBIE 有无杠杆版本 HBIG。
+- 杠杆：25% 杠杆的描述与基金页面（“modest leverage at around 25%”）和 ETF Facts（现金借款约为净值的 25%）一致。
+- 2026 年 11 月 30 日持仓显示政府债券 ETF（HPYM 23.73%、XSB 12.93%、HPYT 7.24%）加上 Harvest Canadian T-Bill ETF 4.09%，其余为股票收入 ETF，按杠杆后口径。
 
-- He said HBIE and BMAX were the only ones on his list that have some fixed income in them. — *"The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 2 (2025)"* [00:23:04]
-- He said HBIE holds other Harvest ETFs and has 25% leverage, and that it has the most fixed income exposure, at 40%, of the funds in that group. — *"The GREAT 8: High Income ETFs to BUY & HOLD Forever (CORE Positions) 10-13% Yield - Canadian Market"* [00:14:20], [00:14:27], [00:14:34], [00:14:48]
-- He noted that HBIE has an unleveraged version, HBIG. — *"The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 2 (2025)"* [00:38:12]; *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:03:31]
+## 优点
 
-## Role in a Portfolio
+- 他把 HBIE、BMAX 和 EIT 列为列表中防守性最强的三只基金，说 HBIE 和 BMAX 因为持有固定收益而波动较小，并建议给更保守的投资者或退休人士。
+- 他说自己不持有 HBIE，因为他不喜欢固定收益，但对一定要 60/40 配置的人来说，HBIE 是选择，收益率约 10%，每月派息，并有 25% 杠杆。
+- 他说自己特别喜欢 HBIE，因为它是杠杆版本。
+- Harvest 说更保守的投资者会更喜欢 HBIE 而不是 HDIF，并且因为更稳定的固定收益部分，平衡基金的波动应低于 HDIF。
 
-- He said HBIE is an option for investors interested in a 60/40 portfolio mix with covered calls, and listed it among the leveraged all-in-one funds he considered foundational. — *"January 2025 High Yield Income Funds Overview & Stock Market Update | Ep.57 (Canada)"* [00:03:49], [00:03:57]; *"January 2025 High Yield Income Funds Overview & Stock Market Update | Ep.57 (Canada)"* [00:06:48]
-- He compared BMAX, which he put at about 75% stocks and 25% fixed income, with HBIE for investors who want to add some fixed income and not hold full equity. — *"January 2025 High Yield Income Funds Overview & Stock Market Update | Ep.57 (Canada)"* [00:06:30], [00:06:48]; *"May 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.49 (Canada)"* [00:06:46]
-- He said underlying distribution increases at HTA and HUBL benefit HDIF and HBIE because those ETFs are held in both, even though HDIF and HBIE did not declare increases themselves. — *"December 2024 High Yield Income Funds Overview & Stock Market Update | Ep.56 (Canada)"* [00:02:04], [00:02:12], [00:02:20]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 他说自己不持有 HBIE，因为他更偏好 100% 股票，而不是固定收益。
+- 固定收益可以降低波动，但基金仍使用约 25% 杠杆，他把它与其他杠杆基金归在一起。
 
-- He named HBIE, BMAX and EIT as the top three defensive funds on his list, saying HBIE and BMAX would have less volatility because they hold fixed income, and suggested them for more conservative investors or retirees. — *"The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 2 (2025)"* [00:27:48], [00:28:01], [00:28:12], [00:28:21]
-- He said he personally does not own HBIE because he is not a fan of fixed income, but that HBIE is the choice for someone who absolutely wants the 60/40 split, with about a 10% yield, monthly distributions and 25% leverage. — *"The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 3 (2025)"* [00:25:18], [00:25:22], [00:25:42], [00:25:48], [00:25:52]
-- He said he especially liked HBIE because it is the leveraged version. — *"May 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.49 (Canada)"* [00:02:22]
-- Harvest said a more conservative investor would like HBIE versus HDIF, and that the balanced fund should have less volatility than HDIF because of the more stable fixed income component. — *"NEW Harvest High Yield ETFs: HBIG & HBIE Balanced "All in One" ETFs + HIND: Industrial Stocks"* [00:22:21], [00:22:29], [00:22:34]
+## 视频内容总结
 
-## History and Changes
+- 官网成立日期为 2024-04-15。
+- 2024 年 5 月，他说 Harvest 推出了 HBIG 和 HBIE，与全股票的 HDIF 相比，约 60% 股票和 40% 固定收益，几乎全部以备兑期权为主。
+- 2024 年 6 月，他说 HBIE 刚宣布第二次派息，为 $0.20，并预测每月派息会保持不变。
+- 2024 年 10 月，他更正自己，说 HBIE 没有提高派息，仍为每月 20 美分。Harvest 列出的最新现金派息为每单位 $0.2000（除息日 November 30, 2026），金额未变。
+- 2024 年 9 月，他把 HBIE 收益率定为略高于 9%，后来描述为约 10%。
+- 他说 HBIE 适合对带备兑期权的 60/40 组合感兴趣的投资者，并把它列在他认为属于基础配置的杠杆一体化基金中。
+- 他把 BMAX（他定为约 75% 股票和 25% 固定收益）与 HBIE 相比，面向想加入一些固定收益、不想满仓股票的投资者。
+- 他说 HTA 和 HUBL 的底层派息提高会惠及 HDIF 和 HBIE，因为这两只 ETF 都持有它们，即使 HDIF 和 HBIE 自己没有宣布提高。
 
-- In May 2024 he said Harvest had come out with HBIG and HBIE, which compared with the all-stock HDIF hold about 60% stocks and 40% fixed income, almost all covered call focused. — *"May 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.49 (Canada)"* [00:01:51], [00:01:57], [00:02:03]
-- In June 2024 he said HBIE had just declared its second distribution, $0.20, and predicted the monthly distribution would stay the same. — *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:03:41], [00:03:46], [00:03:53]
-- In October 2024 he corrected himself and said HBIE had not increased its distribution, which stayed at a consistent 20 cents a month. — *"October 2024 High Yield Income Funds Overview & Stock Market Update | Ep.54 (Canada)"* [00:03:36], [00:03:42], [00:03:49]
-
-## Risks
-
-- He said he does not own HBIE because he prefers 100% equities over fixed income. — *"The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 3 (2025)"* [00:25:18], [00:25:22]; *"The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 2 (2025)"* [00:11:55]
-- In September 2024 he put HBIE's yield at a little over 9%, and later described it as about 10%. — *"September 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.53 (Canada)"* [00:03:35]; *"The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 3 (2025)"* [00:25:48]
-- Fixed income can reduce volatility, but the fund still uses about 25% leverage, which he grouped with the other leveraged funds. — *"The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 2 (2025)"* [00:11:35]; *"The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 3 (2025)"* [00:25:13]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -61,11 +63,7 @@ Official sources, checked December 28, 2026: [Harvest — HBIE](https://harvestp
 | Leverage | Around **25%**, per Harvest ("Modest leverage at around 25%"). ETF Facts (April 2, 2026) state leverage is created through cash borrowings and aggregate exposure to cash borrowing will be approximately **25%** of NAV. Holdings as at November 30, 2026 show cash and other assets and liabilities of -25.96%. |
 | Risk rating | medium |
 
-### Disagreements between the videos and the official site
-
-- **Distribution**: in June and October 2024 the videos described a consistent $0.20 monthly distribution. Harvest lists the latest cash distribution as **$0.2000** per unit, ex-dividend November 30, 2026, so the amount is unchanged. — *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:03:46]; *"October 2024 High Yield Income Funds Overview & Stock Market Update | Ep.54 (Canada)"* [00:03:49]
-- **60/40 mix**: the videos describe an approximate 60% stocks / 40% fixed income split. The November 30, 2026 holdings show government bond ETFs (HPYM 23.73%, XSB 12.93%, HPYT 7.24%) plus Harvest Canadian T-Bill ETF 4.09%, with the rest in equity income ETFs, on a leveraged basis. — *"The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 3 (2025)"* [00:25:26], [00:25:32]
-- **Leverage**: the videos' description of 25% leverage agrees with the fund page ("modest leverage at around 25%") and ETF Facts (cash borrowing approximately 25% of NAV). — *"The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 3 (2025)"* [00:25:13]
+2024 年的每月 20 美分派息与官网最新派息相同。约 60/40 的描述与 2026 年 11 月 30 日持仓中的债券和股票收入 ETF 大体相符。25% 杠杆与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -88,19 +86,7 @@ Source: [Harvest — HBIE](https://harvestportfolios.com/etf/hbie/) and [Harvest
 - **Cash / T-bills**: Harvest Canadian T-Bill ETF **4.09%**; Cash and other assets and liabilities **-25.96%**.
 - **Leverage / borrowing**: Around **25%**, per Harvest ("Modest leverage at around 25%"). ETF Facts (April 2, 2026) state leverage is created through cash borrowings and aggregate exposure to cash borrowing will be approximately **25%** of NAV. Holdings as at November 30, 2026 show cash and other assets and liabilities of -25.96%.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 2 (2025)"
-- "December 2024 High Yield Income Funds Overview & Stock Market Update | Ep.56 (Canada)"
-- "The GREAT 16: High Income Covered Call ETFs to BUY & HOLD Forever (CORE Positions) Update 3 (2025)"
-- "NEW Harvest High Yield ETFs: HBIG & HBIE Balanced "All in One" ETFs + HIND: Industrial Stocks"
-- "The GREAT 8: High Income ETFs to BUY & HOLD Forever (CORE Positions) 10-13% Yield - Canadian Market"
-- "June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"
-- "January 2025 High Yield Income Funds Overview & Stock Market Update | Ep.57 (Canada)"
-- "May 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.49 (Canada)"
-- "October 2024 High Yield Income Funds Overview & Stock Market Update | Ep.54 (Canada)"
-- "September 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.53 (Canada)"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

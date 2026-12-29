@@ -4,53 +4,52 @@
 **Provider**: Global X Canada (formerly Horizons)  
 **Launch**: official inception date October 10, 2023 (see official-site fact check)  
 **Focus**: Canadian oil and gas producers and pipelines, with covered calls and 25% leverage  
+**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship and fund-company guests**: Adrian said he deliberately took no sponsors for the energy comparison series. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:14:07] The June 2024 and October 2026 Canadian monthly updates were sponsored by Harvest ETFs; in the June 2024 update Adrian also mentioned a separate three-part sponsored series on new Global X Canada ETFs. — *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:02:25], [00:06:35]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:01:34]
+ENCL 是 Global X Canada 的增强型加拿大石油天然气股票备兑看涨期权 ETF，持有加拿大石油天然气生产商和管道公司，并使用 25% 杠杆。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- ENCL is the **25% leveraged** version of Global X Canada's ENCC. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:09:42]; *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:19:11]
-- Both funds follow an equal-weighted index of Canadian oil and gas companies. Adrian called the index "Murray Asset" in one video and "Selective" in another; these are the names as transcribed. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:07:35]; *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:20:31]
-- The underlying ENCC writes calls on no more than **50%** of the portfolio. Adrian showed coverage of about **43%**, with calls averaging about **0.5% out of the money**, in the energy comparison. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:06:13] He later said that to see ENCL's stock holdings one should look at the unleveraged ENCC. — *"NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"* [00:04:36]
-- Income comes from the companies' dividends and call option premiums. Adrian noted that oil and gas producers and pipelines tend to pay high dividends. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:06:36]
-- **Tax**: Adrian said ENCL holds only Canadian stocks, so its distributions consist of Canadian eligible dividends, return of capital and capital gains, with no foreign income. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:12:28]
+- ENCL 是 Global X Canada 的 ENCC 的 25% 杠杆版本。
+- 两只基金都跟踪加拿大石油天然气公司的等权重指数。字幕把指数写成 “Murray Asset” 或 “Selective”。官网名称为 Solactive Equal Weight Canada Oil & Gas Index。
+- 期权：底层 ENCC 对不超过 50% 的组合卖出期权。能源比较中，主持人展示覆盖比例约 43%，期权平均约价外 0.5%。他说要看 ENCL 的股票持仓，应查看无杠杆的 ENCC。
+- 收入来自公司股息和期权费。他指出石油天然气生产商和管道公司往往支付较高股息。
+- 税务：他说 ENCL 只持有加拿大股票，因此分配包括加拿大合资格股息、资本返还和资本利得，没有外国收入。
 
-## Key Holdings or Composition
+## 优点
 
-- In the energy comparison, Adrian described the unleveraged ENCC as holding about **12–13** large Canadian oil and gas producers and pipelines. Comparing the leveraged funds, he then referred to a portfolio of **10** stocks with many of the same holdings. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:06:56], [00:09:42], [00:10:03]
-- Named holdings included Enbridge, Pembina, TC Energy, Keyera, Suncor and Canadian Natural Resources. Another video also named MEG Energy among the producers. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:10:03]; *"NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"* [00:05:00]; *"My Grandparents' Investments Unveiled! EASY $5,100⧸Month Passive Income"* [00:06:49]
-- Reported holding counts varied: in June 2024 Adrian said the shared index now had **11** stocks; in the UTES video he said ENCL had 10 or possibly 11 stocks; elsewhere he described ENCL as the top 10 Canadian oil and gas companies. — *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:20:31]; *"NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"* [00:04:36]; *"I SOLD EIT.UN (Canoe EIT Income Fund) What I Bought Instead | EIT Still the KING?"* [00:02:03]
+- 能源比较中，ENCL 优于 ENCC 和 Evolve 的杠杆竞争产品，主持人部分归因于 ENCL 的杠杆。他报告收益率 17.32%。
+- 在加拿大应税账户中，他认为它比持有外国公司的能源基金更有税务效率；在 TFSA 或 RRSP 中，这个区别不重要。
+- 他称 ENCC 和 ENCL 是该比较中按资产规模最受欢迎的基金，并肯定 Global X 的期权操作。
+- 2026 年 10 月，他仍称 ENCL 是同类中最好的，同时指出 Harvest 无杠杆的 HPF 正在追赶。他展示的比较中，无杠杆基准 NRGY 和 XEG 排第一和第二。
 
-## Role in a Portfolio
+## 缺点 / 风险
 
-- A Canadian energy allocation alongside Canadian financials. After selling EIT, Adrian bought $5,000 each of BKCL and ENCL, describing financials and energy as Canada's two largest sectors. — *"I SOLD EIT.UN (Canoe EIT Income Fund) What I Bought Instead | EIT Still the KING?"* [00:02:03], [00:05:10]
-- In his grandparents' portfolio, he used about $20,000 of ENCL in a cash account to add Canadian exposure, increase yield and obtain eligible dividends. — *"My Grandparents' Investments Unveiled! EASY $5,100⧸Month Passive Income"* [00:03:34], [00:08:02]
-- Adrian suggested UTES could complement ENCL because the two had limited overlap. — *"NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"* [00:05:00], [00:05:46]
-- In a different, non-registered tax discussion, he said all of his own ENCL at that time was held in his TFSA. — *"Canadian Non-Resident Taxes UPDATE: This Changes EVERYTHING!"* [00:06:56]
+- 行业和国家集中。主持人说加拿大能源股下跌时，ENCL 会跌得更重。
+- 2024 年 6 月 3 日，ENCL 随能源股单日下跌 3.43%。因为价格下跌，收益率升至 17% 以上。
+- 石油天然气生产商比管道波动更大。他认为 UTES 比 ENCL 风险略低，因为公用事业比石油天然气生产商风险低。
+- 他形容祖父母组合中的 BANK 加 ENCL 在技术上并不分散，并曾考虑改用 HDIV。
+- 2025 年 1 月的下调说明每月派息会变化。
+- 2026 年 10 月，用作基准的能源指数排在 ENCL 前面。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+## 视频内容总结
 
-- **Total return and yield**: in the energy comparison, ENCL outperformed ENCC and Evolve's competing leveraged fund, which Adrian attributed in part to ENCL's leverage. He reported a yield of **17.32%**. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:10:24], [00:10:44], [00:11:04]
-- **Tax treatment**: he considered it more tax efficient than energy funds holding foreign companies when held in a Canadian taxable account; he said the distinction did not matter in a TFSA or RRSP. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:11:50], [00:12:28], [00:12:52]
-- **Popularity**: he described ENCC and ENCL as the most popular funds in that comparison by assets under management, and praised Global X's call writing. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:13:43]
-- In October 2026, Adrian still called ENCL the best in its class, while noting that Harvest's unleveraged HPF was catching up. The unleveraged benchmarks NRGY and XEG ranked first and second in the comparison he showed. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:38:23], [00:39:07], [00:39:13], [00:39:59] 
+- 官网成立日期为 October 10, 2023。
+- 主持人认为 Horizons 大约在 2023 年年中更名为 Global X Canada，并调整备兑期权 ETF，但他也说年份可能记错。他把这与 ENCC 改为只持有加拿大资产联系起来。
+- 能源比较中，他说无杠杆的 ENCC 持有约 12 至 13 家大型加拿大石油天然气生产商和管道。比较杠杆基金时，他又提到约 10 只股票，其中许多持仓相同。
+- 点名的持仓包括 Enbridge、Pembina、TC Energy、Keyera、Suncor 和 Canadian Natural Resources。另一次也点名 MEG Energy。
+- 持仓数量说法不一：2024 年 6 月他说共同指数现有 11 只股票；UTES 的讨论中他说 ENCL 有 10 只，也可能是 11 只；其他地方他把 ENCL 描述为加拿大前 10 大石油天然气公司。
+- 2024 年 6 月，他说 MEG Energy 被加入。他个人更希望这些基金扩展到北美石油天然气公司。
+- 卖出 EIT 后，他各买入 5,000 美元的 BKCL 和 ENCL，并说金融和能源是加拿大最大的两个行业。
+- 在祖父母的现金账户中，他用约 20,000 美元的 ENCL 增加加拿大敞口、提高收益率并获得合资格股息。
+- 他建议 UTES 可以补充 ENCL，因为两者重叠有限。
+- 另一次税务讨论中，他说当时自己的 ENCL 全部放在 TFSA。
+- 2025 年 1 月，Global X Canada 把 ENCL 月度派息从 $0.29 降至 $0.265。他说此前的收益率显得偏高，并猜测波动率下降或对加拿大关税的担忧可能解释这次下调。官网最新派息为 $0.27。
+- 能源比较中的 17.32%，以及 2024 年 6 月更新中的超过 17%，与官网当前年化分配收益率 14.50% 来自不同日期。
 
-## History and Changes
-
-- Adrian believed Horizons rebranded to Global X Canada and changed its covered call ETFs around mid-2023, though he said he might have the year wrong. He linked this to a change making ENCC Canadian-only. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:08:54], [00:09:22]
-- In June 2024, Adrian noted that **MEG Energy** had been added as a new stock. He said he would personally prefer the funds to expand to North American oil and gas companies. — *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:19:59], [00:20:55]
-- In January 2025, Global X Canada cut ENCL's monthly distribution from **$0.29 to $0.265**. Adrian said the earlier yield had seemed rich to him and guessed that lower volatility or concerns about Canadian tariffs could explain the reductions. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:00:47], [00:01:07], [00:01:27], [00:02:10]
-
-## Risks
-
-- **Sector and country concentration**: Adrian said ENCL would fall harder when Canadian energy stocks fall. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:13:19] 
-- **Oil prices and leverage**: on June 3, 2024, ENCL fell **3.43%** in one day alongside energy stocks. Because the price fell, its yield rose above 17%. — *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:19:11], [00:19:47]
-- **Volatility**: oil and gas producers are more volatile than pipelines. Adrian called UTES somewhat lower risk than ENCL because utilities are less risky than oil and gas producers. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:01:27]; *"NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"* [00:05:18]
-- **Not diversified across sectors**: he described his grandparents' BANK and ENCL combination as technically not diversified, and had considered HDIV instead. — *"My Grandparents' Investments Unveiled! EASY $5,100⧸Month Passive Income"* [00:04:09]
-- **Distribution cuts**: the January 2025 reduction shows that the monthly payout can change. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:01:07]
-- **Lagging unlevered energy benchmarks**: in October 2026, the energy indexes used as benchmarks ranked ahead of ENCL. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:39:07]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -69,11 +68,7 @@ Official source, checked December 28, 2026: [Global X Canada — ENCL](https://w
 | Leverage | Cash borrowing to maintain approximately 125% leverage |
 | Top holdings | See the holdings table below |
 
-### Disagreements between the videos and the official site
-
-- **Underlying index**: the videos transcribed the index name as "Murray Asset Equal Weight Canadian Oil and Gas Index" and "Selective Equal Weight Canada Oil and Gas Index". The official site names the **Solactive Equal Weight Canada Oil & Gas Index**. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:07:35]; *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:20:31]
-- **Historical yield**: the energy comparison reported 17.32%, and the June 2024 update reported over 17%. The current official annualized distribution yield is 14.50%. These figures are from different dates. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:10:44]; *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:19:11]
-- **Distribution**: the January 2025 video reported a reduction to $0.265. The latest official distribution is $0.27. This is a subsequent change rather than a direct contradiction. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:01:07]
+指数名称的字幕写法与官网不同。较早的收益率与当前官网收益率来自不同日期。2025 年 1 月下调后的派息与官网最新派息不同，属于之后的变化。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -105,17 +100,7 @@ Source: [Global X Canada — ENCL](https://www.globalx.ca/product/encl), as at N
 - **Cash**: cash and cash equivalents were **0.07%** of direct holdings and **0.40%** in the sector allocation table, both as at November 30, 2026. A separate T-bill position: 官网未列出.
 - **Leverage / borrowing**: approximately **125%** through cash borrowing. The current dollar amount borrowed: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…" — Adrian said he took no sponsors for this series [00:14:07]
-- "June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)" — sponsored by Harvest ETFs [00:02:25]
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78" — sponsored by Harvest ETFs [00:01:34]
-- "NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"
-- "My Grandparents' Investments Unveiled! EASY $5,100⧸Month Passive Income"
-- "I SOLD EIT.UN (Canoe EIT Income Fund) What I Bought Instead | EIT Still the KING?"
-- "Canadian Non-Resident Taxes UPDATE: This Changes EVERYTHING!"
-- "Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."
-
-Figures are as stated in the videos and may be out of date. Verify with Global X Canada's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

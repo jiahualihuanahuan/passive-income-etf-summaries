@@ -4,50 +4,50 @@
 **Provider**: Global X Investments Canada  
 **Launch**: official inception date April 29, 2025 (see official-site fact check)  
 **Focus**: North American-listed gold producers, with dynamic covered calls and 125% leveraged exposure  
+**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship**: the September 2025 update in which Adrian introduced his GLCL position was sponsored by Hamilton ETFs, a different issuer. — *"My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - September 2025 UPDATE #52"* [00:02:30]
+GLCL 是 Global X 的增强型黄金生产商股票备兑看涨期权 ETF，持有北美上市黄金生产商，使用动态备兑期权，并有 125% 的杠杆敞口。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- GLCL is the Global X Enhanced Gold Producer Equity Covered Call ETF, the 25% leveraged or enhanced version of GLCC. — *"Global X Launches 11 NEW ETFs: 6 Covered Call ETFs, including Semi-Monthly Distribution Bitcoin ETFs"* [00:02:40], [00:03:22]
-- Adrian called it the first leveraged covered call gold producer ETF in Canada, distinguishing it from the unleveraged gold funds he mentioned from CI and Hamilton and from GLCC. — *"My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - September 2025 UPDATE #52"* [00:08:17]; *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:06:57]
-- Global X uses the final letter to distinguish versions: changing GLCC's ending gives GLCL, the leveraged version. — *"BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"* [00:01:16]
+- GLCL 是 Global X Enhanced Gold Producer Equity Covered Call ETF，是 GLCC 的 25% 杠杆或增强版本。
+- 主持人称它是加拿大第一只带杠杆的黄金生产商备兑期权 ETF，并把它与他提到的 CI、Hamilton 的无杠杆黄金基金以及 GLCC 区分开。
+- Global X 用最后一个字母区分版本：改变 GLCC 的结尾得到杠杆版本 GLCL。
+- 他说 GLCL 的持仓就是 125% 的 GLCC，从而对 GLCC 的黄金生产商获得杠杆敞口。Global X 2026 年 11 月 30 日的直接持仓显示 GLCC 98.73%、现金 1.27%，同一页面仍描述 125% 杠杆。
+- GLCL 和 GLCC 不同于不卖备兑期权的黄金生产商基金 GLDX，也不同于持有现货黄金的基金，例如 HGY。
+- 把 GLCL 描述为黄金生产商的 25% 杠杆备兑期权基金，与 Global X 一致。
 
-## Key Holdings or Composition
+## 优点
 
-- Adrian said GLCL's holding was simply 125% of GLCC, giving leveraged exposure to GLCC's gold producers. — *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:07:13]; *"Canada's First SILVER Covered Call ETF: AGCC | Monthly Cash Flow | Gold & Silver SOARING!"* [00:04:27]
-- GLCL and GLCC differ from GLDX, which holds gold producers without covered calls, and from funds holding spot gold such as HGY. — *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:25:20]; *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:11:54]
+- 金价上涨时，黄金生产商表现良好，波动率上升可能支持更高派息。
+- 他引用央行购买黄金和对美元信心下降，作为持有黄金敞口的理由。
+- 他预期 GLCL 因杠杆而优于 GLCC。2026 年 6 月和 10 月的比较中，GLCL 在所示黄金基金的总回报中排第一。
+- 他也指出 GLCL 优于 GLDX，并把部分提升归因于杠杆。
+- 他说如果价格上涨，GLCL 的杠杆会随时间有帮助。
 
-## Role in a Portfolio
+## 缺点 / 风险
 
-- Adrian opened a $50,000 position in September 2025, 2.29% of his portfolio, to add a small amount of gold exposure. He grouped it with Bitcoin as a similar function, comparing physical gold with digital gold. — *"My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - September 2025 UPDATE #52"* [00:07:54], [00:08:07], [00:08:44], [00:08:54]
-- He saw it as a long-term play and a possible position to average down into when the market was strong and gold was weak. — *"My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - September 2025 UPDATE #52"* [00:10:31], [00:10:44], [00:11:01]
-- In a viewer discussion, a guest seeking more stability for an older investor mentioned adding GLCL because gold often offsets negative market days. — *"PII Testimonial #6: Tim Part 3 | Review of Comments Sharing Similar Stories"* [00:18:46]
+- 派息取决于净值和波动率，价格下跌时可能被削减。
+- 底层资产快速上涨时，备兑期权不能捕捉全部上涨。
+- 他指出黄金在大幅上涨后变得异常波动。
+- 2026 年 10 月的内容仍把 GLCL 呈现为一年多一点总回报领先的基金。Global X 列出 GLCL 一年回报 -15.13%、六个月回报 -20.10%（截至 November 30, 2026）。这些是不同的计量期间。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+## 视频内容总结
 
-- Gold producers had done well when gold prices rose, and rising volatility could support higher distributions. — *"Global-X High Yield ETFs Declare First Distributions | RSCL GLCL RNCL BCCL"* [00:02:19], [00:02:36]
-- Adrian cited central banks buying gold and declining confidence in the dollar as reasons for holding gold exposure. — *"My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - September 2025 UPDATE #52"* [00:10:31], [00:10:44]
-- He expected GLCL to outperform GLCC because of leverage, and in June and October 2026 comparisons GLCL ranked first in total return among the gold funds shown. — *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:13:13]; *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:27:11]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:45:50], [00:45:58]
-- He also noted GLCL had outperformed GLDX and attributed part of the boost to its leverage. — *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:25:46]
+- 官网成立日期为 April 29, 2025。
+- 在 GLCL 存在之前，他说自己很可能会买它，并评论当时 GLCC 没有杠杆版本。
+- 首次派息对应收益率 9.46%，他觉得不太令人兴奋，但预期可能提高。
+- 较早的比较中，他提到 16.1 美分的派息。
+- 2025 年 9 月，他建立 50,000 美元持仓，占组合 2.29%，以增加少量黄金敞口。他把黄金与比特币归为类似功能，把实物黄金与数字黄金相比。
+- 他把它看作长期持有，以及在市场强、黄金弱时可能逢低加仓的持仓。
+- 2025 年 10 月，他加仓 10,000 美元。
+- 2025 年 12 月，他卖出 GLCL，获利 11,000 美元，并把 50,000 美元换入 HBICS，因为黄金上涨而比特币下跌。他说这次卖出并不表示他不喜欢 GLCL。
+- 后来 GLCL 把派息从 $0.38 提高到 $0.44，他算出收益率 13.89%。Global X 从 2026 年 7 月 31 日除息日起，把派息从 $0.44 降至 $0.405；年化分配收益率为 17.93%（截至 December 24, 2026）。
+- 一位寻求更稳定、面向年长投资者的嘉宾，在讨论中提到加入 GLCL，因为黄金常常抵消市场下跌的日子。
 
-## History and Changes
-
-- Before GLCL existed, Adrian said he likely would have bought it; he commented that GLCC then had no leveraged version. — *"March 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.47 (Canada)"* [00:14:32]
-- The first distribution gave a yield of 9.46%, which Adrian found not very exciting while expecting possible increases. — *"Global-X High Yield ETFs Declare First Distributions | RSCL GLCL RNCL BCCL"* [00:02:26], [00:02:49], [00:06:54]
-- He mentioned a distribution of 16.1 cents in an earlier comparison. — *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:07:13]
-- He added $10,000 in October 2025. — *"October 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.66 (Canada)"* [00:25:01], [00:25:09]
-- In December 2025 he sold his GLCL position with an $11,000 gain and swapped the $50,000 into HBICS, because gold was up and Bitcoin was down; he said the sale did not mean he disliked GLCL. — *"My $2.1 Million Covered Call Income Stock Portfolio Unveiled - December 2025 UPDATE #55"* [00:04:07], [00:04:34], [00:05:04]
-- GLCL later raised its distribution from $0.38 to $0.44, which Adrian calculated as a 13.89% yield. — *"HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."* [00:05:28], [00:06:00]
-
-## Risks
-
-- Distributions depend on net asset value and volatility and can be reduced when prices fall. — *"Global-X High Yield ETFs Declare First Distributions | RSCL GLCL RNCL BCCL"* [00:02:36]; *"PII Testimonial #8: Luke | Anxiety & Trading Mindset ➡️ Long Term Investing & Serenity Mindset"* [00:56:41]
-- Covered calls do not capture all of the upside when the underlying asset rises rapidly. — *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:13:13], [00:13:33]
-- Adrian said GLCL's leverage would help over time if prices rise. — *"November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (Canada)"* [00:23:39]
-- Adrian noted that gold had become unusually volatile after rising sharply. — *"HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."* [00:06:00]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -67,12 +67,7 @@ Official source, checked December 28, 2026: [Global X Canada — GLCL](https://w
 | Risk rating | High |
 | Benchmark | Mirae Asset North American Listed Gold Producers Index |
 
-### Disagreements between the videos and the official site
-
-- **Holdings**: Adrian described GLCL as holding 125% of GLCC. Global X's November 30, 2026 direct holdings show **98.73%** GLCC and **1.27%** cash, while the same page still describes 125% leverage. — *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:07:13]; *"Canada's First SILVER Covered Call ETF: AGCC | Monthly Cash Flow | Gold & Silver SOARING!"* [00:04:27]
-- **Distribution and yield**: the videos cited 16.1 cents, then a rise to $0.44 with a 13.89% yield. Global X reduced the distribution from $0.44 to **$0.405** starting with the July 31, 2026 ex-dividend date; the annualized distribution yield is **17.93%** as at December 24, 2026. — *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:07:13]; *"HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."* [00:05:28], [00:06:00]
-- **Recent performance**: the October 2026 video still presented GLCL as the leading fund on total returns over a little more than a year. Global X lists GLCL's one-year return as **-15.13%** and its six-month return as **-20.10%**, as at November 30, 2026; these are different measurement periods. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:45:50], [00:45:58]
-- The description of GLCL as a 25% leveraged covered call fund on gold producers agrees with Global X. — *"Global X Launches 11 NEW ETFs: 6 Covered Call ETFs, including Semi-Monthly Distribution Bitcoin ETFs"* [00:02:40]
+讨论称持有 125% 的 GLCC；官网 2026 年 11 月 30 日直接持仓为 GLCC 98.73% 和现金 1.27%，同一页面仍描述 125% 杠杆。讨论中的派息和收益率与官网后来下调后的数字来自不同阶段。2026 年 10 月的领先说法与官网截至 2026 年 11 月 30 日的一年和六个月回报属于不同计量期间。25% 杠杆备兑期权的描述与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -104,25 +99,7 @@ Source: [Global X Canada — GLCL](https://www.globalx.ca/product/glcl), as at N
 - **Cash**: cash and cash equivalents **1.27%** of direct holdings and **1.53%** in the sector allocation table, as at November 30, 2026. A separate T-bill position: 官网未列出.
 - **Leverage / borrowing**: 125% exposure per the fund description; current amount borrowed: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - September 2025 UPDATE #52"
-- "Global X Launches 11 NEW ETFs: 6 Covered Call ETFs, including Semi-Monthly Distribution Bitcoin ETFs"
-- "Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"
-- "BREAKING: Global-X Launches CMCL: "All In One" Commodity Producer Covered Call ETF!"
-- "Canada's First SILVER Covered Call ETF: AGCC | Monthly Cash Flow | Gold & Silver SOARING!"
-- "Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"
-- "PII Testimonial #6: Tim Part 3 | Review of Comments Sharing Similar Stories"
-- "Global-X High Yield ETFs Declare First Distributions | RSCL GLCL RNCL BCCL"
-- "Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-- "March 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.47 (Canada)"
-- "October 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.66 (Canada)"
-- "My $2.1 Million Covered Call Income Stock Portfolio Unveiled - December 2025 UPDATE #55"
-- "HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."
-- "PII Testimonial #8: Luke | Anxiety & Trading Mindset ➡️ Long Term Investing & Serenity Mindset"
-- "November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (Canada)"
-
-Figures are as stated in the videos and may be out of date. Verify with Global X's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

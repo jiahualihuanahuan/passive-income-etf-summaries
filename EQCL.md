@@ -2,53 +2,50 @@
 
 **Ticker**: EQCL 🇨🇦  
 **Provider**: Global X Canada (Horizons ETFs at launch)  
-**Launch**: October 2023 — *"The Four Defensemen of PII: Top 4 Covered Call Income + Defense ETFs of ALL TIME?"* [00:25:50]  
+**Launch**: October 2023  
 **Focus**: All-in-one global equity fund of funds, with covered calls and 25% leverage  
+**类别 / Category**: Diversified + leverage (分散型 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship**: at the start of his EQCL review, Adrian referred to his **previous** video as a sponsored educational video; he described the review itself as a follow-up focused on two funds. — *"Better than XEQT & VEQT? 2 Game Changing ETFs for Growth & Income Investors: HEQL & EQCL"* [00:00:00], [00:00:21] The June 2024 and October 2026 monthly updates were sponsored by Harvest ETFs. Adrian also mentioned a separate sponsored Global X Canada series in the June 2024 update. — *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:02:25], [00:06:35]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:01:34]
+EQCL 是 Global X 的增强型全股票资产配置备兑看涨期权 ETF，以全球股票指数基金中的基金形式运作，使用备兑期权和 25% 杠杆。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- Adrian described EQCL as the covered call, income-producing version of Horizons' **HEQL**, with **25% leverage**. — *"Better than XEQT & VEQT? 2 Game Changing ETFs for Growth & Income Investors: HEQL & EQCL"* [00:07:41], [00:08:49]
-- Unlike BMAX and HDIF, EQCL is a collection of indexes rather than a stock-picking fund. — *"The Four Defensemen of PII: Top 4 Covered Call Income + Defense ETFs of ALL TIME?"* [00:18:48]
-- **Unleveraged counterpart**: at launch, Adrian identified **GRCC** as the unleveraged version and noted that GRCC also held some fixed income. In June 2024, he described EQCL as the leveraged version of **EQCC**. — *"Better than XEQT & VEQT? 2 Game Changing ETFs for Growth & Income Investors: HEQL & EQCL"* [00:10:28], [00:10:57]; *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:08:41]
+- 主持人把 EQCL 描述为 Horizons 的 HEQL 的备兑期权收入版本，使用 25% 杠杆。
+- 与 BMAX、HDIF 不同，EQCL 是指数组合，而不是选股基金。
+- 推出时，主持人把 GRCC 称为无杠杆版本，并指出 GRCC 还持有一些固定收益。2024 年 6 月，他把 EQCL 描述为 EQCC 的杠杆版本。
+- 推出时，EQCL 持有美国大盘、加拿大（CNCC）和纳斯达克（QQCC）的备兑期权 ETF。国际发达市场和新兴市场当时通过增长型 ETF 持有，因为 Horizons 还没有这些市场的备兑期权 ETF。
+- 主持人把三只北美备兑期权持仓加总为 43.88%、24.91% 和 12.56%，并说全部持仓合计约 125%。
+- 非备兑期权部分包括 HXDM 和 HXEM。他估计 125% 敞口中约 40% 至 42% 不是备兑期权敞口；原讨论的措辞不太清楚。
+- 到 2024 年 6 月，Global X 已加入新兴市场和 EAFE 备兑期权 ETF，主持人说 EQCL 持有五只指数，并且全部偏向收入。官网当前持仓为六只备兑期权 ETF 加现金：USCC、EACC、CNCC、EMCC、QQCC 和 RSCC。
+- 杠杆：官方为 125% 敞口，与讨论中的 25% 杠杆一致。
 
-## Key Holdings or Composition
+## 优点
 
-- At launch, EQCL held covered call ETFs for U.S. large caps, Canada (**CNCC**) and the Nasdaq (**QQCC**). International developed and emerging markets were then held through growth ETFs, because Horizons did not have covered call ETFs for those markets. — *"Better than XEQT & VEQT? 2 Game Changing ETFs for Growth & Income Investors: HEQL & EQCL"* [00:08:02], [00:08:27]
-- Adrian added the three North American covered call positions as **43.88%, 24.91% and 12.56%**, and said all positions together totaled approximately **125%**. — *"Better than XEQT & VEQT? 2 Game Changing ETFs for Growth & Income Investors: HEQL & EQCL"* [00:08:27], [00:08:49]
-- The non-covered-call portion included **HXDM** and **HXEM**. Adrian estimated that about **40–42%** of the 125% exposure was not covered call exposure; the wording in the transcript is somewhat unclear. — *"Will I invest in EQCL? My Thought’s…. ＂ALL IN ONE＂ Income ETF 11%+ Yield"* [00:02:40]
-- By June 2024, Global X had added emerging-market and EAFE covered call ETFs, and Adrian said EQCL held five indexes and was entirely income-oriented. — *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:08:41], [00:09:20], [00:09:43]
+- 主持人称 EQCL 改变了局面，因为一只 ETF 结合了全球股票、备兑期权收入和适度杠杆。
+- 他用首次 19.5 美分派息算出初始收益率 11.36%。后来他说 EQCL 收益率通常约 11.5% 至 12%。
+- 一次比较中，EQCL 略领先 BMAX 和 HDIF，整体结果非常接近。
+- 2026 年 10 月，EQCL 和 HEQL 在一组分散基金中属于表现靠前的产品。
+- 一只基金提供行业和地区分散，适合能接受杠杆的收入投资者。
 
-## Role in a Portfolio
+## 缺点 / 风险
 
-- A one-stop fund providing sector and geographic diversification for income investors comfortable with leverage. — *"Better than XEQT & VEQT? 2 Game Changing ETFs for Growth & Income Investors: HEQL & EQCL"* [00:09:59], [00:10:28]
-- Adrian named EQCL as the third of his "four defensemen", suitable for investors who prefer a simple, index-based global portfolio. — *"The Four Defensemen of PII: Top 4 Covered Call Income + Defense ETFs of ALL TIME?"* [00:18:48], [00:21:58]
-- In October 2026, he grouped EQCL with HDIV and BMAX among diversified income funds. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:24:30]
+- 推出时，主持人把目标投资者限定为不介意一定杠杆的收入投资者，并给其他人指出无杠杆替代产品。
+- 他认为北美以外的发达市场和新兴市场曾经落后于美国，并且会继续如此。
+- 他说最初的派息可能变动。
+- 2026 年 10 月，一次比较中 EQCL 略微落后于 XEQT。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+## 视频内容总结
 
-- **Diversification and income**: Adrian called EQCL a game changer because a single ETF combined global stocks, covered call income and moderate leverage. — *"Better than XEQT & VEQT? 2 Game Changing ETFs for Growth & Income Investors: HEQL & EQCL"* [00:00:37], [00:09:59]
-- **Yield**: he calculated an initial yield of **11.36%** from the first **19.5-cent** distribution. Later, he said EQCL typically yielded about 11.5–12%. — *"Better than XEQT & VEQT? 2 Game Changing ETFs for Growth & Income Investors: HEQL & EQCL"* [00:09:09], [00:09:33]; *"The Four Defensemen of PII: Top 4 Covered Call Income + Defense ETFs of ALL TIME?"* [00:19:25]
-- **Performance versus other all-in-one income funds**: EQCL was slightly ahead of BMAX and HDIF in one comparison, with very similar results overall. — *"The Four Defensemen of PII: Top 4 Covered Call Income + Defense ETFs of ALL TIME?"* [00:25:11]
-- In October 2026, EQCL and HEQL were among the top performers in a group of diversified funds, while another comparison showed EQCL slightly underperforming XEQT. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:25:46], [00:26:40]
+- EQCL 是所比较基金中最晚推出的，时间为 2023 年 10 月。推出后不久，主持人说净资产为 400 万美元。官网净资产为 $75,008,701（截至 December 24, 2026）。
+- 首次公布的派息为 19.5 美分。2024 年 6 月，他报告最近提高到每月 21 美分，并归因于用备兑期权 ETF 替换国际增长型 ETF。官网记录的 2026 年 11 月 30 日派息为 $0.25，2026 年 12 月 24 日年化分配收益率为 12.29%。
+- 2025 年 1 月，他说 EQCL 的价格一直比较稳健。
+- 推出后不久，主持人说自己不会投资 EQCL。部分基金当时在不卖备兑期权的国际增长型 ETF 中，他更偏好美国和其他北美敞口。他仍认为，对想要收入和增长混合的人来说，它是方便的基金。国际持仓改为备兑期权 ETF 之后，他说 EQCL 变得有意思得多。
+- 他称 EQCL 是自己“four defensemen”中的第三只，适合偏好简单、基于指数的全球组合的投资者。
+- 2026 年 10 月，他把 EQCL 与 HDIV、BMAX 一起归为分散型收入基金。
 
-**Change in Adrian's view**: shortly after launch, Adrian said he would **not** invest in EQCL personally. Part of the fund was in non-covered-call international growth ETFs, and he preferred U.S. and other North American exposure. He still considered it a convenient fund for someone wanting a mix of income and growth. — *"Will I invest in EQCL? My Thought’s…. ＂ALL IN ONE＂ Income ETF 11%+ Yield"* [00:02:18], [00:02:40], [00:03:46], [00:09:14] After the international holdings became covered call ETFs, he said EQCL had become much more interesting. — *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:09:39], [00:09:49]
-
-## History and Changes
-
-- EQCL was the latest of the compared funds to launch, in **October 2023**. Shortly afterward Adrian said it had **$4 million** in net assets. — *"The Four Defensemen of PII: Top 4 Covered Call Income + Defense ETFs of ALL TIME?"* [00:25:50]; *"Will I invest in EQCL? My Thought’s…. ＂ALL IN ONE＂ Income ETF 11%+ Yield"* [00:01:12]
-- Its first declared distribution was **19.5 cents**. In June 2024, Adrian reported a recent increase to **21 cents** per month, which he attributed to replacing the international growth ETFs with covered call ETFs. — *"Better than XEQT & VEQT? 2 Game Changing ETFs for Growth & Income Investors: HEQL & EQCL"* [00:09:09]; *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:09:20]
-- In January 2025 Adrian noted that EQCL's stock price had remained fairly strong. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:02:50]
-
-## Risks
-
-- **Leverage**: Adrian limited his launch-period description of the target investor to income investors who did not mind some leverage, and pointed to an unleveraged alternative for others. — *"Better than XEQT & VEQT? 2 Game Changing ETFs for Growth & Income Investors: HEQL & EQCL"* [00:10:28]
-- **International underperformance**: Adrian believed developed markets outside North America and emerging markets had underperformed the U.S. and would continue to do so. — *"Will I invest in EQCL? My Thought’s…. ＂ALL IN ONE＂ Income ETF 11%+ Yield"* [00:07:19], [00:08:09]
-- **Variable distributions**: he said the initial distribution could vary. — *"Better than XEQT & VEQT? 2 Game Changing ETFs for Growth & Income Investors: HEQL & EQCL"* [00:09:09]
-- **Lagging growth indexes**: in October 2026, EQCL slightly underperformed XEQT in one comparison. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:26:40]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -67,12 +64,7 @@ Official source, checked December 28, 2026: [Global X Canada — EQCL](https://w
 | Leverage | Approximately 125% through cash borrowing. |
 | Top holdings | See the holdings table below |
 
-### Disagreements between the videos and the official site
-
-- **Current holdings versus launch holdings**: at launch, the fund held international growth ETFs such as HXDM and HXEM. Current official holdings are six covered call ETFs plus cash: USCC, EACC, CNCC, EMCC, QQCC and RSCC. This reflects the change reported in June 2024. — *"Will I invest in EQCL? My Thought’s…. ＂ALL IN ONE＂ Income ETF 11%+ Yield"* [00:02:40]; *"June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)"* [00:09:20]
-- **Yield and distribution**: launch figures were 19.5 cents monthly and an estimated 11.36% yield. The official distribution recorded November 30, 2026 was $0.25, and the annualized distribution yield on December 24, 2026 was 12.29%. These figures are from different dates. — *"Better than XEQT & VEQT? 2 Game Changing ETFs for Growth & Income Investors: HEQL & EQCL"* [00:09:09], [00:09:33]
-- **AUM**: Adrian reported $4 million shortly after launch; official net assets were $75,008,701 as at December 24, 2026. This is a change over time. — *"Will I invest in EQCL? My Thought’s…. ＂ALL IN ONE＂ Income ETF 11%+ Yield"* [00:01:12]
-- The official 125% leverage and October 2023 launch agree with the videos.
+推出时的国际增长型持仓与当前官网的六只备兑期权 ETF 不同，反映 2024 年 6 月的变化。推出时的派息、收益率和资产规模与当前官网来自不同日期。125% 杠杆和 2023 年 10 月推出与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -109,15 +101,7 @@ Source: [Global X Canada — EQCL](https://www.globalx.ca/product/eqcl), as at N
 - **Cash**: cash and cash equivalents were **0.06%** of direct holdings as at November 30, 2026. A separate T-bill position: 官网未列出.
 - **Leverage / borrowing**: Approximately 125% through cash borrowing.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "The Four Defensemen of PII: Top 4 Covered Call Income + Defense ETFs of ALL TIME?"
-- "Better than XEQT & VEQT? 2 Game Changing ETFs for Growth & Income Investors: HEQL & EQCL" — Adrian referred to a previous video as sponsored [00:00:21]
-- "June 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.50 (Canada)" — sponsored by Harvest ETFs [00:02:25]
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78" — sponsored by Harvest ETFs [00:01:34]
-- "Will I invest in EQCL? My Thought’s…. ＂ALL IN ONE＂ Income ETF 11%+ Yield"
-- "Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."
-
-Figures are as stated in the videos and may be out of date. Verify with Global X Canada's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

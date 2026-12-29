@@ -4,48 +4,51 @@
 **Provider**: Harvest Portfolios Group Inc.  
 **Launch**: official inception date 2025-04-30  
 **Focus**: Leveraged Bitcoin income exposure through IBIT with covered calls  
+**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+HBIX 是 Harvest 的比特币增强收入 ETF，通过持有 iShares Bitcoin Trust ETF（IBIT）获得比特币敞口，卖出备兑看涨期权，并使用 25% 杠杆。
 
-- HBIX is Harvest Bitcoin Enhanced Income ETF. It gets Bitcoin exposure by holding the iShares Bitcoin Trust ETF (IBIT), writes covered calls on that position and uses 25% leverage. Some transcripts render the ticker as "HBICS" and identify it by the same fund name. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:00:22], [00:00:35], [00:00:55]; *"Global-X High Yield ETFs Declare First Distributions | RSCL GLCL RNCL BCCL"* [00:04:47]
-- Harvest said using IBIT, a large and liquid Bitcoin ETF, gives the fund access to a large options market. It can write calls on up to 50% of the portfolio and was writing on about 33–36% at launch. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:01:13], [00:01:28], [00:02:28], [00:02:51], [00:03:04]
-- Harvest confirmed that HBIX is not hedged to the Canadian dollar. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:03:21], [00:03:40]
-- **Sponsorship and fund-company guests**: the launch review was an interview with a Harvest representative, and Adrian thanked Harvest for sponsoring the June 2025 monthly series. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:01:13]; *"June 2025 High Yield Income Funds Overview & Stock Market Update | Ep.62 (Canada)"* [00:02:39]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- HBIX 通过持有 iShares Bitcoin Trust ETF（IBIT）获得比特币敞口，对该持仓卖出备兑期权，并使用 25% 杠杆。部分字幕把代码写成 “HBICS”，但基金名称相同。
+- Harvest 说使用 IBIT 这只规模大、流动性好的比特币 ETF，使基金能够进入较大的期权市场。它最多可以对组合的 50% 卖出期权，推出时约卖出 33% 至 36%。
+- Harvest 确认 HBIX 不对冲加元。
+- 底层持仓是 BlackRock 的 IBIT，主持人把它描述为实物比特币 ETF。
+- 他把跟踪比特币本身的 HBIX，与持有矿商等比特币相关公司的 HBTE 区分开。
+- 费用：管理费 65 个基点。65 个基点管理费、25% 杠杆、每月派息和不做货币对冲，与 Harvest 一致。
+- 发行人：一次 2025 年 11 月的内容把 HBIX 归给 Hamilton；Harvest 官网把 HBIX 列为自己的基金。
+- 上市地点：Harvest 自己的文件不一致。当前关键事实写 TSX，2026 年 4 月的 ETF Facts 写 Cboe Canada。
 
-- The underlying holding is BlackRock's IBIT, which Adrian described as a physical Bitcoin ETF. — *"July 2025 High Yield Income Funds Overview & Stock Market Update | Ep.63 (Canada)"* [00:02:29]
-- Adrian distinguished HBIX, which tracks Bitcoin itself, from HBTE, which holds Bitcoin-related companies such as miners. — *"July 2025 High Yield Income Funds Overview & Stock Market Update | Ep.63 (Canada)"* [00:03:41]; *"My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - August 2025 UPDATE #51"* [00:15:35]
+## 优点
 
-## Role in a Portfolio
+- 他说只覆盖约三分之一的组合，使基金能够捕捉比特币的大部分增长，杠杆也有帮助。
+- 2025 年 7 月，他说 HBIX 的表现非常接近比特币：约三个月内，HBIX 略低于 16%，比特币略低于 18%。
+- 他给出的管理费为 65 个基点，低于他给 BCCL 的 85 个基点。
+- 2026 年 10 月，他说 HBIX 和 BCCL 明显好于 BTCY。
 
-- It was presented as a simple way for income investors to hold Bitcoin while receiving covered call income. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:02:20]
-- Adrian held it as the direct-Bitcoin part of three Bitcoin exposures, alongside HBTE and MSTE. — *"Bitcoin & "Risk on" Assets CRASHING! | REAL Investor vs FAKE Investor Mindset & Strategy"* [00:09:29]
-- A guest said he consolidated his HBTE into HBICS because HBTE was too volatile for him. — *"PII Testimonial #8: Luke | Anxiety & Trading Mindset ➡️ Long Term Investing & Serenity Mindset"* [00:48:15]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- Harvest 指出比特币非常波动，主持人把 25% 杠杆的比特币基金作为加密货币敞口的一部分。
+- 2026 年 2 月，他说自己的 HBIX 持仓资本亏损约 40%，尽管已收到 15,000 美元派息。
+- 他把 HBIX 与美国基金 BITI 相比，说 BITI 在没有杠杆的情况下提供相近收益率，并预期 HBIX 的 MER 会略高一些。
+- 不想使用杠杆的投资者，被指出可以用无杠杆的 BCCC 作为替代。
 
-- Adrian said covering only about a third of the portfolio allowed the fund to capture much of Bitcoin's growth, with leverage also helping. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:03:21]
-- In July 2025 he said HBIX had performed very close to Bitcoin: about just under 16% for HBIX versus just under 18% for Bitcoin over roughly three months. — *"July 2025 High Yield Income Funds Overview & Stock Market Update | Ep.63 (Canada)"* [00:17:19]
-- He gave its management fee as 65 basis points, lower than the 85 basis points he gave for BCCL. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:02:28]; *"Global-X High Yield ETFs Declare First Distributions | RSCL GLCL RNCL BCCL"* [00:04:54]
-- In October 2026 he said HBIX and BCCL were doing much better than BTCY. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:49:53]
+## 视频内容总结
 
-## History and Changes
+- 官网成立日期为 2025-04-30。
+- 它被介绍为收入投资者持有比特币并获得备兑期权收入的简单方式。
+- 主持人把它作为三种比特币敞口中的直接比特币部分，另外两种是 HBTE 和 MSTE。
+- 一位嘉宾说，他把 HBTE 合并进 HBICS，因为 HBTE 对他来说太波动。
+- 首次派息为 24 美分，Harvest 说对约 33% 至 36% 的组合卖出期权应能支持这一派息。
+- 2025 年 8 月，他减持 10,000 美元的 HBIX，用于买入 MSTE。
+- 2025 年 12 月，因为黄金上涨而比特币下跌，他把约 50,000 美元从 GLCL 转入 HBIX。
+- 2026 年 2 月，他报告派息下调 25%，从 $0.24 降至 $0.18。他说自己预期如此，因为比特币下跌约 50%。Harvest 的派息历史显示之后又降至 $0.14（2026 年 6 月和 7 月）和 $0.12（从 2026 年 8 月起）。
+- 2026 年 3 月，他卖出全部持仓，实现较大资本损失，并把所得换入 HBTE 和 MSTE。2026 年 6 月，他说此后 HBTE 明显优于 HBIX。
+- 一次内容引用的早期收益率 21.81%，与 Harvest 当前收益率 39.13%（截至 December 24, 2026）来自不同日期。
 
-- The first distribution was 24 cents, and Harvest said writing calls on about 33–36% of the portfolio should support that distribution. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:00:55], [00:03:04]
-- In August 2025 Adrian trimmed HBIX by $10,000 to buy MSTE exposure. — *"My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - August 2025 UPDATE #51"* [00:15:35]
-- In December 2025 he moved about $50,000 from GLCL into HBIX because gold was up and Bitcoin was down. — *"My $2.1 Million Covered Call Income Stock Portfolio Unveiled - December 2025 UPDATE #55"* [00:04:07], [00:04:19], [00:05:13]
-- In February 2026 he reported a 25% distribution cut, from $0.24 to $0.18, which he said he expected because Bitcoin was down about 50%. — *"MSTE Distribution Reduction to 15 Cents HHIS Holds! | Harvest High Income Shares Feb. 2026 Update"* [00:05:29]
-- In March 2026 he sold his entire position, taking a large capital loss, and swapped the proceeds into HBTE and MSTE. In June 2026 he said HBTE had since outperformed HBIX by a lot. — *"My $1.9 Million Covered Call INCOME Stock Portfolio Unveiled - March 2026 UPDATE #58"* [00:04:49], [00:05:02], [00:06:00]; *"My $2.3 Million Covered Call Income Stock Portfolio Unveiled: 47k/Month - June 2026 Update #61"* [00:28:53], [00:29:01], [00:29:06]
-
-## Risks
-
-- Harvest noted that Bitcoin is very volatile, and Adrian used 25% leveraged Bitcoin funds as part of his crypto exposure. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:01:47]; *"Bitcoin Crash  = Perfect Entry Point!? | 7 Ways to Invest in Bitcoin (Different Risk Tolerance)"* [00:09:22]
-- In February 2026 Adrian said his HBIX position was down about 40% on capital, despite having received $15,000 in distributions. — *"My $2 Million Covered Call Stock Portfolio Unveiled - February 2026 UPDATE #57"* [00:19:55]
-- Adrian compared HBIX with the U.S. fund BITI, which he said offered a similar yield without leverage, and expected HBIX's MER to be somewhat higher. — *"What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:11:13], [00:11:16]
-- BCCC was identified as an unleveraged alternative for investors who do not want leverage. — *"Bitcoin Crash  = Perfect Entry Point!? | 7 Ways to Invest in Bitcoin (Different Risk Tolerance)"* [00:09:29], [00:09:44]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -64,12 +67,7 @@ Official sources, checked December 28, 2026: [Harvest — HBIX](https://harvestp
 | Leverage | Approximately **25%**, per Harvest: the portfolio employs "modest leverage at approximately 25%". ETF Facts (April 2, 2026) state that the fund may borrow cash and employ leverage. Holdings as at November 30, 2026 show cash and other assets and liabilities of **-26.93%**. |
 | Risk rating | high |
 
-### Disagreements between the videos and the official site
-
-- **Distribution and yield**: the videos describe an initial $0.24 distribution and a cut to $0.18 in February 2026. Harvest's distribution history shows further cuts to $0.14 (June and July 2026) and $0.12 (from August 2026). The early yield of 21.81% cited in one video compares with Harvest's current yield of 39.13% as at December 24, 2026. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:00:55]; *"MSTE Distribution Reduction to 15 Cents HHIS Holds! | Harvest High Income Shares Feb. 2026 Update"* [00:05:29]; *"Global-X High Yield ETFs Declare First Distributions | RSCL GLCL RNCL BCCL"* [00:05:00]
-- **Issuer**: one November 2025 video attributed HBIX to Hamilton; Harvest's official site lists HBIX as its own fund. — *"November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (Canada)"* [00:24:53]
-- **Listing**: Harvest's own documents differ on the exchange: the current key facts say TSX, while the April 2026 ETF Facts say Cboe Canada.
-- **Consistent points**: the 65 basis point management fee, 25% leverage, monthly distributions and absence of currency hedging agree with Harvest. — *"HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"* [00:02:28], [00:03:40]; *"July 2025 High Yield Income Funds Overview & Stock Market Update | Ep.63 (Canada)"* [00:15:49]
+最初 24 美分和 2026 年 2 月降至 18 美分之后，官网派息历史还有进一步下调。早期收益率与当前官网收益率来自不同日期。一次内容把发行人写成 Hamilton，官网列为 Harvest。Harvest 自己的文件对上市交易所写法不一致。65 个基点管理费、25% 杠杆、每月派息和不做货币对冲与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -83,25 +81,7 @@ Source: [Harvest — HBIX](https://harvestportfolios.com/etf/hbix/) and [Harvest
 - **Cash / T-bills**: Cash and other assets and liabilities (-26.93%).
 - **Leverage / borrowing**: Approximately **25%**, per Harvest: the portfolio employs "modest leverage at approximately 25%". ETF Facts (April 2, 2026) state that the fund may borrow cash and employ leverage. Holdings as at November 30, 2026 show cash and other assets and liabilities of **-26.93%**.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "HBIX & HBTE Bitcoin Enhanced Income ETFs Reviewed | High Monthly Income on Bitcoin!"
-- "Global-X High Yield ETFs Declare First Distributions | RSCL GLCL RNCL BCCL"
-- "June 2025 High Yield Income Funds Overview & Stock Market Update | Ep.62 (Canada)"
-- "July 2025 High Yield Income Funds Overview & Stock Market Update | Ep.63 (Canada)"
-- "My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - August 2025 UPDATE #51"
-- "Bitcoin & "Risk on" Assets CRASHING! | REAL Investor vs FAKE Investor Mindset & Strategy"
-- "PII Testimonial #8: Luke | Anxiety & Trading Mindset ➡️ Long Term Investing & Serenity Mindset"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-- "My $2.1 Million Covered Call Income Stock Portfolio Unveiled - December 2025 UPDATE #55"
-- "MSTE Distribution Reduction to 15 Cents HHIS Holds! | Harvest High Income Shares Feb. 2026 Update"
-- "My $1.9 Million Covered Call INCOME Stock Portfolio Unveiled - March 2026 UPDATE #58"
-- "My $2.3 Million Covered Call Income Stock Portfolio Unveiled: 47k/Month - June 2026 Update #61"
-- "Bitcoin Crash  = Perfect Entry Point!? | 7 Ways to Invest in Bitcoin (Different Risk Tolerance)"
-- "My $2 Million Covered Call Stock Portfolio Unveiled - February 2026 UPDATE #57"
-- "What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"
-- "November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (Canada)"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

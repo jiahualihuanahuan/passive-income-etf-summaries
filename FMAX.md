@@ -4,40 +4,41 @@
 **Provider**: Hamilton Capital Partners Inc.  
 **Launch**: official inception date February 6, 2024  
 **Focus**: Equal-weight portfolio of large U.S. financial services companies with active covered calls  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+FMAX 是 Hamilton 的美国金融 Yield Maximizer ETF，以等权重持有大型美国金融服务公司，并主动卖出备兑看涨期权，不使用杠杆。
 
-- FMAX is Hamilton's U.S. Financials Yield Maximizer ETF, one of four Yield Maximizer ETFs Adrian reviewed at their launch with LMAX, EMAX and AMAX. He described these as yield-first covered call ETFs. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:00:54], [00:01:24]
-- He said all four had a management fee of 65 basis points and normally wrote at-the-money calls on about 30% of holdings, with coverage varying because Hamilton manages the options actively. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:03:21], [00:03:38], [00:03:54], [00:04:13], [00:04:25]
-- He repeatedly said FMAX has no leverage. — *"Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"* [00:23:06]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:36:49]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- FMAX 是 Hamilton 的美国金融 Yield Maximizer ETF，是主持人在推出时与 LMAX、EMAX、AMAX 一起回顾的四只 Yield Maximizer ETF 之一。他把这些描述为收益优先的备兑期权 ETF。
+- 他说四只基金的管理费都是 65 个基点，通常对约 30% 的持仓卖出价内（at-the-money）期权，覆盖比例会变化，因为 Hamilton 主动管理期权。Hamilton 描述为灵活调整覆盖比例，以达到目标收益率并保留上涨空间。
+- 他多次说 FMAX 没有杠杆。Hamilton 也说明 FMAX 不使用杠杆。
+- 推出时，FMAX 的指示性组合是 25 家等权重公司，包括 JPMorgan、Bank of America、Wells Fargo、Goldman Sachs、Berkshire Hathaway、Visa、Mastercard、American Express、BlackRock、Progressive、CME 和 S&P Global。Hamilton 基金页面列出 20 只股票（截至 November 30, 2026）。
+- 他强调 FMAX 还持有交易所和其他金融公司，不同于侧重银行的 Evolve CALL 和 BMO ZWK。
+- 他把 FMAX 描述为持有美国金融公司，其中许多支付股息。
+- 费用：0.65% 管理费与 Hamilton 一致。
 
-- At launch FMAX's indicative portfolio was 25 equally weighted companies, including JPMorgan, Bank of America, Wells Fargo, Goldman Sachs, Berkshire Hathaway, Visa, Mastercard, American Express, BlackRock, Progressive, CME and S&P Global. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:05:13], [00:05:30], [00:05:49], [00:06:08]
-- He emphasized that FMAX also holds exchanges and other financial companies, unlike Evolve's CALL and BMO's ZWK, which focus on banks. — *"Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"* [00:22:05]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:18:55]
-- He described FMAX as holding U.S. financial companies, many of which pay dividends. — *"Big Beautiful Bill 899: Impact on Canadian Investors - 15% Withholding Tax Increasing to 50%?!"* [00:02:40]
+## 优点
 
-## Role in a Portfolio
+- 他说在四只新基金中，FMAX 是他最兴奋的一只，因为它的金融公司组合独特。
+- 他认为加入 Berkshire Hathaway、信用卡公司、资产管理机构交易所，使 FMAX 比纯美国银行备兑期权 ETF（如 ZWK）周期性更弱。
+- 他在税务讨论中以 FMAX 为例：大部分收入来自备兑期权，记为资本利得和资本返还，只有少量外国预扣税。
 
-- FMAX provides diversified U.S. financials exposure within HYLD, alongside the other funds in that portfolio. — *"Hamilton HYLD ETF: Outperforming the S&P 500 since 2024... and it Just got BETTER!"* [00:05:54], [00:10:16]; *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:14:54]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 价内期权会放弃被卖出部分的上涨空间。
+- 2026 年的比较中，FMAX 在美国银行和金融备兑期权基金中排最后。主持人把这与美国银行表现好于其他金融公司联系起来。
 
-- Adrian said FMAX was the one he was most excited about among the four new funds, because its mix of financial companies made it unique. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:03:02], [00:11:36]
-- He argued that adding Berkshire Hathaway, credit card companies, asset managers and exchanges makes FMAX less cyclical than a pure U.S. bank covered call ETF such as ZWK. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:06:08], [00:06:25], [00:06:39], [00:07:09]
-- He used FMAX as an example in tax discussions: most of its income comes from covered call writing, recorded as capital gains and return of capital, with only a small amount of foreign tax withheld. — *"15% Withholding Tax Explained for Canadian Investors | U.S. Listed vs Canadian Listed Stocks & ETFs"* [00:12:09], [00:12:52]
+## 视频内容总结
 
-## History and Changes
+- 官网成立日期为 February 6, 2024。
+- 推出时，他描述初始每月派息 16 美分，初始价格约 16 美元。
+- 后来他注意到，随着美国金融股表现良好，派息从 16.5 美分升至 17.5 美分。2025 年 8 月，他说 FMAX 一直在提高派息。Hamilton 列出 $0.1760（除息日 November 30, 2026）。
+- FMAX 在 HYLD 中提供分散的美国金融敞口，与该组合中的其他基金一起。
 
-- At launch he described an initial monthly distribution of 16 cents and an initial price of about $16. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:01:47], [00:02:11]
-- He later noted that the distribution had risen from 16.5 cents to 17.5 cents as U.S. financials performed well. In August 2025 he said FMAX had steadily increased its distributions. — *"HYLD Dividend Increase Coming?"* [00:05:01]; *"August 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.64 (Canada)"* [00:06:59]
-
-## Risks
-
-- At-the-money calls give up the upside on the written portion of the portfolio. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:03:38]
-- In 2026 comparisons, FMAX placed last among U.S. bank and financial covered call funds, which Adrian linked to American banks doing better than other financial companies. — *"Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"* [00:23:20], [00:23:29]; *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:20:13], [00:20:17]; *"Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"* [00:22:23]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -56,12 +57,7 @@ Official sources, checked December 28, 2026: [Hamilton ETFs — FMAX](https://ha
 | Leverage | FMAX does not use leverage. |
 | Risk rating | Medium |
 
-### Disagreements between the videos and the official site
-
-- **Number of holdings**: at launch Adrian described 25 equally weighted companies. Hamilton's fund page lists **20 stocks** as at November 30, 2026. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:06:08]
-- **Coverage**: Adrian described normal coverage of about 30%, noting it could vary. Hamilton describes a flexible coverage ratio adjusted to achieve the target yield and preserve upside. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:03:54], [00:04:25]
-- **Distribution**: Adrian cited 16 cents at launch. Hamilton lists **$0.1760**, ex-dividend November 30, 2026. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:02:11]
-- **Consistent points**: the 0.65% management fee agrees with Hamilton, and Hamilton states that FMAX does not use leverage. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:03:21]; *"Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"* [00:23:06]
+推出时的 25 家公司与官网截至 2026 年 11 月 30 日的 20 只股票不同。约 30% 覆盖比例与官网的灵活覆盖描述不完全相同。推出时的派息与官网最新派息来自不同日期。0.65% 管理费和不使用杠杆与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -85,21 +81,7 @@ Source: [Hamilton ETFs — FMAX](https://hamiltonetfs.com/etf/fmax/), as at Nove
 - **Cash / T-bills**: Cash And Other Assets/Liabilities **-0.6%**.
 - **Leverage / borrowing**: FMAX does not use leverage.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"
-- "Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-- "Top High Yield Passive Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: July 2026 - Ep.75"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"
-- "Big Beautiful Bill 899: Impact on Canadian Investors - 15% Withholding Tax Increasing to 50%?!"
-- "Hamilton HYLD ETF: Outperforming the S&P 500 since 2024... and it Just got BETTER!"
-- "The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"
-- "15% Withholding Tax Explained for Canadian Investors | U.S. Listed vs Canadian Listed Stocks & ETFs"
-- "HYLD Dividend Increase Coming?"
-- "August 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.64 (Canada)"
-- "Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

@@ -4,54 +4,52 @@
 **Provider**: Evolve ETFs  
 **Launch**: official inception date January 9, 2023 (see official-site fact check)  
 **Focus**: S&P 500 stocks with active covered calls on up to 33% of the portfolio, no leverage  
+**类别 / Category**: Diversified (分散型) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship and fund-company guests**: the distribution-increase video was an interview with Elliot Johnson, chief investment officer at Evolve ETFs. — *"BIG Dividend Increases! ESPX & ETSX + Bitcoin & Ether Leveraged Growth ETFs | Evolve ETFs"* [00:00:11], [00:00:17] The May 2025 and August 2026 monthly updates were sponsored by Harvest ETFs. — *"May 2025 High Yield Income Funds Overview & Stock Market Update | Ep.61 (Canada)"* [00:03:18], [00:03:24]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:00:51]
+ESPX 是 Evolve 在加拿大上市的标普 500 增强收益基金，持有标普 500 股票，对最多 33% 的组合主动卖出备兑看涨期权，不使用杠杆。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- ESPX tracks the performance of the S&P 500 and enhances yield through active covered calls on the underlying securities. It holds U.S. companies but is listed on the Canadian TSX. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:03:35], [00:03:51], [00:04:04]
-- Evolve writes calls on **up to 33%** of the portfolio, and not always the full 33%. The level varies with market volatility and other factors, and calls may be out of the money. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:04:09], [00:04:22], [00:04:29], [00:04:43]
-- Neither ESPX nor its Canadian sister fund ETSX (TSX 60) uses leverage. ETSX has the same general strategy, monthly income and management fee. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:11:02], [00:11:08], [00:14:08]
-- **Three units**: ESPX is hedged to the Canadian dollar, ESPX.B is unhedged (transcribed as "SPX.B"), and ESPX.U is the USD version. All three trade in the Canadian market; only ESPX.U trades in USD. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:08:04], [00:08:11], [00:08:17], [00:08:22], [00:08:27]
-- Evolve's CIO said investors buying ESPX want the S&P 500 plus extra yield harvested from volatility within the index. — *"BIG Dividend Increases! ESPX & ETSX + Bitcoin & Ether Leveraged Growth ETFs | Evolve ETFs"* [00:17:52], [00:18:01]
+- 跟踪标普 500 的表现，并通过在底层证券上主动卖出备兑期权提高收益。持有美国公司，但在加拿大 TSX 上市。
+- 期权：Evolve 对最多 33% 的组合卖出期权，而且不一定总是用满 33%。比例随市场波动等因素变化，期权可以价外。
+- Evolve 的首席投资官说，基金是战术性地卖出期权，而不是每只股票都卖，并且更偏好在个股上获取波动率。
+- 最初回顾时，主持人说内容是标普 500：约 30% 在 BlackRock 的美国标普 500 ETF IVV，同时持有大部分指数成分股，包括 Apple、Alphabet、Microsoft、Amazon 和 Berkshire。页面显示 502 只持仓，按公司规模加权。当时 Evolve 对个股和 IVV 本身都卖出备兑期权。当前持仓文件显示 IVV 为 2.31%，列出的 205 笔看涨期权全部在个股上。这些是不同日期。
+- ESPX 和加拿大姊妹基金 ETSX（TSX 60）都不使用杠杆。ETSX 的总体策略、每月收入和管理费相同。
+- 三个单位：ESPX 对冲加元，ESPX.B 不对冲（字幕作 “SPX.B”），ESPX.U 是美元版本。三者都在加拿大市场交易，只有 ESPX.U 以美元交易。
+- Evolve 首席投资官说，买 ESPX 的投资者想要标普 500，再加上从指数内部波动中获取的额外收益。
+- 派息：Evolve 首席投资官说基金每月支付固定的美元金额，因为投资者依靠它安排财务。
+- 费用：管理费 0.45%。
 
-## Key Holdings or Composition
+## 优点
 
-- Adrian described the contents as the S&P 500: about **30%** was in IVV, BlackRock's U.S. S&P 500 ETF, alongside most of the index constituents, including Apple, Alphabet, Microsoft, Amazon and Berkshire. The page showed **502** holdings, weighted by company size. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:06:12], [00:06:19], [00:06:23], [00:06:29], [00:06:40], [00:06:53]
-- At that time Evolve wrote covered calls on individual companies and on IVV itself. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:07:04], [00:07:10], [00:07:23]
-- Evolve's CIO said the fund writes options tactically rather than on every stock, and prefers harvesting volatility in individual names. — *"BIG Dividend Increases! ESPX & ETSX + Bitcoin & Ether Leveraged Growth ETFs | Evolve ETFs"* [00:13:50], [00:17:17]
+- 主持人称管理费有竞争力，并说加拿大备兑期权 ETF 的平均费用，尤其是主动型，约 0.65%。后来他说 ESPX 和 ETSX 都收取 0.45%。
+- 最初每月派息 15.5 美分（年化 1.86 美元），收益率略低于 9%，而标普 500 约 1.5%。
+- 与 BMO 的 ZWS 相比，主持人说 ZWS 持有约 25 或 30 只美国派息股票，费用高 20 个基点，而 ESPX 持有指数。他说在较短的历史中，ESPX 优于 ZWS。
+- 他说 ESPX 的大部分收入来自备兑期权，在加拿大记为资本利得，因此适合非注册账户。他也说加拿大上市在预扣税方面比较方便。
+- 2025 年 5 月，不对冲的 ESPX.B 略微领先 USCC。2026 年 8 月，他说在所示较长时期内，ESPX.B 与带杠杆的 USCL 大致相当，并明显领先 USCC。
 
-## Role in a Portfolio
+## 缺点 / 风险
 
-- Adrian presented ESPX as an index-focused income ETF for investors who like the S&P 500 and want monthly income. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:10:46], [00:10:52], [00:17:44]
-- Together with ETSX, it gives index-based U.S. and Canadian equity exposure for investors who do not want leverage. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:14:08], [00:14:13]
-- Adrian said that if an investor did not like leverage, he would consider USCC or ESPX over JEPI, whereas he personally preferred USCL or HYLD. — *"May 2025 High Yield Income Funds Overview & Stock Market Update | Ep.61 (Canada)"* [00:15:55], [00:16:01], [00:16:10]
-- In August 2026, he grouped ESPX with USCC as unleveraged S&P 500 covered call ETFs, alongside the leveraged USCL. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:03:26], [00:03:29], [00:03:42]
+- 快速上涨时上涨空间受限。Evolve 首席投资官说，如果市场涨得很快，被期权覆盖的部分会放弃一些参与。
+- ESPX 对冲加元，USCC 不对冲，这会影响比较和回报。主持人强调应比较对冲方式相同的基金。
+- 推出初期，他提醒最初的业绩比较不足一年。
+- 大部分收入来自备兑期权，而不是股息。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+## 视频内容总结
 
-- **Low fee**: Adrian called the management fee competitive and said the average Canadian covered call ETF, especially active ones, charged about 0.65%. He later stated that ESPX and ETSX both charge **0.45%**. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:04:59], [00:05:04], [00:05:09]; *"BIG Dividend Increases! ESPX & ETSX + Bitcoin & Ether Leveraged Growth ETFs | Evolve ETFs"* [00:18:57], [00:19:01]
-- **Higher income than the index**: the initial monthly distribution of 15.5 cents ($1.86 annualized) gave a yield just under **9%**, compared with about 1.5% for the S&P 500. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:05:29], [00:05:36], [00:06:06]
-- **Broad exposure**: compared with BMO's ZWS, which Adrian said held about 25 or 30 U.S. dividend-paying stocks and charged 20 basis points more, ESPX held the index. He said ESPX had outperformed ZWS over its short history. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:08:56], [00:09:04], [00:09:12], [00:09:45]
-- **Tax efficiency**: Adrian said most of ESPX's income came from covered calls, which he described as capital gains in Canada, making the fund suitable for non-registered accounts. He also described the Canadian listing as convenient for withholding tax purposes. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:03:35], [00:03:41], [00:16:57], [00:17:02], [00:17:28], [00:17:35]
-- **Steady distributions**: Evolve's CIO said the fund pays a consistent dollar amount monthly because investors rely on it to manage their finances. — *"BIG Dividend Increases! ESPX & ETSX + Bitcoin & Ether Leveraged Growth ETFs | Evolve ETFs"* [00:12:09], [00:12:15]
-- **Performance**: in May 2025, unhedged ESPX.B had a very small edge over USCC. — *"May 2025 High Yield Income Funds Overview & Stock Market Update | Ep.61 (Canada)"* [00:15:07], [00:15:21] In August 2026, Adrian said ESPX.B was roughly in line with the leveraged USCL and well ahead of USCC over the longer period shown. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:06:02], [00:06:04], [00:06:08]
+- 最初回顾拍摄于基金第一年的 10 月 16 日。主持人说 ESPX 在年初推出，资产已有 5,600 万美元。每月派息从年初起为 15.5 美分。
+- 与 Evolve 的访谈中，他说 ESPX 自 2023 年起存在，从 2025 年 3 月的派息起，由 15.5 美分提高到 22.5 美分。当时资产约 2.25 亿美元。官网现在为每月 $0.22500，trailing 12 个月收益率 11.14%（November 30, 2026）。基金总额现在为 $380.14M。
+- Evolve 首席投资官把这次提高归因于市场上涨，以及基金变大后期权操作更有效率。
+- 主持人问 Evolve 是否会推出 ESPX 和 ETSX 的 25% 杠杆版本。首席投资官说正在认真考虑，但不能承诺。
+- 主持人把 ESPX 介绍为喜欢标普 500 并希望每月收入的指数型收入 ETF。
+- 与 ETSX 一起，它为不想使用杠杆的投资者提供基于指数的美国和加拿大股票敞口。
+- 他说如果不喜欢杠杆，会考虑 USCC 或 ESPX，而不是 JEPI；他自己更偏好 USCL 或 HYLD。
+- 2026 年 8 月，他把 ESPX 与 USCC 一起归为无杠杆的标普 500 备兑期权 ETF，旁边是带杠杆的 USCL。
+- 官网成立日期为 January 9, 2023。0.45% 管理费、33% 备兑上限、TSX 上市和三种货币版本与官网一致。
 
-## History and Changes
-
-- In his initial review, filmed on an October 16 in the fund's first year, Adrian said ESPX had launched at the beginning of the year and already had **$56 million** in assets. The monthly distribution had been 15.5 cents since the beginning of the year. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:04:54], [00:05:29], [00:05:48], [00:07:59]
-- In the interview with Evolve, Adrian said ESPX had existed since 2023 and that starting with the March 2025 payout its distribution rose from **15.5 cents to 22.5 cents**. He put its assets at about $225 million at that point. — *"BIG Dividend Increases! ESPX & ETSX + Bitcoin & Ether Leveraged Growth ETFs | Evolve ETFs"* [00:11:18], [00:11:26], [00:13:18]
-- Evolve's CIO attributed the increase to strong market gains and to the greater efficiency of option writing as the fund grew. — *"BIG Dividend Increases! ESPX & ETSX + Bitcoin & Ether Leveraged Growth ETFs | Evolve ETFs"* [00:11:44], [00:11:49], [00:13:11], [00:13:25]
-- Adrian asked whether Evolve would launch 25% leveraged versions of ESPX and ETSX. The CIO said Evolve was seriously considering the request but could not promise anything. — *"BIG Dividend Increases! ESPX & ETSX + Bitcoin & Ether Leveraged Growth ETFs | Evolve ETFs"* [00:21:09], [00:21:20], [00:21:30]
-
-## Risks
-
-- **Limited upside in fast rallies**: covered calls sell some upside. Evolve's CIO said the fund gives up some participation on the portion covered by calls if the market rises very quickly. — *"BIG Dividend Increases! ESPX & ETSX + Bitcoin & Ether Leveraged Growth ETFs | Evolve ETFs"* [00:19:42], [00:20:04], [00:20:07]
-- **Currency hedging**: ESPX is hedged to the Canadian dollar while USCC is not, which affects comparisons and returns. Adrian stressed comparing funds with matching hedging. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:05:06], [00:05:13]; *"May 2025 High Yield Income Funds Overview & Stock Market Update | Ep.61 (Canada)"* [00:15:07], [00:15:41]
-- **Short track record at launch**: Adrian cautioned that his initial performance comparisons covered less than a year. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:09:35], [00:09:40], [00:10:34]
-- **Distribution dependence**: most of the income was described as coming from covered calls rather than dividends. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:16:57], [00:17:02], [00:17:09]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -71,12 +69,7 @@ Official source, checked December 28, 2026: [Evolve ETFs — ESPX](https://evolv
 | Investment style | Index-based with active covered call strategy; writes covered calls on up to 33% of the portfolio |
 | Top holdings | See the holdings table below |
 
-### Disagreements between the videos and the official site
-
-- **Distribution and yield**: the initial review quoted 15.5 cents monthly and a yield just under 9%. Evolve now lists $0.22500 monthly and a trailing 12-month yield of 11.14% (November 30, 2026). The later interview reported the 2025 increase to 22.5 cents, which matches the current distribution. The yield measures also differ. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:05:29], [00:06:06]; *"BIG Dividend Increases! ESPX & ETSX + Bitcoin & Ether Leveraged Growth ETFs | Evolve ETFs"* [00:11:26]
-- **IVV weight and options**: the initial review showed about 30% in IVV and calls written on IVV and individual companies. The current holdings file shows IVV at **2.31%**, and all 205 listed call options are on individual companies. These are different dates. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:06:19], [00:07:10], [00:07:23]
-- **Assets**: earlier videos cited $56 million and about $225 million; the official fund total is now $380.14M. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:07:59]; *"BIG Dividend Increases! ESPX & ETSX + Bitcoin & Ether Leveraged Growth ETFs | Evolve ETFs"* [00:13:18]
-- The 0.45% management fee, the 33% covered-call limit, TSX listing and the three currency versions agree with the official site. — *"BIG Dividend Increases! ESPX & ETSX + Bitcoin & Ether Leveraged Growth ETFs | Evolve ETFs"* [00:19:01], [00:19:27]; *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:03:35], [00:08:11]
+最初的派息和收益率与官网最新数字来自不同日期；后来提到的 22.5 美分与当前派息一致。IVV 权重和期权标的与当前持仓来自不同日期。较早的资产规模与当前官网不同。0.45% 管理费、33% 备兑上限、TSX 上市和三种货币版本与官网一致。
 
 ### 持仓 / Holdings（截至 2026-12-23）
 
@@ -100,13 +93,7 @@ Sources: [Evolve ETFs — ESPX](https://evolveetfs.com/product/espx/) and [Evolv
 - **Cash / T-bills**: 官网未列出 in the holdings CSV.
 - **Leverage / borrowing**: 官网未列出 in the holdings CSV.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "BIG Dividend Increases! ESPX & ETSX + Bitcoin & Ether Leveraged Growth ETFs | Evolve ETFs"
-- "May 2025 High Yield Income Funds Overview & Stock Market Update | Ep.61 (Canada)"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"
-- "Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"
-
-Figures are as stated in the videos and may be out of date. Verify with Evolve ETFs' official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
