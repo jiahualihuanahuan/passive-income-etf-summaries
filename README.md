@@ -171,6 +171,7 @@ Sector-specific funds whose official site or ETF Facts states fund-level borrowi
 18. **[HHLE](HHLE.md)** 🇨🇦 - Harvest Healthcare Leaders Enhanced Income ETF, leveraged exposure to Harvest Healthcare Leaders Income ETF (HHL) — leverage ~25% through cash borrowing, [Harvest HHLE ETF Facts](https://harvestportfolios.com/wp-content/uploads/fund_facts/HHLE_Fund_Facts_EN.pdf) (29 mentions)
 19. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYI fund page](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) (23 mentions)
 20. **[HPYB](HPYB.md)** 🇨🇦 - Harvest Premium Yield Canadian Bank ETF, Big Six Canadian banks with calls and puts and twice-monthly distributions — 「适度杠杆，部分来自期权，具体比例官网未列出」, [Harvest HPYB fund page](https://harvestportfolios.com/etf/hpyb/) (14 mentions)
+21. **[HPYG](HPYG.md)** 🇨🇦 - Harvest Premium Yield Gold ETF, gold miners and a smaller physical gold allocation with calls and puts — 「适度杠杆，部分来自期权，具体比例官网未列出」, [Harvest HPYG fund page](https://harvestportfolios.com/etf/hpyg/) (8 mentions)
 
 ## Multi-asset (多资产)
 
@@ -337,6 +338,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [HPYE.md](HPYE.md)
 - [GRCC.md](GRCC.md)
 - [TRVI.md](TRVI.md)
+- [HPYG.md](HPYG.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
