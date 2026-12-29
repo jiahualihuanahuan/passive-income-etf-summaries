@@ -144,6 +144,7 @@ Funds focused on a single sector, industry, or asset theme.
 30. **[HMMJ](HMMJ.md)** 🇨🇦 - Global X Marijuana Life Sciences Index ETF, North American cannabis industry index with no stated borrowing leverage (29 mentions)
 31. **[HUBL](HUBL.md)** 🇨🇦 - Harvest US Bank Leaders Income ETF, about 16 large U.S. banks and financial companies with active covered calls, no leverage (29 mentions)
 32. **[CMCC](CMCC.md)** 🇨🇦 - Global X All-In-One Commodity Producers Equity Covered Call ETF, unleveraged basket of energy, metals and uranium producers; unleveraged counterpart of CMCL (25 mentions)
+33. **[HGR](HGR.md)** 🇨🇦 - Harvest REIT Leaders Income ETF, global REITs mainly outside Canada with active covered calls and monthly distributions (20 mentions)
 
 ## Sector + leverage (行业型 + 杠杆)
 
@@ -323,6 +324,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [IMAX.md](IMAX.md)
 - [RSCC.md](RSCC.md)
 - [PDIV.md](PDIV.md)
+- [HGR.md](HGR.md)
 - [CMAX.md](CMAX.md)
 - [RSCL.md](RSCL.md)
 - [LPAY.md](LPAY.md)
