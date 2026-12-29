@@ -54,7 +54,8 @@ Broad index or many-company funds, including broad fund-of-funds.
 18. **[ZPW](ZPW.md)** 🇨🇦 - BMO US Put Write ETF, U.S. large-cap stocks and cash with written put options, monthly income and no stated borrowing (28 mentions)
 19. **[HRIF](HRIF.md)** 🇨🇦 - Harvest Diversified Equity Income ETF, unleveraged all-in-one of Harvest equity covered call ETFs (22 mentions)
 20. **[IMAX](IMAX.md)** 🇨🇦 - Hamilton International Equity YIELD MAXIMIZER ETF, developed-market equities outside North America through EFA and IEFA with covered calls, no leverage (20 mentions)
-21. **[CMAX](CMAX.md)** 🇨🇦 - Hamilton Canadian Equity YIELD MAXIMIZER ETF, fund of Hamilton sector covered call ETFs predominantly focused on Canada, no leverage (19 mentions)
+21. **[RSCC](RSCC.md)** 🇨🇦 - Global X Russell 2000 Covered Call ETF, U.S. small-cap Russell 2000 exposure with dynamic covered calls, no stated leverage (20 mentions)
+22. **[CMAX](CMAX.md)** 🇨🇦 - Hamilton Canadian Equity YIELD MAXIMIZER ETF, fund of Hamilton sector covered call ETFs predominantly focused on Canada, no leverage (19 mentions)
 
 ## Diversified + leverage (分散型 + 杠杆)
 
@@ -66,6 +67,7 @@ Diversified funds whose official site or ETF Facts states fund-level borrowing l
 4. **[SDAY](SDAY.md)** 🇨🇦 - Hamilton Enhanced U.S. Equity DayMAX ETF, SMVP U.S. dividend growers plus leveraged S&P 500 exposure with daily call options and semi-monthly distributions (borderline: diversified across sectors, but a selected group of dividend growers) — leverage 25%, [Hamilton SDAY fund page](https://hamiltonetfs.com/etf/sday/) (227 mentions)
 5. **[EQCL](EQCL.md)** 🇨🇦 - Global X Enhanced All-Equity Asset Allocation Covered Call ETF, global index covered call fund of funds with 25% leverage — leverage ~25% (125% exposure), [Global X EQCL fund page](https://www.globalx.ca/product/eqcl) (220 mentions)
 6. **[CNCL](CNCL.md)** 🇨🇦 - Global X Enhanced S&P/TSX 60 Covered Call ETF, Canadian large-cap index with covered calls and about 25% leverage (borderline: 40.4% financial services) — leverage ~25% (125% exposure), [Global X CNCL fund page](https://www.globalx.ca/product/cncl) (92 mentions)
+7. **[RSCL](RSCL.md)** 🇨🇦 - Global X Enhanced Russell 2000 Covered Call ETF, U.S. small-cap Russell 2000 covered call exposure — leverage ~25% (125% exposure), [Global X RSCL fund page](https://www.globalx.ca/product/rscl) (19 mentions)
 
 ## Concentrated diversified (集中型分散)
 
@@ -300,7 +302,9 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [ZPAY.md](ZPAY.md)
 - [HRIF.md](HRIF.md)
 - [IMAX.md](IMAX.md)
+- [RSCC.md](RSCC.md)
 - [CMAX.md](CMAX.md)
+- [RSCL.md](RSCL.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
