@@ -1,52 +1,84 @@
 # QDAY - Hamilton Enhanced Technology DayMAX™ ETF
 
-**Ticker**: QDAY 🇨🇦  
-**Provider**: Hamilton ETFs  
-**Launch**: official inception date July 14, 2025 (see official-site fact check)  
-**Focus**: U.S. technology companies plus a leveraged Nasdaq-100 position on which daily options are written; semi-monthly distributions  
+**代码 / Ticker**: QDAY 🇨🇦  
+**发行商 / Provider**: Hamilton ETFs  
+**成立 / Launch**: 2025 年 7 月 14 日（官网成立日期）  
+**定位 / Focus**: 美国科技公司，加上带杠杆的纳斯达克 100 仓位，并在其上卖出每日期权；每月派息两次  
+**类别 / Category**: Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship**: Hamilton ETFs sponsored the August 2025 update in which Adrian increased his QDAY position. — *"My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - August 2025 UPDATE #51"* [00:03:28], [00:03:35]
+QDAY 是 Hamilton 的 DayMAX ETF：主要部分持有不卖备兑期权的美国科技股 ETF，另以约 25% 杠杆持有纳斯达克 100 ETF，并在这部分卖出当日到期（0DTE）看涨期权以产生收入，每月派息两次。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- QDAY is a Hamilton DayMAX ETF. Adrian described its main portion as Hamilton Champions U.S. Technology ETF (QMVP), with no covered calls on those stocks. — *"HHIS vs QDAY | Which Should you Own?"* [00:04:10], [00:04:22], [00:04:33], [00:04:45]
-- The fund writes zero-days-to-expiry daily calls on QQQM, a Nasdaq-100 ETF, which makes up the 25% leveraged portion. — *"HHIS vs QDAY | Which Should you Own?"* [00:04:45]
-- Adrian summarized it as capturing essentially all of QMVP's upside and only a small amount of Nasdaq-100 upside, with the latter generating the income. — *"HHIS vs QDAY | Which Should you Own?"* [00:05:46], [00:05:57]
-- He cited an 85 basis point management fee, more than double HHIS's 40 basis points, and semi-monthly rather than monthly distributions. — *"HHIS vs QDAY | Which Should you Own?"* [00:05:57], [00:06:11]
+### 策略与持仓
 
-## Key Holdings or Composition
+- QDAY 是 Hamilton 的 DayMAX ETF。主持人描述其主要部分为 Hamilton Champions U.S. Technology ETF（QMVP），这些股票上不卖备兑期权。
+- 基金在纳斯达克 100 ETF QQQM 上卖出当日到期的每日看涨期权，QQQM 构成 25% 的杠杆部分。
+- 主持人总结为：基本获得 QMVP 的全部上涨空间，只获得纳斯达克 100 的少量上涨空间，后者用来产生收入。
+- 较早时，主持人说 QDAY 投资 XLK，该持仓不卖备兑期权，并在 QQQM 上卖出每日期权。后来他说主要持仓从一只标普 500 科技指数基金换成了 Hamilton 自家的科技指数基金 QMVP。
+- 2026 年 8 月，他把 QDAY 描述为持有 25 只科技股，并在纳斯达克 100 上卖出每日期权；这些股票大多也在纳斯达克 100 中。Hamilton 的 QMVP 持仓列表显示 **24 家公司**加现金。
+- 官网直接持仓截至 2026 年 11 月 30 日：QMVP 99.7%、QQQM 25.3%、现金及其他资产/负债 -24.9%。
 
-- Earlier, Adrian said QDAY invested in XLK, without covered calls on that holding, and wrote daily calls on QQQM. — *"My $2.2 Million Covered Call Income Stock Portfolio Unveiled - November 2025 UPDATE #54"* [00:10:54]
-- He later said the main holding changed from an S&P 500 technology index fund to QMVP, Hamilton's own technology index fund. — *"HHIS vs QDAY | Which Should you Own?"* [00:03:32], [00:04:22], [00:04:33]
-- In August 2026 he described QDAY as holding 25 technology stocks with daily calls on the Nasdaq-100; most of those stocks are also in the Nasdaq-100. — *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 48k/Month - Aug. 2026 Update #63"* [00:13:50]; *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Oct. 2026 Update #65"* [00:12:35]
+### 期权操作
 
-## Role in a Portfolio
+- 在杠杆的纳斯达克 100 部分卖出当日到期（0DTE）的每日看涨期权。官网描述为主要在纳斯达克 100 指数上使用主动管理的超短期每日（0DTE）看涨期权策略。
+- 主要科技股持仓不卖备兑期权。
+- 视频没有说明行权价。
 
-- Adrian called QDAY his default technology position and one of his core U.S. equity positions. — *"My $2.4 Million Covered Call Income Stock Portfolio Unveiled: 47k/Month - May 2026 Update #60"* [00:11:52], [00:12:06]; *"My $2.2 Million Covered Call Income Stock Portfolio Unveiled - November 2025 UPDATE #54"* [00:09:46]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:28:53], [00:28:59]
-- He treats QQCL and QDAY as complements: QQCL is the Nasdaq-100, while QDAY is more concentrated in technology. — *"My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - September 2025 UPDATE #52"* [00:19:14]; *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Oct. 2026 Update #65"* [00:12:23], [00:12:35]
-- He said comparing QDAY with HHIS is comparing apples to oranges, because QDAY is mostly technology while HHIS is a more concentrated, diversified U.S. exposure. — *"HHIS vs QDAY | Which Should you Own?"* [00:00:30], [00:02:48]
+### 杠杆
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 约 25% 杠杆。官网说明为适度的 25% 现金杠杆，通过向加拿大金融机构借款获得。
 
-- Adrian described the structure as a unique, pro-growth technology ETF. — *"My $2.2 Million Covered Call Income Stock Portfolio Unveiled - November 2025 UPDATE #54"* [00:10:54]; *"HHIS vs QDAY | Which Should you Own?"* [00:05:57]
-- He cited a yield of about 18% to 22%, with fluctuating distributions. — *"BREAKING: Hamilton ETFs Launching NEW Bitcoin DAYMAX ETF! + HYLD & HDIV Raise Dividends"* [00:05:13]
-- He said QDAY was performing very well, with a price gain plus $41,000 of income, and reported that QDAY's 2025 distributions were all capital gains and return of capital. — *"My $2.2 Million Covered Call Income Stock Portfolio Unveiled: 45k/Month - April 2026 Update #59"* [00:23:57], [00:28:16]
-- In October 2026, QDAY ranked first in his comparison of technology and Nasdaq funds. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:28:00], [00:28:53]
+### 再平衡与选股
 
-## History and Changes
+- 视频没有讨论再平衡方法。
 
-- In August 2025 he moved $100,000 from QQCL into QDAY, increasing the position from $60,000 to $160,000. — *"My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - August 2025 UPDATE #51"* [00:05:58], [00:10:52]
-- The distribution rose from 20.2 cents to 20.3 cents; Adrian later reported further increases as the Nasdaq rose. — *"7 Dividend Increases?! $2.4 Million Covered Call Stock Portfolio Unveiled - October 2025 UPDATE #53"* [00:08:19]; *"HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."* [00:02:47], [00:03:00]; *"My $2.4 Million Covered Call Income Stock Portfolio Unveiled: 47k/Month - May 2026 Update #60"* [00:09:50], [00:09:56]
-- He reported about $300,000 in QDAY when discussing one set of Hamilton distribution increases. — *"HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."* [00:07:11]
+### 派息政策
 
-## Risks
+- 每月派息两次，而不是每月一次。
+- 派息从 20.2 美分升至 20.3 美分；主持人后来报告随着纳斯达克上涨，派息进一步上调。
+- Hamilton 的派息记录也显示有下调，包括从 $0.230（除息日 2026-10-15）降至 $0.225，再到 $0.222。
 
-- Distributions vary; Adrian said investors should expect varying distributions from QDAY and the other DayMAX funds. — *"HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."* [00:03:00]; *"My $2.4 Million Covered Call Income Stock Portfolio Unveiled: 47k/Month - May 2026 Update #60"* [00:09:56]
-- Writing calls limits the upside captured on the leveraged Nasdaq-100 portion. — *"HHIS vs QDAY | Which Should you Own?"* [00:05:46], [00:05:57]
-- QDAY is more concentrated in technology than the Nasdaq-100, which Adrian estimated at about 50% technology. — *"My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - August 2025 UPDATE #51"* [00:11:00], [00:11:06]
-- Its management fee is higher than HHIS's, and Adrian noted QDAY was a smaller fund than HHIS. — *"HHIS vs QDAY | Which Should you Own?"* [00:06:11], [00:06:21]
+### 费用与货币
+
+- 主持人提到管理费为 85 个基点，是 HHIS 的 40 个基点的两倍多，与官网的 0.85% 一致。
+- 在 HHIS 比较中，字幕记录主持人说 QDAY 是 "Canadian hedged"；Hamilton 列出 QDAY 为 **CAD-unhedged**（不对冲）。
+
+## 优点
+
+- 主持人把这种结构描述为独特的、偏增长的科技 ETF。
+- 他提到收益率约为 18% 至 22%，派息有波动。官网显示的当前年化收益率为 21.32%（截至 2026 年 12 月 25 日）。
+- 他说 QDAY 表现非常好，有价格上涨加上 $41,000 的收入，并报告 QDAY 2025 年的派息全部为资本利得和资本返还。
+- 2026 年 10 月，QDAY 在他的科技和纳斯达克基金比较中排名第一。
+
+## 缺点 / 风险
+
+- **派息浮动**：主持人说投资者应预期 QDAY 和其他 DayMAX 基金的派息会变化。
+- **上涨受限**：卖出看涨期权限制了杠杆纳斯达克 100 部分能获得的上涨空间。
+- **科技集中**：QDAY 比纳斯达克 100 更集中于科技股，主持人估计纳斯达克 100 约 50% 是科技股。
+- **费用较高**：管理费高于 HHIS，主持人还指出 QDAY 的规模小于 HHIS。
+
+## 视频内容总结
+
+### 历史变动
+
+- 主要持仓从 XLK 换成 Hamilton 自家的 QMVP。
+- 2025 年 8 月，主持人把 $100,000 从 QQCL 转入 QDAY，使仓位从 $60,000 增加到 $160,000。
+- 在讨论一组 Hamilton 派息上调时，他报告持有约 $300,000 的 QDAY。
+- 比较视频中提到资产为 3.34 亿美元；Hamilton 显示截至 2026 年 12 月 25 日为 **$470.9M**。
+
+### 与其他基金的比较
+
+- **QQCL**：主持人把 QQCL 和 QDAY 视为互补：QQCL 是纳斯达克 100，而 QDAY 更集中于科技股。
+- **HHIS**：他说把 QDAY 与 HHIS 比较是拿苹果和橙子相比，因为 QDAY 主要是科技股，而 HHIS 是更集中但分散的美国股票敞口。
+
+### 主持人与嘉宾观点
+
+- 主持人称 QDAY 是他默认的科技股仓位，也是他的核心美国股票仓位之一。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -65,13 +97,7 @@ Official sources, checked December 28, 2026: [Hamilton ETFs — QDAY](https://ha
 | Leverage | Modest 25% cash leverage, via borrowing from a Canadian financial institution |
 | Risk rating | High |
 
-### Disagreements between the videos and the official site
-
-- **Currency hedging**: in the HHIS comparison, the transcript records Adrian saying QDAY is "Canadian hedged". Hamilton lists QDAY as **CAD-unhedged**. — *"HHIS vs QDAY | Which Should you Own?"* [00:06:11]
-- **Underlying holdings**: the November 2025 video said the main holding was XLK; Hamilton now shows QMVP. The later video agrees with Hamilton. — *"My $2.2 Million Covered Call Income Stock Portfolio Unveiled - November 2025 UPDATE #54"* [00:10:54]; *"HHIS vs QDAY | Which Should you Own?"* [00:04:22]
-- **Number of stocks**: Adrian described 25 tech stocks; Hamilton's QMVP holdings list shows **24 companies** plus cash. — *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 48k/Month - Aug. 2026 Update #63"* [00:13:50]
-- **Assets and distributions**: the comparison video cited $334 million; Hamilton shows **$470.9M** as at December 25, 2026. Hamilton's distribution history also shows decreases, including from $0.230 (ex-date 2026-10-15) to $0.225 and then $0.222. — *"HHIS vs QDAY | Which Should you Own?"* [00:06:11]
-- The 0.85% management fee, 25% leverage, semi-monthly distributions and daily Nasdaq-100 options strategy agree with Hamilton. — *"HHIS vs QDAY | Which Should you Own?"* [00:04:45], [00:05:57], [00:06:11]
+0.85% 管理费、25% 杠杆、每月两次派息和每日纳斯达克 100 期权策略与 Hamilton 一致；货币对冲、持仓、股票数量和资产规模的差异已在正文中说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -105,21 +131,7 @@ Source: [Hamilton ETFs — QDAY](https://hamiltonetfs.com/etf/qday/), as at Nove
 - **Leverage / borrowing**: approximately 25% via cash borrowing, not derivatives.
 - **Sector allocation**: information technology 66.1%, consumer discretionary 15.6%, communication services 14.4%, and smaller amounts in other sectors, per the November 30, 2026 fact sheet.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - August 2025 UPDATE #51"
-- "HHIS vs QDAY | Which Should you Own?"
-- "My $2.2 Million Covered Call Income Stock Portfolio Unveiled - November 2025 UPDATE #54"
-- "My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 48k/Month - Aug. 2026 Update #63"
-- "My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Oct. 2026 Update #65"
-- "My $2.4 Million Covered Call Income Stock Portfolio Unveiled: 47k/Month - May 2026 Update #60"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-- "My $2.1 Million Covered Call ETF Stock Portfolio Unveiled - September 2025 UPDATE #52"
-- "BREAKING: Hamilton ETFs Launching NEW Bitcoin DAYMAX ETF! + HYLD & HDIV Raise Dividends"
-- "My $2.2 Million Covered Call Income Stock Portfolio Unveiled: 45k/Month - April 2026 Update #59"
-- "7 Dividend Increases?! $2.4 Million Covered Call Stock Portfolio Unveiled - October 2025 UPDATE #53"
-- "HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."
-
-Figures are as stated in the videos and may be out of date. Verify with Hamilton's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

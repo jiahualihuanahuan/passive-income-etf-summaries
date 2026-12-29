@@ -1,75 +1,89 @@
 # PAYU / PAYI - Brompton U.S. Equity HighPay ETF and Brompton Utilities and Infrastructure HighPay ETF
 
-**Ticker**: PAYU (U.S. equity); PAYI (utilities and infrastructure)  
-**Provider**: Brompton Funds  
-**Launch**: both listed in mid-July, according to Brompton in the dedicated interview  
-**Focus**: Actively managed large-cap stocks with partial, slightly out-of-money covered calls, 25% leverage and twice-monthly distributions  
+**代码 / Ticker**: PAYU（美国股票）；PAYI（公用事业和基础设施）  
+**发行商 / Provider**: Brompton Funds  
+**成立 / Launch**: 官网成立日期均为 2026 年 7 月 17 日；Brompton 在专题访谈中说两只都在 7 月中旬上市  
+**定位 / Focus**: 主动管理的大型股组合，部分仓位卖出略微价外的备兑看涨期权，25% 杠杆，每月派息两次  
+**类别 / Category**: PAYU — Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦；PAYI — Sector + leverage (行业型 + 杠杆) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Fund-company guests and sponsorship**: the dedicated video is an interview with Chris Cullen, Senior Vice President and Head of ETFs at Brompton. Adrian mentioned attending Brompton's conference. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:00:12], [00:00:55] The cash-parking video was sponsored by Brompton Funds and promoted both funds. — *"Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to ＂Lower＂ Risk!"* [00:05:13], [00:06:31] The October 2026 monthly update was sponsored by Harvest ETFs. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:01:26], [00:01:34] The podcast brought together income-investing content creators; the comments cited below about diversifying away from typical holdings came from Jordan, another content creator. — *"PII Pioneers Podcast #6 | Passive Income Investing Strategy, Mindset & Legacy"* [00:00:28], [00:00:38], [01:15:29], [01:16:55]
+PAYU 和 PAYI 是 Brompton HighPay 系列的两只加拿大上市 ETF：PAYU 主动持有分散的美国大型股，PAYI 持有公用事业和基础设施股票；两者都对部分组合卖出略微价外的备兑看涨期权，使用 25% 杠杆，每月派息两次。
 
-**Mention count**: 54 references to PAYU and 23 to PAYI across 867 transcripts, including transcription variants such as "PayU", "pay you" (when referring to the fund), "pay i", "Pay-I" and "PayEye". Ordinary uses of these phrases were excluded.
+## 基金经理如何管理
 
-## Overview and Strategy
+### 策略与选股
 
-- **PAYU** is the Brompton U.S. Equity HighPay ETF, holding diversified U.S. equities. **PAYI** is the Brompton Utilities and Infrastructure HighPay ETF. Both belong to Brompton's HighPay series, which started with the global PAYG. — *"Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to ＂Lower＂ Risk!"* [00:05:13], [00:05:27], [00:05:41], [00:06:09]; *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:01:06], [00:05:29]
-- **PAYU stock selection**: active selection around three themes discussed for PAYG and PAYU: demographics, AI and AI adoption, and infrastructure. Brompton's portfolio management team, led by CIO Laura Lau, looks for a more balanced portfolio than one heavily concentrated in the Magnificent Seven. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:06:29], [00:14:15], [00:15:26]
-- **PAYI stock selection**: the same team that manages Brompton's global infrastructure ETF, BGIE, applies much of the same research in a higher-distribution format. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:03:52], [00:04:27]
-- **Covered calls**: Adrian recalled coverage in the low 40% range (about 40–43%) with calls approximately **2–3% out of the money**, and Brompton confirmed this for PAYI, PAYU and PAYG. Brompton added that the strategy is dynamic and may change. It leaves some room for capital growth. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:22:33], [00:22:47], [00:23:03], [00:23:18]
-- **Leverage**: Brompton confirmed that all of these funds use **25%** leverage. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:23:34], [00:23:39]; *"Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to ＂Lower＂ Risk!"* [00:05:41]
-- **Distributions**: twice a month. Brompton said it re-evaluates distributions periodically, with every three months the earliest it would do so, and resets them to a level it considers achievable and sustainable. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:27:31], [00:27:44], [00:27:49], [00:28:05]
-- Brompton said distributions draw on option premiums, dividends and some capital growth, and that they come from total returns. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:24:10], [00:24:58]
-- **Fees**: in the USHI comparison, Adrian said he believed PAYU's management fee was a bit higher, at **0.6%**, compared with 0.4% for BIGY and HHIS. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:01:41]
-- **Currency**: Adrian described PAYU as hedged to the Canadian dollar, like BIGY. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:01:56], [00:02:20]
+- **PAYU** 是 Brompton U.S. Equity HighPay ETF，持有分散的美国股票。**PAYI** 是 Brompton Utilities and Infrastructure HighPay ETF。两者都属于 Brompton 的 HighPay 系列，该系列从全球股票基金 PAYG 开始。
+- **PAYU 选股**：围绕 PAYG 和 PAYU 讨论中提到的三个主题主动选股：人口结构、AI 及 AI 应用，以及基础设施。由 CIO Laura Lau 领导的 Brompton 投资组合管理团队，希望组合比高度集中于 "Magnificent Seven" 的组合更均衡。
+- **PAYI 选股**：管理 Brompton 全球基础设施 ETF BGIE 的同一团队，把大部分相同的研究用于这种高派息形式。
+- **PAYU 持仓**：在 USHI 比较中持有 **20** 只股票，工业股权重较高，行业分布比更偏纳斯达克的 HHIS 和 BIGY 更接近标普 500。主持人指出，与 HHIS 和 BIGY 不同，PAYU 没有加密货币相关持仓。
+- Brompton 明确提到的 PAYU 持仓包括 Eli Lilly、Estee Lauder、Walt Disney、Freeport-McMoRan 和 ExxonMobil；关于 PAYG 和 PAYU 的更广泛讨论还提到 Goldman Sachs、Apollo、Marriott、Corning 以及其他工业和金融公司。这些提到的公司都在官网截至 2026 年 11 月 30 日的 PAYU 持仓中。
+- **PAYI** 的范围超出公用事业，延伸到基础设施，包括房地产、电信和管道。Brompton 点名了 Enbridge、TC Energy、Capital Power、NextEra、Williams、NRG、Targa、Linde、Equinix、T-Mobile 和 Valero，以及基础设施供应商。这些公司都在官网的 PAYI 持仓中。
 
-## Key Holdings or Composition
+### 期权操作
 
-- **PAYU** held **20** stocks in the USHI comparison, with more exposure to industrials and a sector allocation closer to the S&P 500 than the more Nasdaq-like HHIS and BIGY. Adrian noted that PAYU, unlike HHIS and BIGY, had no crypto-related holdings. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:06:47], [00:08:15], [00:11:24], [00:11:36], [00:13:36]
-- PAYU holdings explicitly mentioned by Brompton included Eli Lilly, Estee Lauder, Walt Disney, Freeport-McMoRan and ExxonMobil. The broader discussion of PAYG and PAYU also highlighted Goldman Sachs, Apollo, Marriott, Corning and other industrial and financial companies. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:07:29], [00:07:59], [00:08:34], [00:09:08], [00:10:20], [00:10:56], [00:12:33]; *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:14:24]
-- **PAYI** extends beyond utilities to infrastructure, including real estate, telecom and pipelines. Brompton named Enbridge, TC Energy, Capital Power, NextEra, Williams, NRG, Targa, Linde, Equinix, T-Mobile and Valero, as well as infrastructure suppliers. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:15:26], [00:16:01], [00:17:33], [00:18:05], [00:18:35], [00:19:06], [00:19:36], [00:20:39]
+- **覆盖比例**：主持人回忆覆盖比例在 40% 出头（约 40–43%），Brompton 确认 PAYI、PAYU 和 PAYG 都是如此。
+- **行权价**：约 **2–3% 价外**。
+- Brompton 补充说策略是动态的，可能会改变，并为资本增长留出一些空间。
+- **期限**：视频没有说明。
 
-## Role in a Portfolio
+### 杠杆
 
-- Brompton said investment advisors were using HighPay funds as a **complement**, rather than as a sole equity holding, to raise the overall income of an equity portfolio. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:02:13], [00:02:48]
-- **PAYU** offers diversification away from the companies commonly held by other income ETFs, according to podcast guest Jordan and to Adrian. — *"PII Pioneers Podcast #6 | Passive Income Investing Strategy, Mindset & Legacy"* [01:16:55], [01:17:06]; *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:14:03], [00:14:24] Adrian suggested PAYU for investors wanting a more defensive position and a different kind of diversification. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:15:19]
-- **PAYI** is the more defensive infrastructure option, aimed at investors who want utilities and infrastructure exposure with a high yield. — *"Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to ＂Lower＂ Risk!"* [00:06:31]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:44:14]
-- In the USHI review, Adrian said he did not own PAYU and warned that holding several similar funds would involve considerable overlap. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:14:03]
+- Brompton 确认这些基金都使用 **25%** 杠杆。官网列出约为净资产的 25%。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 派息政策
 
-- Brompton said it selects volatile individual stocks that generate high option premiums, then diversifies across themes and sectors to lower overall volatility. It cited average individual-stock volatility of 34 for PAYU versus portfolio volatility of 19, and 29 versus 15 for PAYI. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:24:23], [00:25:28], [00:26:01], [00:26:34]
-- Brompton considered the distribution levels sustainable because of the types of stocks held. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:24:58], [00:25:15]
-- **PAYI**: Brompton combined relatively stable utilities with infrastructure and supplier companies offering growth opportunities, aiming to optimize total return while paying a high distribution. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:17:03], [00:21:09] In October 2026, Adrian put PAYI on his watch list and cited a yield of about **15–16%**. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:44:00], [00:44:31]
-- Adrian considered PAYU the most conservative of PAYU, USHI, BIGY and HHIS, saying Brompton is known for being more conservative. He also expected a somewhat similar portfolio to be more stable. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:19:16], [00:13:36]
+- 每月派息两次。
+- Brompton 表示会定期重新评估派息，最早每三个月一次，并把派息重新设定在它认为可实现且可持续的水平。
+- Brompton 表示派息来自期权费、股息和部分资本增值，来源于总回报。专题访谈中，Brompton 没有透露其派息目标。
 
-## History and Changes
+### 费用与货币
 
-- After positive reception for PAYG, Brompton expanded the HighPay series with PAYI and PAYU in mid-July. At the time of the interview, Brompton expected to launch financials and technology HighPay funds in the fall. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:01:06], [00:03:21], [00:03:52], [00:28:49], [00:29:13]
-- The October 2026 update noted that both funds had very short track records. PAYU was last in the U.S. fund comparison shown; Adrian attributed this to its more defensive stocks and said the short period should be treated cautiously. In a similarly short infrastructure comparison, PAYI was second behind BGIE. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:14:22], [00:14:43], [00:15:08], [00:15:19], [00:44:00], [00:44:14]
-- In the dedicated interview, Brompton declined to state its distribution targets. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:28:16]
+- 在 USHI 比较中，主持人说他认为 PAYU 的管理费略高，为 **0.6%**，而 BIGY 和 HHIS 为 0.4%。官网显示 PAYU 和 PAYI 的管理费均为 0.60%。
+- 主持人把 PAYU 描述为像 BIGY 一样对冲至加元。官网显示两只基金均为 CAD-Hedged。
 
-## Risks
+## 优点
 
-- **Leverage**: both funds use 25% leverage. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:23:39]
-- **Capped upside**: partial out-of-the-money calls limit gains above the strikes, even though Brompton leaves some room for capital growth. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:22:47], [00:23:18]
-- **Lagging in stronger markets**: PAYU underperformed the other U.S. funds in the short October 2026 comparison. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:14:43], [00:15:19]
-- **Resettable distributions**: Brompton can reset distribution amounts according to market conditions. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:27:49], [00:28:05]
-- **Volatility and active selection**: underlying individual stocks are relatively volatile, and the portfolios depend on active stock selection. PAYI is concentrated in utilities and infrastructure. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:24:23], [00:04:27], [00:16:01]
-- **Currency**: Adrian noted that a stronger U.S. dollar versus the Canadian dollar would help unhedged alternatives rather than hedged funds such as PAYU. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:01:56], [00:02:20]
-- **Limited history**: both funds were new in the cited discussions. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:03:21]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:14:22], [00:44:00]
+- Brompton 表示，它挑选能产生高期权费的高波动个股，然后通过主题和行业分散降低整体波动。它给出的数据是：PAYU 个股平均波动率 34，组合波动率 19；PAYI 为 29 对 15。
+- Brompton 认为，鉴于所持股票的类型，派息水平是可持续的。
+- **PAYI**：Brompton 把相对稳定的公用事业与提供增长机会的基础设施和供应商公司结合，目标是在支付高派息的同时优化总回报。
+- 主持人认为 PAYU 是 PAYU、USHI、BIGY 和 HHIS 中最保守的一只，并说 Brompton 以较保守著称。他也预期较为相似的组合会更稳定。
+- 播客嘉宾 Jordan 和主持人认为，PAYU 提供了与其他收入 ETF 常见持仓不同的分散。
 
-## Differences in Views
+## 缺点 / 风险
 
-- Adrian and Brompton presented these funds as useful for diversification or as defensive income options. — *"2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!"* [00:24:58], [00:25:28]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:15:19] In the podcast, after liking Brompton's selection, a participant questioned owning a sector that he expected to underperform the Nasdaq-100. — *"PII Pioneers Podcast #6 | Passive Income Investing Strategy, Mindset & Legacy"* [01:17:58], [01:18:15], [01:18:27] Adrian also warned in the USHI review that owning several similar income funds would involve considerable overlap. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:14:10], [00:14:17]
+- **杠杆**：两只基金都使用 25% 杠杆。
+- **上涨受限**：部分仓位的价外看涨期权限制了超过行权价的收益，尽管 Brompton 为资本增长留出一些空间。
+- **强势市场中落后**：在 2026 年 10 月的短期比较中，PAYU 落后于其他美国基金。
+- **派息可重新设定**：Brompton 可以根据市场情况重新设定派息金额。
+- **波动和主动选股**：底层个股波动相对较高，组合依赖主动选股。PAYI 集中于公用事业和基础设施。
+- **汇率**：主持人指出，美元兑加元走强会有利于不对冲的替代产品，而不是 PAYU 这类对冲基金。
+- **历史较短**：相关讨论时两只基金都是新基金。
 
-## Sources (Passive Income Investing transcripts)
+## 视频内容总结
 
-- "2 NEW Brompton HighPay ETFs PAYU: U.S. Stocks & PAYI: High Yield on DEFENSIVE Infrastructure Stocks!" — includes an interview with Chris Cullen of Brompton [00:00:12]
-- "Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to ＂Lower＂ Risk!" — sponsored by Brompton Funds [00:05:13]
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78" — sponsored by Harvest ETFs [00:01:34]
-- "PII Pioneers Podcast #6 | Passive Income Investing Strategy, Mindset & Legacy" — podcast with income-investing content creators, including Jordan [00:00:28]
-- "NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"
+### 历史变动
+
+- PAYG 受到好评后，Brompton 在 7 月中旬推出 PAYI 和 PAYU，扩展 HighPay 系列。访谈时，Brompton 预计秋季推出金融和科技类 HighPay 基金。
+
+### 市场表现
+
+- 2026 年 10 月的更新指出两只基金的业绩记录都很短。在展示的美国基金比较中，PAYU 排名最后；主持人将其归因于其股票更偏防御，并说这段时间很短，应谨慎看待。在同样较短的基础设施比较中，PAYI 排名第二，仅次于 BGIE。
+
+### 与其他基金的比较
+
+- **USHI、BIGY、HHIS**：PAYU 的行业分布更接近标普 500，且没有加密货币相关持仓；主持人认为 PAYU 最保守。
+- **BGIE**：PAYI 由管理 BGIE 的同一团队管理；短期比较中 PAYI 排在 BGIE 之后。
+
+### 主持人与嘉宾观点
+
+- 专题视频是对 Brompton 高级副总裁兼 ETF 主管 Chris Cullen 的访谈。主持人提到他参加过 Brompton 的会议。
+- Brompton 表示，投资顾问把 HighPay 基金作为**补充**，而不是唯一的股票持仓，用来提高股票组合的整体收入。
+- **PAYI** 是更偏防御的基础设施选择，面向希望获得公用事业和基础设施敞口并获得高收益的投资者。
+- 主持人和 Brompton 都把这些基金介绍为有助于分散或作为防御性收入选择。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check (as of 2026-12-28)
 
@@ -102,6 +116,8 @@
 | 资产规模 / AUM | 官网未列出当前资产规模（季度摘要：截至 September 30, 2026 净资产 $6,728,824） | [PAYI Portfolio Summary](https://www.bromptongroup.com/wp-content/uploads/2018/11/PAYI_Portfolio_Summary.pdf) |
 | 杠杆 / Leverage | 约 25% of NAV | [Brompton PAYI](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) |
 | 策略 / Strategy | 主动管理的领先公用事业和基础设施公司股票组合，通过股息和备兑策略提供高收入，每月两次派息，使用适度杠杆。 | [Brompton PAYI](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) |
+
+官网数据与视频中的 7 月中旬上市、0.60% 管理费、约 25% 杠杆、每月两次派息、加元对冲以及提到的持仓一致，没有发现实质性差异。
 
 ### 持仓 / Holdings (as of 2026-11-30)
 
@@ -156,16 +172,7 @@
 - 杠杆 / Leverage：季度投资组合摘要（截至 September 30, 2026）列 Loans Payable：PAYU (22.6%)，PAYI (26.3%)。
 - 来源 / Source：[Brompton PAYU](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/)、[Brompton PAYI](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/)，持仓截至 November 30, 2026。
 
-### 与视频说法对比 / Discrepancies
+---
 
-- ✅ **成立时间**：文件写“mid-July”；官网两只均为 July 17, 2026。
-- ✅ **管理费 0.6%**：官网 PAYU 和 PAYI 均为 0.60%。
-- ✅ **25% 杠杆**：官网约 25% of NAV。
-- ✅ **每月两次派息**。
-- ✅ **CAD 对冲**：官网两只均为 CAD-Hedged。
-- ✅ **PAYU 持仓**：视频提到的 Eli Lilly、Estee Lauder、Walt Disney、Freeport-McMoRan、ExxonMobil 均在官网截至 November 30, 2026 的持仓中。
-- ✅ **PAYI 持仓**：视频提到的 Enbridge、TC Energy、Capital Power、NextEra、Williams、NRG、Targa、Linde、Equinix、T-Mobile、Valero 均在官网持仓中。
-
-Figures are as stated in the videos and may be out of date. Verify with Brompton's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

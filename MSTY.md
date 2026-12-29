@@ -1,76 +1,99 @@
 # MSTY - YieldMax MicroStrategy (MSTR) Covered Call ETF
 
-**Ticker**: MSTY (U.S.-listed); transcripts often spell it "Misty"  
-**Provider**: YieldMax  
-**Launch**: early 2024  
-**Focus**: Unleveraged, single-stock income strategy that sells calls on Strategy (formerly MicroStrategy, MSTR) to maximize income  
+**代码 / Ticker**: MSTY（美国上市）；字幕常写成 "Misty"  
+**发行商 / Provider**: YieldMax  
+**成立 / Launch**: 2024 年初  
+**定位 / Focus**: 不加杠杆的单股收入策略，在 Strategy（原 MicroStrategy，MSTR）上卖出看涨期权以最大化收入  
+**类别 / Category**: 单股备兑（不再新增） · 🇺🇸🇨🇦  
 
-> 信息整理，不是买卖建议
 
-For YieldMax's general approach and its other funds, see [TSLY / YieldMax series](TSLY.md). This page covers MSTY specifically.
+YieldMax 的总体做法和其他基金见 [TSLY / YieldMax series](TSLY.md)。本页专门介绍 MSTY。
 
-**Ticker collision**: Harvest also lists a Canadian ETF under the ticker **MSTY**. That separate fund is the unleveraged counterpart of Harvest's [MSTE](MSTE.md).Except where noted, this page refers to YieldMax's U.S. MSTY. — *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:25:18], [00:25:25]; *"Holding High Yield U.S. ETFs in a TFSA | MSTY (YieldMax) vs MSTE (Harvest) Results"* [00:24:13]
+**代码重复**：Harvest 也在加拿大以 **MSTY** 为代码上市了一只 ETF。那是另一只基金，是 Harvest [MSTE](MSTE.md) 不加杠杆的对应产品。除特别说明外，本页指 YieldMax 在美国上市的 MSTY。README 中 🇺🇸🇨🇦 表示同一代码下分别有美国和加拿大的基金。
 
-**Sponsorship**: the November 2024 monthly update cited below was sponsored by Curve, which offers single-stock ETFs. One portfolio update was sponsored by the Passive dashboard. — *"November 2024 High Yield Income Funds Overview & Stock Market Update | Ep.55 (U.S.)"* [00:01:04]; *"My $1.68 Million Stock Portfolio Unveiled | $31,081⧸Month Passive Income - Monthly UPDATE #41"* [00:00:44]
+## 一句话概述
 
-## Overview and Strategy
+MSTY 是 YieldMax 发行的美国上市单股收入 ETF，通过在 MSTR 上卖出看涨期权，把 MSTR 的高波动转化为收入，本身不使用杠杆。
 
-- MSTY writes covered calls on MicroStrategy, selling the stock's volatility to generate income. — *"Michael Saylor Mentions YieldMax MSTY ETF! | 100%+ Yields 🚀 Bitcoin vs Strategy (MSTR)"* [00:00:40], [00:01:51], [00:09:34]
-- MSTR itself pays no dividend. Funds such as MSTY instead sell some of MSTR's upside in exchange for call premiums, so their distributions vary from month to month. — *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:05:43], [00:06:17], [00:06:33], [00:06:52]
-- Adrian called MSTY "the original" and "the OG" among these MSTR income ETFs, and said it was very popular. He quoted an MER of 99 basis points, typical of YieldMax funds, and said payouts were monthly at that time and would vary greatly. — *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:11:55]
-- The fund itself uses **no leverage**. YieldMax writes a lot of calls, giving up quite a bit of upside to generate maximum income. — *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:12:11], [00:12:25]
-- In a later comparison Adrian said MSTY was writing calls on **100%**, whereas Harvest's MSTE wrote far fewer and used 25% leverage. — *"Holding High Yield U.S. ETFs in a TFSA | MSTY (YieldMax) vs MSTE (Harvest) Results"* [00:18:25]
-- **Canadian tax**: Adrian said holding U.S.-listed ETFs such as MSTY in a TFSA or cash account incurs 15% withholding tax; an RRSP or LIRA avoids that withholding. He also noted that Canadians avoid currency conversion by using Canadian funds. — *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:24:25], [00:24:43], [00:24:55]; *"Holding High Yield U.S. ETFs in a TFSA | MSTY (YieldMax) vs MSTE (Harvest) Results"* [00:19:22], [00:19:48]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- The exposure is to a single stock, MSTR, which Adrian described as a leveraged way of investing in Bitcoin because the company borrows to buy more Bitcoin. — *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:03:18], [00:03:33]; *"Michael Saylor Mentions YieldMax MSTY ETF! | 100%+ Yields 🚀 Bitcoin vs Strategy (MSTR)"* [00:07:28]
-- Adrian said many, if not all, of the U.S. MSTR income funds gain exposure **synthetically** through call and put options rather than holding MSTR shares directly, and put the remaining cash into short-term government bonds for a little extra income. He walked through the holdings file of Bitwise's IMST when illustrating this, and said Canadian funds hold MSTR directly. — *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:13:29], [00:13:48], [00:14:16], [00:14:25], [00:14:39], [00:14:55]
-- YieldMax had previously outsourced its options work to Zega Financial; Adrian believed YieldMax had since acquired Zega. He named Jay (transcribed as "Jay Pesticelli") as the main person behind YieldMax's option strategy. — *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:12:25], [00:12:45]
+- MSTY 在 MicroStrategy 上卖出备兑看涨期权，通过卖出该股票的波动率产生收入。
+- MSTR 本身不派息。MSTY 这类基金卖出 MSTR 的部分上涨空间以换取期权费，因此派息每月不同。
+- 主持人称 MSTY 是这类 MSTR 收入 ETF 中 "the original"、"the OG"，并且非常受欢迎。
+- 敞口是单一股票 MSTR。主持人把 MSTR 描述为投资比特币的杠杆方式，因为该公司借钱购买更多比特币。
+- 主持人说，许多甚至所有美国 MSTR 收入基金都通过看涨和看跌期权**合成**获得敞口，而不是直接持有 MSTR 股票，剩余现金投入短期政府债券以获得少量额外收入。他以 Bitwise 的 IMST 持仓文件为例说明这一点，并说加拿大基金直接持有 MSTR。
+- YieldMax 以前把期权业务外包给 Zega Financial；主持人认为 YieldMax 后来收购了 Zega。他提到 Jay（字幕记为 "Jay Pesticelli"）是 YieldMax 期权策略的主要负责人。
 
-## Role in a Portfolio
+### 期权操作
 
-- Adrian chose MSTY as his own way to get MicroStrategy exposure because he wanted an income-producing covered call version. He switched the position he had held in Simplify's Maxi in his LIRA into MSTY and went all in on MSTY in that account. — *"Michael Saylor Mentions YieldMax MSTY ETF! | 100%+ Yields 🚀 Bitcoin vs Strategy (MSTR)"* [00:08:46], [00:11:07], [00:07:46]; *"November 2024 High Yield Income Funds Overview & Stock Market Update | Ep.55 (U.S.)"* [00:23:40]
-- He presented MSTY as one of several ways to invest in Bitcoin, between direct Bitcoin exposure and more aggressive products such as 2x MicroStrategy funds. He considered covered calls on Bitcoin itself lower risk and lower yielding than covered calls on MSTR. — *"Michael Saylor Mentions YieldMax MSTY ETF! | 100%+ Yields 🚀 Bitcoin vs Strategy (MSTR)"* [00:09:34], [00:10:04], [00:10:40]
-- **Maximum income**: in October 2025 he described MSTY as a maximum-income fund and said he knew many people who were all in on Bitcoin but needed money to pay bills and liked MSTY for that reason. — *"October 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.66 (U.S.)"* [00:19:56], [00:20:13]
-- When asked, hypothetically, what he would choose as an American investor, he said his first choice would be leveraged MSII and his second would probably be MSTY because of its track record, or a combination of the two. For Canadians he preferred MSTE. — *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:36:45], [00:37:00], [00:37:15]
+- 基金本身**不使用杠杆**。YieldMax 卖出大量期权，让出相当多的上涨空间以产生最大收入。
+- 后来的比较中，主持人说 MSTY 对 **100%** 的持仓卖出期权，而 Harvest 的 MSTE 卖出的期权少得多，并使用 25% 杠杆。
+- 在 6 月 16 日的比较视频约八个月前，YieldMax 调整策略，加入了**看涨期权价差（call spreads）**。
+- **行权价和期限**：视频没有说明。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- **Very high yield**: in a podcast clip Adrian played, a speaker pointed to MSTY as an example of selling volatility to generate a dividend yield of about 180%. Adrian noted MSTR's options market is much larger and more volatile than that of Bitcoin funds, which produces more yield. — *"Michael Saylor Mentions YieldMax MSTY ETF! | 100%+ Yields 🚀 Bitcoin vs Strategy (MSTR)"* [00:01:51], [00:10:04]
-- Adrian thought MSTY would keep paying monthly yields above 100% as long as MicroStrategy stayed as volatile. — *"Michael Saylor Mentions YieldMax MSTY ETF! | 100%+ Yields 🚀 Bitcoin vs Strategy (MSTR)"* [00:12:40]
-- **Early gains**: his MSTY position was worth $82,000 Canadian, and he showed a profit of $24,000. In a later update his LIRA, which started at $33,000 Canadian, was worth $50,000 Canadian; he credited the move to MSTY. — *"Michael Saylor Mentions YieldMax MSTY ETF! | 100%+ Yields 🚀 Bitcoin vs Strategy (MSTR)"* [00:07:56]; *"My $1.68 Million Stock Portfolio Unveiled | $31,081⧸Month Passive Income - Monthly UPDATE #41"* [00:05:45], [00:06:09]
-- From its launch in early 2024, MSTY returned 293%, which Adrian called great, although MSTR itself returned 456% over the same period. — *"Holding High Yield U.S. ETFs in a TFSA | MSTY (YieldMax) vs MSTE (Harvest) Results"* [00:21:57], [00:22:05]
-- **Relative cushion in falling markets**: on down days MSTY tended to fall less because it writes more calls and has no leverage. In a later video it was outperforming MSTR since the beginning of 2025, which Adrian said was normal when the underlying is falling sharply. — *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:32:30]; *"Bitcoin Crash  = Perfect Entry Point!? | 7 Ways to Invest in Bitcoin (Different Risk Tolerance)"* [00:15:33], [00:15:50], [00:15:59]
+- 基金本身不使用杠杆。
 
-## History and Changes
+### 再平衡与选股
 
-- MSTY was one of the first YieldMax funds of this kind and launched in early 2024. — *"Bitcoin Crash  = Perfect Entry Point!? | 7 Ways to Invest in Bitcoin (Different Risk Tolerance)"* [00:15:26]; *"Holding High Yield U.S. ETFs in a TFSA | MSTY (YieldMax) vs MSTE (Harvest) Results"* [00:22:05]
-- YieldMax changed its strategy to include **call spreads**, about eight months before the June 16 comparison video. — *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:06:17], [00:12:45]
-- **Distribution frequency**: described as monthly in the 2024–2025 videos. In the October 2025 U.S. update Adrian said MSTY had become more interesting because it was going to **weekly** distributions. — *"Michael Saylor Mentions YieldMax MSTY ETF! | 100%+ Yields 🚀 Bitcoin vs Strategy (MSTR)"* [00:12:40]; *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:11:55]; *"October 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.66 (U.S.)"* [00:19:56]
-- **Yield figures differ**: about 180% was mentioned in the podcast clip; the June comparison described these funds' yields as extremely high, around 90%. — *"Michael Saylor Mentions YieldMax MSTY ETF! | 100%+ Yields 🚀 Bitcoin vs Strategy (MSTR)"* [00:01:51]; *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:06:17]
-- **Adrian's changing view**: initially he was very happy with MSTY, though unsure whether he would keep it once Roundhill launched a competing MSTR fund. After Harvest launched MSTE, he said he would swap the YieldMax MSTY in his LIRA into MSTE, noting that this would take longer because of currency conversion. — *"Michael Saylor Mentions YieldMax MSTY ETF! | 100%+ Yields 🚀 Bitcoin vs Strategy (MSTR)"* [00:12:40]; *"My $1.68 Million Stock Portfolio Unveiled | $31,081⧸Month Passive Income - Monthly UPDATE #41"* [00:06:09]; *"BREAKING News:  New Harvest Income ETFs are LIVE: HHIS = More Diversification | MSTE = 60%Yield!"* [00:07:23], [00:07:34]
+- 单股基金，没有选股。视频没有讨论再平衡。
 
-## Risks
+### 派息政策
 
-- **Single-stock and Bitcoin risk**: the primary risk is the underlying MSTR stock; despite paying income, these funds are still an investment in MSTR. — *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:03:18], [00:03:33]
-- **Capped upside**: since inception MSTY's 293% return trailed MSTR's 456%. Adrian expected MSTY to underperform greatly over the long term and said it greatly underperforms in strong bull markets. — *"Holding High Yield U.S. ETFs in a TFSA | MSTY (YieldMax) vs MSTE (Harvest) Results"* [00:22:05]; *"Bitcoin Crash  = Perfect Entry Point!? | 7 Ways to Invest in Bitcoin (Different Risk Tolerance)"* [00:15:59], [00:16:18], [00:16:28]
-- Yields are **variable**; they depend on MSTR remaining volatile. — *"Michael Saylor Mentions YieldMax MSTY ETF! | 100%+ Yields 🚀 Bitcoin vs Strategy (MSTR)"* [00:12:40]; *"Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"* [00:06:17], [00:06:33]
-- **Fees and taxes**: Adrian said MSTY's fee was more than double MSTE's (99 versus 40 basis points), and that a TFSA holding would also suffer the 15% withholding hit. — *"Holding High Yield U.S. ETFs in a TFSA | MSTY (YieldMax) vs MSTE (Harvest) Results"* [00:18:25], [00:22:20]
-- **Need for conviction**: Adrian warned that many investors were attracted by the high yield without understanding how these funds work, and said anyone holding a single-stock fund such as MSTY needs to be comfortable with MSTR and its strategy. — *"Why Invest in Strategy? (MSTR, MSTE, MSTY, MSII) Strategy vs Bitcoin | Conviction Level?"* [00:02:36], [00:03:58], [00:10:35]
+- 2024–2025 年的视频称其为每月派息，且波动很大。2025 年 10 月的美国市场更新中，主持人说 MSTY 变得更有吸引力，因为它将改为**每周**派息。
 
-## Sources (Passive Income Investing transcripts)
+### 费用
 
-- "Strategy (MSTR) High Yield ETFs Compared | MSTY vs IMST vs MSII vs MST | Which one to Choose?!"
-- "Holding High Yield U.S. ETFs in a TFSA | MSTY (YieldMax) vs MSTE (Harvest) Results"
-- "November 2024 High Yield Income Funds Overview & Stock Market Update | Ep.55 (U.S.)"
-- "My $1.68 Million Stock Portfolio Unveiled | $31,081⧸Month Passive Income - Monthly UPDATE #41"
-- "Michael Saylor Mentions YieldMax MSTY ETF! | 100%+ Yields 🚀 Bitcoin vs Strategy (MSTR)"
-- "October 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.66 (U.S.)"
-- "Bitcoin Crash  = Perfect Entry Point!? | 7 Ways to Invest in Bitcoin (Different Risk Tolerance)"
-- "BREAKING News:  New Harvest Income ETFs are LIVE: HHIS = More Diversification | MSTE = 60%Yield!"
-- "Why Invest in Strategy? (MSTR, MSTE, MSTY, MSII) Strategy vs Bitcoin | Conviction Level?"
+- 主持人提到 MER 为 99 个基点，是 YieldMax 基金的典型水平。
 
-Figures are as stated in the videos and may be out of date. Verify with YieldMax's official fund documents.
+## 优点
 
-信息整理，不是买卖建议
+- **收益率很高**：主持人播放的一段播客片段中，讲话者以 MSTY 为例，说明通过卖出波动率可以产生约 180% 的股息收益率。主持人指出 MSTR 的期权市场规模更大、波动更高，因此收益高于比特币基金。
+- 主持人认为，只要 MicroStrategy 保持同样的波动，MSTY 就会继续每月支付超过 100% 的收益率。
+- **早期收益**：他的 MSTY 持仓价值 82,000 加元，显示盈利 24,000。后来的一次更新中，他起初有 33,000 加元的 LIRA 价值达到 50,000 加元，他把这一变化归功于 MSTY。
+- 从 2024 年初推出以来，MSTY 回报 293%，主持人称之为很好，尽管同期 MSTR 本身回报 456%。
+- **下跌市场中相对缓冲**：下跌日 MSTY 往往跌得较少，因为它卖出更多期权且没有杠杆。后来的视频中，它自 2025 年初以来的表现优于 MSTR，主持人说当底层大幅下跌时这是正常的。
+
+## 缺点 / 风险
+
+- **单股和比特币风险**：主要风险来自底层 MSTR 股票；尽管支付收入，这些基金本质上仍是对 MSTR 的投资。
+- **上涨受限**：自成立以来，MSTY 的 293% 回报落后于 MSTR 的 456%。主持人预计 MSTY 长期会大幅落后，并说它在强劲牛市中大幅落后。
+- **收益率浮动**：收益率取决于 MSTR 是否保持波动。
+- **费用和税务**：主持人说 MSTY 的费用是 MSTE 的两倍多（99 对 40 个基点），在 TFSA 中持有还会被预扣 15%。
+- **需要有信念**：主持人提醒，许多投资者被高收益率吸引，却不了解这些基金的运作方式；持有 MSTY 这类单股基金的人需要认可 MSTR 及其策略。
+- **加拿大税务**：主持人说，在 TFSA 或现金账户中持有 MSTY 等美国上市 ETF 会被预扣 15% 的税；RRSP 或 LIRA 可以避免这种预扣。他还指出，加拿大人使用加拿大基金可以避免货币兑换。
+
+## 视频内容总结
+
+### 历史变动
+
+- MSTY 是 YieldMax 最早的这类基金之一，于 2024 年初推出。
+- YieldMax 在 6 月 16 日的比较视频约八个月前调整策略，加入看涨期权价差。
+- 2025 年 10 月，主持人说 MSTY 将改为每周派息。
+
+### 收益率
+
+- 播客片段中提到约 180%；6 月的比较中，这些基金的收益率被描述为极高，约 90%。
+
+### 与其他基金的比较
+
+- **MSTE**：MSTY 对 100% 持仓卖出期权且不加杠杆；MSTE 卖出的期权少得多，并使用 25% 杠杆。对加拿大人，主持人更偏好 MSTE。
+- **比特币备兑期权**：主持人认为比特币本身的备兑期权风险较低，收益率也低于 MSTR 的备兑期权。
+- **MSII**：被问到如果他是美国投资者会怎么选时，主持人说首选是带杠杆的 MSII，其次可能是 MSTY，因为其业绩记录，或者两者结合。
+
+### 主持人与嘉宾观点
+
+- 主持人选择 MSTY 作为自己获得 MicroStrategy 敞口的方式，因为他想要能产生收入的备兑期权版本。他把 LIRA 中持有的 Simplify Maxi 仓位换成 MSTY，并在该账户中全力投入 MSTY。
+- 他把 MSTY 列为投资比特币的几种方式之一，介于直接持有比特币和 2 倍 MicroStrategy 基金等更激进的产品之间。
+- 2025 年 10 月，他把 MSTY 描述为最大化收入的基金，并说他认识很多人全力投资比特币但需要钱支付账单，因此喜欢 MSTY。
+- **主持人观点的变化**：起初他对 MSTY 非常满意，但不确定 Roundhill 推出竞争的 MSTR 基金后是否会继续持有。Harvest 推出 MSTE 后，他说会把 LIRA 中的 YieldMax MSTY 换成 MSTE，并指出由于需要货币兑换，这会花更长时间。
+
+部分内容来自赞助视频或发行人访谈
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

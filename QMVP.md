@@ -1,46 +1,77 @@
 # QMVP - Hamilton Champions U.S. Technology Index ETF
 
-**Ticker**: QMVP 🇨🇦  
-**Provider**: Hamilton Capital Partners Inc.  
-**Launch**: official inception date January 20, 2026  
-**Focus**: 25 U.S. technology companies selected for profitability, with modified market-cap weighting and no covered calls  
+**代码 / Ticker**: QMVP 🇨🇦；字幕也写成 "Q MVP"  
+**发行商 / Provider**: Hamilton Capital Partners Inc.  
+**成立 / Launch**: 2026 年 1 月 20 日（基金页面和 2026 年 11 月概况表）；推出前的 ETF Facts（2026 年 1 月 8 日）列出的起始日期为 2026 年 1 月 8 日  
+**定位 / Focus**: 按盈利能力挑选的 25 家美国科技公司，采用修正市值加权，不卖备兑期权  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+QMVP 是 Hamilton 的美国科技指数 ETF，跟踪 Hamilton 的 Solactive 指数，持有 25 家注重盈利能力的美国科技公司，采用修正市值加权，不卖备兑看涨期权，本身不是收入型基金，也是 QDAY 的主要持仓。
 
-- QMVP is the Hamilton Champions US Technology Index ETF. Adrian said it is not a covered call ETF and is not income-oriented. It is Canadian-listed and not hedged to the Canadian dollar. Transcripts also write the ticker as "Q MVP". — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:00:22], [00:01:24]
-- It holds 25 U.S. technology companies with an emphasis on profitability, tracking Hamilton's Solactive index. It uses modified market-cap weighting, approximately 2% to 6% per holding, to reduce concentration risk. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:00:35], [00:01:24], [00:03:45], [00:04:47], [00:05:00]
-- Adrian explained that traditional market-cap-weighted technology ETFs can concentrate in a few giant companies and emphasize size rather than business quality. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:01:57], [00:02:33], [00:02:38]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- He named Google, Meta, Apple, Tesla, Broadcom, Nvidia, Microsoft and Amazon among the larger holdings, describing the allocation as more balanced than XLK's. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:05:11], [00:05:19], [00:05:22], [00:05:25], [00:05:46]
-- QMVP also included companies such as Tesla, Google, eBay, Electronic Arts and Netflix that he considered less typical of a pure technology ETF; he noted that Palantir was absent at the time. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:05:55], [00:06:22], [00:06:31], [00:06:37]
-- Compared with XLK, he pointed to Amazon and Meta as examples of QMVP's broader exposure. — *"QDAY: Unique Technology Covered Call ETF for More Growth + Nasdaq-100 Income"* [00:05:43], [00:05:50], [00:05:56]
+- QMVP 是 Hamilton Champions US Technology Index ETF。主持人说它不是备兑期权 ETF，也不以收入为导向。它在加拿大上市，不对冲至加元。
+- 它持有 25 家注重盈利能力的美国科技公司，跟踪 Hamilton 的 Solactive 指数。官网将其描述为按毛利润衡量的 25 家最大美国本土科技公司。2026 年 11 月 30 日的持仓表列出 24 只股票加现金。
+- 采用修正市值加权，每只持仓约 2% 至 6%，以降低集中风险。
+- 主持人解释，传统按市值加权的科技 ETF 可能集中在少数巨头公司，更强调规模而不是业务质量。
+- 他点名 Google、Meta、Apple、Tesla、Broadcom、Nvidia、Microsoft 和 Amazon 是较大的持仓，认为配置比 XLK 更均衡。
+- QMVP 还包括 Tesla、Google、eBay、Electronic Arts 和 Netflix 等他认为不太典型的纯科技 ETF 持仓；他指出当时没有 Palantir。
+- 与 XLK 相比，他以 Amazon 和 Meta 为例说明 QMVP 的敞口更广。
 
-## Role in a Portfolio
+### 期权操作
 
-- Adrian presented QMVP as a core technology ETF for exposure to profitable U.S. technology companies, including the Magnificent Seven. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:01:13]
-- QMVP is the main holding of QDAY. QDAY writes daily covered calls on its leveraged Nasdaq-100 portion through QQQM, while no covered calls are written on QMVP. — *"QDAY: Unique Technology Covered Call ETF for More Growth + Nasdaq-100 Income"* [00:01:45], [00:02:22], [00:08:45]; *"HHIS vs QDAY | Which Should you Own?"* [00:04:37], [00:04:45]; *"STRC Coming to Canada!? | My Ideas for Canadian Listed STRC ETFs - 50% Yield Is Doable!"* [00:12:43], [00:13:11]
-- He described QMVP and UMVP as more growth-oriented Hamilton ETFs without covered calls. — *"My $2.2 Million Covered Call Stock Portfolio Unveiled (BIG Changes) - January 2026 UPDATE #56"* [00:08:54]
+- 不卖备兑看涨期权。官网持仓中没有显示期权头寸。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- In his own view, QMVP looks more like a blue-chip technology index, favoring large established companies with proven business models. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:04:00], [00:04:16], [00:06:47], [00:06:55]
-- He considered it less concentrated and broader than XLK. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:07:24]; *"My $2 Million Covered Call Stock Portfolio Unveiled - February 2026 UPDATE #57"* [00:06:35]; *"QDAY: Unique Technology Covered Call ETF for More Growth + Nasdaq-100 Income"* [00:07:25]
-- He highlighted the low management fee of 19 basis points. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:01:13]
-- He showed a back-tested comparison in which the underlying index outperformed the Technology Select Sector Index since 2006, while cautioning that past returns do not guarantee future returns. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:03:45], [00:03:56], [00:07:02], [00:07:10]
+- QMVP 本身没有基金层面的借款。视频中讨论的 25% 杠杆属于持有 QMVP 的 QDAY。
 
-## History and Changes
+### 再平衡与选股
 
-- QDAY originally held XLK as its core holding and switched to QMVP. Adrian considered this an upgrade, and said QDAY's management fee fell by 8 basis points because Hamilton does not charge double management fees when it holds its own ETF. — *"QDAY: Unique Technology Covered Call ETF for More Growth + Nasdaq-100 Income"* [00:05:06], [00:08:25], [00:08:45]; *"HHIS vs QDAY | Which Should you Own?"* [00:04:25], [00:04:37]
+- 按指数规则选股，注重盈利能力，采用修正市值加权。视频没有进一步讨论再平衡。
 
-## Risks
+### 派息政策
 
-- The fund does not hedge currency exposure to the Canadian dollar. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:01:24], [00:07:27]
-- The Magnificent Seven still account for a relatively large share, even though the portfolio is more balanced. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:05:37]
-- QMVP itself is not designed for income-oriented investors. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:00:22]
+- 官网列出每月派息，最新派息为每单位 $0.010（除息日 2026-11-30）。视频没有讨论 QMVP 的派息政策。
+
+### 费用
+
+- 管理费 19 个基点，与官网的 0.19% 一致。
+
+## 优点
+
+- 主持人认为 QMVP 更像蓝筹科技指数，偏向商业模式经过验证的大型成熟公司。
+- 他认为它比 XLK 更不集中、更广泛。
+- 他强调管理费较低，为 19 个基点。
+- 他展示了一个回测比较，其中底层指数自 2006 年以来跑赢 Technology Select Sector Index，同时提醒过去的回报不保证未来回报。Hamilton 说明，2025 年 12 月 3 日之前的指数数据是假设性的回测数据。
+
+## 缺点 / 风险
+
+- 基金不对冲加元汇率风险。
+- 尽管组合更均衡，"Magnificent Seven" 仍占相对较大的比重。
+- QMVP 本身不是为收入型投资者设计的。
+
+## 视频内容总结
+
+### 历史变动
+
+- QDAY 最初以 XLK 作为核心持仓，后来换成 QMVP。主持人认为这是升级，并说由于 Hamilton 持有自家 ETF 时不重复收取管理费，QDAY 的管理费下降了 8 个基点。
+
+### 与其他基金的比较
+
+- **XLK**：QMVP 的配置被认为比 XLK 更均衡、更广泛。
+- **QDAY**：QMVP 是 QDAY 的主要持仓。QDAY 通过 QQQM 在其杠杆纳斯达克 100 部分卖出每日备兑看涨期权，而 QMVP 上不卖备兑期权。
+- **UMVP**：主持人把 QMVP 和 UMVP 描述为 Hamilton 更偏增长、不卖备兑期权的 ETF。
+
+### 主持人与嘉宾观点
+
+- 主持人把 QMVP 介绍为获得盈利美国科技公司敞口的核心科技 ETF，包括 "Magnificent Seven"。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -59,11 +90,7 @@ Official sources, checked December 28, 2026: [Hamilton ETFs — QMVP](https://ha
 | Leverage | No fund-level borrowing is mentioned on the Hamilton QMVP fund page or in the ETF Facts (January 8, 2026). The 25% leverage discussed in the videos belongs to QDAY, which holds QMVP. |
 | Risk rating | Fund page: High; January 8, 2026 ETF Facts and November 2026 fact sheet: Medium to High |
 
-### Disagreements between the videos and the official site
-
-- **Consistency**: no material disagreement was found. The 25-company focus, profitability emphasis, 2%–6% target weights, 0.19% management fee, lack of covered calls and unhedged currency exposure agree with Hamilton. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:00:22], [00:00:35], [00:01:13], [00:01:24], [00:04:00], [00:05:00]
-- **Number of current holdings**: the videos and Hamilton describe a portfolio of 25 companies. The website's November 30, 2026 holdings table lists 24 stocks plus cash. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:05:11]
-- **Back-test**: Adrian referred to simulated performance since 2006. Hamilton states that index data before December 3, 2025 are hypothetical back-tested data. — *"NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"* [00:03:45]
+没有发现实质性差异：25 家公司、注重盈利能力、2%–6% 的目标权重、0.19% 管理费、不卖备兑期权和不对冲汇率都与 Hamilton 一致。当前持仓数量和回测数据的说明已在正文中提及。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -87,15 +114,7 @@ Source: [Hamilton ETFs — QMVP](https://hamiltonetfs.com/etf/qmvp/), as at Nove
 - **Cash / T-bills**: cash and other assets/liabilities **0.1%** as at November 30, 2026.
 - **Leverage / borrowing**: No fund-level borrowing is mentioned on the Hamilton QMVP fund page or in the ETF Facts (January 8, 2026). The 25% leverage discussed in the videos belongs to QDAY, which holds QMVP.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "NEW Hamilton CHAMPION ETFs: QMVP & UMVP | Innovative Tech & Utilities Exposure for Canadians"
-- "QDAY: Unique Technology Covered Call ETF for More Growth + Nasdaq-100 Income"
-- "HHIS vs QDAY | Which Should you Own?"
-- "STRC Coming to Canada!? | My Ideas for Canadian Listed STRC ETFs - 50% Yield Is Doable!"
-- "My $2.2 Million Covered Call Stock Portfolio Unveiled (BIG Changes) - January 2026 UPDATE #56"
-- "My $2 Million Covered Call Stock Portfolio Unveiled - February 2026 UPDATE #57"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

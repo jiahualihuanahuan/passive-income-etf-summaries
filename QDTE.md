@@ -1,79 +1,100 @@
 # QDTE - Roundhill Innovation 100 0DTE Covered Call Strategy ETF
 
-**Ticker**: QDTE (U.S.-listed); transcripts often shorten it to "QDT"  
-**Provider**: Roundhill Investments (confirmed in the transcript text; Dave Mazza, Roundhill's chief strategy officer, was interviewed on the channel)  
-**Launch**: March 2024 (March 7, 2024, per the comparison start dates used in the videos)  
-**Focus**: Nasdaq-100 exposure with daily zero-days-to-expiry (0DTE) covered calls, no leverage, weekly distributions  
+**代码 / Ticker**: QDTE（美国上市）；字幕常简写为 "QDT"  
+**发行商 / Provider**: Roundhill Investments（字幕内容确认；Roundhill 首席策略官 Dave Mazza 曾接受频道采访）  
+**成立 / Launch**: 2024 年 3 月（按视频中比较所用的起始日期为 2024 年 3 月 7 日）  
+**定位 / Focus**: 纳斯达克 100 敞口，加上每日当日到期（0DTE）备兑看涨期权，不加杠杆，每周派息  
+**类别 / Category**: Concentrated diversified (集中型分散) · 🇺🇸  
 
-> 信息整理，不是买卖建议
+> 说明：XDTE 是 Roundhill 的姊妹基金，把同样的策略用于标普 500。
 
-Note: XDTE is Roundhill's sister fund applying the same strategy to the S&P 500. The RRSP review also identifies Roundhill in its text: Adrian said he would not be surprised if Roundhill launched a lightly leveraged QDTE. — *"QDTE: Still Good for RRSP? Roundhill Nasdaq-100 Covered Call ETF"* [00:10:57]. None of the cited videos describes itself as sponsored; one is an interview with Roundhill's chief strategy officer.
+## 一句话概述
 
-## Overview and Strategy
+QDTE 是 Roundhill 发行的美国上市 ETF，通过合成方式获得纳斯达克 100 敞口，每个交易日卖出当日到期的价外看涨期权，不加杠杆，每周派息。
 
-- The Roundhill Innovation 100 zero-DTE covered call strategy ETF is essentially a Nasdaq-100 covered call ETF paying weekly distributions. Its expense ratio is 95 basis points, which Adrian attributed to the extra work of writing daily calls. — *"QDTE NAV Erosion?! NAV Erosion Myth Continues... Total Return = The Ultimate TRUTH"* [00:01:20], [00:01:35]
-- QDTE and XDTE both charge a 95-basis-point MER and sell daily options, and both pay weekly rather than monthly distributions. — *"SHOCKING! Covered Call ETFs QDTE & XDTE BEATING Growth Index Funds QQQ & IVV?!"* [00:01:23], [00:01:36], [00:01:52]
-- Portfolio managers sell calls every trading day shortly after the open, roughly between 9:30 and 9:45, and the long exposure gives investors overnight market exposure. — *"WEEKLY Dividends? QDTE & XDTE ETFs | YBTC EXTREME YIELD Bitcoin Covered Call ETF - Roundhill"* [00:04:16], [00:04:37]
-- The calls are out of the money, but Roundhill does not use a fixed strike distance or target a fixed premium; how far out of the money it writes varies with market conditions, and so does the yield. — *"WEEKLY Dividends? QDTE & XDTE ETFs | YBTC EXTREME YIELD Bitcoin Covered Call ETF - Roundhill"* [00:06:08], [00:06:31], [00:06:55], [00:07:47]
-- The fund has no leverage. Adrian considered its performance without leverage "really good" because it stayed fairly close to the index. — *"QDTE: Still Good for RRSP? Roundhill Nasdaq-100 Covered Call ETF"* [00:05:15]
-- **Distributions vary**: Adrian called them inconsistent, whereas Canadian alternative QQCL pays more consistent monthly distributions. — *"I Cashed out my Retirement Accounts! (RRSPs) Canadian Non-Resident | QDTE vs QQCL"* [00:05:24], [00:05:52]
-- At the end of one year, a large final distribution ($1.90 was mentioned) appeared; Adrian guessed Roundhill was paying out capital gains and expected the weekly payout to return to a typical 20–25 cents. He estimated the usual yield at about 25–30%, calculating roughly 30% from 20 cents a week. He stressed that yield is not return. — *"QDTE: Still Good for RRSP? Roundhill Nasdaq-100 Covered Call ETF"* [00:02:07], [00:02:24], [00:02:40], [00:03:01], [00:03:15]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- QDTE focuses on the Nasdaq-100; Roundhill said QDTE and XDTE are essentially the same strategy with different underlying indexes. — *"WEEKLY Dividends? QDTE & XDTE ETFs | YBTC EXTREME YIELD Bitcoin Covered Call ETF - Roundhill"* [00:03:35], [00:03:41]
-- Shown holdings were two synthetic Nasdaq positions: most of the exposure was in the traditional Nasdaq-100 (NDX), with the micro version (transcribed as "X and D") used to fine-tune exposure, plus a money market fund with exposure to U.S. Treasuries. — *"WEEKLY Dividends? QDTE & XDTE ETFs | YBTC EXTREME YIELD Bitcoin Covered Call ETF - Roundhill"* [00:12:45], [00:12:50], [00:13:10]
-- The daily sold call may not appear in the regular holdings file because it expires the same day; Roundhill said an intraday file shows the option sold that day. — *"WEEKLY Dividends? QDTE & XDTE ETFs | YBTC EXTREME YIELD Bitcoin Covered Call ETF - Roundhill"* [00:13:28], [00:13:42], [00:14:03]
-- Compared with Defiance's QQQY, Roundhill's version writes covered calls, pays weekly instead of monthly, and, according to Adrian, had an MER four basis points lower. — *"WEEKLY Dividends? QDTE & XDTE ETFs | YBTC EXTREME YIELD Bitcoin Covered Call ETF - Roundhill"* [00:27:43], [00:28:03]
+- Roundhill Innovation 100 当日到期备兑期权策略 ETF 本质上是一只每周派息的纳斯达克 100 备兑期权 ETF。
+- QDTE 聚焦纳斯达克 100；Roundhill 表示 QDTE 和 XDTE 本质上是相同的策略，只是底层指数不同。
+- 展示的持仓是两个合成纳斯达克仓位：大部分敞口在传统纳斯达克 100（NDX），微型版本（字幕记为 "X and D"）用于微调敞口，另有一只投资美国国债的货币市场基金。
+- 每天卖出的看涨期权可能不会出现在常规持仓文件中，因为它当天到期；Roundhill 表示盘中文件会显示当天卖出的期权。
+- Roundhill 表示，这是第一只在真正的当日到期期权上卖出备兑看涨期权的 ETF。
 
-## Role in a Portfolio
+### 期权操作
 
-- Roundhill aimed the funds primarily at investors seeking high income, while retaining market exposure so total return does not depend only on income. — *"WEEKLY Dividends? QDTE & XDTE ETFs | YBTC EXTREME YIELD Bitcoin Covered Call ETF - Roundhill"* [00:03:47], [00:05:00]
-- Adrian moved his RRSP out of both QQQ (his core Nasdaq position) and YMAX (a smaller secondary position) into QDTE, which was already the core Nasdaq position in his wife's RRSP. — *"I'm Going "ALL IN" on QDTE..."* [00:00:18], [00:00:47], [00:00:55]
-- He and his wife held QDTE as their main RRSP position with distributions reinvested. He said reinvesting turns an income strategy into a growth strategy. — *"QDTE: Still Good for RRSP? Roundhill Nasdaq-100 Covered Call ETF"* [00:00:37], [00:01:02]
-- Weekly distributions can be spent, fully reinvested, or partly reinvested; Adrian described this as flexible, automated drawdown. — *"QDTE: Still Good for RRSP? Roundhill Nasdaq-100 Covered Call ETF"* [00:05:00], [00:05:02]
-- He presented Canadian-listed QQCL as a very similar alternative with 25% leverage, a lower fee (85 versus 95 basis points) and more consistent monthly distributions, while saying he still preferred QDTE's daily call strategy itself. — *"I Cashed out my Retirement Accounts! (RRSPs) Canadian Non-Resident | QDTE vs QQCL"* [00:04:01], [00:04:29], [00:04:54], [00:05:52]
+- **频率**：投资组合经理每个交易日开盘后不久卖出看涨期权，大约在 9:30 至 9:45 之间；多头敞口让投资者获得隔夜市场敞口。
+- **行权价**：看涨期权是价外的，但 Roundhill 不使用固定的行权价距离，也不设定固定的期权费目标；价外程度随市场状况变化，收益率也随之变化。
+- **覆盖比例**：视频没有说明。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- **Early outperformance**: from March 7 to September 5, QDTE's total return was 4.92% versus 3.8% for QQQ, without leverage. Adrian noted this was only six months of data. — *"SHOCKING! Covered Call ETFs QDTE & XDTE BEATING Growth Index Funds QQQ & IVV?!"* [00:02:58], [00:05:28]
-- It also beat the Nasdaq-100 covered call competitors he compared it with at that point, including those from Goldman Sachs, ProShares and NEOS. — *"SHOCKING! Covered Call ETFs QDTE & XDTE BEATING Growth Index Funds QQQ & IVV?!"* [00:04:01], [00:04:32], [00:05:00]
-- From inception to November 13, $10,000 with distributions reinvested grew to $11,857 in QDTE (18.57%) versus $11,549 in QQQ (15.49%). — *"QDTE NAV Erosion?! NAV Erosion Myth Continues... Total Return = The Ultimate TRUTH"* [00:04:35], [00:04:55], [00:05:05]
-- Adrian's personal investment of approximately $180,000, with distributions reinvested, was worth $215,000. He argued that reinvested distributions are not reflected in the broker's open profit-and-loss figure. — *"QDTE NAV Erosion?! NAV Erosion Myth Continues... Total Return = The Ultimate TRUTH"* [00:08:35], [00:08:45], [00:09:05]
-- **Weekly compounding**: he liked reinvesting weekly because it spreads purchases across more dates than monthly reinvestment, but said performance was the main reason for his switch. — *"I'm Going "ALL IN" on QDTE..."* [00:02:05], [00:02:26], [00:02:48]
-- **Versus YMAX**: YMAX charged 1.28% (33 basis points more than QDTE), paid monthly at that time, and was an equal-weighted collection of YieldMax funds; Adrian reported that QDTE was significantly beating it. — *"I'm Going "ALL IN" on QDTE..."* [00:09:57], [00:10:20], [00:10:46]
-- **Overnight upside**: selling the call at or right after the open lets the fund capture overnight market moves. — *"SHOCKING! Covered Call ETFs QDTE & XDTE BEATING Growth Index Funds QQQ & IVV?!"* [00:10:16], [00:10:37], [00:10:49]
-- Roundhill said combining high income with market exposure could potentially reduce the excess NAV erosion seen in strategies focused only on income. — *"WEEKLY Dividends? QDTE & XDTE ETFs | YBTC EXTREME YIELD Bitcoin Covered Call ETF - Roundhill"* [00:05:00], [00:05:25]
+- 不加杠杆。主持人认为它在不加杠杆的情况下表现 "really good"，因为与指数保持得相当接近。
 
-## History and Changes
+### 再平衡与选股
 
-- Launched in March 2024. Roundhill said it was the first ETF to write covered calls on true zero-DTE options. — *"QDTE NAV Erosion?! NAV Erosion Myth Continues... Total Return = The Ultimate TRUTH"* [00:01:47]; *"WEEKLY Dividends? QDTE & XDTE ETFs | YBTC EXTREME YIELD Bitcoin Covered Call ETF - Roundhill"* [00:08:26]
-- **Disagreeing statements on which daily fund came first**: in one video Adrian called QQQY the first-ever daily strategy; in a later one he said QDTE was, he believed, the first in the U.S. to use a zero-DTE strategy. — *"I'm Going "ALL IN" on QDTE..."* [00:03:51]; *"QDTE: Still Good for RRSP? Roundhill Nasdaq-100 Covered Call ETF"* [00:01:32]
-- Adrian told Roundhill's CEO several times that he would like a leveraged version, and said Roundhill was thinking about it. — *"I'm Going "ALL IN" on QDTE..."* [00:14:00]
-- **April 9 rally**: after a one-day jump of about 12% in the Nasdaq, QDTE went from comfortably beating QQQ to underperforming it. — *"QDTE XDTE TSPY were BEATING the Market... Until April 9th. WORST NIGHTMARE for 0DTE Covered Call ETFs"* [00:02:58], [00:03:16]
-- At the end of 2025, Adrian said QDTE had slowly caught up and was only slightly underperforming QQQM; he said it was still good for an RRSP with reinvestment, but would most likely swap it for a leveraged version of QDTE, QQQI or TDAQ if one became available. — *"QDTE: Still Good for RRSP? Roundhill Nasdaq-100 Covered Call ETF"* [00:04:13], [00:04:46], [00:09:44], [00:10:01], [00:11:09]
-- **Exit**: Adrian and his wife cashed out their RRSPs after becoming Canadian non-residents. QDTE was the only fund in both accounts; most of the money was to go into QQCL. He said the move was not because he had stopped liking QDTE, which he still called his favourite U.S.-listed Nasdaq-100 covered call ETF. — *"I Cashed out my Retirement Accounts! (RRSPs) Canadian Non-Resident | QDTE vs QQCL"* [00:03:54], [00:05:09], [00:06:14]
+- 视频没有讨论再平衡或选股方法。
 
-## Risks
+### 派息政策
 
-- **Missed upside on large one-day rallies**: on April 9 the Nasdaq rose 11–12%, while the 0DTE covered call funds rose only about 3–4%, according to Adrian's recollection. He called such a day the worst nightmare for this strategy and said repeated events could leave these funds further behind. — *"QDTE XDTE TSPY were BEATING the Market... Until April 9th. WORST NIGHTMARE for 0DTE Covered Call ETFs"* [00:04:26], [00:05:00], [00:05:36]
-- He later again named a huge one-day jump as the biggest risk: QDTE might rise 2–3% on a day the market rises 7–10%. For investors who wanted an alternative after April 9, he pointed to NEOS QQQI. — *"QDTE: Still Good for RRSP? Roundhill Nasdaq-100 Covered Call ETF"* [00:08:15], [00:08:47]; *"QDTE XDTE TSPY were BEATING the Market... Until April 9th. WORST NIGHTMARE for 0DTE Covered Call ETFs"* [00:07:29]
-- **Long bull runs**: during a prolonged upswing, QQQ outperformed QDTE. Adrian said he did not expect QDTE to beat QQQ over the long run. — *"SHOCKING! Covered Call ETFs QDTE & XDTE BEATING Growth Index Funds QQQ & IVV?!"* [00:03:28], [00:03:35]; *"I'm Going "ALL IN" on QDTE..."* [00:09:41]
-- **Price decline and total return**: the share price fell from 46.44 at the start to 43.29, about 7% as Adrian described it. Adrian argued this was not NAV erosion because distributions are paid out of NAV and total return was positive; that is his interpretation. — *"QDTE NAV Erosion?! NAV Erosion Myth Continues... Total Return = The Ultimate TRUTH"* [00:03:00], [00:03:17], [00:07:12], [00:10:29]
-- **Reinvestment matters (figures and conclusions differ)**: in the November comparison Adrian said QDTE was ahead of QQQ even without reinvesting, though he stumbled over the spoken numbers. In the later comparison with QQQM, QDTE with reinvestment was still ahead, but without reinvestment it lagged slightly. — *"QDTE NAV Erosion?! NAV Erosion Myth Continues... Total Return = The Ultimate TRUTH"* [00:05:16], [00:05:40], [00:05:54]; *"I Cashed out my Retirement Accounts! (RRSPs) Canadian Non-Resident | QDTE vs QQCL"* [00:07:35], [00:08:05], [00:08:24]
-- **Variable income**: weekly distributions vary greatly, and yields depend on volatility. — *"QDTE: Still Good for RRSP? Roundhill Nasdaq-100 Covered Call ETF"* [00:02:07], [00:02:40]; *"WEEKLY Dividends? QDTE & XDTE ETFs | YBTC EXTREME YIELD Bitcoin Covered Call ETF - Roundhill"* [00:06:55]
-- **Higher fees**: at 95 basis points, QDTE costs more than plain index funds and several covered call peers; Adrian cited ProShares' daily funds at 55 basis points. — *"SHOCKING! Covered Call ETFs QDTE & XDTE BEATING Growth Index Funds QQQ & IVV?!"* [00:01:04], [00:04:22]
+- 每周派息，而不是每月派息。
+- 派息有波动：主持人称其派息不稳定，而加拿大的替代品 QQCL 支付更稳定的月度派息。
+- 一年结束时出现了一次较大的末期派息（提到 $1.90）；主持人猜测 Roundhill 在派发资本利得，并预计每周派息会回到通常的 20 至 25 美分。他估计通常收益率约为 25–30%，按每周 20 美分粗略算出约 30%。他强调收益率不等于回报。
 
-## Sources (Passive Income Investing transcripts)
+### 费用
 
-- "QDTE NAV Erosion?! NAV Erosion Myth Continues... Total Return = The Ultimate TRUTH"
-- "SHOCKING! Covered Call ETFs QDTE & XDTE BEATING Growth Index Funds QQQ & IVV?!"
-- "WEEKLY Dividends? QDTE & XDTE ETFs | YBTC EXTREME YIELD Bitcoin Covered Call ETF - Roundhill"
-- "QDTE: Still Good for RRSP? Roundhill Nasdaq-100 Covered Call ETF"
-- "I Cashed out my Retirement Accounts! (RRSPs) Canadian Non-Resident | QDTE vs QQCL"
-- "I'm Going "ALL IN" on QDTE..."
-- "QDTE XDTE TSPY were BEATING the Market... Until April 9th. WORST NIGHTMARE for 0DTE Covered Call ETFs"
+- 费用率为 95 个基点，主持人将其归因于每天卖出期权的额外工作。QDTE 和 XDTE 的 MER 都是 95 个基点。
 
-Figures are as stated in the videos and may be out of date. Verify with Roundhill's official fund documents.
+## 优点
 
-信息整理，不是买卖建议
+- **早期跑赢**：从 3 月 7 日到 9 月 5 日，QDTE 的总回报为 4.92%，QQQ 为 3.8%，且不加杠杆。主持人指出这只有六个月的数据。
+- 当时它也跑赢了主持人比较的其他纳斯达克 100 备兑期权竞争对手，包括 Goldman Sachs、ProShares 和 NEOS 的产品。
+- 从成立到 11 月 13 日，$10,000 在分红再投资的情况下，QDTE 增长到 $11,857（18.57%），QQQ 为 $11,549（15.49%）。
+- 主持人个人约 $180,000 的投资，在分红再投资的情况下价值 $215,000。他认为再投资的派息不会反映在券商显示的未实现盈亏中。
+- **每周复利**：他喜欢每周再投资，因为比每月再投资分散在更多日期买入，但他说业绩才是他转换的主要原因。
+- **隔夜上涨**：在开盘时或开盘后不久卖出期权，使基金能够获得隔夜市场波动。
+- Roundhill 表示，把高收入与市场敞口结合，可能减少只专注收入的策略中出现的过度净值侵蚀。
+- Roundhill 主要面向寻求高收入的投资者，同时保留市场敞口，使总回报不只依赖收入。
+
+## 缺点 / 风险
+
+- **错过单日大涨**：主持人回忆，4 月 9 日纳斯达克上涨 11–12%，而当日到期备兑期权基金只上涨约 3–4%。他称这样的一天是这种策略的最坏情况，并说如果反复出现，这些基金会进一步落后。
+- 后来他再次把单日大幅跳涨列为最大风险：市场上涨 7–10% 的一天，QDTE 可能只上涨 2–3%。对于 4 月 9 日之后想找替代品的投资者，他提到 NEOS 的 QQQI。
+- **长期牛市**：在长期上涨期间，QQQ 跑赢 QDTE。主持人说他不指望 QDTE 长期跑赢 QQQ。
+- **价格下跌与总回报**：股价从开始时的 46.44 跌至 43.29，主持人描述约为 7%。他认为这不是净值侵蚀，因为派息从净值中支付，而总回报为正；这是他的解读。
+- **再投资影响结果（数字和结论不同）**：在 11 月的比较中，主持人说即使不再投资，QDTE 也领先 QQQ，尽管他说数字时有些磕绊。在后来与 QQQM 的比较中，QDTE 在再投资时仍领先，但不再投资时略微落后。
+- **收入浮动**：每周派息变化很大，收益率取决于波动率。
+- **费用较高**：95 个基点的费用高于普通指数基金和几只同类备兑期权基金；主持人提到 ProShares 的每日期权基金为 55 个基点。
+
+## 视频内容总结
+
+### 历史变动
+
+- 2024 年 3 月推出。
+- **关于哪只每日期权基金最早的说法不一**：在一期视频中，主持人称 QQQY 是有史以来第一个每日策略；后来他说他认为 QDTE 是美国第一只使用当日到期策略的基金。
+- 主持人多次告诉 Roundhill 的 CEO，他希望有杠杆版本，并说 Roundhill 正在考虑。
+- **4 月 9 日反弹**：纳斯达克单日上涨约 12% 后，QDTE 从明显跑赢 QQQ 变为落后于 QQQ。
+- 2025 年底，主持人说 QDTE 已慢慢追上来，只是略微落后于 QQQM；他说在 RRSP 中再投资仍然不错，但如果出现 QDTE、QQQI 或 TDAQ 的杠杆版本，他很可能会换过去。
+- **退出**：主持人和他的妻子成为加拿大非居民后取出了 RRSP。QDTE 是两个账户中唯一的基金；大部分资金将投入 QQCL。他说这次变动不是因为不再喜欢 QDTE，他仍称 QDTE 是他最喜欢的美国上市纳斯达克 100 备兑期权 ETF。
+
+### 与其他基金的比较
+
+- **QQQ / QQQM**：见上文表现比较。
+- **YMAX**：YMAX 费用为 1.28%（比 QDTE 高 33 个基点），当时每月派息，是 YieldMax 基金的等权重组合；主持人报告 QDTE 明显跑赢它。
+- **Defiance QQQY**：与 Defiance 的 QQQY 相比，Roundhill 的版本卖出备兑看涨期权，每周而不是每月派息，主持人说其 MER 低 4 个基点。
+- **QQCL**：主持人把加拿大上市的 QQCL 介绍为非常相似的替代品，带 25% 杠杆，费用更低（85 对 95 个基点），月度派息更稳定，同时他说自己仍更喜欢 QDTE 的每日期权策略本身。
+
+### 主持人与嘉宾观点
+
+- 主持人把他的 RRSP 从 QQQ（他的核心纳斯达克仓位）和 YMAX（较小的次要仓位）转入 QDTE，而 QDTE 当时已经是他妻子 RRSP 中的核心纳斯达克仓位。
+- 他和妻子把 QDTE 作为 RRSP 的主要仓位，并将派息再投资。他说再投资会把收入策略变成增长策略。
+- 每周派息可以花掉、全部再投资或部分再投资；主持人把这描述为灵活、自动的提取方式。
+- 主持人在 RRSP 评测中说，如果 Roundhill 推出轻度杠杆的 QDTE，他不会感到意外。
+
+部分内容来自赞助视频或发行人访谈
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

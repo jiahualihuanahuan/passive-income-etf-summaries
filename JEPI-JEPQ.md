@@ -1,42 +1,91 @@
 # JEPI and JEPQ - JPMorgan Equity Premium Income ETFs
 
-**Tickers**: JEPI and JEPQ (NYSE Arca)  
-**Provider**: J.P. Morgan Asset Management  
-**Focus**: U.S. equity covered call / ELN (Equity-Linked Note) strategies  
+**代码 / Ticker**: JEPI 和 JEPQ（NYSE Arca）  
+**发行商 / Provider**: J.P. Morgan Asset Management  
+**成立 / Launch**: JEPI 于 2020 年 5 月成立；JEPQ 在评测时成立不到一年  
+**定位 / Focus**: 主动选股的美国股票组合，加上价外指数看涨期权和股票挂钩票据（ELN）的收入策略  
+**类别 / Category**: JEPI — Diversified (分散型) · 🇺🇸；JEPQ — Concentrated diversified (集中型分散) · 🇺🇸  
 
-## Overview
+## 一句话概述
 
-JEPI is the largest and most popular covered call ETF in the U.S. (over $20B AUM at times discussed). JEPQ is the Nasdaq-100 focused counterpart (crossed $2B). Both are frequently referenced in the context of Canadian funds like HYLD that previously held them, and as benchmarks for other high-yield strategies.
+JEPI 和 JEPQ 是 JPMorgan 发行的美国上市收入 ETF：JEPI 主动持有偏防御的标普 500 风格股票组合，JEPQ 持有纳斯达克 100 风格的股票组合，两者都在相应指数上卖出价外看涨期权，以获得每月收入并降低波动。
 
-## Strategy
+## 基金经理如何管理
 
-- Write covered calls (or use ELNs) on a portfolio of U.S. stocks (S&P 500 style for JEPI, Nasdaq-100 for JEPQ).
-- Generate high monthly income while aiming to participate in equity upside (though capped).
-- Active management of the equity sleeve and options overlay.
+### 策略与管理人思路
 
-## Key Points from Transcripts
+- 基金经理 Hamilton Reiner 表示，他始终卖出价外（out-of-the-money）看涨期权，希望同时提供收入和一部分上涨空间，在收入和总回报之间取得平衡。
+- 他强调两只基金都不使用杠杆，他的原则是用期权实现投资目标，而不是加杠杆。
+- 他重视底层股票的主动管理：如果只是买指数再卖期权，下跌时只有期权费作为缓冲；主动选股有望在市场下跌时减少损失。
+- 他认为投资者主要有三种用法：作为收入型投资者的核心持仓；作为更保守的股票市场敞口；以及替代部分高收益债或新兴市场债，因为这类策略提供股票市场敞口和收入，而没有久期风险和信用利差风险。
 
-- Extremely popular among income investors.
-- High monthly yields (often 8-12%+ range depending on market).
-- Used as building blocks or comparisons for Canadian enhanced covered call products.
-- Q&A with portfolio manager Hamilton Reiner available in one transcript explaining ELNs and strategy.
+### 期权操作
 
-## Role in a Portfolio
+- **行权价**：价外看涨期权。波动率处于平均水平时，通常卖出约 2% 至 2.5% 价外的期权；波动率上升时，可以把行权价定得更远，例如 3% 或 4% 价外，从而获得更多收入和更多上涨空间。
+- 他的方法是选择到期时约有 30% 概率处于价内的期权，因此波动率越高，行权价离现价越远。
+- **期权标的**：在指数层面卖出期权，JEPI 对应标普 500，JEPQ 对应纳斯达克 100，而不是在个股上卖出期权。这样持有的股票不会被行权买走，股票仍能获得全部上涨空间。
+- **覆盖比例和期限**：视频没有给出具体的覆盖比例；期权通过短期 ELN 持有，期限见下文。
 
-- Core U.S. income holding for those comfortable with U.S.-listed funds.
-- For Canadians: Consider withholding tax (15% on distributions in non-registered or TFSA; more tax-efficient in RRSP).
-- Benchmark for evaluating other covered call ETFs (e.g., SPYI often compared favorably).
+### 股票挂钩票据（ELN）
 
-## Why Discussed
+- 两只基金都持有 ELN。Reiner 解释，ELN 把部分股票市场敞口和卖出的期权组合在一起，使期权收入作为票据票息支付，成为真正的收入，而不是资本返还。
+- 按招募说明书，ELN 上限为 20%，平均约 15%；单一发行人上限为 5%，通常最多约 4%。期限较短，最长略多于一个月，平均约两周半。他说 ELN 约占策略的 50%，这一说法与前面的约 15% 不一致。
+- 主持人在持仓中看到 "other" 类别约占 15%，其中包括 ELN。
 
-- Scale and liquidity.
-- Proven track record of consistent high income.
-- Frequently held or referenced by Canadian high-yield portfolio managers.
+### 杠杆
 
-## Risks
+- 不使用杠杆。主持人在评测中也说 JEPI 完全不使用杠杆。
 
-- Upside cap in strong bull markets.
-- U.S. withholding tax for Canadian investors.
-- Equity market risk.
+### 选股
 
-**Sources**: Dedicated JEPI & JEPQ review videos and comparisons in HYLD and SPYI discussions.
+- 两只基金都主动选股。评测时 JEPI 有 136 个持仓，而不是标普 500 的全部股票；前十大持仓包括 Progressive、AbbVie、Hershey、PepsiCo、Coca-Cola、Mastercard、Microsoft 和 Visa，主持人注意到 Apple、Amazon、Google 不在前列，科技行业权重很低，认为组合偏防御。
+- JEPQ 有 84 个持仓，以纳斯达克股票为主，如 Microsoft、Apple、Google、Amazon、NVIDIA、Tesla、Meta；信息技术权重约 40%，并非纯科技基金。
+- Reiner 表示，超过 21 名基本面分析师研究 500 多只股票。JEPI 偏向他称为稳健、偏价值的股票，股票组合的 beta 约 0.8，加上期权后整体 beta 约 0.65，即波动和 beta 比市场低约 35%。JEPQ 的股票组合 beta 接近 1，卖出期权后对纳斯达克的 beta 约 0.75，即低约 25%。
+
+### 派息政策
+
+- 每月派息，金额每月不同。Reiner 表示，每月扣除费用后派发 100% 的股息和 100% 的期权收入；波动较大时期权费更高，派息也随之增加。他不主张留存部分收入以备不时之需。
+- 在美国税务上，他说股息部分预期为合资格股息，JEPI 的这部分高于 JEPQ；通过 ELN，期权收入作为票息处理。
+
+### 费用
+
+- 评测时两只基金的 MER 均为 0.35%。Reiner 表示希望费用不成为投资者的障碍。
+
+## 优点
+
+- 规模大、受欢迎：评测时 JEPI 资产超过 220 亿美元，接近 230 亿美元，主持人称它是美国市场上最大的备兑期权 ETF；JEPQ 刚超过 20 亿美元。
+- 费用低：MER 0.35%。
+- 波动较低：价外期权和偏防御的选股降低了波动。
+- 下跌市场中相对抗跌：截至 2 月底的过去一年，标普 500 约下跌 7% 至 8%，而 JEPI 取得略低于 1% 的正回报。主持人认为备兑期权基金通常在市场不好时跑赢所跟踪的指数。
+- 保留部分上涨空间：价外期权让投资者在市场上涨时仍能参与一部分涨幅。
+
+## 缺点 / 风险
+
+- **上涨受限**：卖出看涨期权会让出部分上涨空间。
+- **派息浮动**：派息随波动率变化，难以预测。
+- **强势牛市中落后**：主持人指出，人们往往只关注备兑期权 ETF 相对指数较低的总回报；他认为过去十年是强劲牛市，未来可能波动更大，这类产品届时可能表现更好。
+- **美国上市**：原文件提到加拿大投资者在非注册账户或 TFSA 中持有时需考虑预扣税。
+
+## 视频内容总结
+
+### 派息与收益率
+
+- 截至 2022 年 4 月，主持人估计 JEPI 月度派息平均约 45 至 50 美分；按每月 45 美分、股价约 $54 计算，年化收益率约 10%（45 × 12 = $5.40）。
+- JEPQ 最近几次派息为 43、44 和 57 美分；按每月约 45 美分估算，收益率约 12%。主持人认为 JEPQ 收益率高于 JEPI，是因为纳斯达克波动更大，期权费更高。
+
+### 与其他基金的比较
+
+- **HYLD**：评测时主持人说 JEPI 和 JEPQ 合计占 HYLD 的 30%，因此加拿大投资者也需要了解这两只基金。
+- **标普 500**：JEPI 在截至 2 月底的过去一年跑赢标普 500。
+
+### 主持人与嘉宾观点
+
+- 主持人认为这两只基金很适合收入型投资者，对美国投资者非常受欢迎。
+- Reiner 认为期权策略在平衡回报和风险方面有优势，期权降低波动和 beta 的作用没有得到足够重视。
+
+部分内容来自赞助视频或发行人访谈
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

@@ -1,54 +1,81 @@
 # NXF - CI Energy Giants Covered Call ETF
 
-**Ticker**: NXF 🇨🇦  
-**Provider**: CI Global Asset Management  
-**Launch**: official inception February 2015 (see official-site fact check)  
-**Focus**: Large North American-listed oil and gas producers from around the world, with covered calls  
+**代码 / Ticker**: NXF 🇨🇦  
+**发行商 / Provider**: CI Global Asset Management  
+**成立 / Launch**: 2015 年 2 月（官网成立日期）  
+**定位 / Focus**: 来自世界各地、在北美上市的大型石油和天然气生产商，并卖出备兑看涨期权  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship**: the Canadian energy comparison was sponsored by Horizons ETFs, and the May 2026 monthly update by Harvest ETFs. Adrian said the energy battle series had no sponsors. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:03:41], [00:03:47]; *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:01:13], [00:01:18]; *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:14:07]
+NXF 是 CI 发行的能源备兑期权 ETF，等权重持有约 15 家在北美上市的全球大型石油和天然气生产商，并对部分组合卖出平价备兑看涨期权。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- Adrian described NXF as CI's Energy Giants Covered Call ETF, holding the **15** largest oil and gas producers and writing covered calls. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:00:33], [00:00:54]; *"My High Yield Dividend Stock Picks 1 Year Later…September 2021 Stock Picks Reviewed | Ep.18"* [00:04:28]
-- CI writes **at-the-money calls on 25%** of the portfolio. Adrian described this as a relatively passive strategy and said he preferred more active approaches. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:01:53]; *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:21:18]
-- He considered NXF the main competitor to ENCC. Both had the same **0.65%** management fee; NXF's MER was slightly lower, while ENCC held only Canadian companies and offered a higher yield. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:08:26], [00:08:50]; *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:00:33]
-- In older videos, NXF paid **variable quarterly** distributions, which Adrian personally liked less than monthly payments. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:08:50], [00:09:13]
+### 策略与持仓
 
-## Key Holdings or Composition
+- 主持人把 NXF 描述为 CI 的 Energy Giants Covered Call ETF，持有 **15** 家最大的石油和天然气生产商，并卖出备兑看涨期权。官网将其投资方式描述为主动管理，等权重持有至少 15 家在北美上市的最大能源公司。
+- 主持人点名的持仓包括 Shell、Eni、ConocoPhillips、Total、BP、Chevron、Exxon Mobil、Suncor 和 Canadian Natural Resources。
+- 在一次比较中，组合中只有 **14%** 是加拿大能源股，即 Canadian Natural Resources 和 Suncor。
+- 在能源基金对比视频中，分布约为 **美国 40%、国际 40%、加拿大 20%**。基金只持有石油和天然气生产商，**没有管道公司**。官网截至 2026 年 11 月 30 日的地域分布为美国 41.38%、加拿大 19.51%、英国 13.82%、意大利 6.85%、法国 6.58%、挪威 6.14%、巴西 5.71%。
 
-- Holdings named included Shell, Eni, ConocoPhillips, Total, BP, Chevron, Exxon Mobil, Suncor and Canadian Natural Resources. — *"My High Yield Dividend Stock Picks 1 Year Later…September 2021 Stock Picks Reviewed | Ep.18"* [00:05:36]
-- In one comparison, only **14%** of the portfolio was in Canadian energy stocks, namely Canadian Natural Resources and Suncor. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:10:04], [00:10:26]
-- In the energy battle video, the breakdown was approximately **40% U.S., 40% international and 20% Canada**. The fund held only oil and gas producers, with **no pipelines**. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:00:54], [00:01:09]
+### 期权操作
 
-## Role in a Portfolio
+- CI 对组合的 **25%** 卖出**平价（at-the-money）**看涨期权。主持人认为这是相对被动的策略，并表示自己更偏好更主动的做法。
+- 视频没有说明期限。
 
-- NXF served as Adrian's energy-sector covered call holding. — *"My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11% Yield | Update #13"* [00:19:39], [00:26:18]
-- HDIV, Hamilton's Canadian all-in-one covered call fund, included NXF as its energy exposure. — *"My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11% Yield | Update #13"* [00:19:39], [00:26:18]
-- Adrian sold NXF at a substantial profit while transitioning from single-sector covered call ETFs into all-in-one funds; he temporarily parked the proceeds in preferred shares ahead of upcoming expenses. — *"My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11% Yield | Update #13"* [00:19:16], [00:19:39], [00:20:50]
+### 杠杆
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 视频没有提到杠杆。官网未列出杠杆。
 
-- **Large, high-quality companies**: Adrian presented NXF as a way to own the world's biggest oil and gas producers. — *"My High Yield Dividend Stock Picks 1 Year Later…September 2021 Stock Picks Reviewed | Ep.18"* [00:04:28], [00:05:36]
-- **Buying when oil was weak**: he selected NXF in September 2021, yielding just under 9%, when oil prices were weak because of fears about the Delta variant. One year later, NXF's share price was up **38%**. — *"My High Yield Dividend Stock Picks 1 Year Later…September 2021 Stock Picks Reviewed | Ep.18"* [00:04:28], [00:04:48], [00:07:35]
-- **Distributions**: although NXF's distributions fluctuated, he said it had not missed a payment over that year. — *"My High Yield Dividend Stock Picks 1 Year Later…September 2021 Stock Picks Reviewed | Ep.18"* [00:07:55]
-- **Income**: in the Canadian energy comparison, its yield based on the previous four distributions was about **12.5% to 12.67%**. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:08:50], [00:09:13], [00:09:34]
-- **Rising oil prices**: in May 2026, NXF and EMAX performed very closely and strongly because they held only producers, which benefited from higher oil prices. Adrian attributed NXF's slightly better performance to its lower option coverage than EMAX's 30%. — *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:20:28], [00:20:55], [00:21:18], [00:21:39]
+### 再平衡与选股
 
-## History and Changes
+- 视频没有讨论再平衡方法。
 
-- Reported yields changed over time: just under **9%** in September 2021, about **12.5%** in the Canadian energy comparison, and just under **8%** on a trailing basis in the energy battle video. — *"My High Yield Dividend Stock Picks 1 Year Later…September 2021 Stock Picks Reviewed | Ep.18"* [00:04:28]; *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:08:50]; *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:00:54]
-- In the Canadian energy comparison, NXF had just under **$300 million** in assets and was larger than ENCC. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:08:26], [00:08:50]
-- In the energy battle video, Adrian said NXF was the only energy covered call fund among those compared that still paid quarterly. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:00:33]
+### 派息政策
 
-## Risks
+- 较早的视频中，NXF 支付**浮动的季度**派息，主持人个人不太喜欢季度派息，更喜欢月度派息。在能源基金对比视频中，他说 NXF 是所比较的能源备兑期权基金中唯一仍按季度派息的。
+- CI 的基金资料现在列出每月派息，月度派息记录从 2025 年 12 月 23 日的派息之后开始；但投资目标文字中仍提到季度现金派息。
 
-- **Commodity dependence**: NXF is entirely energy, and its performance depends on oil prices. Adrian cautioned investors about sector-specific exposure. — *"My High Yield Dividend Stock Picks 1 Year Later…September 2021 Stock Picks Reviewed | Ep.18"* [00:07:35], [00:09:23]; *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:20:55]
-- **Concentration**: the fund held only 15 producers and no pipelines. Adrian noted that some competing funds had more stocks and pipeline exposure. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:00:54], [00:01:09], [00:02:27]
-- **Foreign income**: companies outside Canada generate foreign income, making NXF less tax-efficient than an all-Canadian energy fund in a non-registered account. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:11:07], [00:11:34]; *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:11:44]
-- **Relative underperformance**: in the energy battle comparison, ENCC had the highest total return over one and three years. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:08:39]
-- **Variable distributions and capped upside**: distributions fluctuate, and at-the-money calls cap gains on the covered portion of the portfolio. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:09:13]; *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:01:53]
+### 费用
+
+- 管理费 0.65%，与官网一致。
+
+## 优点
+
+- **大型优质公司**：主持人把 NXF 介绍为持有全球最大石油和天然气生产商的方式。
+- **在油价疲弱时买入**：他在 2021 年 9 月选出 NXF，当时收益率略低于 9%，油价因对 Delta 变异株的担忧而疲弱。一年后，NXF 股价上涨 **38%**。
+- **派息**：虽然 NXF 的派息有波动，他说那一年没有漏发任何一次派息。
+- **收入**：在加拿大能源基金比较中，按前四次派息计算的收益率约为 **12.5% 至 12.67%**。
+- **油价上涨**：2026 年 5 月，NXF 和 EMAX 表现非常接近且强劲，因为它们只持有生产商，受益于油价上涨。主持人把 NXF 略好的表现归因于其期权覆盖比例低于 EMAX 的 30%。
+
+## 缺点 / 风险
+
+- **依赖大宗商品**：NXF 完全投资能源，表现取决于油价。主持人提醒投资者注意行业集中的敞口。
+- **集中**：基金只持有 15 家生产商，没有管道公司。主持人指出一些竞争基金持有更多股票并有管道敞口。
+- **外国收入**：加拿大以外的公司产生外国收入，因此在非注册账户中，NXF 的税务效率低于全加拿大能源基金。
+- **相对落后**：在能源基金对比中，ENCC 在一年和三年期的总回报最高。
+- **派息浮动和上涨受限**：派息有波动，平价看涨期权限制了已卖出期权那部分组合的收益。
+
+## 视频内容总结
+
+### 历史变动
+
+- 报告的收益率随时间变化：2021 年 9 月略低于 **9%**，加拿大能源基金比较中约 **12.5%**，能源基金对比视频中按过去数据计算略低于 **8%**。
+- 在加拿大能源基金比较中，NXF 资产略低于 **3 亿美元**，规模大于 ENCC。CI 报告 NXF 系列截至 2026 年 11 月 30 日的净资产为 1.193 亿加元；系列数据可能不等于所有系列的总值。
+
+### 与其他基金的比较
+
+- **ENCC**：主持人认为 NXF 是 ENCC 的主要竞争对手。两者管理费同为 **0.65%**；NXF 的 MER 略低，而 ENCC 只持有加拿大公司，收益率更高。
+- **EMAX**：2026 年 5 月两者表现接近。
+- **HDIV**：Hamilton 的加拿大一体化备兑期权基金 HDIV 曾把 NXF 作为其能源敞口。
+
+### 主持人与嘉宾观点
+
+- NXF 曾是主持人的能源行业备兑期权持仓。
+- 在从单一行业备兑期权 ETF 转向一体化基金的过程中，他以可观的利润卖出了 NXF；由于即将有支出，他把所得暂时放在优先股中。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -68,11 +95,6 @@ Official sources, checked December 28, 2026: [CI — NXF monthly profile (Novemb
 | Investment style | Active; equal-weighted portfolio of at least the 15 largest North American-listed energy companies |
 | Top holdings | See the holdings table below |
 
-### Disagreements between the videos and the official site
-
-- **Distribution frequency**: the videos described NXF as quarterly. CI's profile now lists monthly distributions; its monthly history begins after the December 23, 2025 distribution. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:09:13]; *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:00:33]
-- **Assets**: the earlier video cited just under $300 million. CI reports $119.3 million for the NXF series as at November 30, 2026; the series figure may not equal the value of all series. — *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:08:50]
-- The 0.65% management fee and the portfolio of about 15 large oil and gas producers, without pipelines, agree with CI. — *"Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"* [00:00:33], [00:00:54], [00:01:09]; *"Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"* [00:08:50]
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -102,14 +124,7 @@ Source: [CI — NXF monthly profile](https://funds.cifinancial.com/en/documents/
 - **Cash / T-bills**: cash and equivalents **0.11%**. Separate T-bill position: 官网未列出.
 - **Leverage / borrowing**: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Canadian Energy Stocks for INCOME or GROWTH: ENCC & HXE | Horizons ETFs - 14%+ Yield?!"
-- "Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"
-- "Covered Call ETF Battle #2 ENERGY: ENCC ENCL EMAX OILY NXF HPF ZWEN  | We Still Need OIL…"
-- "My High Yield Dividend Stock Picks 1 Year Later…September 2021 Stock Picks Reviewed | Ep.18"
-- "My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11% Yield | Update #13"
-
-Figures are as stated in the videos and may be out of date. Verify with CI's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

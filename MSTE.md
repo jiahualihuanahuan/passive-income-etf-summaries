@@ -1,78 +1,98 @@
 # MSTE - Harvest Strategy Enhanced High Income Shares ETF
 
-**Ticker**: MSTE (TSX); auto-captions often render it as "MST", "MSDE" or "Misty"  
-**Provider**: Harvest ETFs, High Income Shares series  
-**Launch**: March 5, 2025 (started at $12, like the other High Income Shares)  
-**Focus**: Single-stock covered call ETF on Strategy Inc. (MSTR, formerly MicroStrategy), with about 25% leverage, monthly distributions  
+**代码 / Ticker**: MSTE (TSX)；自动字幕常写成 "MST"、"MSDE" 或 "Misty"  
+**发行商 / Provider**: Harvest ETFs，High Income Shares 系列  
+**成立 / Launch**: 2025 年 3 月 5 日（与其他 High Income Shares 一样以 $12 起步）  
+**定位 / Focus**: 以 Strategy Inc.（MSTR，原 MicroStrategy）为标的的单股备兑看涨期权 ETF，约 25% 杠杆，每月派息  
+**类别 / Category**: 单股备兑（不再新增） · 🇨🇦  
 
-> 信息整理，不是买卖建议
+> 说明：MSTY 是 Harvest 不加杠杆的 Strategy High Income Share；YieldMax 在美国也使用 MSTY 这个代码。字幕有时会混淆 MSTE 和 MSTY，下文按视频所描述的基金名称记录。
 
-Note: MSTY is Harvest's **unleveraged** Strategy High Income Share. YieldMax also uses MSTY in the U.S. The captions sometimes mix up MSTE and MSTY, so points below name the fund as the video describes it.
+## 一句话概述
 
-## Overview and Strategy
+MSTE 是 Harvest 发行的加拿大上市单股备兑期权 ETF，只持有 MSTR 一只股票，使用约 25% 杠杆，并对部分组合卖出备兑看涨期权，每月派发浮动收入。
 
-- Adrian describes MSTE as a Canadian-listed ETF that holds only MSTR, with about 25% leverage. In the video the holdings showed 130% exposure to Strategy; he said he was not sure why it was 130 rather than 125 and treated it as about 25% leverage. — *"MSTE Dividend CUT Coming? | Is Harvest Doing a Good Job Managing MSTE?"* [00:00:00]
-- Covered calls: the mandate allows writing on up to 50% of the portfolio, but Adrian says Harvest typically stays around 33% to the low 40s. — *"MSTE Dividend CUT Coming? | Is Harvest Doing a Good Job Managing MSTE?"* [00:00:00], [00:01:01]
-- Harvest's founder said MSTE owns one stock, Strategy, and uses a 25% leverage position, and that it was "between 33% and 40% written", later repeating "33 to 40%". — *"MSTE Shutting Down!? | HPYG Gold Income ETF | SpaceX in HHIS! Distribution Sustainable? Harvest Q&A"* [00:12:01], [00:13:03]
-- Harvest said leverage is checked twice a day so that investors have 25% leverage every day. — *"Harvest MSTE ETF Closing Down?! Reverse Split?! MSTE & HHIS | FULL Q&A with: @HarvestETFs"* [00:23:02]
-- **Management fee**: "40.4" (likely 0.40%), compared with 0.99% for YieldMax's MSTY. — *"BREAKING News: New Harvest Income ETFs are LIVE: HHIS = More Diversification | MSTE = 60%Yield!"* [00:07:05]
-- **Distributions**: monthly, and variable because covered call premiums depend on volatility and NAV. — *"BREAKING News: New Harvest Income ETFs are LIVE: HHIS = More Diversification | MSTE = 60%Yield!"* [00:06:00]
-- Harvest said the two biggest drivers of option income, and so of the distribution level, are the stock price and volatility. — *"Harvest MSTE ETF Closing Down?! Reverse Split?! MSTE & HHIS | FULL Q&A with: @HarvestETFs"* [00:22:03], [00:23:02]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- One underlying stock: Strategy Inc. (MSTR), which Harvest describes as a leveraged Bitcoin treasury company. — *"MSTE Shutting Down!? | HPYG Gold Income ETF | SpaceX in HHIS! Distribution Sustainable? Harvest Q&A"* [00:11:01], [00:12:01]
-- MSTE is also held inside HHIS. At launch of the new High Income Shares, Adrian said HHIS would swap its unleveraged MicroStrategy holding for the leveraged one. — *"BREAKING News: New Harvest Income ETFs are LIVE: HHIS = More Diversification | MSTE = 60%Yield!"* [00:08:01]
-- Harvest described MSTE as a core position in HHIS, at a slightly lower weight at the time of that Q&A. — *"Harvest MSTE ETF Closing Down?! Reverse Split?! MSTE & HHIS | FULL Q&A with: @HarvestETFs"* [00:35:00]
+- 主持人把 MSTE 描述为只持有 MSTR 的加拿大上市 ETF，约有 25% 杠杆。视频中的持仓显示对 Strategy 的敞口为 130%；他说不确定为什么是 130% 而不是 125%，并把它视为约 25% 杠杆。
+- 底层只有一只股票：Strategy Inc.（MSTR），Harvest 把它描述为带杠杆的比特币储备公司。
+- MSTE 也包含在 HHIS 中。新 High Income Shares 推出时，主持人说 HHIS 会把不加杠杆的 MicroStrategy 持仓换成带杠杆的版本。Harvest 称 MSTE 是 HHIS 的核心持仓，在那次问答时权重略低一些。
 
-## Role in a Portfolio
+### 期权操作
 
-- At launch Adrian said he planned to swap his Harvest MSTY and his YieldMax MSTY for MSTE, because of the lower fee and the leverage, and called covered calls plus 25% leverage his favourite fund format. — *"BREAKING News: New Harvest Income ETFs are LIVE: HHIS = More Diversification | MSTE = 60%Yield!"* [00:07:05]
-- MSTE is listed among the ETFs Adrian owns, in the titles *"What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* and *"What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"*. He also called himself an MSTE shareholder. — *"MSTE Shutting Down!? | HPYG Gold Income ETF | SpaceX in HHIS! Distribution Sustainable? Harvest Q&A"* [00:18:00], [00:19:00]
-- Adrian's view on choosing between the leveraged and unleveraged versions: if you think MSTR will go up long term you would probably pick MSTE; if you do not like MSTR you would probably pick MSTY. — *"MSTE Dividend CUT Coming? | Is Harvest Doing a Good Job Managing MSTE?"* [00:15:04]
-- It is a single-stock, Bitcoin-linked holding, so it is concentrated rather than diversified. Harvest said a leveraged fund tied to one position has the most volatility. — *"MSTE Shutting Down!? | HPYG Gold Income ETF | SpaceX in HHIS! Distribution Sustainable? Harvest Q&A"* [00:12:01]
+- **覆盖比例**：投资授权允许对最多 50% 的组合卖出期权，但主持人说 Harvest 通常保持在约 33% 至 40% 出头。Harvest 创始人说 MSTE 的覆盖比例 "between 33% and 40%"，之后又重复了 "33 to 40%"。
+- **行权价和期限**：视频没有说明。
+- Harvest 创始人表示，Harvest 可能会少卖一些期权，但绝不会停止卖出期权。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- At launch the estimated yield on the $12 starting price was 60%, the highest of the new High Income Shares, which Adrian attributed to MSTR's very high volatility. — *"BREAKING News: New Harvest Income ETFs are LIVE: HHIS = More Diversification | MSTE = 60%Yield!"* [00:03:01], [00:04:01]
-- Lower management fee than YieldMax's MSTY, plus leverage. — *"BREAKING News: New Harvest Income ETFs are LIVE: HHIS = More Diversification | MSTE = 60%Yield!"* [00:07:05]
-- Adrian said he trusts Harvest not to overpay distributions or write too many calls. — *"MSTE Distribution CUT | HHIS Holds FIRM | Harvest High Income Shares Update June 2026"* [00:06:00]
-- On total return since common inception (March 2025 to April 10, 2026), Adrian reported MSTE at -62.47%, MSTR at -59.8% and the unleveraged MSTY at about -50%. He said he would give Harvest an A, maybe an A+, for managing the calls, and that in rallies MSTE had outperformed MSTR. — *"MSTE Dividend CUT Coming? | Is Harvest Doing a Good Job Managing MSTE?"* [00:09:07], [00:11:03], [00:12:05], [00:14:02]
-- Harvest's founder gave year-to-date figures of MSTR +5.89%, MSTE +4.75% and MSTY +7%, and one-year figures of MSTR -56.5%, MSTE -60% and MSTY -49%. He said that from May to October of the prior year MSTE had tracked MSTR closely. — *"HHIS & MSTE Total Return Performance Review (HHIS & MSTE Holders Should Watch This)"* [00:12:00], [00:13:03], [00:14:00]
+- 约 25% 杠杆。Harvest 表示每天检查两次杠杆，使投资者每天都保持 25% 杠杆。
 
-## History and Changes
+### 再平衡与选股
 
-- **Launch**: March 5, 2025, at $12, with an estimated 60% yield at that price. — *"BREAKING News: New Harvest Income ETFs are LIVE: HHIS = More Diversification | MSTE = 60%Yield!"* [00:00:00], [00:03:01]; *"MSTE Dividend CUT Coming? | Is Harvest Doing a Good Job Managing MSTE?"* [00:09:07]
-- **Distribution path (as recalled by Adrian)**: started at $0.60, rose to $0.66, went back to $0.60; then, after Bitcoin began falling in October 2025, $0.55, $0.45, $0.35, $0.20 and $0.15, with $0.15 for two months in a row. In the earlier Q&A he gave the path as about $0.60, $0.66, $0.55, $0.45 and then $0.35, and said "don't quote me". — *"MSTE Dividend CUT Coming? | Is Harvest Doing a Good Job Managing MSTE?"* [00:01:01]; *"Harvest MSTE ETF Closing Down?! Reverse Split?! MSTE & HHIS | FULL Q&A with: @HarvestETFs"* [00:21:01]
-- **February 2026**: reduced from $0.20 to $0.15. — *"MSTE Distribution Reduction to 15 Cents HHIS Holds! | Harvest High Income Shares Feb. 2026 Update"* [00:00:00]
-- **April 2026**: at $0.15 and a price of about $3.48, Adrian calculated a yield of about 51–52%, and said he would not be surprised by a further cut. — *"MSTE Dividend CUT Coming? | Is Harvest Doing a Good Job Managing MSTE?"* [00:02:00], [00:04:07]
-- **June 2026**: cut from 15 cents to 10 cents; the unleveraged MSTY went from 12 to 9 cents. At $0.10 the yield was still about 53.3%. — *"MSTE Distribution CUT | HHIS Holds FIRM | Harvest High Income Shares Update June 2026"* [00:01:04], [00:05:08]
-- **September 2026**: Adrian said MSTE and MSTY "increased a little bit", and that "it went from 10 cents to seven and a half cents and now it's already back at nine cents". The captions do not make fully clear which of the two funds the 7.5-cent step refers to. — *"MSTE Dividend Increase ALREADY?! Harvest High Income Shares Monthly Update Sept. 2026 | HONE Coming!"* [00:00:00], [00:01:03]
-- **Closure and reverse-split rumours**: Harvest said it had no plans to close MSTE and was committed to the fund. Later, Harvest's founder said there were no plans for a reverse split and that the fund would probably have to fall below about 50 cents before one would be considered; he also said Harvest might write fewer calls but would never stop writing them. — *"Harvest MSTE ETF Closing Down?! Reverse Split?! MSTE & HHIS | FULL Q&A with: @HarvestETFs"* [00:33:05], [00:35:00]; *"MSTE Shutting Down!? | HPYG Gold Income ETF | SpaceX in HHIS! Distribution Sustainable? Harvest Q&A"* [00:17:01], [00:18:00], [00:19:00]
-- Harvest said the stock had fallen from $19 to $2, which is why the distribution had to be cut so the fund would not be drained. — *"MSTE Shutting Down!? | HPYG Gold Income ETF | SpaceX in HHIS! Distribution Sustainable? Harvest Q&A"* [00:13:03]
+- 单股基金，没有选股。视频没有讨论再平衡。
 
-## Risks
+### 派息政策
 
-- **Single-stock and Bitcoin exposure**: MSTR is tied to Bitcoin and uses leverage on its own balance sheet, so MSTE is highly volatile. — *"MSTE Shutting Down!? | HPYG Gold Income ETF | SpaceX in HHIS! Distribution Sustainable? Harvest Q&A"* [00:10:03], [00:11:01], [00:12:01]
-- **Leverage compounds losses**: Harvest noted that 25% leverage can compound on the way down, and also on the way up in a recovery. — *"Harvest MSTE ETF Closing Down?! Reverse Split?! MSTE & HHIS | FULL Q&A with: @HarvestETFs"* [00:26:00]
-- **Leverage hurt in the downturn**: over one year MSTE fell more than MSTR and more than the unleveraged MSTY. — *"HHIS & MSTE Total Return Performance Review (HHIS & MSTE Holders Should Watch This)"* [00:13:03]
-- **Distribution cuts**: repeated reductions as NAV and volatility fell; distributions can also rise again if MSTR recovers. — *"MSTE Dividend CUT Coming? | Is Harvest Doing a Good Job Managing MSTE?"* [00:01:01], [00:06:12]
-- **Large price decline**: from a $12 launch price to around $2. — *"BREAKING News: New Harvest Income ETFs are LIVE: HHIS = More Diversification | MSTE = 60%Yield!"* [00:00:00]; *"MSTE Shutting Down!? | HPYG Gold Income ETF | SpaceX in HHIS! Distribution Sustainable? Harvest Q&A"* [00:13:03], [00:17:01]
-- **Upside capped** by covered calls, though Harvest writes on only part of the portfolio. — *"MSTE Dividend CUT Coming? | Is Harvest Doing a Good Job Managing MSTE?"* [00:01:01]
+- 每月派息，金额浮动，因为备兑期权费取决于波动率和净值。
+- Harvest 表示，决定期权收入、从而决定派息水平的两个最大因素是股价和波动率。
 
-## Sources (Passive Income Investing transcripts)
+### 费用
 
-- "BREAKING News: New Harvest Income ETFs are LIVE: HHIS = More Diversification | MSTE = 60%Yield!"
-- "Harvest MSTE ETF Closing Down?! Reverse Split?! MSTE & HHIS | FULL Q&A with: @HarvestETFs"
-- "MSTE Dividend CUT Coming? | Is Harvest Doing a Good Job Managing MSTE?"
-- "MSTE Shutting Down!? | HPYG Gold Income ETF | SpaceX in HHIS! Distribution Sustainable? Harvest Q&A"
-- "HHIS & MSTE Total Return Performance Review (HHIS & MSTE Holders Should Watch This)"
-- "MSTE Distribution Reduction to 15 Cents HHIS Holds! | Harvest High Income Shares Feb. 2026 Update"
-- "MSTE Distribution CUT | HHIS Holds FIRM | Harvest High Income Shares Update June 2026"
-- "MSTE Dividend Increase ALREADY?! Harvest High Income Shares Monthly Update Sept. 2026 | HONE Coming!"
-- "What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE" (title only, for portfolio membership)
-- "What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE" (title only, for portfolio membership)
+- 管理费字幕记为 "40.4"（可能是 0.40%），相比之下 YieldMax 的 MSTY 为 0.99%。
 
-Figures are as stated in the videos and may be out of date. Verify with Harvest's official fund documents.
+## 优点
 
-信息整理，不是买卖建议
+- 推出时按 $12 起始价格估算的收益率为 60%，是新 High Income Shares 中最高的，主持人将其归因于 MSTR 极高的波动率。
+- 管理费低于 YieldMax 的 MSTY，并带有杠杆。
+- 主持人说他相信 Harvest 不会过度派息，也不会卖出过多期权。
+- 主持人表示，在反弹期间 MSTE 的表现优于 MSTR。
+
+## 缺点 / 风险
+
+- **单股和比特币敞口**：MSTR 与比特币挂钩，自身资产负债表也使用杠杆，因此 MSTE 波动很大。Harvest 表示，与单一持仓挂钩的杠杆基金波动最大。
+- **杠杆放大亏损**：Harvest 指出，25% 杠杆在下跌时会放大损失，在复苏时也会放大上涨。
+- **下跌中杠杆拖累表现**：一年期 MSTE 的跌幅大于 MSTR，也大于不加杠杆的 MSTY。
+- **派息削减**：随着净值和波动率下降，派息多次下调；如果 MSTR 回升，派息也可能再次上调。
+- **价格大幅下跌**：从 $12 的发行价跌至约 $2。
+- **上涨受限**：备兑期权限制上涨，不过 Harvest 只对部分组合卖出期权。
+
+## 视频内容总结
+
+### 历史变动
+
+- 2025 年 3 月 5 日以 $12 推出，当时按该价格估算收益率为 60%。
+- **关于关闭和反向拆分的传闻**：Harvest 表示没有关闭 MSTE 的计划，并致力于这只基金。后来 Harvest 创始人表示没有反向拆分的计划，基金价格可能要跌到约 50 美分以下才会考虑；他还说 Harvest 可能会少卖一些期权，但绝不会停止卖出。
+- Harvest 表示股价从 $19 跌到 $2，因此必须削减派息，以免基金被耗尽。
+
+### 派息变化
+
+- **主持人回忆的派息路径**：从 $0.60 开始，升至 $0.66，再回到 $0.60；2025 年 10 月比特币开始下跌后，依次为 $0.55、$0.45、$0.35、$0.20 和 $0.15，其中 $0.15 连续两个月。在较早的问答中，他说的路径约为 $0.60、$0.66、$0.55、$0.45，然后 $0.35，并说 "don't quote me"。
+- **2026 年 2 月**：从 $0.20 降至 $0.15。
+- **2026 年 4 月**：派息 $0.15，价格约 $3.48，主持人计算出收益率约 51–52%，并说如果再削减他也不会意外。
+- **2026 年 6 月**：从 15 美分降至 10 美分；不加杠杆的 MSTY 从 12 美分降至 9 美分。按 $0.10 计算，收益率仍约 53.3%。
+- **2026 年 9 月**：主持人说 MSTE 和 MSTY "increased a little bit"，并说 "it went from 10 cents to seven and a half cents and now it's already back at nine cents"。字幕没有完全说明 7.5 美分这一步指的是哪只基金。
+
+### 市场表现
+
+- 从共同起始日（2025 年 3 月）到 2026 年 4 月 10 日的总回报，主持人报告 MSTE 为 -62.47%，MSTR 为 -59.8%，不加杠杆的 MSTY 约为 -50%。他说在期权管理方面会给 Harvest 打 A，甚至可能是 A+。
+- Harvest 创始人给出的年初至今数据为 MSTR +5.89%、MSTE +4.75%、MSTY +7%；一年期数据为 MSTR -56.5%、MSTE -60%、MSTY -49%。他说前一年 5 月至 10 月期间 MSTE 紧跟 MSTR。
+
+### 与其他基金的比较
+
+- **Harvest MSTY / YieldMax MSTY**：推出时主持人计划把自己持有的 Harvest MSTY 和 YieldMax MSTY 换成 MSTE，原因是费用更低并带有杠杆；他称备兑期权加 25% 杠杆是他最喜欢的基金形式。
+- 主持人关于在杠杆版和不加杠杆版之间选择的看法：如果认为 MSTR 长期会上涨，可能会选 MSTE；如果不看好 MSTR，可能会选 MSTY。
+
+### 主持人与嘉宾观点
+
+- 主持人持有 MSTE，并自称是 MSTE 的股东。
+- 这是与比特币相关的单股持仓，属于集中而非分散的投资。
+
+部分内容来自赞助视频或发行人访谈
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
