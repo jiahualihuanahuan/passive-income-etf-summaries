@@ -1,50 +1,76 @@
 # USHI - Ninepoint Enhanced U.S. Equity HighShares ETF
 
-**Ticker**: USHI 🇨🇦  
-**Provider**: Ninepoint Partners LP  
-**Launch**: official inception date 2026-09-14 (fund page; ETF Facts say July 30, 2026)  
-**Focus**: Concentrated portfolio of about 25 large-cap U.S. stocks with actively managed covered calls and leverage up to 33%  
+**代码 / Ticker**: USHI 🇨🇦  
+**发行商 / Provider**: Ninepoint Partners LP  
+**成立 / Launch**: 2026-09-14（基金页面）；ETF Facts 为 2026 年 7 月 30 日  
+**定位 / Focus**: 集中持有约 25 只美国大盘股，主动管理备兑看涨期权，最高 33% 杠杆  
+**类别 / Category**: Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+USHI 是 Ninepoint 发行的集中型美国大盘股 ETF，是 ECHI 的美国版本，结合主动备兑期权和杠杆，每月派息两次。
 
-- Adrian introduced USHI as Ninepoint's new all-in-one U.S. concentrated portfolio, the U.S. sister of ECHI, with large-cap U.S. exposure, covered calls and distributions twice a month. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:00:15], [00:00:26], [00:00:34], [00:01:03], [00:01:09]
-- He said USHI uses up to 33% leverage, like BIGY, while PAYU and HHIS use 25%, and that it is not hedged to the Canadian dollar. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:01:09], [00:01:16], [00:01:25], [00:01:51]
-- He said covered calls can be written on up to 50% of NAV, as with HHIS and BIGY, but that this does not mean the funds will go up to 50%. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:02:25], [00:02:35], [00:02:41]
-- Ninepoint said its starting universe for selecting USHI companies was the S&P 500, that the weights are not equal, and that USHI is not a rigid index, so companies can be added, removed or replaced. — *"Ninepoint HighShares USHI ETF: FULL Breakdown & QA + FIRST Aerospace & Defense INCOME ETF: EDHI"* [00:05:57], [00:06:00], [00:07:35], [00:07:38], [00:09:15], [00:09:21], [00:09:28]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- He said there were about 25 stocks and that USHI had the most stocks among the funds he compared at that time. — *"Ninepoint HighShares USHI ETF: FULL Breakdown & QA + FIRST Aerospace & Defense INCOME ETF: EDHI"* [00:01:07]; *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:11:30]
-- He noted USHI holds no crypto at all, unlike HHIS and BIGY, which hold Coinbase and Strategy, and described it as more classic S&P, lower-risk blue-chip exposure. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:11:30], [00:11:36], [00:11:47]
-- He judged its sector allocation closer to the S&P 500 and to PAYU than to the more Nasdaq-100-like BIGY and HHIS, noting holdings such as Goldman Sachs, Caterpillar and GE. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:08:05], [00:08:15], [00:08:33], [00:08:42]
-- He pointed out names specific to USHI, such as Union Pacific, and industrials such as Caterpillar and GE. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:17:17], [00:17:24], [00:17:30]
+- 主持人将 USHI 介绍为 Ninepoint 新推出的一体化美国集中型组合，提供美国大盘股敞口、备兑期权，并每月派息两次。
+- 持有约 **25** 只股票，是主持人当时比较的基金中持股数量最多的。
+- USHI 完全不持有加密货币相关资产，不同于持有 Coinbase 和 Strategy 的 HHIS 和 BIGY。主持人认为它更像传统的标普 500、风险较低的蓝筹股敞口。
+- 主持人认为其行业配置更接近标普 500 和 PAYU，而 BIGY 和 HHIS 更像纳斯达克 100。他提到 Goldman Sachs、Caterpillar、GE，以及 USHI 特有的 Union Pacific 等持仓。2026 年 10 月他提到 USHI 不持有 SpaceX。
 
-## Role in a Portfolio
+### 期权操作
 
-- He said USHI looked like a good complement to a USCL or S&P 500 solution, though more concentrated, with more volatility and therefore more option premium than the S&P 500. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:17:37], [00:17:46], [00:17:54]
-- In his September 2026 portfolio update he grouped HYLD and USHI as S&P 500-style exposure, QQCL and QDAY as more Nasdaq exposure, and HHIS and BIGY as concentrated exposure. — *"My $2.6 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Sept. 2026 Update #64"* [00:15:08], [00:15:16], [00:15:24], [00:15:30]
-- In October 2026 he reported buying $10,000 of USHI, describing it as similar to HHIS or BIGY but more S&P 500 focused than Nasdaq 100 focused, and said SpaceX was not in USHI. — *"My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Oct. 2026 Update #65"* [00:07:57], [00:08:04], [00:08:12], [00:08:48], [00:08:56]
+- 主动管理备兑看涨期权，最多可对净资产的 **50%** 卖出期权，与 HHIS 和 BIGY 相同；但主持人对这类基金表示，这并不意味着基金一定会达到 50%。
+- 视频没有说明行权价和期权期限。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- He said that, in his view, Ninepoint launched last and took the best elements of HHIS, BIGY and PAYU, learning from BIGY not to be equal-weighted and not to go too heavy on crypto. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:16:46], [00:16:54], [00:17:00]
-- He ranked the funds from most conservative as PAYU, then USHI, then BIGY 2.0, then HHIS. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:19:23], [00:19:28], [00:19:37]
-- He said he liked USHI's stock selection, strategy and fees and saw it as a nice complement to his U.S. exposure. — *"My $2.6 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Sept. 2026 Update #64"* [00:14:53], [00:14:59]
-- In October 2026 he said that, since USHI is more S&P 500 style, beating VFV would be a good sign, and that so far it was, while noting very limited data. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:15:34], [00:15:41], [00:15:50], [00:15:52]
+- 最高 **33%** 杠杆，与 BIGY 相同，而 PAYU 和 HHIS 使用 25%。33% 的上限与基金页面和 ETF Facts 一致。
+- Ninepoint 表示，预计使用与 ECHI 相近的杠杆，最高 **25%**；33% 是上限，因为杠杆比例会随市场价格波动而变化，所以需要留出余地。
 
-## History and Changes
+### 再平衡与选股
 
-- Ninepoint said it expects to use a leverage ratio similar to ECHI's, up to 25%, and that the 33% figure is a ceiling that gives leeway because the ratio moves as market prices fluctuate. — *"Ninepoint HighShares USHI ETF: FULL Breakdown & QA + FIRST Aerospace & Defense INCOME ETF: EDHI"* [00:12:12], [00:12:18], [00:12:20], [00:12:23], [00:12:27], [00:12:36]
-- After talking with Ninepoint, Adrian said USHI technically has 33% leverage but that the manager wants to be at about 25%, and that 33% gives leeway. — *"My $2.6 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Sept. 2026 Update #64"* [00:17:24], [00:17:31], [00:17:37], [00:17:42]
-- In September 2026 he said USHI was starting at a 15% yield, lower than the higher-volatility HHIS and BIGY. — *"My $2.6 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Sept. 2026 Update #64"* [00:19:51], [00:19:57]
+- Ninepoint 从**标普 500** 成分股中选择公司，权重**不是等权重**。USHI 不是固定不变的指数，可以添加、删除或替换公司。
+- 视频没有说明具体的再平衡频率。
 
-## Risks
+### 派息政策
 
-- He estimated at launch that USHI's yield would be in the low 20s, closer to PAYU than to the roughly 25–30% of HHIS and BIGY, because its stocks are less volatile. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:12:04], [00:12:13], [00:12:19], [00:12:54]
-- He said USHI is more concentrated than the S&P 500, which means more volatility. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:17:46], [00:17:54]
-- Early performance comparisons had very little data: in October 2026 he noted USHI had only a couple of weeks of data. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:15:30], [00:15:34], [00:15:52]
+- 每月派息两次。
+- 推出时，主持人估计收益率在 20% 出头，更接近 PAYU，而不是 HHIS 和 BIGY 约 25% 至 30% 的水平，因为 USHI 的股票波动较低。2026 年 9 月，他说 USHI 的起始收益率为 **15%**，低于波动更高的 HHIS 和 BIGY。Ninepoint 基金页面未列出 USHI 的收益率。
+
+### 费用与货币
+
+- 管理费 **0.4%**，与基金页面的 0.40% 一致。
+- 不对冲至加元。
+
+## 优点
+
+- **蓝筹股组合**：不持有加密货币相关资产，主持人认为其风险低于持有这类资产的同类基金。
+- **优于标普 500 的补充**：主持人认为它可以很好地补充 USCL 或标普 500 投资，因为它更集中、波动更大，因此期权费也比标普 500 更多。
+- **费用**：主持人喜欢 USHI 的选股、策略和费用。
+- **早期表现**：2026 年 10 月，主持人说由于 USHI 更接近标普 500，跑赢 VFV 会是一个好迹象，而且当时确实跑赢，但他指出数据非常有限。
+
+## 缺点 / 风险
+
+- **集中**：比标普 500 更集中，意味着波动更大。
+- **汇率**：不对冲至加元。
+- **历史很短**：2026 年 10 月，主持人指出 USHI 只有几周的数据。
+
+## 视频内容总结
+
+### 与其他基金的比较
+
+- 主持人认为 Ninepoint 最后推出产品，吸收了 HHIS、BIGY 和 PAYU 的优点，并从 BIGY 吸取经验，没有采用等权重，也没有大量配置加密货币。
+- 他按保守程度从高到低排序：**PAYU、USHI、BIGY 2.0、HHIS**。
+- 2026 年 9 月，他把 HYLD 和 USHI 归为标普 500 风格，把 QQCL 和 QDAY 归为更偏纳斯达克的敞口，把 HHIS 和 BIGY 归为集中型敞口。
+
+### 主持人与嘉宾观点
+
+- 主持人认为 USHI 是其美国敞口的良好补充。
+- 2026 年 10 月，他报告买入了 **$10,000** 的 USHI，称它类似于 HHIS 或 BIGY，但更偏向标普 500 而不是纳斯达克 100。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -60,16 +86,11 @@ Official sources, checked December 28, 2026: [Ninepoint — USHI](https://www.ni
 | Distribution frequency | Twice-monthly (semi-monthly) |
 | Latest distribution and yield | $0.06500 per share, record and ex-dividend date December 15, 2026, paid December 21, 2026; $0.06500 also announced for payment January 7, 2027. Yield: 官网未列出 |
 | AUM | **$10.69M** CAD as at November 30, 2026 |
-| Leverage | Up to **33%**, per the Ninepoint fund page ("Leverage Ratio: up to 33%"). ETF Facts (July 30, 2026) state leverage is created through cash borrowings and aggregate exposure to cash borrowing will be up to **33%** of unlevered net asset value. In the Q&A, Ninepoint said it expects to use a ratio similar to ECHI's, up to 25%, and that the 33% ceiling gives leeway as prices move. — *"Ninepoint HighShares USHI ETF: FULL Breakdown & QA + FIRST Aerospace & Defense INCOME ETF: EDHI"* [00:12:12], [00:12:20], [00:12:23] |
+| Leverage | Up to **33%**, per the Ninepoint fund page ("Leverage Ratio: up to 33%"). ETF Facts (July 30, 2026) state leverage is created through cash borrowings and aggregate exposure to cash borrowing will be up to **33%** of unlevered net asset value. In the Q&A, Ninepoint said it expects to use a ratio similar to ECHI's, up to 25%, and that the 33% ceiling gives leeway as prices move. |
 | Covered calls | Up to 50% of portfolio (fund page); ETF Facts: maximum write level of 50% of the portfolio securities held |
 | Risk rating | Medium to high (ETF Facts; estimate, as the ETF is new) |
 
-### Disagreements between the videos and the official site
-
-- **Yield**: at launch Adrian estimated a yield in the low 20s, and in September 2026 he said USHI was starting at a 15% yield. The Ninepoint fund page does not list a yield for USHI. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:12:54]; *"My $2.6 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Sept. 2026 Update #64"* [00:19:57]
-- **Leverage**: the videos describe up to 33% leverage, which matches the fund page and ETF Facts, while Ninepoint said it expects to operate around the up-to-25% ratio used for ECHI. — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:01:16]; *"Ninepoint HighShares USHI ETF: FULL Breakdown & QA + FIRST Aerospace & Defense INCOME ETF: EDHI"* [00:12:20], [00:12:23]
-- **Management fee**: Adrian stated a 0.4% management fee, which matches the fund page (0.40%). — *"NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"* [00:01:34]
-- **Inception**: the fund page gives September 14, 2026, while ETF Facts give July 30, 2026.
+33% 杠杆上限和 0.40% 管理费与官网一致；收益率、实际计划使用的杠杆以及成立日期的差异已在上文说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -93,14 +114,7 @@ Source: [Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-
 - **Cash / T-bills**: 官网未列出 (the holdings table excludes cash).
 - **Leverage / borrowing**: up to **33%** (fund page and ETF Facts).
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "NEW! Ninepoint USHI ETF Review & Yield Prediction | USHI vs HHIS vs BIGY vs PAYU | S&P 500 Killer?"
-- "Ninepoint HighShares USHI ETF: FULL Breakdown & QA + FIRST Aerospace & Defense INCOME ETF: EDHI"
-- "My $2.6 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Sept. 2026 Update #64"
-- "My $2.5 Million Covered Call ETF Income Portfolio Unveiled: 50k/Month - Oct. 2026 Update #65"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

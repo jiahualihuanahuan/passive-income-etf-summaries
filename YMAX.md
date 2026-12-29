@@ -1,82 +1,91 @@
 # YMAX - YieldMax Universe Fund of Option Income ETFs
 
-**Ticker**: YMAX (U.S.-listed)  
-**Provider**: YieldMax; Zega Financial managed the option strategies of the underlying funds when these early reviews were recorded  
-**Launch**: mid-January, about six months before Adrian's dedicated review (the review itself does not state the year)  
-**Focus**: Equal-weighted fund of funds holding most of YieldMax's single-stock covered call ETFs  
+**代码 / Ticker**: YMAX（美国上市）  
+**发行商 / Provider**: YieldMax；早期讨论时，底层基金的期权策略由 Zega Financial 管理  
+**成立 / Launch**: 1 月中旬，约在主持人专门介绍该基金的六个月前（讨论中未说明年份）  
+**定位 / Focus**: 等权重的基金中基金，持有 YieldMax 大部分单股备兑期权 ETF  
+**类别 / Category**: Diversified (分散型) · 🇺🇸  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-For YieldMax's underlying single-stock approach, see [TSLY / YieldMax series](TSLY.md).
+YMAX 是 YieldMax 的美国上市一体化 ETF，近似等权重持有 YieldMax 的许多单股备兑期权 ETF，适合不想逐只挑选单股基金的收入投资者。YieldMax 底层单股策略见 [TSLY / YieldMax series](TSLY.md)。
 
-**Sponsorship**: the launch-period interview with YieldMax explicitly stated it was not scripted and not a sponsored video. The August 2025 monthly update was sponsored by Fire ETFs. The November 2025 monthly update named TappAlpha (transcribed as "tap alpha") as a new sponsor of the series. Two other cited videos are Q&As with Jay, who managed the option strategies. — *"YieldMax & Defiance ETFs UPDATE: YMAX ETF +QQQY⧸JEPY Distributions + Upcoming ETFs! MUST WATCH!"* [00:00:47]; *"August 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.64 (U.S.)"* [00:01:51]; *"Yieldmax ETFs UPDATE: ULTY YMAX YBIT CRSH | Q&A w⧸Jay - Part 1 of 3"* [00:00:06]; *"November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (U.S.)"* [00:02:15]
+## 基金经理如何管理
 
-## Overview and Strategy
+### 策略与管理人思路
 
-- YMAX is an "all-in-one" YieldMax ETF holding many, if not most, of YieldMax's ETFs, mainly single-stock funds that write covered calls, typically weekly. YieldMax created it for investors who did not want to choose among individual single-stock funds. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:00:21], [00:00:43], [00:01:09]
-- Holdings are approximately **equal weighted** and rebalanced back to equal weight, because weights drift as individual funds rise and fall. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:03:04]
-- Rebalancing is **monthly**. A new ETF is added at the next rebalance after it pays its first dividend, which could take up to about nine weeks in theory. — *"YieldMax & Defiance ETFs UPDATE: YMAX ETF +QQQY⧸JEPY Distributions + Upcoming ETFs! MUST WATCH!"* [00:02:31], [00:02:58], [00:03:05], [00:03:19]
-- **Fees**: YMAX charges its own 29 basis points on top of the 99 basis points charged by the underlying YieldMax ETFs, for a total MER of **1.28%**. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:02:20]
-- Adrian questioned the extra 29 basis points, saying funds of funds typically do not charge an additional management fee. YieldMax's representative cited monthly active rebalancing, operating costs such as exchange, auditing and accounting fees, and tax-loss harvesting. — *"YieldMax & Defiance ETFs UPDATE: YMAX ETF +QQQY⧸JEPY Distributions + Upcoming ETFs! MUST WATCH!"* [00:04:11], [00:04:31], [00:04:47]
-- **Distributions**: YMAX's yield is roughly the average yield of the ETFs inside it and fluctuates with each distribution. It paid monthly at first. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:08:15], [00:09:27], [00:14:34]
+- 持有 YieldMax 的许多甚至大部分 ETF，主要是通常每周卖出备兑看涨期权的单股基金。YieldMax 表示，推出 YMAX 是因为投资者希望有一只打包的基金，而不是自己对多只基金再平衡。
+- **推出时**：在当时已有的 18 只 YieldMax 单股 ETF 之间等权重分配，每只约 5.6%。
+- 底层敞口包括 Tesla，Coinbase 和 MicroStrategy 等波动较大的股票，Apple、JPMorgan、Exxon Mobil 和 Disney 等波动较小的股票，以及针对 ARK ETF 的 OARK 和金矿基金。
+- **不包括**：YMAX 持有基础备兑期权基金，不包括 YMAG、ULTY 等其他组合基金，也不包括 CRSH 等空头或反向基金（CRSH 使用备兑看跌期权）。
+- 后来持有 **39** 只单股备兑期权产品，仍为等权重。主持人说它像一个集中型的标普 500 或纳斯达克组合，并随着加入更多基金而扩大。
+- YieldMax 还推出了针对其他 ETF 的备兑期权 ETF，例如金矿和比特币基金，当时预计这些基金会逐步加入 YMAX。
 
-## Key Holdings or Composition
+### 期权操作
 
-- At launch, YMAX was equally weighted across the 18 existing YieldMax single-name ETFs, about 5.6% each. — *"YieldMax & Defiance ETFs UPDATE: YMAX ETF +QQQY⧸JEPY Distributions + Upcoming ETFs! MUST WATCH!"* [00:02:20], [00:02:31]
-- Underlying exposures included Tesla funds and funds on more volatile stocks such as Coinbase and MicroStrategy, as well as less volatile ones such as Apple, JPMorgan, Exxon Mobil and Disney, plus the OARK fund on Cathie Wood's ARK ETF and gold miners. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:05:11], [00:08:42], [00:09:04], [00:13:28]
-- **Exclusions**: YMAX holds the basic covered call funds. It excludes other baskets such as YMAG and ULTY, and short or inverse funds such as CRSH, which uses covered puts. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:03:46], [00:04:10], [00:04:28], [00:04:50]; *"Yieldmax ETFs UPDATE: ULTY YMAX YBIT CRSH | Q&A w⧸Jay - Part 1 of 3"* [00:03:14], [00:08:03], [00:08:26]
-- YieldMax also launched covered call ETFs on other ETFs, such as the gold-miner and Bitcoin funds; these were expected to be added to YMAX over time. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:05:11], [00:05:35]
-- In a later interview, YMAX held **39** single-stock covered call products, still equal weighted. Adrian described it as a kind of concentrated S&P 500 or Nasdaq that widens as more funds are added. — *"ULTY vs YMAX  How is ROC Created? Leverage & MORE! YieldMax Update Q&A"* [00:31:04], [00:34:18]
+- 底层单股基金通常每周卖出备兑看涨期权。
+- 所有 YieldMax 单股 ETF，因而也包括 YMAX 持有的基金，后来获准使用**机会性的看涨期权价差（call spreads）**。主持人认为这一变化比改为每周派息更重要。
 
-## Role in a Portfolio
+### 杠杆
 
-- Presented as a convenient one-stop shop for income investors who do not want to pick individual YieldMax ETFs. Adrian owned it himself and had put some in his father's retirement account. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:12:24], [00:15:16]
-- It offers indirect crypto exposure, through Coinbase, MicroStrategy and Bitcoin-related funds, for investors uncomfortable buying crypto directly. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:13:49], [00:14:11]
-- Compared with ULTY, Adrian described YMAX as the less volatile, more conservative and more diversified option, and the YieldMax guest agreed. — *"Yieldmax ETFs UPDATE: ULTY YMAX YBIT CRSH | Q&A w⧸Jay - Part 1 of 3"* [00:03:35], [00:04:05], [00:05:09]
-- Adrian later said YMAX was a better fit than ULTY as a core position in an income portfolio, and a better option for living off distributions. — *"August 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.64 (U.S.)"* [00:06:03], [00:07:26], [00:08:48]
-- He had held YMAX as a smaller secondary position in his RRSP, alongside a core QQQ position, before combining both into QDTE. — *"I'm Going "ALL IN" on QDTE..."* [00:00:47], [00:00:55]
+- 视频没有说明 YMAX 本身的杠杆。主持人曾询问是否会推出杠杆版本的 YMAX。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 再平衡与选股
 
-- **High income with diversification**: the last four monthly distributions rose from 53 to 56, 63 and 73 cents. Based on the latest distribution and a share price of about $20, the yield was over 40%. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:09:27], [00:09:52]
-- **Early performance**: over roughly six months, YMAX outperformed JEPI and JEPQ and was beating the S&P 500 (SPY); Adrian believed it was also beating the Nasdaq-100. He cautioned that the period was short and credited diversification and some crypto exposure. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:10:33], [00:10:57], [00:11:25], [00:11:48]
-- **Selection**: YieldMax chooses underlying stocks deliberately, looking for large, liquid options chains and some volatility. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:12:24], [00:12:49]
-- **Growing diversification**: new funds are added over time across sectors. Adrian said the diversified fund had a more stable share price than individual YieldMax ETFs, having stayed near $20. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:13:28], [00:13:49], [00:14:34], [00:14:54]
-- In a later interview Adrian said YMAX was keeping up with and slightly outperforming the S&P 500. — *"ULTY vs YMAX  How is ROC Created? Leverage & MORE! YieldMax Update Q&A"* [00:34:18]
-- In August 2025, over one year, ULTY was first, YMAX second and JEPI last among the funds compared; YMAX and ULTY had both outperformed the S&P 500. — *"August 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.64 (U.S.)"* [00:07:26], [00:08:13]
-- In November 2025, YMAX still led a comparison group over one year, and Adrian called YMAX YieldMax's best product in his opinion. — *"November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (U.S.)"* [00:06:31], [00:16:02]
+- 持仓近似**等权重**，每月恢复等权重，因为各基金涨跌会使权重偏离。
+- 新 ETF 在支付首次分红后的下一次再平衡时加入，理论上最多可能需要约九周。
+- YieldMax 有针对性地选择底层股票，寻找期权市场规模大、流动性好且具有一定波动性的股票。
 
-## History and Changes
+### 派息政策
 
-- YieldMax said it launched YMAX because investors asked for a packaged fund instead of rebalancing many funds themselves. — *"YieldMax & Defiance ETFs UPDATE: YMAX ETF +QQQY⧸JEPY Distributions + Upcoming ETFs! MUST WATCH!"* [00:01:59], [00:02:15]
-- The number of holdings grew from 18 at launch to 39 in a later interview. About six months after launch, Adrian said the fund was just under $200 million. — *"YieldMax & Defiance ETFs UPDATE: YMAX ETF +QQQY⧸JEPY Distributions + Upcoming ETFs! MUST WATCH!"* [00:02:20]; *"ULTY vs YMAX  How is ROC Created? Leverage & MORE! YieldMax Update Q&A"* [00:31:04]; *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:02:49]
-- **Weekly distributions**: in response to popular demand, YieldMax announced that YMAX and YMAG would move from monthly to **weekly** distributions. Jay said YieldMax had calculated that the change did not negatively affect performance. The general schedule described was announcement on Wednesday, ex-dividend on Thursday and payment on Friday; Adrian then described the cycle as ex-dividend on Wednesday and payment on Friday. — *"HUGE YieldMax News! Weekly Distributions for YMAX & YMAG + Strategy Update. My Thought's..."* [00:03:21], [00:03:32], [00:04:38]
-- All single-stock YieldMax ETFs, and therefore the funds held by YMAX, gained the ability to use **opportunistic call spreads**. Adrian considered this even more important than the switch to weekly payments. — *"HUGE YieldMax News! Weekly Distributions for YMAX & YMAG + Strategy Update. My Thought's..."* [00:02:03], [00:02:20], [00:02:36], [00:03:05]
-- **Yield figures differ**: one interview put the distribution rate between 30% and 40%; the dedicated review quoted over 40%; at launch Adrian estimated 40–50% by aggregating the underlying yields. — *"Yieldmax ETFs UPDATE: ULTY YMAX YBIT CRSH | Q&A w⧸Jay - Part 1 of 3"* [00:04:48]; *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:09:27]; *"YieldMax & Defiance ETFs UPDATE: YMAX ETF +QQQY⧸JEPY Distributions + Upcoming ETFs! MUST WATCH!"* [00:25:47]
-- **Adrian sold YMAX**: he replaced it with QDTE, citing YMAX's higher fee, its monthly distributions at that time, QDTE's better performance, and his growing preference for index-style funds over equal-weighted or stock-picking funds. He nevertheless continued to speak favourably of YMAX in later monthly updates. — *"I'm Going "ALL IN" on QDTE..."* [00:09:57], [00:10:20], [00:10:46]; *"November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (U.S.)"* [00:16:02]
-- Adrian asked about a leveraged version of YMAX and said he would personally invest $100,000 if one launched, even with 10% or 25% leverage. — *"YieldMax & Defiance ETFs UPDATE: YMAX ETF +QQQY⧸JEPY Distributions + Upcoming ETFs! MUST WATCH!"* [00:23:50], [00:24:15]
+- YMAX 的收益率大致是所持 ETF 收益率的平均值，每次派息都会变化。最初每月派息，后来改为每周派息。
 
-## Risks
+### 费用
 
-- **Fee**: 1.28% total MER, including the extra fund-of-funds fee that Adrian questioned. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:02:20]; *"YieldMax & Defiance ETFs UPDATE: YMAX ETF +QQQY⧸JEPY Distributions + Upcoming ETFs! MUST WATCH!"* [00:04:11]
-- **Volatile underlying stocks**: YMAX holds relatively hot, volatile stocks. Adrian said it lags in the short term when the market falls sharply. — *"November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (U.S.)"* [00:07:12]
-- **No built-in downside protection mentioned**: the YieldMax representative said that, unlike ULTY's collared position, he did not believe YMAX's underlying funds had protective provisions written into their prospectuses, though this could change. — *"ULTY vs YMAX  How is ROC Created? Leverage & MORE! YieldMax Update Q&A"* [00:26:39], [00:27:13]
-- **Variable income**: yield and weekly distributions can change with volatility. — *"August 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.64 (U.S.)"* [00:05:21]; *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:14:34]
-- **Living off the income**: when discussing weekly payments, Adrian said funds yielding over 20% are not really ideal to live off and that, in his view, some income should be reinvested. In August 2025, however, he compared YMAX favourably with ULTY as an option to live off. — *"HUGE YieldMax News! Weekly Distributions for YMAX & YMAG + Strategy Update. My Thought's..."* [00:04:55], [00:05:14]; *"August 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.64 (U.S.)"* [00:08:48]
-- **Technology concentration**: Adrian noted there are a lot of technology stocks in the fund and many of the same stocks as the Nasdaq-100. — *"YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"* [00:13:28]; *"I'm Going "ALL IN" on QDTE..."* [00:11:04]
-- **Equal weighting**: Adrian said that in his experience index-style funds tend to beat equal-weighted or stock-picking funds holding similar stocks. — *"I'm Going "ALL IN" on QDTE..."* [00:10:20], [00:10:46]
+- YMAX 自身收取 29 个基点，加上底层 YieldMax ETF 的 99 个基点，总 MER 为 **1.28%**。
+- 主持人对额外的 29 个基点提出疑问，说基金中基金通常不收额外管理费。YieldMax 的代表解释，原因包括每月主动再平衡、交易所、审计和会计等运营成本，以及税务亏损收割。
 
-## Sources (Passive Income Investing transcripts)
+## 优点
 
-- "YieldMax & Defiance ETFs UPDATE: YMAX ETF +QQQY⧸JEPY Distributions + Upcoming ETFs! MUST WATCH!"
-- "August 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.64 (U.S.)"
-- "Yieldmax ETFs UPDATE: ULTY YMAX YBIT CRSH | Q&A w⧸Jay - Part 1 of 3"
-- "November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (U.S.)"
-- "YMAX: The “ALL in ONE” Yieldmax ETF | 40%+ Yield with Outstanding Total Returns!"
-- "ULTY vs YMAX  How is ROC Created? Leverage & MORE! YieldMax Update Q&A"
-- "I'm Going "ALL IN" on QDTE..."
-- "HUGE YieldMax News! Weekly Distributions for YMAX & YMAG + Strategy Update. My Thought's..."
+- **高收入且较为分散**：早期连续四个月的派息从 53 美分升至 56、63 和 73 美分。按当时最新派息和约 $20 的价格计算，收益率超过 40%。
+- **方便**：主持人拥有 YMAX，也在父亲的退休账户中配置了一些。
+- **间接加密货币敞口**：通过 Coinbase、MicroStrategy 和比特币相关基金，为不愿意直接购买加密货币的投资者提供间接敞口。
+- **分散程度提高**：新基金来自不同行业并逐步加入。主持人说，YMAX 的价格比单只 YieldMax ETF 更稳定，当时一直维持在 $20 附近。
 
-Figures are as stated in the videos and may be out of date. Verify with YieldMax's official fund documents.
+## 缺点 / 风险
 
-信息整理，不是买卖建议
+- **费用**：总 MER 1.28%，包括主持人所质疑的额外基金中基金费用。
+- **底层股票波动大**：YMAX 持有较热门、波动较大的股票。主持人说，市场急跌时，YMAX 短期表现落后。
+- **下行保护**：YieldMax 的代表表示，与 ULTY 的领口策略不同，他认为 YMAX 底层基金的招股书中没有写入保护性条款，但这一点可能会改变。
+- **收入浮动**：收益率和每周派息会随波动率变化。
+- **科技集中**：主持人指出基金中有很多科技股，许多与纳斯达克 100 相同。
+- **等权重**：主持人根据经验认为，指数型基金往往跑赢持有相似股票的等权重或选股型基金。
+
+## 视频内容总结
+
+### 历史变动
+
+- 持仓数量从推出时的 18 只增加到后来的 39 只。推出约六个月后，主持人说基金资产略低于 2 亿美元。
+- **每周派息**：应投资者要求，YieldMax 宣布 YMAX 和美国的 YMAG 从每月派息改为**每周**派息。YieldMax 的期权管理人表示，经计算这一变化没有对表现产生负面影响。介绍的一般安排是周三宣布、周四除息、周五支付；主持人随后又把周期描述为周三除息、周五支付。
+- **不同的收益率数字**：推出时，主持人汇总底层基金收益率，估计为 40% 至 50%；专门介绍 YMAX 时提到超过 40%；另一次访谈说分配率在 30% 至 40% 之间。
+
+### 市场表现与比较
+
+- 推出后约六个月，YMAX 跑赢 JEPI、JEPQ 和标普 500（SPY）；主持人认为它也跑赢了纳斯达克 100。他提醒这段时间很短，并把表现归因于分散投资和部分加密货币敞口。
+- 后来主持人说 YMAX 跟上并略微跑赢标普 500。
+- **2025 年 8 月**：一年期比较中，ULTY 第一，YMAX 第二，JEPI 最后；YMAX 和 ULTY 都跑赢了标普 500。
+- **2025 年 11 月**：YMAX 在一年期比较组中仍领先，主持人称 YMAX 是他认为 YieldMax 最好的产品。
+- **ULTY**：主持人认为 YMAX 比 ULTY 波动更小、更保守、更分散，YieldMax 的嘉宾表示同意。主持人后来认为 YMAX 比 ULTY 更适合作为收入组合的核心持仓，也更适合依靠派息生活。
+
+### 主持人与嘉宾观点
+
+- 讨论每周派息时，主持人说收益率超过 20% 的基金其实不太适合完全依靠其收入生活，他认为应该将部分收入再投资。2025 年 8 月，他则在与 ULTY 的比较中较认可 YMAX 作为依靠派息生活的选择。
+- 主持人曾在 RRSP 中把 YMAX 作为较小的次要持仓，核心持仓为 QQQ，后来把两者合并为 QDTE。他**卖出 YMAX** 并换成 QDTE，理由是 YMAX 费用较高、当时每月派息、QDTE 表现更好，以及他越来越偏好指数型基金。不过，他在后来的月度更新中仍然正面评价 YMAX。
+- 主持人说，如果推出杠杆版本的 YMAX，即使只有 10% 或 25% 的杠杆，他个人也会投资 $100,000。
+
+部分内容来自赞助视频或发行人访谈
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

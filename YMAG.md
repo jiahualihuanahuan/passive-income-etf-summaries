@@ -1,45 +1,66 @@
 # YMAG - Tech Innovators Yield Shares Purpose ETF
 
-**Ticker**: YMAG 🇨🇦  
-**Provider**: Purpose Investments Inc.  
-**Launch**: ETF inception February 19, 2025 per Purpose  
-**Focus**: Purpose's Canadian basket of technology and innovation companies, with covered calls, moderate leverage and Canadian-dollar hedging  
+**代码 / Ticker**: YMAG 🇨🇦  
+**发行商 / Provider**: Purpose Investments Inc.  
+**成立 / Launch**: Purpose 显示 ETF 系列成立于 2025 年 2 月 19 日  
+**定位 / Focus**: Purpose 的加拿大上市科技与创新公司组合，卖出备兑看涨期权，使用适度杠杆，并对冲至加元  
+**类别 / Category**: Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+YMAG 是 Purpose 发行的一体化 Yield Shares ETF，把多只科技和创新公司集中在一起，结合杠杆和备兑看涨期权提供收入。
 
-- This file covers the Purpose fund. YMAG is also the ticker of a separate U.S.-listed YieldMax fund offering weekly distributions. — *"YieldMax Strategy Change "Call Spreads" Explained | More UPSIDE? - Q&A w/Jay"* [00:01:28], [00:02:17]
-- Purpose's representative introduced YMAG as Purpose's first all-in-one Yield Shares basket, assembled in response to demand for a more diversified basket. — *"Purpose Launches 7 NEW Yield Shares ETFs! Coinbase, Palantir Etc. +  Tech "All in One" YMAG"* [00:10:01], [00:10:13], [00:10:23], [00:10:36]
-- Adrian described YMAG as the only diversified Purpose Yield Shares ETF, unlike Purpose's single-stock Yield Shares funds. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:06:55], [00:07:02], [00:07:08]; *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:10:05], [00:10:14]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与管理人思路
 
-- At launch, Purpose said the basket held Broadcom, Apple, Tesla, Microsoft, Meta, Alphabet, Amazon and Nvidia, selected as companies at the forefront of artificial intelligence. — *"Purpose Launches 7 NEW Yield Shares ETFs! Coinbase, Palantir Etc. +  Tech "All in One" YMAG"* [00:10:13], [00:10:49], [00:11:01], [00:11:24]
-- In March 2026 Adrian said there were about 10 companies in YMAG. — *"Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"* [00:13:16], [00:13:24]
-- In a later video he named AMD, Netflix, Shopify, Broadcom, Coinbase and Palantir among the holdings, and assumed Purpose would also add SpaceX. — *"BREAKING! SpaceX Added to BIGY! Will it be Added to HHIS?"* [00:08:31], [00:08:39]
+- 本页介绍的是 Purpose 的基金。YMAG 也是另一只美国上市 YieldMax 基金的代码，该基金每周派息；Purpose 的加拿大 YMAG 每月派息，两者不应混淆。
+- Purpose 的代表介绍，YMAG 是 Purpose 第一只一体化 Yield Shares 组合，是为满足投资者对更分散组合的需求而推出的。
+- 主持人称 YMAG 是 Purpose 唯一一只分散型 Yield Shares ETF，不同于 Purpose 的单股 Yield Shares 基金。
+- **货币**：Purpose 确认 YMAG 对冲至加元，与主持人所说一致。
 
-## Role in a Portfolio
+### 期权操作
 
-- Adrian said YMAG could be an option for someone wanting a very concentrated position in the Magnificent 7 plus Broadcom. — *"October 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.66 (Canada)"* [00:16:10], [00:16:20]
-- He treated YMAG as a competitor to HHIS and said it was worth considering for investors interested in technology and innovation. — *"Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"* [00:13:27], [00:13:33]
-- In May 2026 he noted that YMAG was not entirely technology, while still describing it mainly as a technology all-in-one for income investors who liked single stocks. — *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:32:19], [00:32:26], [00:32:39]
+- 视频内容没有说明具体的期权参数。官网截至 2026 年 11 月 30 日显示，备兑看涨期权覆盖约 **50%** 的组合，所有卖出的看涨期权都在不到一个月内到期；未列出具体行权价。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- Purpose presented the original basket as a fully integrated set of companies benefiting from the spread of AI, with Nvidia and Broadcom among the core suppliers. — *"Purpose Launches 7 NEW Yield Shares ETFs! Coinbase, Palantir Etc. +  Tech "All in One" YMAG"* [00:11:11], [00:11:24]
-- In April 2026 Adrian said YMAG was doing a good job, though not as well as HHIS, and was outperforming the Nasdaq 100 index in his comparison. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:07:46], [00:07:49], [00:07:51]
+- 使用适度杠杆。官网显示最高 **25%**，用于购买额外股票。
 
-## History and Changes
+### 再平衡与选股
 
-- In January 2026 Adrian said YMAG held eight tech stocks and had not yet existed for a year, so he would wait to include it in his technology comparison. — *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:18:04], [00:18:12]
-- Later discussions showed a broader portfolio than the original eight companies. — *"June 2025 High Yield Income Funds Overview & Stock Market Update | Ep.62 (Canada)"* [00:14:58]; *"BREAKING! SpaceX Added to BIGY! Will it be Added to HHIS?"* [00:08:31]
-- In June, August, September and October 2026, he placed YMAG last in the technology comparisons he was showing. — *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:10:29]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:20:46]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:17:33]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:29:23]
+- 推出时持有 Broadcom、Apple、Tesla、Microsoft、Meta、Alphabet、Amazon 和 Nvidia，这些公司被选为处于人工智能前沿的公司。Purpose 把初始组合描述为一系列受益于人工智能普及的公司，其中 Nvidia 和 Broadcom 是核心供应商。
+- 视频没有说明再平衡方法。
 
-## Risks
+### 派息政策
 
-- The portfolio is concentrated: Adrian described YMAG as suitable for someone wanting very concentrated Magnificent 7 exposure. — *"October 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.66 (Canada)"* [00:16:10], [00:16:20]
-- In October 2026 he said that, excluding YMAG, all the technology covered call ETFs in that comparison were beating the Nasdaq 100. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:29:23], [00:29:33]
+- 视频没有讨论派息政策。官网显示每月派息。
+
+## 优点
+
+- **统一持有多只创新公司**：不必分别持有多只单股基金，就能集中投资大型科技和创新公司。
+- **表现**：2026 年 4 月，主持人说 YMAG 表现不错，虽然不如 HHIS，但在他的比较中跑赢了纳斯达克 100 指数。
+
+## 缺点 / 风险
+
+- **集中**：主持人认为 YMAG 适合想要非常集中地投资 Magnificent 7 和 Broadcom 的投资者。
+- **相对表现转弱**：2026 年 10 月，主持人说除 YMAG 外，当时比较的所有科技备兑期权 ETF 都跑赢了纳斯达克 100。
+
+## 视频内容总结
+
+### 历史变动
+
+- 2026 年 1 月，主持人说 YMAG 持有八只科技股，成立还不到一年，因此暂不把它纳入科技基金比较。
+- 2026 年 3 月，他说 YMAG 约有 10 家公司。后来他提到的持仓包括 AMD、Netflix、Shopify、Broadcom、Coinbase 和 Palantir，并猜测 Purpose 也会加入 SpaceX。
+- Purpose 截至 2026 年 11 月 30 日列出 **14 只底层股票**，其中包括 SpaceX。
+
+### 与其他基金的比较
+
+- 主持人把 YMAG 视为 HHIS 的竞争对手，认为对科技和创新感兴趣的投资者值得考虑。
+- 2026 年 5 月，他指出 YMAG 并非全部是科技公司，但仍主要把它描述为面向喜欢个股的收入投资者的一体化科技基金。
+- 2026 年 6 月、8 月、9 月和 10 月，他展示的科技基金比较中，YMAG 都排名最后。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -58,11 +79,7 @@ Official sources, checked December 28, 2026: [Purpose — YMAG](https://www.purp
 | Leverage | Moderate leverage **up to 25%**, used to purchase additional shares. The Series XA Fund Facts permit borrowing cash up to 25% of NAV |
 | Risk rating | High (November 30, 2026 brochure); the September 30, 2026 brochure showed Medium to High |
 
-### Disagreements between the videos and the official site
-
-- **Number of holdings**: earlier videos described eight companies, and March 2026 described about 10. Purpose lists **14 underlying equities** as at November 30, 2026, including SpaceX, which Adrian had only assumed would be added. — *"Purpose Launches 7 NEW Yield Shares ETFs! Coinbase, Palantir Etc. +  Tech "All in One" YMAG"* [00:10:49]; *"Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"* [00:13:24]; *"BREAKING! SpaceX Added to BIGY! Will it be Added to HHIS?"* [00:08:39]
-- **Ticker collision**: some videos discuss YieldMax's U.S.-listed YMAG, which pays weekly. Purpose's Canadian YMAG pays monthly. The two funds should not be conflated. — *"YieldMax Strategy Change "Call Spreads" Explained | More UPSIDE? - Q&A w/Jay"* [00:01:28], [00:02:17]
-- Adrian believed in January 2026 that Purpose's Yield Shares were hedged to the Canadian dollar; Purpose confirms that YMAG is hedged back to CAD. — *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:18:04]
+货币对冲与官网一致；持仓数量的变化以及与同代码美国基金的区别已在上文说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -86,22 +103,7 @@ Source: [Purpose — YMAG brochure](https://documents.purposeinvest.com/Docs/YMA
 - **Cash / T-bills**: 官网未列出.
 - **Leverage / borrowing**: up to 25%, used to purchase additional shares. Current borrowing amount: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "YieldMax Strategy Change "Call Spreads" Explained | More UPSIDE? - Q&A w/Jay"
-- "Purpose Launches 7 NEW Yield Shares ETFs! Coinbase, Palantir Etc. +  Tech "All in One" YMAG"
-- "Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"
-- "Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"
-- "Top Income Covered Call ETFs in Canada Monthly Update: March 2026 - Ep.71"
-- "BREAKING! SpaceX Added to BIGY! Will it be Added to HHIS?"
-- "October 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.66 (Canada)"
-- "Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"
-- "Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"
-- "June 2025 High Yield Income Funds Overview & Stock Market Update | Ep.62 (Canada)"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

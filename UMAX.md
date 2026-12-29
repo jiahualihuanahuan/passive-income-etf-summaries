@@ -1,73 +1,77 @@
 # UMAX - Hamilton Utilities Yield Maximizer ETF
 
-**Ticker**: UMAX  
-**Provider**: Hamilton ETFs  
-**Launch**: reviewed on June 12, before the fund started trading  
-**Focus**: Canadian utilities, telecoms, pipelines and other infrastructure companies, with at-the-money covered calls on about 50% of the portfolio and no leverage  
+**代码 / Ticker**: UMAX 🇨🇦  
+**发行商 / Provider**: Hamilton ETFs  
+**成立 / Launch**: 2023 年 6 月 14 日（官网）  
+**定位 / Focus**: 加拿大公用事业、电信、管道及其他基础设施公司，对约 50% 的组合卖出平价备兑看涨期权，不加杠杆  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Fund-company contact**: before launch, Adrian spoke with Hamilton ETFs to ask about the expected MER. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:09:59] A later covered call strategy Q&A featured Hamilton ETFs representatives, including Nick Piquard. — *"Hamilton ETFs Covered Call Strategy Deep Dive + Member Questions | Q&A w⧸ Nick Piquard"* [00:00:00]
+UMAX 是 Hamilton ETFs 发行的加拿大公用事业备兑期权 ETF，对一半组合卖出平价看涨期权，在不加杠杆的情况下提供较高的月度收入。
 
-**Sponsorship**: the April 2026 and May 2024 monthly updates were sponsored by Harvest ETFs. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:01:02]; *"May 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.49 (Canada)"* [00:01:20] At the end of the initial review, Adrian mentioned his paid membership and coaching and referral links. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:13:39], [00:14:10], [00:15:12]
+## 基金经理如何管理
 
-## Overview and Strategy
+### 策略与管理人思路
 
-- UMAX is designed for investors seeking higher monthly income from blue-chip Canadian utilities. Initial target yield was **13%+**, and the covered calls were described as a way to reduce volatility. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:00:00], [00:01:41], [00:02:12]
-- Adrian estimated the underlying stocks' dividend yield at about **4.20%**, meaning covered calls needed to supply roughly another 9–9.5% to reach 13%+. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:04:16]
-- **Covered calls**: an active, dynamic strategy, writing **at-the-money** calls on **50%** of the portfolio at launch. The other half participates fully in the stocks' movements. Adrian said this was the same option strategy as HMAX applies to Canadian financials. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:04:46], [00:05:16], [00:10:29]
-- Hamilton explained that Canadian utilities and financials are less volatile than U.S. stocks, so HMAX and UMAX use higher coverage than later Yield Maximizer funds. When a member asked about reducing coverage to 30%, Hamilton said this would require cutting distributions and that 50% works for these sectors. — *"Hamilton ETFs Covered Call Strategy Deep Dive + Member Questions | Q&A w⧸ Nick Piquard"* [00:28:54], [00:29:15], [00:47:11], [00:48:45]
-- **No leverage**: Hamilton said the prospectus does not allow leverage, so adding it would require a unitholder vote. — *"Hamilton ETFs Covered Call Strategy Deep Dive + Member Questions | Q&A w⧸ Nick Piquard"* [00:49:33], [00:49:54]
-- **Distributions**: monthly. The first distribution was estimated at about 17.5 cents a month, or about $2.10 annually; Adrian stressed that this was an estimate. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:05:48]
-- **Tax**: because all holdings were Canadian at launch, Adrian expected distributions to consist of eligible Canadian dividends, capital gains from option premiums, and probably a little return of capital, with no foreign income. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:06:22], [00:06:54], [00:07:27]
-- **Fees**: 65-basis-point management fee. The MER was not yet known; Hamilton told Adrian it would not exceed 0.8, and Adrian expected it to be close to or slightly below that. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:09:29], [00:09:59]
+- UMAX 面向希望从加拿大蓝筹公用事业公司获得较高月度收入的投资者。初始目标收益率为 **13% 以上**，备兑期权也被描述为降低波动的方式。
+- 主持人估计底层股票的股息率约为 **4.20%**，因此备兑期权需要再提供大约 9% 至 9.5%，才能达到 13% 以上。
+- **推出时持仓**：**13** 家加拿大公司，包括 Enbridge、TC Energy、Pembina（管道）；Bell、Rogers、Telus（电信）；Fortis、Emera、Hydro One、Northland Power（电力）；CN Rail、Canadian Pacific；以及 Waste Connections。所有公司都派息。
+- 后来 HDIV 三周年回顾再次把 UMAX 描述为纯加拿大公用事业、电信和管道组合，并提到 Brookfield Infrastructure。官网截至 2026 年 11 月 30 日仍持有 13 只股票，其中 Brookfield Infrastructure 是最大持仓（9.1%），已没有 Northland Power。
 
-## Key Holdings or Composition
+### 期权操作
 
-- At launch, UMAX held **13** Canadian companies: Enbridge, TC Energy and Pembina (pipelines); Bell, Rogers and Telus (telecoms); Fortis, Emera, Hydro One and Northland Power (electricity); CN Rail and Canadian Pacific; and Waste Connections. All paid dividends. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:02:12], [00:02:43], [00:03:14]
-- HDIV's third-anniversary review again described UMAX as purely Canadian utilities, telecom and pipelines, and also named Brookfield Infrastructure. — *"HDIV 3 Years Later...UNIQUE Income & Growth ETF Beating the Competition! | Hamilton ETFs"* [00:10:03], [00:10:26]
-- Adrian compared it with BMO's ZWU and Harvest's global HUTL, both of which included companies outside Canada. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:07:27], [00:07:57], [00:08:27], [00:08:59]
+- 主动、动态的策略，推出时对 **50%** 的组合卖出**平价**看涨期权，另一半完全参与股票涨跌。主持人说这与 HMAX 对加拿大金融股使用的期权策略相同。
+- Hamilton 解释，加拿大公用事业和金融股的波动小于美国股票，因此 HMAX 和 UMAX 的覆盖率高于后来的 Yield Maximizer 基金。有人问是否可以把覆盖率降至 30% 时，Hamilton 表示这需要削减派息，而 50% 适合这些行业。
+- 视频没有说明期权期限。
 
-## Role in a Portfolio
+### 杠杆
 
-- A yield-oriented product for income investors who want a defensive, relatively stable sector. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:09:29], [00:10:59]
-- For investors seeking total return from utilities, Adrian pointed to Hamilton Enhanced Utilities ETF (HUTS), which he described as having 25% leverage and no covered calls. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:11:31], [00:12:02]
-- HDIV holds both UMAX and HUTS: UMAX supplies income and HUTS supplies leveraged growth. Hamilton said investors who want more upside could similarly combine the two themselves. — *"HDIV 2 Year Review. Beating the TSX60 & S&P 500?!  - The Perfect INCOME & GROWTH ETF?"* [00:11:03], [00:11:24]; *"Hamilton ETFs Covered Call Strategy Deep Dive + Member Questions | Q&A w⧸ Nick Piquard"* [00:50:39], [00:51:07]; *"HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."* [00:02:20]
-- UMAX's weight within HDIV was reported as **10.7%** in one HDIV review and **11.9%** (on approximately 125% exposure) in the third-anniversary review. — *"HDIV: The GREATEST Canadian ETF of ALL TIME? Growth Investors will be SHOCKED!"* [00:11:09]; *"HDIV 3 Years Later...UNIQUE Income & Growth ETF Beating the Competition! | Hamilton ETFs"* [00:10:03]
+- 不加杠杆，与官网一致。Hamilton 表示招股书不允许使用杠杆，如果要增加杠杆，需要持有人投票。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 再平衡与选股
 
-- **Higher yield than competing utility funds**: at launch Adrian cited ZWU at about 7.71% and HUTL at 8.17%, versus UMAX's 13%+ target. He attributed the difference to UMAX's more aggressive at-the-money calls, compared with out-of-the-money calls at the competitors. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:07:27], [00:07:57], [00:08:27], [00:08:59]
-- **Defensive, profitable companies** that already pay relatively high dividends. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:00:33], [00:03:14]
-- **Tax efficiency** for Canadian investors, particularly in a non-registered account, because the underlying companies are Canadian. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:06:54], [00:08:59], [00:09:29]
-- **Yield without leverage**: Adrian expected Evolve's UTES to reach a yield similar to UMAX only by using 25% leverage. — *"NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"* [00:06:12], [00:06:34], [00:06:54]
+- 视频没有说明再平衡方法。
 
-## History and Changes
+### 派息政策
 
-- The initial review was filmed on June 12, when UMAX had not yet started trading. Adrian guessed HDIV would replace ZWU with UMAX, reducing fees. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:03:45], [00:06:22], [00:10:29]
-- HDIV did replace ZWU with UMAX as it moved to in-house Hamilton funds. — *"HDIV: The GREATEST Canadian ETF of ALL TIME? Growth Investors will be SHOCKED!"* [00:05:08]; *"HDIV 2 Year Review. Beating the TSX60 & S&P 500?!  - The Perfect INCOME & GROWTH ETF?"* [00:14:34]
-- In a Hamilton Q&A, Adrian noted that HMAX and UMAX distributions had been trending downward, which worried some viewers, before rising from the previous month. — *"Hamilton ETFs Covered Call Strategy Deep Dive + Member Questions | Q&A w⧸ Nick Piquard"* [00:33:03]
-- **Yield figures changed**: in May 2024, Adrian estimated UMAX's yield at roughly **16–17%**, while saying its distributions had been slightly dropping. This compares with the 13%+ target at launch. — *"May 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.49 (Canada)"* [00:12:49]; *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:00:00]
-- In April 2026, UMAX ranked last in Adrian's utilities comparison, behind Harvest's global fund and Evolve's UTES. He said this was unsurprising given 50% at-the-money coverage, and commented that global diversification appeared to be the better utilities strategy. That video was sponsored by Harvest. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:20:57], [00:21:23], [00:01:02]
+- 每月派息。首次派息估计约为每月 17.5 美分，每年约 $2.10；主持人强调这只是估计。
+- **税务**：推出时持仓全部是加拿大公司，因此主持人预计派息由符合资格的加拿大股息、期权费产生的资本利得以及可能少量的资本返还组成，没有境外收入。
 
-## Risks
+### 费用
 
-- **Capped upside**: at-the-money calls on half the portfolio give up roughly half of the upside in exchange for higher yield. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:05:16], [00:09:29]; *"HDIV: The GREATEST Canadian ETF of ALL TIME? Growth Investors will be SHOCKED!"* [00:24:50]
-- **Total return lag**: illustrated by UMAX finishing last among the utility funds compared in April 2026. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:21:23]
-- **Concentration**: exposure is limited to Canadian utilities and related companies, whereas some competitors are diversified internationally. — *"UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"* [00:06:54], [00:08:59]; *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:20:57]
-- **Variable distributions**: UMAX distributions have declined at times. — *"Hamilton ETFs Covered Call Strategy Deep Dive + Member Questions | Q&A w⧸ Nick Piquard"* [00:33:03]; *"May 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.49 (Canada)"* [00:12:49]
+- 管理费 **65 个基点**。推出前 MER 尚不清楚；Hamilton 告诉主持人不会超过 0.8%，主持人预计会接近或略低于这一水平。
 
-## Sources (Passive Income Investing transcripts)
+## 优点
 
-- "UMAX ETF Review: 13% Yield on Utilities Stocks | Hamilton Utilities Yield Maximizer | Monthly Income"
-- "Hamilton ETFs Covered Call Strategy Deep Dive + Member Questions | Q&A w⧸ Nick Piquard" — includes a Q&A with Hamilton ETFs [00:00:00]
-- "Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72" — sponsored by Harvest ETFs [00:01:02]
-- "May 2024 High Yield Dividend Income Funds Overview & Stock Market Update | Ep.49 (Canada)" — sponsored by Harvest ETFs [00:01:20]
-- "HDIV 3 Years Later...UNIQUE Income & Growth ETF Beating the Competition! | Hamilton ETFs"
-- "HDIV 2 Year Review. Beating the TSX60 & S&P 500?!  - The Perfect INCOME & GROWTH ETF?"
-- "HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."
-- "HDIV: The GREATEST Canadian ETF of ALL TIME? Growth Investors will be SHOCKED!"
-- "NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"
+- **收益率高于同类公用事业基金**：推出时，主持人提到 ZWU 约 7.71%、HUTL 8.17%，而 UMAX 的目标为 13% 以上。他认为差异来自 UMAX 更激进的平价期权，而竞争对手使用价外期权。
+- **防御性、盈利的公司**，本身已支付相对较高的股息。
+- **税务效率**：底层公司是加拿大公司，对加拿大投资者有利，尤其是在非注册账户中。
+- **不加杠杆获得收益**：主持人预计 Evolve 的 UTES 只有使用 25% 杠杆，才能达到与 UMAX 相似的收益率。
+
+## 缺点 / 风险
+
+- **上涨受限**：对一半组合卖出平价期权，大约放弃一半的上涨空间，以换取更高收益率。
+- **总回报落后**：2026 年 4 月，UMAX 在比较的公用事业基金中排名最后。
+- **集中**：只投资加拿大公用事业及相关公司，而一些竞争对手在国际范围内分散投资。
+- **派息浮动**：UMAX 的派息有时会下降。
+
+## 视频内容总结
+
+### 历史变动
+
+- 主持人早在基金开始交易前的 6 月 12 日就介绍了 UMAX，并猜测 HDIV 会用 UMAX 取代 ZWU 以降低费用。HDIV 后来转向 Hamilton 自己的基金，确实以 UMAX 取代了 ZWU。
+- 主持人曾注意到 HMAX 和 UMAX 的派息呈下降趋势，令一些观众担心，之后派息较前一个月上升。
+- 推出时目标收益率为 13% 以上；2024 年 5 月，主持人估计收益率约为 **16% 至 17%**，同时说派息略有下降。官网截至 2026 年 11 月 30 日的年化收益率为 **11.97%**。
+
+### 与其他基金的比较
+
+- **ZWU、HUTL**：BMO 的 ZWU 和 Harvest 的全球基金 HUTL 都持有加拿大以外的公司。
+- **HUTS**：对于希望从公用事业获得总回报的投资者，主持人提到 Hamilton Enhanced Utilities ETF（HUTS），并称它使用 25% 杠杆、不卖备兑期权。
+- **HDIV**：同时持有 UMAX 和 HUTS，UMAX 提供收入，HUTS 提供杠杆增长。Hamilton 表示，希望获得更多上涨空间的投资者也可以自行组合这两只基金。UMAX 在 HDIV 中的权重一次被报告为 **10.7%**，在三周年回顾中为 **11.9%**（基于约 125% 的敞口）。
+- **2026 年 4 月**：UMAX 在主持人的公用事业比较中排名最后，落后于 Harvest 的全球基金和 Evolve 的 UTES。他说，考虑到 50% 的平价覆盖，这并不意外，并认为全球分散似乎是更好的公用事业策略。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check (as of 2026-12-28)
 
@@ -83,6 +87,8 @@
 | 资产规模 / AUM | $1,498.9M CAD | [Hamilton UMAX](https://hamiltonetfs.com/etf/umax/) |
 | 杠杆 / Leverage | 无杠杆（官网：UMAX does not use leverage） | [Hamilton UMAX](https://hamiltonetfs.com/etf/umax/) |
 | 策略 / Strategy | 以主要在加拿大和美国注册或上市的公用事业类股票为主的组合，采用主动备兑策略以降低波动并增加收入；每半年再平衡。 | [Hamilton UMAX](https://hamiltonetfs.com/etf/umax/) |
+
+成立时间、无杠杆和持仓数量与官网一致；持仓和收益率的差异已在上文说明。
 
 ### 持仓 / Holdings (as of 2026-11-30)
 
@@ -110,14 +116,7 @@
 - 行业 / Sectors：Utilities 31.4%，Industrials 23.2%，Communication Services 23.1%，Pipelines 22.2%。
 - 来源 / Source：[Hamilton UMAX](https://hamiltonetfs.com/etf/umax/)，持仓截至 November 30, 2026。
 
-### 与视频说法对比 / Discrepancies
+---
 
-- ✅ **成立时间**：文件说 6 月 12 日评测时尚未开始交易；官网成立日期 June 14, 2023。
-- ✅ **无杠杆**。
-- ✅ **持仓数量**：官网 13 只股票。
-- ⚠️ **持仓**：截至 November 30, 2026 持有 Brookfield Infrastructure（9.1%，最大持仓），没有 Northland Power；文件描述的成立时持仓包括 Northland Power。
-- ⚠️ **收益率**：文件提到成立时目标 13% 以上、2024 年 5 月约 16–17%；官网当前年化收益率 11.97%（截至 November 30, 2026）。
-
-Figures are as stated in the videos and may be out of date. Verify with Hamilton's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
