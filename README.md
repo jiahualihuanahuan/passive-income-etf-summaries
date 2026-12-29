@@ -59,10 +59,11 @@ Funds focused on a single sector, industry, or asset theme.
 5. **[HBTE](HBTE.md)** 🇨🇦 - Harvest Bitcoin Leaders Enhanced Income ETF, Bitcoin-ecosystem companies and IBIT with covered calls and 25% leverage (189 mentions)
 6. **[BTCY](BTCY.md)** 🇨🇦 - Purpose Bitcoin Yield ETF, Bitcoin exposure through Purpose Bitcoin ETFs with covered calls and up to 25% leverage (187 mentions)
 7. **[QMAX](QMAX.md)** 🇨🇦 - Hamilton Technology Yield Maximizer ETF, equal-weighted U.S. technology stocks with partial at-the-money covered calls (169 mentions)
-8. **[KLIP](KLIP.md)** 🇺🇸 - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (135 mentions)
-9. **[UMAX](UMAX.md)** 🇨🇦 - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
-10. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
-11. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
+8. **[ENCC](ENCC.md)** 🇨🇦 - Global X Canadian Oil and Gas Equity Covered Call ETF, equal-weighted large Canadian oil and gas producers and pipelines with dynamic covered calls and no leverage (167 mentions)
+9. **[KLIP](KLIP.md)** 🇺🇸 - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (135 mentions)
+10. **[UMAX](UMAX.md)** 🇨🇦 - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
+11. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
+12. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 
@@ -107,6 +108,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [HHIC.md](HHIC.md)
 - [HMAX.md](HMAX.md)
 - [ENCL.md](ENCL.md)
+- [ENCC.md](ENCC.md)
 - [QQCC.md](QQCC.md)
 - [EQCL.md](EQCL.md)
 - [ECHI.md](ECHI.md)
