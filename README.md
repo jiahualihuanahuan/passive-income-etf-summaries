@@ -60,6 +60,7 @@ Broad index or many-company funds, including broad fund-of-funds.
 24. **[CMAX](CMAX.md)** 🇨🇦 - Hamilton Canadian Equity YIELD MAXIMIZER ETF, fund of Hamilton sector covered call ETFs predominantly focused on Canada, no leverage (19 mentions)
 25. **[HVOI](HVOI.md)** 🇨🇦 - Harvest Low Volatility Canadian Equity Income ETF, about 40 Canadian low-volatility stocks with active covered calls (16 mentions)
 26. **[CNDX](CNDX.md)** 🇨🇦 - Global X S&P/TSX 60 Index ETF, unleveraged Canadian large-cap index fund with quarterly distributions (15 mentions)
+27. **[EQLI](EQLI.md)** 🇨🇦 - Invesco S&P 500 Equal Weight Income Advantage ETF, managed by CI, equal-weight S&P 500 with options-based monthly income (15 mentions)
 
 ## Diversified + leverage (分散型 + 杠杆)
 
@@ -316,6 +317,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [LPAY.md](LPAY.md)
 - [HVOI.md](HVOI.md)
 - [CNDX.md](CNDX.md)
+- [EQLI.md](EQLI.md)
 - [GRCC.md](GRCC.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
