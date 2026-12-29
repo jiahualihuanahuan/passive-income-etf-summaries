@@ -19,7 +19,8 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 11. **[USCL](USCL.md)** - Global X Enhanced S&P 500 Covered Call ETF (711 mentions)
 12. **[BIGY](BIGY.md)** - Evolve Ultra Yield U.S. covered call ETF, 33% leverage (651 mentions)
 13. **[QYLD](QYLD.md)** - Global X Nasdaq 100 Covered Call ETF, U.S.-listed (628 mentions)
-13. Additional funds: BMAX, PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
+14. **[MSTE](MSTE.md)** - Harvest Strategy Enhanced High Income Shares ETF, leveraged single-stock covered calls on MSTR (624 mentions)
+15. Additional funds: BMAX, PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
 
 **How the added funds are ranked**: funds added after the original eight are ordered by case-insensitive ticker mention counts across all 867 Passive Income Investing transcripts. Weekly portfolio-update videos repeat holdings and therefore inflate these counts. The original top eight keep their earlier ordering.
 
@@ -48,5 +49,6 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 - [USCL.md](USCL.md)
 - [BIGY.md](BIGY.md)
 - [QYLD.md](QYLD.md)
+- [MSTE.md](MSTE.md)
 
 More summaries can be added as additional transcripts are processed.
