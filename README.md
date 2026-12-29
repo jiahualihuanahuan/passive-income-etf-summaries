@@ -86,7 +86,8 @@ Funds focused on a single sector, industry, or asset theme.
 25. **[HUTS](HUTS.md)** 🇨🇦 - Hamilton Enhanced Utilities ETF, Canadian utility, telecom and pipeline companies with 25% leverage and no covered calls (89 mentions)
 26. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
 27. **[CBNK](CBNK.md)** 🇨🇦 - Mulvihill Canadian Bank Enhanced Yield ETF, Big Six Canadian banks with about 25% leverage and option writing mainly on the leveraged portion (84 mentions)
-28. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
+28. **[ZWK](ZWK.md)** 🇨🇦 - BMO Covered Call US Banks ETF, covered calls on a portfolio of U.S. banks (82 mentions)
+29. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 
@@ -170,6 +171,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [CNCL.md](CNCL.md)
 - [QDAY.md](QDAY.md)
 - [ZWG.md](ZWG.md)
+- [ZWK.md](ZWK.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
