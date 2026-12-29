@@ -1,47 +1,87 @@
 # QQCI - Invesco NASDAQ 100 Income Advantage ETF
 
-**Ticker**: QQCI 🇨🇦  
-**Provider**: CI Global Asset Management (formerly Invesco Canada)  
-**Launch**: official inception date 2024-08-15  
-**Focus**: Nasdaq-100 income through QQC, derivatives or structured products, and cash equivalents  
+**代码 / Ticker**: QQCI 🇨🇦  
+**发行商 / Provider**: CI Global Asset Management（原 Invesco Canada）  
+**成立 / Launch**: 2024-08-15（官网成立日期）  
+**定位 / Focus**: 通过 QQC、衍生品或结构性产品以及现金等价物获得纳斯达克 100 收入  
+**类别 / Category**: Concentrated diversified (集中型分散) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+QQCI 是加拿大上市的纳斯达克 100 收入 ETF，主要通过持有纳斯达克 100 指数 ETF QQC，并结合期权等衍生品或结构性产品产生收入，不加杠杆，每月派息。
 
-- QQCI is the Canadian-listed Invesco Nasdaq-100 income ETF; QQA is Invesco's separate U.S.-listed counterpart. Adrian called its strategy a very basic covered call approach. — *"Invesco Joins the Covered Call ETF Party! EQLI QQCI RSPA QQA | U.S. & Canadian Stock Market Listings"* [00:00:40], [00:01:07], [00:02:45]
-- He said Invesco uses equity linked notes for the options exposure, as JPMorgan does, and gave his view that this is simply another way to implement the covered call strategy. — *"Invesco Joins the Covered Call ETF Party! EQLI QQCI RSPA QQA | U.S. & Canadian Stock Market Listings"* [00:01:26], [00:01:45]
-- He contrasted QQCI, the classic market-cap-weighted Nasdaq-100, with an equal-weight fund. — *"February 2025 High Yield Income Funds Overview & Stock Market Update | Ep.58 (Canada)"* [00:15:44]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- Adrian grouped QQCI with other Nasdaq-100 funds and noted that the Nasdaq has a lot of technology, while distinguishing these funds from technology-specific ETFs such as HTAE. — *"April 2025 High Yield Income Funds Overview & Stock Market Update | Ep.60 (Canada)"* [00:20:02]
-- He repeatedly described QQCI as having no leverage. — *"December 2024 High Yield Income Funds Overview & Stock Market Update | Ep.56 (Canada)"* [00:09:18]; *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:06:31]
+- QQCI 是加拿大上市的 Invesco 纳斯达克 100 收入 ETF；QQA 是 Invesco 另一只美国上市的对应基金。主持人称其策略是非常基础的备兑期权做法。
+- 他说 Invesco 像 JPMorgan 一样用股票挂钩票据（ELN）获得期权敞口，并认为这只是实现备兑期权策略的另一种方式。
+- 他把 QQCI 这种经典的按市值加权纳斯达克 100 与等权重基金作对比。
+- 主持人把 QQCI 与其他纳斯达克 100 基金归为一类，指出纳斯达克有很多科技股，同时把这些基金与 HTAE 等专门的科技 ETF 区分开。
+- 官网持仓截至 2026 年 11 月 30 日：QQC 74.45%，三笔美国短期国债分别占 8.35%、8.03% 和 7.03%，现金及等价物合计 25.58%。
 
-## Role in a Portfolio
+### 期权操作
 
-- He presented QQCI as an option for investors looking for a basic Nasdaq-100 covered call ETF, comparable to QQCC in Canada. — *"Invesco Joins the Covered Call ETF Party! EQLI QQCI RSPA QQA | U.S. & Canadian Stock Market Listings"* [00:09:40]
-- He considered QQCI the main competition to the unleveraged Global X fund QQCC, and also saw it as competing with JEPQ. — *"March 2025 High Yield Income Funds Overview & Stock Market Update | Ep.59 (Canada)"* [00:17:24]; *"April 2025 High Yield Income Funds Overview & Stock Market Update | Ep.60 (Canada)"* [00:15:15]
-- Adrian personally held the leveraged QQCL and said he would choose QQCL. — *"September 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.65 (Canada)"* [00:18:51], [00:19:05]
+- 主持人称其为非常基础的备兑期权策略，并通过 ELN 获得期权敞口。
+- 官网持仓列出 QQQ 的看涨和看跌期权合约，多数权重显示为 0.00%。
+- 视频没有说明覆盖比例、行权价和期限。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- At launch he highlighted the low Canadian management fee, 34 basis points, with a promotional waiver, and estimated the yield at about 10%. — *"Invesco Joins the Covered Call ETF Party! EQLI QQCI RSPA QQA | U.S. & Canadian Stock Market Listings"* [00:01:45], [00:02:01], [00:02:38]
-- He said it made sense for Invesco, the manager of QQQ, to offer a Nasdaq-100 income fund. — *"December 2024 High Yield Income Funds Overview & Stock Market Update | Ep.56 (Canada)"* [00:08:58], [00:09:05]
-- In October 2025 he said QQCI was not bad, although QQCC was outperforming it and he would stick with Global X. — *"October 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.66 (Canada)"* [00:20:28]
+- 主持人多次描述 QQCI 不加杠杆。所查阅的 CI 文件没有说明基金层面的借款。
 
-## History and Changes
+### 再平衡与选股
 
-- In October 2024 he said QQCI had declared what he believed was its first distribution; the fee was promoted as zero until the end of the year and would then become 34 basis points. — *"October 2024 High Yield Income Funds Overview & Stock Market Update | Ep.54 (Canada)"* [00:16:27]
-- From December 2024 through July 2025 he repeatedly reported that QQCC was outperforming QQCI on total return despite QQCI's lower fee. — *"December 2024 High Yield Income Funds Overview & Stock Market Update | Ep.56 (Canada)"* [00:09:18]; *"February 2025 High Yield Income Funds Overview & Stock Market Update | Ep.58 (Canada)"* [00:16:06], [00:16:27]; *"July 2025 High Yield Income Funds Overview & Stock Market Update | Ep.63 (Canada)"* [00:14:15], [00:14:29]
-- In April 2025 he cited about $30 million in assets and a distribution of 17 cents. — *"April 2025 High Yield Income Funds Overview & Stock Market Update | Ep.60 (Canada)"* [00:15:15]
-- In June and September 2026 he said the performance of QQCC and QQCI was very close. In September 2026 he referred to QQCI as the Invesco / CI Nasdaq-100 covered call ETF. — *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:09:19]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:07:07], [00:07:45]
+- 视频没有讨论再平衡方法。
 
-## Risks
+### 派息政策
 
-- Adrian initially said it was too early to judge the strategy. — *"Invesco Joins the Covered Call ETF Party! EQLI QQCI RSPA QQA | U.S. & Canadian Stock Market Listings"* [00:02:45]
-- In April 2026 he said QQCI was lagging QQCL slightly and also lagging QQC, which he considered normal for an unleveraged covered call fund. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:07:23]
-- In August 2026 he added another leveraged Nasdaq-100 fund without covered calls to the comparison and expected that fund to outperform; he said QQCI was a little behind the Global X fund. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:07:46], [00:08:35]
+- 每月派息。
+
+### 费用与管理人
+
+- 推出时主持人强调加拿大管理费较低，为 34 个基点，并有推广期减免。
+- 2024 年 10 月他说推广期零管理费持续到年底，之后变为 34 个基点。CI 的 ETF Facts 显示管理人从成立起至 **2025 年 6 月 30 日**减免管理费；之后的 0.34% 与视频一致。
+- 大多数视频把发行商称为 Invesco。CI 自 2026 年 6 月 1 日起管理该基金，与 2026 年 9 月提到的 Invesco / CI 一致。
+
+## 优点
+
+- 推出时管理费较低，并有推广期减免。
+- 主持人估计收益率约为 10%。
+- 他认为由管理 QQQ 的 Invesco 推出纳斯达克 100 收入基金是合理的。
+- 2025 年 10 月他说 QQCI 不差，尽管 QQCC 表现更好，他会继续选择 Global X。
+- 2026 年 6 月和 9 月，他说 QQCC 和 QQCI 的表现非常接近。
+
+## 缺点 / 风险
+
+- 主持人最初说判断这一策略还为时过早。
+- 2026 年 4 月他说 QQCI 略微落后于 QQCL，也落后于 QQC，他认为这对不加杠杆的备兑期权基金来说是正常的。
+- 2026 年 8 月，他在比较中加入另一只不加备兑期权的杠杆纳斯达克 100 基金，并预计那只基金会跑赢；他说 QQCI 略微落后于 Global X 的基金。
+
+## 视频内容总结
+
+### 历史变动
+
+- 2024 年 10 月，主持人说 QQCI 公布了他认为是首次的派息。
+- 2025 年 4 月，他提到资产约 3,000 万美元，派息 17 美分。
+- 推出视频提到初始加拿大派息为 16.8 美分；2026 年 11 月 27 日的派息为 $0.1922。
+
+### 市场表现
+
+- 从 2024 年 12 月到 2025 年 7 月，主持人多次报告 QQCC 在总回报上跑赢 QQCI，尽管 QQCI 费用更低。
+- 2026 年 6 月和 9 月，两者表现非常接近。
+
+### 与其他基金的比较
+
+- **QQCC**：主持人认为 QQCI 是不加杠杆的 Global X 基金 QQCC 的主要竞争对手，也把它视为基础纳斯达克 100 备兑期权 ETF 的选择，与加拿大的 QQCC 相当。
+- **JEPQ**：他也认为 QQCI 与 JEPQ 竞争。
+- **QQCL**：主持人个人持有带杠杆的 QQCL，并说他会选择 QQCL。
+
+### 主持人与嘉宾观点
+
+- 主持人对 QQCI 的评价较为中性，长期更偏好 Global X 的 QQCC 或带杠杆的 QQCL。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -60,12 +100,7 @@ Official sources, checked December 28, 2026: [CI monthly profile](https://funds.
 | Leverage | No fund-level borrowing is stated in the CI monthly profile (November 30, 2026) or ETF Facts (June 9, 2026). ETF Facts describe an income strategy using derivatives and/or structured products. |
 | Risk rating | Medium (ETF Facts, June 9, 2026) |
 
-### Disagreements between the videos and the official site
-
-- **Fee waiver**: the October 2024 video described the promotional zero management fee as lasting until the end of the year. CI's ETF Facts say the manager waived the management fee from inception until **June 30, 2025**. The subsequent 0.34% fee agrees with the video. — *"October 2024 High Yield Income Funds Overview & Stock Market Update | Ep.54 (Canada)"* [00:16:27]
-- **Manager**: most videos identify Invesco as the provider. CI has managed the fund since June 1, 2026, consistent with the September 2026 reference to Invesco / CI. — *"December 2024 High Yield Income Funds Overview & Stock Market Update | Ep.56 (Canada)"* [00:08:58]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:07:07]
-- **Distribution**: the launch video cited an initial Canadian distribution of 16.8 cents; the November 27, 2026 distribution was $0.1922. — *"Invesco Joins the Covered Call ETF Party! EQLI QQCI RSPA QQA | U.S. & Canadian Stock Market Listings"* [00:02:38]
-- **Consistent points**: neither of the CI documents checked states fund-level borrowing, consistent with the videos describing QQCI as unleveraged. — *"Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"* [00:06:31]
+不加杠杆与 CI 文件一致；费用减免期限、管理人和派息的差异已在正文中说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -89,22 +124,7 @@ Source: [CI monthly profile](https://funds.cifinancial.com/en/documents/static/F
 - **Underlying QQC holdings**: ETF Facts list the top holdings of the underlying ETF as at April 30, 2026: NVIDIA 8.54%, Alphabet 7.59%, Apple 7.02%, Microsoft 5.33%, Amazon.com 5.01%, Broadcom 3.48%, Tesla 3.35%, Meta Platforms 3.18%, Walmart 3.13%, Micron Technology 2.83%. Weights are percentages of the underlying ETF; stock tickers: 官网未列出.
 - **Leverage / borrowing**: No fund-level borrowing is stated in the CI monthly profile (November 30, 2026) or ETF Facts (June 9, 2026). ETF Facts describe an income strategy using derivatives and/or structured products.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Invesco Joins the Covered Call ETF Party! EQLI QQCI RSPA QQA | U.S. & Canadian Stock Market Listings"
-- "February 2025 High Yield Income Funds Overview & Stock Market Update | Ep.58 (Canada)"
-- "April 2025 High Yield Income Funds Overview & Stock Market Update | Ep.60 (Canada)"
-- "December 2024 High Yield Income Funds Overview & Stock Market Update | Ep.56 (Canada)"
-- "Top Income Covered Call ETFs in Canada Monthly Update: April 2026 - Ep.72"
-- "March 2025 High Yield Income Funds Overview & Stock Market Update | Ep.59 (Canada)"
-- "September 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.65 (Canada)"
-- "October 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.66 (Canada)"
-- "October 2024 High Yield Income Funds Overview & Stock Market Update | Ep.54 (Canada)"
-- "July 2025 High Yield Income Funds Overview & Stock Market Update | Ep.63 (Canada)"
-- "Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

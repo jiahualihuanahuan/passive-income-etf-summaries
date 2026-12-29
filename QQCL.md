@@ -1,68 +1,96 @@
 # QQCL - Global X Enhanced Nasdaq-100 Covered Call ETF
 
-**Ticker**: QQCL (TSX)  
-**Provider**: Global X Canada (formerly Horizons ETFs)  
-**Launch**: End of 2023, per the "Four Horsemen" video; （⚠️ 官网显示成立日期为 October 10, 2023，见下方核实） described as "very very new" in a Horizons overview filmed in late 2023  
-**Focus**: Nasdaq-100 index with covered calls and 25% leverage  
+**代码 / Ticker**: QQCL (TSX)  
+**发行商 / Provider**: Global X Canada（原 Horizons ETFs）  
+**成立 / Launch**: 官网成立日期为 2023 年 10 月 10 日；一期视频称其为 2023 年底推出，2023 年底录制的 Horizons 概览称其 "very very new"  
+**定位 / Focus**: 纳斯达克 100 指数，加上备兑看涨期权和 25% 杠杆  
+**类别 / Category**: Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+QQCL 是 Global X Canada 发行的增强型纳斯达克 100 备兑期权 ETF，即 QQCC 的 25% 杠杆版本，通过持有约 125% 的 QQCC 获得纳斯达克 100 备兑期权敞口，每月派息。
 
-- QQCL is "the Nasdaq 100 index with covered calls and 25 percent leverage", the 25%-leveraged version of QQCC (the non-leveraged Nasdaq-100 covered call ETF). — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:01:05], [00:01:32]
-- The leveraged versions simply hold 125% exposure to the non-leveraged ETF; QQCL's holdings showed QQCC at 125. — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:07:23], [00:12:30]
-- Covered calls are written on the Nasdaq-100 index itself (NDX index calls). — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:01:05], [00:03:44]
-- Coverage: up to 50% of the portfolio. Horizons confirmed its new covered call policy allowed up to 50% coverage, typically close to at the money or slightly out of the money. — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:04:40], [00:05:03]. In the Four Horsemen video, QQCL's coverage was "just under 50" and the calls were 2.7% out of the money at that time. — *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:26:53]
-- **Management fee**: 85 basis points; MER is higher because it includes leverage costs (MER shown as 1.88 in the Four Horsemen video). — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:03:22]; *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:21:22]
-- **Currency**: not hedged to the Canadian dollar, so a weaker CAD / stronger USD benefits QQCL. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:06:34]
-- Provider naming: the 2023 overview refers to these as Horizons ETFs; later videos call the provider Global X (Canada). — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* (title); *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* (title)
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- Exposure is the Nasdaq-100, market-cap weighted. Adrian notes the index is about 50% technology (elsewhere "about 55 tech stocks"), with non-tech names such as Costco, Pepsi, AstraZeneca and T-Mobile. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:02:23], [00:02:49], [00:05:44]; *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:25:29]
-- Top names shown included Nvidia, Microsoft, Apple, Amazon, Google, Meta, Tesla, Broadcom and Netflix. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:02:23]
-- Adrian calls it a "pure Nasdaq 100" with no holdings problem. — *"What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:03:23]
+- QQCL 被描述为 "the Nasdaq 100 index with covered calls and 25 percent leverage"，是不加杠杆的纳斯达克 100 备兑期权 ETF QQCC 的 25% 杠杆版本。
+- 杠杆版本只是持有 125% 的不加杠杆 ETF；QQCL 的持仓显示 QQCC 为 125。官网持仓表显示 QQCC 99.93%，杠杆通过借款实现，持仓表未单列借款。
+- 敞口是按市值加权的纳斯达克 100。主持人指出该指数约 50% 是科技股（另一处说 "about 55 tech stocks"），并有 Costco、Pepsi、AstraZeneca 和 T-Mobile 等非科技公司。
+- 展示的主要公司包括 Nvidia、Microsoft、Apple、Amazon、Google、Meta、Tesla、Broadcom 和 Netflix。主持人称它是 "pure Nasdaq 100"，持仓没有问题。
 
-## Role in a Portfolio
+### 期权操作
 
-- Nasdaq-100 income exposure: "a little bit more technology focus a little bit more growth focus", while still a pure index; Adrian calls the Nasdaq 100 his favourite index. — *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:25:29]
-- Named one of the "Four Horsemen" of the channel's covered call ETFs, alongside HYLD, HDIV and HHIS. — *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:20:56]
-- Adrian describes QQCL as one of his favourite and core positions, and lists it among the ETFs he owns. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:06:34]; *"What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* (title)
-- Compared with HHIS, Adrian sees HHIS as a concentrated version of QQCL. — *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:25:58]
+- 备兑看涨期权在纳斯达克 100 指数本身上卖出（NDX 指数期权），由底层 QQCC 卖出。
+- **覆盖比例**：最多为组合的 50%。Horizons 确认其新的备兑期权政策允许最多 50% 的覆盖比例。官网组合指标显示截至 2026 年 11 月 30 日平均覆盖率为 45.42%。
+- **行权价**：通常接近平价或略微价外。官网显示平均价外程度为 3.12%。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- Simplicity: "straight up super simple", the Nasdaq-100 index with covered calls. — *"What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:03:30]
-- Total return close to the index: QQCL 66% vs QQC 65%, "pretty much neck and neck", while the non-leveraged QQCC returned 53%, which Adrian uses to show why the 25% leverage matters. — *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:22:56], [00:23:21]
-- In the "love" video, QQCL was slightly under QQC but had been beating it before April. — *"What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:06:24]
-- Yield typically slightly higher than S&P 500 covered call funds because the Nasdaq-100 is more volatile; Adrian expects about 13.5–15%. — *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:23:44]
-- More diversified than a pure-tech fund such as QQQY: when technology fell sharply in April, QQQY fell harder than QQCL. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:09:55], [00:10:25]
+- 25% 杠杆，约 125% 敞口。
 
-## History and Changes
+### 再平衡与选股
 
-- **Late 2023**: QQCL described as very new; yield had to be calculated by hand because funds under one year old could not display yield. — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:07:23]
-- **Distributions**: started at 25¢/month in 2023 and stayed at 25¢ through 2024. — *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:23:44]
-- **January 2025 announcement**: QQCL raised from 25¢ to 29.5¢/month, an 18% increase. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:06:34]
-- **Later**: one month at 27.5¢, then back to 29.5¢, and later 31.5¢. Adrian says to expect some variation in monthly distributions. — *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:24:13]; *"What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:05:02]
-- In the QQCL vs QQQY video, the latest distribution had gone from 27.5¢ to 29.5¢, with yield about 15.5%. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:02:49]
+- 跟踪纳斯达克 100。视频没有讨论再平衡方法。
 
-## Risks
+### 派息政策
 
-- **Leverage** adds volatility; with 25% leverage, expect more volatility, which Adrian considers acceptable for long-term buy-and-hold investors. — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:08:14]
-- **Covered calls cap upside** on up to 50% of the portfolio. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:07:46]
-- **Fee**: 85 basis points, which Adrian criticizes as 20 basis points more than QQCC (65) "just because it's leveraged". — *"What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:05:16], [00:05:42]
-- **Currency**: unhedged, so a stronger Canadian dollar reduces CAD returns. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:06:34]
-- **Distributions can vary**: they can be adjusted based on the market, volatility and forecasts. — *"Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."* [00:07:27]
-- **Tech-heavy index**: more technology exposure and volatility than the S&P 500. — *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:23:44]
+- 每月派息。主持人说应预期月度派息会有一些变化。
 
-## Sources (Passive Income Investing transcripts)
+### 费用与货币
 
-- "Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."
-- "Global X (Canada) Dividend Increases & Decreases! QQCL USCL ENCL BKCL etc."
-- "QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"
-- "The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"
-- "What I LOVE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"
-- "What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"
+- 管理费 85 个基点；MER 更高，因为包含杠杆成本（一期视频显示 MER 为 1.88）。官网显示管理费 0.85%，MER 1.71%（截至 2026 年 6 月 30 日）。
+- 不对冲至加元，因此加元走弱、美元走强对 QQCL 有利。
+- 发行商名称：2023 年的概览称其为 Horizons ETFs；后来的视频称发行商为 Global X (Canada)。
+
+## 优点
+
+- 简单：主持人称其 "straight up super simple"，就是纳斯达克 100 指数加备兑期权。
+- 总回报接近指数：QQCL 66%，QQC 65%， "pretty much neck and neck"，而不加杠杆的 QQCC 回报为 53%，主持人以此说明 25% 杠杆的重要性。
+- 收益率通常略高于标普 500 备兑期权基金，因为纳斯达克 100 波动更大；主持人预期约 13.5–15%。
+- 比 QQQY 这类纯科技基金更分散：4 月科技股大幅下跌时，QQQY 跌得比 QQCL 更多。
+- 主持人称纳斯达克 100 是他最喜欢的指数。
+
+## 缺点 / 风险
+
+- **杠杆**：杠杆增加波动；主持人认为对于长期买入并持有的投资者来说，这种波动是可以接受的。
+- **上涨受限**：备兑期权限制最多 50% 组合的上涨空间。
+- **费用**：管理费 85 个基点，主持人批评它比 QQCC 的 65 个基点高 20 个基点， "just because it's leveraged"。
+- **汇率**：不对冲，因此加元走强会降低以加元计算的回报。
+- **派息可能变化**：派息可能根据市场、波动率和预测进行调整。
+- **科技权重高**：比标普 500 有更多科技敞口和波动。
+
+## 视频内容总结
+
+### 历史变动
+
+- 2023 年底，QQCL 被描述为非常新；由于成立不到一年的基金无法显示收益率，收益率需要手动计算。
+
+### 派息变化
+
+- 2023 年开始时每月 25 美分，并在整个 2024 年保持 25 美分。
+- 2025 年 1 月宣布，QQCL 从每月 25 美分提高到 29.5 美分，增加 18%。
+- 后来有一个月为 27.5 美分，然后回到 29.5 美分，之后为 31.5 美分。
+- 在 QQCL 与 QQQY 的比较视频中，最新派息从 27.5 美分升至 29.5 美分，收益率约 15.5%。
+
+### 市场表现
+
+- 在一期谈及所持基金优点的视频中，QQCL 略低于 QQC，但在 4 月之前一直跑赢它。
+
+### 与其他基金的比较
+
+- **QQCC**：QQCL 是 QQCC 的杠杆版本。
+- **QQC**：总回报接近。
+- **HHIS**：与 HHIS 相比，主持人把 HHIS 看作 QQCL 的集中版本。
+- **QQQY**：QQCL 更分散。
+
+### 主持人与嘉宾观点
+
+- QQCL 被列为频道备兑期权 ETF 的 "Four Horsemen" 之一，与 HYLD、HDIV 和 HHIS 并列。
+- 主持人把 QQCL 描述为他最喜欢的核心仓位之一，并将其列在他持有的 ETF 中。
+- 他把它定位为纳斯达克 100 收入敞口， "a little bit more technology focus a little bit more growth focus"，同时仍是纯指数。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check (as of 2026-12-28)
 
@@ -78,6 +106,8 @@
 | 资产规模 / AUM | Net Assets $385,963,493（截至 December 24, 2026） | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
 | 杠杆 / Leverage | 轻度杠杆，约 125% 敞口 | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
 | 策略 / Strategy | 通过持有 Global X Nasdaq 100 Covered Call ETF（QQCC）获得 Nasdaq-100 备兑敞口，并用约 125% 的轻度杠杆提高增长潜力和收益。 | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
+
+85 个基点管理费、不对冲、持有 QQCC、覆盖比例最多 50% 和最新派息 31.5 美分与官网一致；成立日期的差异已在标题信息中说明。
 
 ### 持仓 / Holdings (as of 2026-11-30)
 
@@ -107,15 +137,7 @@
 - 杠杆 / Leverage：官网描述约 125% 敞口；持仓表本身显示 QQCC 99.93%，杠杆通过借款实现，持仓表未单列借款。
 - 来源 / Source：[Global X QQCL](https://www.globalx.ca/product/qqcl)，持仓截至 November 30, 2026。
 
-### 与视频说法对比 / Discrepancies
+---
 
-- ⚠️ **成立日期**：文件写“End of 2023”；官网为 **October 10, 2023**。
-- ✅ **管理费 85 个基点**：官网 0.85%；MER 1.71%（截至 June 30, 2026）。文件引用的视频 MER 1.88 已过时。
-- ✅ **不对冲**：官网 Currency Hedging: No。
-- ✅ **持有 QQCC**：官网 QQCC 99.93%。
-- ✅ **覆盖率最多 50%**：官网平均覆盖率 45.42%（截至 November 30, 2026）。
-- ✅ **最新派息 31.5¢**：官网 $0.31500。
-
-Figures are as stated in the videos and may be out of date. Verify with Global X's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

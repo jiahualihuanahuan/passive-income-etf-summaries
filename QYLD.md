@@ -1,68 +1,85 @@
 # QYLD - Global X Nasdaq 100 Covered Call ETF
 
-**Ticker**: QYLD (U.S.-listed, Nasdaq); auto-captions often spell it "QILD"  
-**Provider**: Global X (U.S.); Adrian says Global X's parent is Mirae Asset, which he also says owns Horizons ETFs in Canada  
-**Launch**: described as "started in 2014" in one video and "the end of 2013" in a later one  
-**Focus**: Nasdaq-100 stocks plus a systematic at-the-money index call on the whole portfolio, monthly distributions  
+**代码 / Ticker**: QYLD（美国上市，Nasdaq）；自动字幕常写成 "QILD"  
+**发行商 / Provider**: Global X（美国）；主持人说 Global X 的母公司是 Mirae Asset，他还说该公司也拥有加拿大的 Horizons ETFs  
+**成立 / Launch**: 一期视频称 "started in 2014"，后来的视频称 "the end of 2013"，说法不一致  
+**定位 / Focus**: 纳斯达克 100 股票，加上对整个组合卖出的系统性平价指数看涨期权，每月派息  
+**类别 / Category**: Concentrated diversified (集中型分散) · 🇺🇸  
 
-> 信息整理，不是买卖建议
+> 说明：QYLG 是 Global X 相关的 "covered call and growth" 基金，只对 50% 的组合卖出平价看涨期权。除点名 QYLG 外，下文讨论的是 QYLD。
 
-Note: QYLG is Global X's related "covered call and growth" fund, which writes at-the-money calls on only 50% of the portfolio. Points below are about QYLD unless QYLG is named.
+## 一句话概述
 
-## Overview and Strategy
+QYLD 是 Global X 发行的美国上市纳斯达克 100 备兑期权 ETF，买入纳斯达克 100 成分股，并对 100% 的敞口卖出一个月期的平价指数看涨期权，每月派息。
 
-- QYLD follows a covered call / buy-write strategy: it buys the stocks in the Nasdaq-100 and writes call options on the same index. — *"QYLD ETF: Follows NASDAQ-100 Index: Apple, Google, Amazon, Netflix, Tesla, etc | Covered Call INCOME"* [00:03:29]
-- The calls are written on the **index itself**, not on individual stocks, and are cash-settled. — *"QYLD RYLD XYLD: No BS! Only Facts: Dividend Policy, Taxes, NAV Erosion? Global X Covered Call ETFs"* [00:05:04], [00:12:06]
-- Strategy: a one-month **at-the-money** call on **100%** of the notional value of the equity exposure, repeated every month ("rinse and repeat"). Global X's director of research described it as rules-based and systematic, and confirmed the 100% strategies give up all the upside. — *"QYLD RYLD XYLD Explained - Q&A w/Global X: Covered Call Strategy, Distribution Policy NAV Erosion?"* [00:02:01], [00:04:00], [00:07:02]; *"QYLD RYLD XYLD: No BS! Only Facts: Dividend Policy, Taxes, NAV Erosion? Global X Covered Call ETFs"* [00:06:06], [00:07:00]
-- **Distribution policy**: the monthly distribution is approximately capped at the lower of half the premium received or 1% of NAV; any excess premium is reinvested in the fund. Adrian says Global X told him this policy took effect in August 2020, in the context of XYLD. — *"QYLD RYLD XYLD: No BS! Only Facts: Dividend Policy, Taxes, NAV Erosion? Global X Covered Call ETFs"* [00:16:03], [00:17:04], [00:18:01], [00:19:04]; *"QYLD RYLD XYLD Explained - Q&A w/Global X: Covered Call Strategy, Distribution Policy NAV Erosion?"* [00:12:02], [00:13:03]
-- **Fees (figures differ by video)**: the early review quotes a 0.66% gross expense ratio. A later explainer says the MER for QYLD and its siblings is 0.60. A still later video says QYLD "recently reduced" its fee but it is "still 60 basis points". — *"QYLD ETF: Follows NASDAQ-100 Index: Apple, Google, Amazon, Netflix, Tesla, etc | Covered Call INCOME"* [00:04:00]; *"QYLD RYLD XYLD: No BS! Only Facts: Dividend Policy, Taxes, NAV Erosion? Global X Covered Call ETFs"* [00:11:04]; *"QYLD & XYLD: Time TO GET OUT?"* [00:07:04]
-- **Distributions**: monthly. The early review says they averaged about 20 cents a month, with a 12-month trailing yield of 11.59% and a current distribution yield of 11.75%. A later video says the yield is "always approximately 11 12 13 percent". — *"QYLD ETF: Follows NASDAQ-100 Index: Apple, Google, Amazon, Netflix, Tesla, etc | Covered Call INCOME"* [00:05:06], [00:06:04]; *"QYLD & XYLD: Time TO GET OUT?"* [00:04:04]
-- **Canadian tax**: because it is U.S.-listed, Adrian says a 15% withholding tax applies to distributions in a cash account or TFSA, but not in an RRSP. He said that even after the tax the yield was still over 9%. — *"QYLD ETF: Follows NASDAQ-100 Index: Apple, Google, Amazon, Netflix, Tesla, etc | Covered Call INCOME"* [00:08:06], [00:09:06], [00:10:07]
-- **Distribution character (U.S. tax view, as shown by Adrian)**: mostly return of capital in weaker years such as 2020 and 2022, and zero return of capital in 2021, a strong year. He said the return-of-capital portion is also treated as return of capital for Canadians in a non-registered account, based on his own experience, and added "don't quote me". — *"QYLD RYLD XYLD: No BS! Only Facts: Dividend Policy, Taxes, NAV Erosion? Global X Covered Call ETFs"* [00:23:02], [00:24:01]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- The holdings follow the Nasdaq-100: the 100 largest non-financial companies listed on the Nasdaq. In the early review, technology was about 50% of the fund, and the top 10 included Apple, Microsoft, Amazon, Tesla, Facebook, Google, Nvidia, PayPal and Comcast. — *"QYLD ETF: Follows NASDAQ-100 Index: Apple, Google, Amazon, Netflix, Tesla, etc | Covered Call INCOME"* [00:01:36], [00:04:00], [00:06:04]
-- The holdings list also shows the short index call (NDX). — *"QYLD RYLD XYLD: No BS! Only Facts: Dividend Policy, Taxes, NAV Erosion? Global X Covered Call ETFs"* [00:05:04]
-- Siblings use the same strategy on other indexes: XYLD (S&P 500), RYLD (Russell 2000) and DJIA (Dow 30). — *"QYLD RYLD XYLD: No BS! Only Facts: Dividend Policy, Taxes, NAV Erosion? Global X Covered Call ETFs"* [00:02:05], [00:03:05]
+- QYLD 采用备兑看涨期权 / 买入并卖出期权（buy-write）策略：买入纳斯达克 100 的股票，并在同一指数上卖出看涨期权。
+- 持仓跟踪纳斯达克 100，即在纳斯达克上市的 100 家最大非金融公司。早期评测中，科技股约占基金的 50%，前十大持仓包括 Apple、Microsoft、Amazon、Tesla、Facebook、Google、Nvidia、PayPal 和 Comcast。
+- 持仓列表也显示卖出的指数看涨期权（NDX）。
+- 姊妹基金在其他指数上使用相同策略：XYLD（标普 500）、RYLD（罗素 2000）和 DJIA（道琼斯 30）。
 
-## Role in a Portfolio
+### 期权操作
 
-- Early on, Adrian held QYLD directly in three accounts (his cash account, his RRSP and his wife's RRSP), about $45,000 in total. — *"QYLD ETF: Follows NASDAQ-100 Index: Apple, Google, Amazon, Netflix, Tesla, etc | Covered Call INCOME"* [00:10:07]
-- Later he said he owned QYLD, RYLD and XYLD **indirectly** through Hamilton's HYLD, where "a little under half" was those three funds, and noted that all three are positions inside HYLD. — *"QYLD RYLD XYLD Explained - Q&A w/Global X: Covered Call Strategy, Distribution Policy NAV Erosion?"* [00:31:01]; *"QYLD RYLD XYLD: No BS! Only Facts: Dividend Policy, Taxes, NAV Erosion? Global X Covered Call ETFs"* [00:01:05]
-- In the later critical videos he suggests holders consider swapping QYLD for other Nasdaq-100 covered call funds such as JEPQ, while saying each person must decide. — *"Is QYLD DEAD? Lacklustre Performance Explained vs JEPQ | Should you Sell QYLD?"* [00:09:00], [00:12:00]; *"QYLD & XYLD: Time TO GET OUT?"* [00:00:00]
+- 期权在**指数本身**上卖出，而不是在个股上，并以现金结算。
+- **策略**：对股票敞口名义价值的 **100%** 卖出一个月期的**平价（at-the-money）**看涨期权，每月重复（"rinse and repeat"）。Global X 的研究主管将其描述为基于规则、系统化的策略，并确认 100% 覆盖的策略会放弃全部上涨空间。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- **Early review (positive)**: about an 11% yield from large Nasdaq companies, many of which pay little or no dividend. Adrian said he did not care about the share-price trend because he is a buy-and-hold income investor who does not intend to sell, and that the fund is designed for income, not growth. — *"QYLD ETF: Follows NASDAQ-100 Index: Apple, Google, Amazon, Netflix, Tesla, etc | Covered Call INCOME"* [00:00:32], [00:10:07], [00:11:04], [00:11:42]
-- **Explainer videos**: the systematic approach means no surprises; because part of the premium is always reinvested, Adrian argued the NAV "should grow every single month" from reinvestment and that the fund going to zero is "pretty much impossible" unless the Nasdaq-100 goes to zero. In the year to about early 2023 he showed QYLD at -7.71% total return versus QQQ at about -14.81%, while noting the two figures had different as-of dates. — *"QYLD RYLD XYLD: No BS! Only Facts: Dividend Policy, Taxes, NAV Erosion? Global X Covered Call ETFs"* [00:18:01], [00:20:08], [00:21:08], [00:22:06]; *"QYLD RYLD XYLD Explained - Q&A w/Global X: Covered Call Strategy, Distribution Policy NAV Erosion?"* [00:32:00]
-- Global X said the best environment for these strategies on a total-return basis is a sideways market, and that big moves up or down can cause a lag. — *"QYLD RYLD XYLD Explained - Q&A w/Global X: Covered Call Strategy, Distribution Policy NAV Erosion?"* [00:18:01], [00:20:06]
+- 视频没有提到 QYLD 使用杠杆。
 
-## History and Changes
+### 再平衡与选股
 
-- Launch: "this fund started in 2014" (early review) versus "came out in 2013 at the end of 2013" (later video). The transcripts disagree. — *"QYLD ETF: Follows NASDAQ-100 Index: Apple, Google, Amazon, Netflix, Tesla, etc | Covered Call INCOME"* [00:05:06]; *"QYLD & XYLD: Time TO GET OUT?"* [00:00:00]
-- Distribution policy capped at the lower of half the premium or 1% of NAV, said to have taken effect in August 2020 (stated about XYLD). — *"QYLD RYLD XYLD: No BS! Only Facts: Dividend Policy, Taxes, NAV Erosion? Global X Covered Call ETFs"* [00:19:04]
-- **View changed over time**: the early review was positive and Adrian owned it directly. In *"Is QYLD DEAD?..."* he called the strategy "kind of outdated": one-year total return 15.89% for QYLD versus 24.3% for JEPQ, with both yielding about 11%. He also said JEPQ had passed QYLD in assets (JEPQ over $8B, QYLD about $7.7B). — *"QYLD ETF: Follows NASDAQ-100 Index: Apple, Google, Amazon, Netflix, Tesla, etc | Covered Call INCOME"* [00:10:07]; *"Is QYLD DEAD? Lacklustre Performance Explained vs JEPQ | Should you Sell QYLD?"* [00:00:00], [00:03:02], [00:04:02], [00:05:02]
-- In *"QYLD & XYLD: Time TO GET OUT?"* he called the strategy "completely outdated" and "obsolete". He cited a 10-year average annual return of 8% for QYLD versus 18.72% for QQQ, and said active covered call strategies had outperformed rules-based ones. — *"QYLD & XYLD: Time TO GET OUT?"* [00:00:00], [00:10:03], [00:11:01], [00:12:06]
-- Even in the critical video he said "I'm not going to say QYLD is a bad fund", only that its fixed design is outdated. — *"Is QYLD DEAD? Lacklustre Performance Explained vs JEPQ | Should you Sell QYLD?"* [00:12:00]
+- 跟踪纳斯达克 100。视频没有讨论再平衡。
 
-## Risks
+### 派息政策
 
-- **Upside fully capped**: an at-the-money call on 100% of the portfolio gives up all index upside for the month, which causes drag when the Nasdaq-100 rallies. — *"QYLD RYLD XYLD: No BS! Only Facts: Dividend Policy, Taxes, NAV Erosion? Global X Covered Call ETFs"* [00:06:06], [00:10:03]; *"Is QYLD DEAD? Lacklustre Performance Explained vs JEPQ | Should you Sell QYLD?"* [00:04:02]
-- **Total return lagging**: later videos show QYLD trailing JEPQ, QQQI and the Nasdaq-100 over one year and over 10 years. — *"Is QYLD DEAD? Lacklustre Performance Explained vs JEPQ | Should you Sell QYLD?"* [00:03:02]; *"QYLD & XYLD: Time TO GET OUT?"* [00:09:05], [00:10:03]
-- **NAV recovery after declines**: because the call is rewritten at the new, lower index level each month, recovering after a drop is harder; Global X called this a valid concern. — *"QYLD RYLD XYLD Explained - Q&A w/Global X: Covered Call Strategy, Distribution Policy NAV Erosion?"* [00:19:01], [00:21:00]
-- **Variable distributions**: payouts depend on option premiums and volatility, within the cap. — *"QYLD RYLD XYLD: No BS! Only Facts: Dividend Policy, Taxes, NAV Erosion? Global X Covered Call ETFs"* [00:15:00], [00:17:04]
-- **Withholding tax** for Canadians outside an RRSP. — *"QYLD ETF: Follows NASDAQ-100 Index: Apple, Google, Amazon, Netflix, Tesla, etc | Covered Call INCOME"* [00:09:06]
-- **Tech concentration** through the Nasdaq-100. — *"QYLD ETF: Follows NASDAQ-100 Index: Apple, Google, Amazon, Netflix, Tesla, etc | Covered Call INCOME"* [00:01:43]
+- 每月派息。
+- 月度派息大约以所获期权费的一半和净值的 1% 中较低者为上限；多余的期权费再投资于基金。主持人说 Global X 告诉他，这一政策在 2020 年 8 月生效，当时讨论的是 XYLD。
+- 早期评测称月度派息平均约 20 美分，12 个月过去收益率为 11.59%，当前分配收益率为 11.75%。后来的视频说收益率 "always approximately 11 12 13 percent"。
+- **派息性质（主持人展示的美国税务角度）**：在 2020 年和 2022 年等较弱的年份，大部分为资本返还；在 2021 年这个强劲年份，资本返还为零。他说根据自己的经验，资本返还部分对非注册账户中的加拿大人也按资本返还处理，并补充 "don't quote me"。
 
-## Sources (Passive Income Investing transcripts)
+### 费用
 
-- "QYLD ETF: Follows NASDAQ-100 Index: Apple, Google, Amazon, Netflix, Tesla, etc | Covered Call INCOME"
-- "QYLD RYLD XYLD: No BS! Only Facts: Dividend Policy, Taxes, NAV Erosion? Global X Covered Call ETFs"
-- "QYLD RYLD XYLD Explained - Q&A w/Global X: Covered Call Strategy, Distribution Policy NAV Erosion?"
-- "Is QYLD DEAD? Lacklustre Performance Explained vs JEPQ | Should you Sell QYLD?"
-- "QYLD & XYLD: Time TO GET OUT?"
+- 费用数字因视频而异：早期评测引用 0.66% 的总费用率。后来的讲解视频说 QYLD 及其姊妹基金的 MER 为 0.60。更晚的视频说 QYLD "recently reduced" 费用，但 "still 60 basis points"。
 
-Figures are as stated in the videos and may be out of date. Verify with Global X's official fund documents.
+## 优点
 
-信息整理，不是买卖建议
+- **早期评测（正面）**：从许多几乎不派息的大型纳斯达克公司获得约 11% 的收益率。主持人说他不在意股价走势，因为他是买入并持有的收入投资者，不打算卖出，而且基金是为收入而不是增长设计的。
+- **讲解视频**：系统化的方法意味着没有意外；由于部分期权费总是再投资，主持人认为净值 "should grow every single month"，并且除非纳斯达克 100 归零，基金归零 "pretty much impossible"。
+- 在截至约 2023 年初的一年中，他展示 QYLD 的总回报为 -7.71%，QQQ 约为 -14.81%，同时指出两个数字的截止日期不同。
+- Global X 表示，从总回报看，这类策略最好的环境是横盘市场，大幅上涨或下跌都可能导致落后。
+
+## 缺点 / 风险
+
+- **上涨完全受限**：对 100% 组合卖出平价看涨期权，会放弃当月指数的全部上涨空间，在纳斯达克 100 反弹时造成拖累。
+- **总回报落后**：后来的视频显示，QYLD 在一年和十年期都落后于 JEPQ、QQQI 和纳斯达克 100。
+- **下跌后净值恢复**：由于每月在新的、较低的指数水平上重新卖出期权，下跌后恢复更难；Global X 称这是合理的担忧。
+- **派息浮动**：派息取决于期权费和波动率，并受上限约束。
+- **预扣税**：由于是美国上市基金，主持人说在现金账户或 TFSA 中，派息会被预扣 15%，RRSP 中则不会。他说即使扣税后收益率仍超过 9%。
+- **科技集中**：通过纳斯达克 100 集中于科技股。
+
+## 视频内容总结
+
+### 历史变动
+
+- 成立时间：早期评测称 "this fund started in 2014"，后来的视频称 "came out in 2013 at the end of 2013"。
+- 派息政策以上限约束，据说于 2020 年 8 月生效（针对 XYLD 的说法）。
+
+### 主持人观点的变化
+
+- 早期评测是正面的，主持人直接持有 QYLD：他在三个账户（自己的现金账户、自己的 RRSP 和妻子的 RRSP）中直接持有，合计约 $45,000。
+- 后来他说他通过 Hamilton 的 HYLD **间接**持有 QYLD、RYLD 和 XYLD，其中 "a little under half" 是这三只基金，并指出三只都是 HYLD 的持仓。
+- 在后来的批评性视频中，他称这一策略 "kind of outdated"：一年期总回报 QYLD 为 15.89%，JEPQ 为 24.3%，两者收益率都约为 11%。他还说 JEPQ 的资产已超过 QYLD（JEPQ 超过 80 亿美元，QYLD 约 77 亿美元）。
+- 在另一期批评性视频中，他称这一策略 "completely outdated" 和 "obsolete"。他引用 QYLD 十年平均年回报 8%，QQQ 为 18.72%，并说主动备兑期权策略跑赢了基于规则的策略。
+- 即使在批评性视频中，他也说 "I'm not going to say QYLD is a bad fund"，只是认为其固定设计已经过时。
+- 在后来的批评性视频中，他建议持有人考虑把 QYLD 换成 JEPQ 等其他纳斯达克 100 备兑期权基金，同时说每个人必须自己决定。
+
+部分内容来自赞助视频或发行人访谈
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

@@ -1,78 +1,96 @@
 # QQQI - NEOS Nasdaq-100 Covered Call ETF
 
-**Ticker**: QQQI (U.S.-listed); auto-captions often render NEOS as "Nios"  
-**Provider**: NEOS  
-**Launch**: early January 2024 (a NEOS co-founder placed inception in "early January"; Adrian said early in 2024 that the fund had come out at the beginning of that year)  
-**Focus**: Nasdaq-100 exposure with a rules-based monthly index covered call overlay  
+**代码 / Ticker**: QQQI（美国上市）；自动字幕常把 NEOS 写成 "Nios"  
+**发行商 / Provider**: NEOS  
+**成立 / Launch**: 2024 年 1 月初（NEOS 联合创始人把成立时间说成 "early January"；主持人在 2024 年初说基金在当年年初推出）  
+**定位 / Focus**: 纳斯达克 100 敞口，加上基于规则的月度指数备兑看涨期权  
+**类别 / Category**: Concentrated diversified (集中型分散) · 🇺🇸  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship**: the hypothetical Canadian-resident video was sponsored by Global X Canada, and Adrian also said in it that TappAlpha was sponsoring his U.S. series. — *"My Income Portfolio & Investing Strategy...If I was STILL a Canadian Resident"* [00:07:12], [00:12:29]
+QQQI 是 NEOS 发行的美国上市纳斯达克 100 备兑期权 ETF，把 NEOS 标普 500 基金 SPYI 的策略用于纳斯达克 100，按规则每月在指数期权上卖出价外看涨期权，每月派息。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- QQQI applies the same strategy as NEOS's S&P 500 fund SPYI to the Nasdaq-100. — *"The GREAT 11: High Income ETFs to BUY & HOLD Forever (CORE Positions) U.S. Market"* [00:04:49]; *"The GREAT NASDAQ Covered Call ETFs to BUY & HOLD Forever (CORE Positions) OUTPERFORM the S&P 500!"* [00:07:07]
-- NEOS writes calls using a rules-based strategy that looks at volatility and the rate of change of volatility to decide how far out of the money to write and how much of the portfolio to cover. NEOS said it does not always overlay close to 100%, leaving part of the portfolio able to participate in rising markets. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:03:54], [00:07:11]
-- It uses **index options**, rolled monthly. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:09:52]
-- **Distributions**: monthly, with a yield of approximately 14%. NEOS and Adrian noted that the monthly dollar amount varies with NAV and volatility, while the distribution rate stays around that level. A later video put the yield at about 14–14.5%. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:06:04], [00:14:22], [00:14:52]; *"The GREAT NASDAQ Covered Call ETFs to BUY & HOLD Forever (CORE Positions) OUTPERFORM the S&P 500!"* [00:07:07]
-- **Fees**: 68 basis points, the same as several other NEOS funds. Adrian described this as higher than the fees of lower-yielding alternatives such as Goldman Sachs' funds, but lower than Defiance's target-income funds. In one transcript the fee appears as "68%", which other videos clarify as 68 basis points. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:08:14]; *"The GREAT 11: High Income ETFs to BUY & HOLD Forever (CORE Positions) U.S. Market"* [00:04:49], [00:05:20]; *"The GREAT NASDAQ Covered Call ETFs to BUY & HOLD Forever (CORE Positions) OUTPERFORM the S&P 500!"* [00:07:07]
-- **U.S. tax**: NEOS said its index options fall under IRS Section 1256, giving 60% long-term and 40% short-term capital gains, and that it harvests losses during the year. NEOS contrasted this with JEPQ's equity-linked notes, which it said are taxed as ordinary income. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:09:52]
-- **Return of capital**: NEOS said it does not aim to return principal; classifying part of a distribution as return of capital defers U.S. tax and lowers cost basis. Monthly supplemental tax notices are estimates, often showing more return of capital than the final year-end figure. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:11:22], [00:11:52], [00:13:43], [00:13:56]
+### 策略与持仓
 
-## Key Holdings or Composition
+- QQQI 把 NEOS 标普 500 基金 SPYI 的相同策略用于纳斯达克 100。
+- QQQI 跟踪纳斯达克 100，与 QQQ 和 QQQM 跟踪的指数相同。NEOS 将其总回报和上涨捕获率与 QQQ 以及竞争对手 JEPQ 和 QYLD 比较。
+- 主持人把它作为对主要股票指数的分散敞口，提供稳定的月度派息。
 
-- QQQI follows the Nasdaq-100, the same index tracked by QQQ and QQQM. NEOS compared its total return and upside capture against QQQ, and against competitors JEPQ and QYLD. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:06:38], [00:08:48], [00:09:22]
-- Adrian cited it as diversified exposure to a major equity index, providing consistent monthly distributions. — *"The GREAT 11: High Income ETFs to BUY & HOLD Forever (CORE Positions) U.S. Market"* [00:04:49]
-- **Related NEOS funds**: NUSI, later renamed QQQH, adds a put spread to similar Nasdaq-100 exposure and had a lower yield (about 8–9% when QQQI was around 14%). SPYI is the S&P 500 counterpart. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:06:04], [00:14:52]; *"Downside Protection & Consistent INCOME During Volatility! NEOS ETFs SPYI QQQI QQQH SPYH"* [00:12:52]
-- **Leveraged counterpart**: XQQI is a separate leveraged version of QQQI; Adrian said NEOS was targeting about 50% leverage. — *"Best Covered Call ETFs EVER? 15-24% Yield S&P 500 & NASDAQ | NEOS vs TappAlpha"* [00:03:14], [00:05:29]
+### 期权操作
 
-## Role in a Portfolio
+- NEOS 使用基于规则的策略卖出看涨期权，根据波动率和波动率的变化速度，决定卖出多远的价外期权以及覆盖多少组合。
+- **覆盖比例**：NEOS 表示并不总是覆盖接近 100%，而是让部分组合能够参与市场上涨。
+- **期权标的和期限**：使用**指数期权**，每月展期。
+- 具体的价外程度没有给出数字。
 
-- NEOS described QQQI as suitable for investors who want Nasdaq-100 exposure and income and are still willing to take substantial equity risk. Adrian and NEOS placed it between the plain index (QQQ/QQQM) and the lower-risk hedged fund. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:06:38], [00:07:11], [00:07:44]
-- Adrian included QQQI among diversified index-based income ETFs that could serve as core positions, and said that among NEOS products he would choose QQQI over the hedged QQQH because QQQI had a much higher total return. — *"The GREAT 11: High Income ETFs to BUY & HOLD Forever (CORE Positions) U.S. Market"* [00:08:40]; *"The GREAT NASDAQ Covered Call ETFs to BUY & HOLD Forever (CORE Positions) OUTPERFORM the S&P 500!"* [00:07:42]
-- Imagining himself as an American investor, Adrian said he would probably use QQQI for the 30% of his portfolio that he held in Nasdaq-100 exposure through QQCL. One reason was that a classic covered call fund could balance a 0DTE fund elsewhere in the portfolio; QDTE was his second choice. — *"My Stock Portfolio...IF I was AMERICAN! | Canada ETFs vs U.S. ETFs"* [00:05:58], [00:06:28], [00:07:28], [00:07:58]
-- Imagining himself as a Canadian resident with an RRSP still using U.S.-listed funds, he named QDTE, TDAQ and QQQI as among the best Nasdaq-100 income funds for total return. — *"My Income Portfolio & Investing Strategy...If I was STILL a Canadian Resident"* [00:10:41]
+### 杠杆
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- QQQI 本身的杠杆：视频没有提到。另有独立的杠杆版本 XQQI。
 
-- **High, relatively consistent income**: Adrian said the combination of a high yield, good returns and consistent distributions made it popular with his audience, especially people living off the income. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:14:22]
-- **Upside participation**: because coverage varies, part of the portfolio retains upside. In the first year, Adrian observed that QQQI was close to QQQ's performance, ahead of some competitors and on par with JEPQ. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:07:11], [00:12:52]
-- **Comparison with competitors**: in one early comparison QQQI had the best total return among Goldman Sachs', NEOS's and Defiance's Nasdaq funds shown. In another, Adrian said QQQI had even outperformed QQQ over one year, unlike QYLD, and also had a higher yield than QYLD, at 14%. — *"The GREAT 11: High Income ETFs to BUY & HOLD Forever (CORE Positions) U.S. Market"* [00:07:34], [00:08:10]; *"QYLD & XYLD: Time TO GET OUT?"* [00:11:10], [00:12:11]
-- In a later Nasdaq comparison, Adrian named QQQI and Goldman Sachs' fund as his top choices among classic covered call strategies. — *"The GREAT NASDAQ Covered Call ETFs to BUY & HOLD Forever (CORE Positions) OUTPERFORM the S&P 500!"* [00:11:01]
-- **Tax efficiency for U.S. investors**, as described by NEOS. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:09:52], [00:10:22]
+### 再平衡与选股
 
-## History and Changes
+- 跟踪纳斯达克 100。视频没有讨论再平衡。
 
-- Launched in early January, according to NEOS; Adrian's earlier summary of 2024 described QQQI as coming out at the beginning of the year. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:09:22]; *"The GREAT 11: High Income ETFs to BUY & HOLD Forever (CORE Positions) U.S. Market"* [00:04:49]
-- **Assets**: approaching $1 billion before its first anniversary; 4.6 billion in a later Nasdaq comparison; 7.5 billion in the QDTE RRSP video. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:12:52]; *"The GREAT NASDAQ Covered Call ETFs to BUY & HOLD Forever (CORE Positions) OUTPERFORM the S&P 500!"* [00:07:07]; *"QDTE: Still Good for RRSP? Roundhill Nasdaq-100 Covered Call ETF"* [00:06:16]
-- In late 2024 NEOS took over NUSI, the Nasdaq-100 fund that offers additional hedging; it was later renamed QQQH. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:00:31], [00:01:08]; *"Downside Protection & Consistent INCOME During Volatility! NEOS ETFs SPYI QQQI QQQH SPYH"* [00:12:52]
-- NEOS first discussed filing for a separate "boosted" leveraged series; a later video described XQQI as recently launched. — *"NEOS Launching Leveraged SPYI QQQI BTCI ETFs | 12% Yield Gold ETF IAUI + NIHI ETF (International)"* [00:19:23]; *"Best Covered Call ETFs EVER? 15-24% Yield S&P 500 & NASDAQ | NEOS vs TappAlpha"* [00:03:14]
-- **Weaker recent comparison**: in the September 2026 monthly update, Adrian said QQQI was in last place in that Nasdaq comparison and that he was not sure why. He advised taking the comparison with a grain of salt. In the same segment he first said the leveraged XQQI had not been doing so well, then said it was doing pretty good. — *"Top High Yield Covered Call Income ETFs U.S.🇺🇸 | Monthly Update: September 2026 - Ep.77"* [00:07:10], [00:09:18], [00:09:53], [00:10:23]
+### 派息政策
 
-## Risks
+- 每月派息，收益率约 14%。NEOS 和主持人指出，每月派息的美元金额随净值和波动率变化，而派息率保持在这一水平附近。后来的视频把收益率说成约 14–14.5%。
 
-- **No dedicated hedge**: NEOS said QQQI's only downside buffer is the premium received from selling calls; unlike NUSI/QQQH, it does not buy downside protection. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:06:04]
-- **Capped upside**: in strong up months, call writing eventually caps gains. Adrian showed QQQI falling slightly behind QQQ during big upswings and described this as normal covered call behavior. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:07:11]; *"My Stock Portfolio...IF I was AMERICAN! | Canada ETFs vs U.S. ETFs"* [00:07:28]
-- **Variable payouts**: monthly distributions vary with NAV and volatility. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:14:22]
-- **Tax-classification uncertainty**: the return-of-capital portion is finalized only at year end. — *"NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"* [00:13:52]
-- **Relative underperformance**: earlier favorable comparisons did not persist in every later period, as shown by the September 2026 update. — *"QYLD & XYLD: Time TO GET OUT?"* [00:11:10]; *"Top High Yield Covered Call Income ETFs U.S.🇺🇸 | Monthly Update: September 2026 - Ep.77"* [00:09:18]
-- **Unclear transcript figures**: discussing a decline starting February 2025, the transcript records Adrian reading one fund as down 19.57% and "QQQI" as down 21.35%, while he and NEOS went on to say the covered call funds were cushioning volatility. The wording does not resolve this apparent inconsistency. — *"Downside Protection & Consistent INCOME During Volatility! NEOS ETFs SPYI QQQI QQQH SPYH"* [00:10:15], [00:10:23], [00:10:40]
-- **Leverage in the separate boosted fund**: XQQI adds leverage; NEOS described its boosted series as intended for investors taking additional longer-term risk. — *"NEOS Launching Leveraged SPYI QQQI BTCI ETFs | 12% Yield Gold ETF IAUI + NIHI ETF (International)"* [00:19:57], [00:20:28]; *"Best Covered Call ETFs EVER? 15-24% Yield S&P 500 & NASDAQ | NEOS vs TappAlpha"* [00:03:14]
+### 费用与税务
 
-## Sources (Passive Income Investing transcripts)
+- 费用 68 个基点，与其他几只 NEOS 基金相同。主持人认为这高于 Goldman Sachs 等收益率较低的替代品，但低于 Defiance 的目标收入基金。一期字幕中费用显示为 "68%"，其他视频说明是 68 个基点。
+- **美国税务**：NEOS 表示其指数期权适用美国国税局第 1256 条，60% 按长期资本利得、40% 按短期资本利得征税，并且它在年内进行亏损收割。NEOS 将其与 JEPQ 的股票挂钩票据对比，称后者按普通收入征税。
+- **资本返还**：NEOS 表示并不以返还本金为目标；把部分派息归类为资本返还可以递延美国税并降低成本基础。每月的补充税务通知是估计值，通常显示的资本返还多于年末最终数字。
 
-- "My Income Portfolio & Investing Strategy...If I was STILL a Canadian Resident" — sponsored by Global X Canada [00:07:12]; Adrian also disclosed that TappAlpha sponsored his U.S. series [00:12:29]
-- "The GREAT 11: High Income ETFs to BUY & HOLD Forever (CORE Positions) U.S. Market"
-- "The GREAT NASDAQ Covered Call ETFs to BUY & HOLD Forever (CORE Positions) OUTPERFORM the S&P 500!"
-- "NASDAQ-100 High Yield Income ETFs: NUSI (8%+ Yield) vs QQQI (14%+ Yield) | NEOS ETFs"
-- "Downside Protection & Consistent INCOME During Volatility! NEOS ETFs SPYI QQQI QQQH SPYH"
-- "Best Covered Call ETFs EVER? 15-24% Yield S&P 500 & NASDAQ | NEOS vs TappAlpha"
-- "My Stock Portfolio...IF I was AMERICAN! | Canada ETFs vs U.S. ETFs"
-- "QYLD & XYLD: Time TO GET OUT?"
-- "QDTE: Still Good for RRSP? Roundhill Nasdaq-100 Covered Call ETF"
-- "NEOS Launching Leveraged SPYI QQQI BTCI ETFs | 12% Yield Gold ETF IAUI + NIHI ETF (International)"
-- "Top High Yield Covered Call Income ETFs U.S.🇺🇸 | Monthly Update: September 2026 - Ep.77"
+## 优点
 
-Figures are as stated in the videos and may be out of date. Verify with NEOS's official fund documents.
+- **较高且相对稳定的收入**：主持人说高收益率、良好回报和稳定派息的结合使它在观众中很受欢迎，尤其是靠收入生活的人。
+- **参与上涨**：由于覆盖比例会变化，部分组合保留上涨空间。第一年，主持人观察到 QQQI 的表现接近 QQQ，领先一些竞争对手，与 JEPQ 相当。
+- **与竞争对手比较**：在一次早期比较中，QQQI 在展示的 Goldman Sachs、NEOS 和 Defiance 纳斯达克基金中总回报最好。另一次，主持人说 QQQI 一年期甚至跑赢了 QQQ，这与 QYLD 不同，而且收益率也高于 QYLD，为 14%。
+- 在后来的纳斯达克比较中，主持人把 QQQI 和 Goldman Sachs 的基金列为经典备兑期权策略中的首选。
+- NEOS 描述的对美国投资者的税务效率。
 
-信息整理，不是买卖建议
+## 缺点 / 风险
+
+- **没有专门的对冲**：NEOS 表示 QQQI 唯一的下跌缓冲是卖出期权获得的期权费；与 NUSI/QQQH 不同，它不购买下跌保护。
+- **上涨受限**：在强劲上涨的月份，卖出期权最终会限制收益。主持人展示 QQQI 在大幅上涨期间略微落后于 QQQ，并认为这是备兑期权的正常表现。
+- **派息浮动**：月度派息随净值和波动率变化。
+- **税务分类不确定**：资本返还部分要到年末才最终确定。
+- **相对落后**：早期有利的比较并没有在之后每个时期持续，2026 年 9 月的更新就是例子。
+- **字幕数字不清楚**：讨论 2025 年 2 月开始的下跌时，字幕记录主持人读出一只基金下跌 19.57%， "QQQI" 下跌 21.35%，而他和 NEOS 接着说备兑期权基金在缓冲波动。措辞无法解决这一表面上的不一致。
+- **独立增强基金的杠杆**：XQQI 增加了杠杆；NEOS 表示其增强系列面向承担更多长期风险的投资者。
+
+## 视频内容总结
+
+### 历史变动
+
+- 据 NEOS 称于 1 月初推出；主持人早先对 2024 年的总结称 QQQI 在年初推出。
+- **资产**：第一个周年之前接近 10 亿美元；后来的纳斯达克比较中为 46 亿；QDTE 的 RRSP 视频中为 75 亿。
+- 2024 年底，NEOS 接管了提供额外对冲的纳斯达克 100 基金 NUSI；后来更名为 QQQH。
+- NEOS 最初讨论为独立的 "boosted" 杠杆系列提交申请；后来的视频称 XQQI 最近推出。
+
+### 市场表现
+
+- 2026 年 9 月的月度更新中，主持人说 QQQI 在那次纳斯达克比较中排名最后，他不确定原因，并建议对这次比较持保留态度。同一段中，他先说杠杆版 XQQI 表现不太好，后来又说表现相当不错。
+
+### 与其他基金的比较
+
+- **NUSI / QQQH**：在类似的纳斯达克 100 敞口上增加看跌期权价差，收益率较低（QQQI 约 14% 时约为 8–9%）。
+- **SPYI**：标普 500 的对应产品。
+- **XQQI**：独立的 QQQI 杠杆版本；主持人说 NEOS 的目标杠杆约为 50%。
+- **JEPQ、QYLD、QQQ**：见上文表现比较。
+
+### 主持人与嘉宾观点
+
+- NEOS 把 QQQI 描述为适合希望获得纳斯达克 100 敞口和收入、同时仍愿意承担较大股票风险的投资者。主持人和 NEOS 把它定位在普通指数（QQQ/QQQM）和风险较低的对冲基金之间。
+- 主持人把 QQQI 列入可作为核心仓位的分散指数型收入 ETF，并说在 NEOS 产品中他会选择 QQQI 而不是对冲的 QQQH，因为 QQQI 的总回报高得多。
+- 假设自己是美国投资者，主持人说他可能会用 QQQI 替代通过 QQCL 持有的 30% 纳斯达克 100 敞口。原因之一是经典备兑期权基金可以平衡组合中其他地方的当日到期期权基金；QDTE 是他的第二选择。
+- 假设自己是仍在 RRSP 中使用美国上市基金的加拿大居民，他把 QDTE、TDAQ 和 QQQI 列为总回报最好的纳斯达克 100 收入基金之一。
+
+部分内容来自赞助视频或发行人访谈
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

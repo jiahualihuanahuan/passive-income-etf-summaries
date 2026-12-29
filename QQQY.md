@@ -1,68 +1,178 @@
 # QQQY - Two Different Funds Share This Ticker: Evolve (Canada) and Defiance (U.S.)
 
+**代码 / Ticker**: QQQY  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦🇺🇸  
+
 > 信息整理，不是买卖建议
 
-**Two funds, one ticker.** The Passive Income Investing videos discuss two unrelated ETFs that both trade as QQQY. Adrian himself warns viewers not to confuse them. — *"Competitive Sector Covered Call ETFs | Evolve ETFs BANK CALL BASE LIFE QQQY High Yield 10%+"* [00:09:24]
+**两只基金，同一个代码。** 视频讨论了两只互不相关、都叫 QQQY 的 ETF。主持人自己也提醒观众不要混淆。
 
-| | **Evolve QQQY (Canada)** | **Defiance QQQY (U.S.)** |
+| | **Evolve QQQY（加拿大）** | **Defiance QQQY（美国）** |
 |---|---|---|
-| Name in the videos | Evolve NASDAQ Technology Enhanced Yield Index Fund | NASDAQ 100 Enhanced Option Income ETF |
-| Listing | Canadian market, CAD | U.S. market, USD |
-| What it holds | The technology stocks of the Nasdaq-100 | Cash and treasuries, plus daily Nasdaq-100 index put options |
-| Options | Covered calls on the individual stocks, on up to 50% of the portfolio | Sells daily in-the-money puts (0DTE), cash-settled |
-| Leverage | None | None (the put is collateralized by cash and treasuries) |
-| Fee stated in videos | 0.50% management fee | 0.99% expense ratio |
-| Yield stated in videos | About 17.65% in the QQCL comparison; almost 13% near launch | Estimated about 60% at launch |
+| 视频中的名称 | Evolve NASDAQ Technology Enhanced Yield Index Fund | NASDAQ 100 Enhanced Option Income ETF |
+| 上市 | 加拿大市场，加元 | 美国市场，美元 |
+| 持有内容 | 纳斯达克 100 中的科技股 | 现金和国债，加上每日纳斯达克 100 指数看跌期权 |
+| 期权 | 在个股上卖出备兑看涨期权，最多覆盖组合的 50% | 卖出每日价内看跌期权（0DTE），现金结算 |
+| 杠杆 | 无 | 无（看跌期权由现金和国债作为抵押） |
+| 视频中的费用 | 管理费 0.50% | 费用率 0.99% |
+| 视频中的收益率 | QQCL 比较中约 17.65%；接近推出时几乎 13% | 推出时估计约 60% |
 
 ---
 
-# Part 1: Evolve QQQY (Canadian-listed)
+# 第一部分：Evolve QQQY（加拿大上市）
 
-## Overview and Strategy
+**代码 / Ticker**: QQQY 🇨🇦  
+**发行商 / Provider**: Evolve ETFs  
 
-- Adrian introduces it as "QQQY from Evolve ETFs, the Evolve NASDAQ Technology Enhanced Yield Index Fund". — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:00:10], [00:00:21]
-- It is a pure technology ETF: it holds only the companies in the Nasdaq-100 that are classified as technology, and it is market-cap weighted like the index. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:04:26], [00:04:48], [00:04:52], [00:06:00]
-- Covered calls are written on up to 50% of the portfolio, so about half the portfolio has no calls and keeps full upside. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:07:50], [00:08:02]
-- The calls are written on the individual stocks, not on the index, which Adrian says typically earns higher premiums than index calls. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:08:16], [00:08:28], [00:14:41]
-- **No leverage.** — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:08:34], [00:14:41]; *"Competitive Sector Covered Call ETFs | Evolve ETFs BANK CALL BASE LIFE QQQY High Yield 10%+"* [00:09:47]
-- **Currency**: QQQY is hedged to the Canadian dollar, while QQCL is not. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:06:41], [00:06:54], [00:12:26]
-- **Fees**: management fee of 50 basis points. Adrian also read an MER of 72 (as 0.72%) for 2023 and said he did not know if it was still the same. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:06:32], [00:07:27]; *"Competitive Sector Covered Call ETFs | Evolve ETFs BANK CALL BASE LIFE QQQY High Yield 10%+"* [00:11:13]
-  - In the Evolve Q&A, Adrian read "50 basis points" and then, a few lines later, the caption says "QQQY is at 45". The videos do not clarify this, so the fee should be checked against Evolve's documents. — *"Evolve ETFs Q&A | BANK UTES QQQY BOND Covered Call ETFs"* [00:45:29], [00:45:55]
-- **Call program (Evolve's description)**: although calls are written on 50% of the portfolio, Evolve takes a more active approach, writing about 2% to 5% out of the money and picking strikes to balance the distribution target with upside participation; the calls are monthly, not weekly. — *"BIGY Dividend SAFE? | Full Q&A Evolve ETFs: BANK UTES QQQY LIFE ETFs Discussed"* [00:40:36], [00:40:46], [00:40:58]
+## 一句话概述
 
-## Key Holdings or Composition
+Evolve QQQY 是加拿大上市的纯科技备兑期权 ETF，只持有纳斯达克 100 中被归类为科技的公司，按市值加权，在个股上对最多 50% 的组合卖出备兑看涨期权，不加杠杆，对冲至加元。
 
-- Only the technology names in the Nasdaq-100, for example Broadcom, Microsoft and NVIDIA. Amazon and Tesla are not included because they are classified as consumer stocks, and Costco and Pepsi are not included either. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:05:22], [00:05:31], [00:05:36]
-- The underlying index is named in the video as the "NASDAQ 100 sector adjusted market cap weighted" index. — *"Competitive Sector Covered Call ETFs | Evolve ETFs BANK CALL BASE LIFE QQQY High Yield 10%+"* [00:10:18]
-- **Number of holdings differs between videos**: 38 companies shortly after launch — *"Competitive Sector Covered Call ETFs | Evolve ETFs BANK CALL BASE LIFE QQQY High Yield 10%+"* [00:10:06]; 43 companies — *"Evolve ETFs Q&A | BANK UTES QQQY BOND Covered Call ETFs"* [00:38:52]; 45 companies — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:05:09]; "about 45 names" — *"BIGY Dividend SAFE? | Full Q&A Evolve ETFs: BANK UTES QQQY LIFE ETFs Discussed"* [00:40:02].
-- Evolve's CEO said Nasdaq told him only 40 of the 100 Nasdaq-100 companies are technology companies, and those 40 make up about 60% of the index's market cap. Evolve partnered with Nasdaq and launched the fund "just over a year ago" at the time of that Q&A. The non-covered-call version is QQQT. — *"Evolve ETFs Q&A | BANK UTES QQQY BOND Covered Call ETFs"* [00:39:57], [00:40:09], [00:41:20], [00:41:44]
+## 基金经理如何管理
 
-## Role in a Portfolio
+### 策略与持仓
 
-- Adrian treats it as a pure technology covered call ETF, not as a Nasdaq-100 fund, and says its main competition is Harvest's HTA, along with ZWT, QMAX and TXF. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:11:11], [00:15:02], [00:15:29], [00:16:19]
-- He said he personally owns QQCL, not QQQY. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:00:24]
-- He wished for a 25% leveraged version and said that if one existed he would strongly consider adding it to complement QQCL. Evolve's CEO gave what Adrian called a "non-answer", saying success with modest leverage in BANK and UTES nudges the team and "everything is on the table". — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:13:19], [00:13:33]; *"Evolve ETFs Q&A | BANK UTES QQQY BOND Covered Call ETFs"* [00:43:59], [00:44:26], [00:44:47]
+- 主持人把它介绍为 "QQQY from Evolve ETFs, the Evolve NASDAQ Technology Enhanced Yield Index Fund"。
+- 它是纯科技 ETF：只持有纳斯达克 100 中被归类为科技的公司，并像指数一样按市值加权。
+- 只持有纳斯达克 100 中的科技股，例如 Broadcom、Microsoft 和 NVIDIA。Amazon 和 Tesla 因为被归类为消费股而不包括在内，Costco 和 Pepsi 也不包括在内。
+- 视频中底层指数的名称为 "NASDAQ 100 sector adjusted market cap weighted" 指数。
+- **持仓数量在视频之间不同**：推出后不久为 38 家公司；其他视频提到 43 或 45 家。官网截至 2026 年 12 月 23 日为 **46** 只股票，含 Anthropic（3.66%）。
+- Evolve 的 CEO 说，纳斯达克告诉他，纳斯达克 100 的 100 家公司中只有 40 家是科技公司，这 40 家约占指数市值的 60%。Evolve 与纳斯达克合作，在那次问答时 "just over a year ago" 推出了这只基金。不卖备兑期权的版本是 QQQT。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 期权操作
 
-- Yield of approximately 17.65% with no leverage, about 2% higher than QQCL, which uses 25% leverage. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:08:41], [00:08:50]
-- Low management fee of 50 basis points versus 85 for QQCL. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:06:23], [00:06:32]
-- Market-cap weighting, which Adrian says he prefers to equal weighting. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:06:00], [00:16:14], [00:14:26]; *"Evolve ETFs Q&A | BANK UTES QQQY BOND Covered Call ETFs"* [00:45:10]
-- Total return: in that comparison QQQY was outperforming QQCL, with and without dividends reinvested, which Adrian attributed to technology stocks beating the broader Nasdaq-100. He said it was fairly close and that he did not know if it would continue. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:09:19], [00:09:30], [00:09:55], [00:10:00], [00:10:07]
-- One-year total return: QQQY 5%, HTA 3.1%. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:11:40]
-- Adrian said QQQY is "really up there" among pure technology covered call ETFs in Canada, "if not the best one". — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:16:29], [00:16:32]
+- **覆盖比例**：对最多 50% 的组合卖出备兑看涨期权，因此约一半组合没有期权，保留全部上涨空间。
+- **期权标的**：在个股上卖出，而不是在指数上；主持人说这通常比指数期权获得更高的期权费。
+- **Evolve 的描述**：虽然对 50% 的组合卖出期权，Evolve 采取更主动的做法，卖出约 2% 至 5% 价外的期权，并选择行权价以平衡派息目标和参与上涨；期权是月度的，不是每周的。
 
-## History and Changes
+### 杠杆
 
-- Near launch, only one distribution had been paid, 21 cents a month, and the yield was "almost 13%". — *"Competitive Sector Covered Call ETFs | Evolve ETFs BANK CALL BASE LIFE QQQY High Yield 10%+"* [00:09:42], [00:11:00], [00:11:04]
-- In the Evolve Q&A, the trailing yield was "a little over 13", "almost 13 and a half". — *"Evolve ETFs Q&A | BANK UTES QQQY BOND Covered Call ETFs"* [00:44:06]
-- In the later QQCL comparison, the yield was about 17.65%, and Adrian said the fund had less than $100 million (the caption does not name the measure, likely assets). — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:08:41], [00:12:37]
+- 不加杠杆。
 
-## Risks
+### 再平衡与选股
 
-- **Concentration**: because it holds only technology stocks, it has more concentration risk and is riskier in holdings than QQCL. In the April technology sell-off, QQQY fell harder than QQCL. Adrian judged the overall risk level roughly the same, because QQCL has 25% leverage and QQQY does not. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:10:19], [00:10:25], [00:10:45], [00:10:54], [00:11:03]
-- **Upside capped** on the portion of the portfolio that is written (up to 50%). — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:07:50]
-- **No leverage**, so the yield depends on call premiums and the technology holdings rather than on borrowed exposure. — *"QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"* [00:08:34]
+- 按市值加权。视频没有讨论再平衡方法。
+
+### 派息政策
+
+- 官网列出每月派息，最新为 $0.32000。视频没有进一步讨论派息政策。
+
+### 费用与货币
+
+- 管理费 50 个基点。主持人也读到 2023 年 MER 为 72（即 0.72%），并说不知道是否仍然相同。官网显示管理费 0.50%，MER 0.72%。
+- 在 Evolve 问答中，主持人读到 "50 basis points"，几行之后字幕说 "QQQY is at 45"。视频没有澄清这一点； "45" 的说法与官网的 0.50% 不符。
+- **货币**：QQQY 对冲至加元，而 QQCL 不对冲。
+
+## 优点
+
+- 不加杠杆，收益率约 17.65%，比使用 25% 杠杆的 QQCL 高约 2%。官网列出的过去 12 个月收益率为 15.38%（截至 2026 年 11 月 30 日）。
+- 管理费低，为 50 个基点，QQCL 为 85 个基点。
+- 按市值加权，主持人说他偏好这种方式而不是等权重。
+- 总回报：在那次比较中，无论是否分红再投资，QQQY 都跑赢 QQCL，主持人将其归因于科技股跑赢更广泛的纳斯达克 100。他说差距相当接近，不知道是否会持续。
+- 一年期总回报：QQQY 5%，HTA 3.1%。
+- 主持人说 QQQY 在加拿大纯科技备兑期权 ETF 中 "really up there"， "if not the best one"。
+
+## 缺点 / 风险
+
+- **集中**：因为只持有科技股，集中风险更高，持仓比 QQCL 风险更大。在 4 月科技股抛售中，QQQY 跌得比 QQCL 更多。主持人认为两者整体风险水平大致相同，因为 QQCL 有 25% 杠杆而 QQQY 没有。
+- **上涨受限**：已卖出期权的那部分组合（最多 50%）上涨受限。
+- **没有杠杆**：收益率取决于期权费和科技持仓，而不是借款敞口。
+
+## 视频内容总结
+
+### 派息与收益率
+
+- 接近推出时，只支付过一次派息，每月 21 美分，收益率 "almost 13%"。
+- 在 Evolve 问答中，过去收益率为 "a little over 13"、 "almost 13 and a half"。
+- 在后来与 QQCL 的比较中，收益率约 17.65%，主持人说基金不到 1 亿美元（字幕没有说明是哪项指标，可能是资产）。
+
+### 与其他基金的比较
+
+- **HTA、ZWT、QMAX、TXF**：主持人把它视为纯科技备兑期权 ETF，而不是纳斯达克 100 基金，并说其主要竞争对手是 Harvest 的 HTA，以及 ZWT、QMAX 和 TXF。
+- **QQCL**：见上文比较。
+- **QQQT**：Evolve 不卖备兑期权的版本。
+
+### 主持人与嘉宾观点
+
+- 主持人说他个人持有 QQCL，而不是 QQQY。
+- 他希望有 25% 杠杆的版本，并说如果有，他会认真考虑加入以补充 QQCL。Evolve 的 CEO 给出了主持人称为 "non-answer" 的回答，说 BANK 和 UTES 适度杠杆的成功推动了团队， "everything is on the table"。
+
+---
+
+# 第二部分：Defiance QQQY（美国上市）
+
+**代码 / Ticker**: QQQY 🇺🇸  
+**发行商 / Provider**: Defiance ETFs  
+
+## 一句话概述
+
+Defiance QQQY 是美国上市的纳斯达克 100 增强期权收入 ETF，持有现金和短期国债，并每天卖出当日到期的价内指数看跌期权，以当前收入为首要目标，每月派息，不使用杠杆。
+
+## 基金经理如何管理
+
+### 策略与管理人思路
+
+- 主持人把它介绍为 "QQQY, the NASDAQ 100 Enhanced Option Income ETF from Defiance ETFs"，估计收益率约 60%。
+- 它被描述为 "the first put write ETF"：使用每日期权而不是月度期权，并每月派息。
+- 首要目标是当前收入；次要目标是获得纳斯达克 100 敞口。
+- Defiance 的 CEO 说基金持有现金和短期国债，并卖出指数看跌期权，由这些现金和国债作为抵押。她说这不是裸卖看跌期权，也不使用杠杆。指数期权当天现金结算（0DTE）。
+- 期权由次级顾问 Zega 的 Jay 管理，他也管理 YieldMax ETF 的期权。
+- 推出时持仓显示三个头寸，大部分是 "cash and other"，主持人推测其中包括国债，加上 NDX 的看跌期权。基金不持有纳斯达克 100 股票本身。
+- 据 CEO 称，国债在期权费之外额外增加约 5% 的收入。
+
+### 期权操作
+
+- 基金卖出每日价内（in-the-money）看跌期权，使用当日到期（0DTE）期权。
+- 卖出价内看跌期权的风险特征类似于卖出价外看涨期权，因此上涨受限。由于头寸每天重置，基金只放弃当天的上涨空间。
+
+### 杠杆
+
+- 不使用杠杆。
+
+### 派息政策
+
+- 每月派息。Defiance 表示不会改变派发全部收入的政策；投资者自行决定是否再投资。
+
+### 费用
+
+- 费用率 0.99%，与 YieldMax ETF 相同。
+
+## 优点
+
+- 估计收益率非常高，约 60%，而 QYLD 或 JEPQ 类基金约为 10–12%。
+- **约 60% 估计的计算方式**：目标是每个交易日约 0.25%；250 × 0.25% 略高于 60%。CEO 说实际计算是 67%， "we're saying 60"，并且 60% 取决于相当稳定的市场；如果指数崩盘或出现衰退，就达不到。
+- 每日重置带来 "a daily bite at the apple"，而不是每月只有一次获取期权费的机会。
+- 主持人和 CEO 把风险特征描述为类似于备兑期权 ETF，主要风险是底层指数。
+- 主持人在观察名单上展示的表现：在横盘或下跌日，由于每日期权费，QQQY 往往比纳斯达克 100 跌得少；在强劲上涨日，由于上涨受限而落后。
+
+## 缺点 / 风险
+
+- **股价 / 净值下跌**：高派息从净值中支付，价格从 $20 的发行价下跌。
+- **反向拆分**可能再次发生。
+- **上涨受限**：基金只参与纳斯达克 100 的部分涨幅。
+- **指数下跌**：基金承受纳斯达克 100 下跌的影响，期权费只能部分缓冲。
+- **派息浮动**，取决于波动率。
+- **长期落后于指数**，主持人承认这一点。
+- **美国预扣税**：加拿大人在 RRSP/LIRA 以外持有时需承担。
+
+## 视频内容总结
+
+### 历史变动
+
+- **推出**：9 月 14 日（字幕没有说明年份），资产超过 1,200 万美元，尚未支付派息。
+- **价格和派息**：在后来的问答中，CEO 说基金以 $20 推出，当时为 $17.90。主持人列出月度派息为 $1.10，然后 $1，然后 93 美分，然后 62 美分，Jay 把下降归因于波动率降低。
+- QQQY、JEPY 和 IWMY 进行了 **1 拆 3 反向拆分**。CEO 说反向拆分在净值下跌时进行，以使价格回到健康的交易区间，投资者持仓的价值不变。她说支付非常高股息的基金未来可能进行反向拆分，因为收入从净值中支付。
+- 主持人说，收益率在 30–50% 以上时，股价必然随时间下跌，他预计会有更多反向拆分。
+
+### 主持人与嘉宾观点
+
+- 主持人说他卖出了 YieldMax ETF，并 "all in" 投入 Defiance QQQY 和 JEPY。他的三个理由是：他认为更优越的每日期权策略、指数敞口而不是单股，以及同一位期权管理人 Jay。
+- 当时，QQQY 和 JEPY 是他和妻子退休账户中的核心仓位，采用分红再投资，并计划至少 10 年不动。他说他知道持有 SPY、VOO 或 QQQ 很可能获得更高的总回报，但他更喜欢收入风格。
+- **后来的变化**：他把 QQQY 换成 Defiance 的目标收入基金 QQQT，后者使用每日价差并获得更多上涨空间，因为他对纳斯达克 "more bullish than bearish"。他说这是在反向拆分之前做的。
+- **加拿大人的账户类型**：主持人说，QQQY 这类高收益美国上市基金在 TFSA 或现金账户中会被预扣 15% 的美国税，他认为只有在 RRSP 或 LIRA 中才是最优的。
+- 主持人说，这些收益率非常高的基金不适合把全部收入取出用于生活，应该把一部分再投资。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check (as of 2026-12-28)
 
@@ -80,6 +190,8 @@
 | 资产规模 / AUM | Net Assets $145.81M（基金总额） | [Evolve QQQY](https://evolveetfs.com/product/qqqy/) |
 | 杠杆 / Leverage | 官网未列出 | [Evolve QQQY](https://evolveetfs.com/product/qqqy/) |
 | 策略 / Strategy | 投资 Nasdaq-100 中被归类为“科技”的公司，对最多 50% 的组合采用主动备兑策略以增加收益；跟踪 Nasdaq-100 Technology Sector Adjusted Market-Cap Weighted™ Index。 | [Evolve QQQY](https://evolveetfs.com/product/qqqy/) |
+
+名称、0.50% 管理费、加元对冲、最多 50% 备兑和每月派息与官网一致；持仓数量、费用中 “45” 的说法和收益率的差异已在正文中说明。
 
 ### 持仓 / Holdings (as of 2026-12-23)
 
@@ -102,90 +214,7 @@
 - 现金与杠杆 / Cash & leverage：持仓文件未单列现金；官网未列出杠杆。
 - 来源 / Source：[Evolve QQQY](https://evolveetfs.com/product/qqqy/) 及官网持仓文件 [QQQY.csv](https://evolveetfs.com/wp-content/uploads/holdings/QQQY.csv)，截至 December 23, 2026。
 
-### 与视频说法对比 / Discrepancies
-
-- ✅ **名称**：Evolve NASDAQ Technology Enhanced Yield Index Fund。
-- ✅ **管理费 0.50%**：官网 0.50%；MER 0.72%，与视频读到的 0.72% 一致。视频中“45”的说法与官网 0.50% 不符。
-- ✅ **CAD 对冲**。
-- ✅ **备兑最多 50%**。
-- ✅ **每月派息**：官网最新 $0.32000。
-- ⚠️ **持仓数量**：视频说 38、43 或 45 家；官网截至 December 23, 2026 为 **46** 只股票，含 Anthropic（3.66%）。
-- ⚠️ **收益率**：视频提到约 17.65%；官网 Trailing 12-Month Yield 15.38%（截至 November 30, 2026）。
-
 ---
 
-# Part 2: Defiance QQQY (U.S.-listed)
-
-## Overview and Strategy
-
-- Adrian introduces it as "QQQY, the NASDAQ 100 Enhanced Option Income ETF from Defiance ETFs", with an estimated yield of about 60%. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:00:14], [00:00:22]
-- It is described as "the first put write ETF": it uses daily options rather than monthly ones, and pays monthly. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:02:09], [00:02:14], [00:02:20]
-- The fund sells daily in-the-money puts with 0DTE options. Its primary objective is current income; its secondary objective is exposure to the Nasdaq-100. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:03:27], [00:03:45], [00:03:55]
-- Defiance's CEO said the fund holds cash and short-term treasuries and is short a put on the index, collateralized by that cash and treasuries. She said it is not a naked put and uses no leverage. The index options are cash-settled the same day (0DTE). — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:11:01], [00:13:00], [00:13:04], [00:13:22], [00:13:34]
-- The options are managed by Jay from Zega, the sub-advisor, who also manages options for YieldMax ETFs. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:03:16], [00:05:43], [00:11:37]
-- **Expense ratio**: 0.99%, the same as the YieldMax ETFs. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:04:16], [00:04:20]
-- **How the ~60% estimate was built**: the goal was about 0.25% per trading day; 250 × 0.25% is a little over 60%. The CEO said the math was actually 67%, "we're saying 60", and that 60% depends on a fairly stable market; it would not be reached if the index crashes or in a recession. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:07:15], [00:07:27], [00:22:23], [00:23:31], [00:24:39], [00:24:47]
-- Selling an in-the-money put has a risk profile similar to selling an out-of-the-money call, so the upside is capped. Because the position resets daily, the fund gives up only that day's upside. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:14:58], [00:15:15], [00:15:19], [00:26:40]; *"3 Reasons Why I SOLD YieldMax ETFs and went “ALL IN” on Defiance QQQY & JEPY"* [00:01:04]
-
-## Key Holdings or Composition
-
-- At launch the holdings showed three positions, mostly "cash and other", which Adrian assumed included treasuries, plus the put option on the NDX. The fund does not hold the Nasdaq-100 stocks themselves. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:02:53], [00:04:32], [00:04:47]
-- The treasuries added about 5% of income on top of the option premium, according to the CEO. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:11:06], [00:14:08], [00:21:01]
-
-## Role in a Portfolio
-
-- Adrian said he sold his YieldMax ETFs and went "all in" on Defiance QQQY and JEPY. His three reasons: a daily options strategy he considered superior, index exposure instead of single stocks, and the same options manager, Jay. — *"3 Reasons Why I SOLD YieldMax ETFs and went “ALL IN” on Defiance QQQY & JEPY"* [00:00:12], [00:00:50], [00:02:20], [00:03:33]
-- At that time, QQQY and JEPY were core positions in his and his wife's retirement accounts, held on DRIP and not planned to be touched for at least 10 years. He said he knew he would most likely have a higher total return holding SPY, VOO or QQQ, but preferred the income style. — *"3 Reasons Why I SOLD YieldMax ETFs and went “ALL IN” on Defiance QQQY & JEPY"* [00:04:30], [00:04:36], [00:06:52], [00:07:15]
-- **Later change**: he swapped his QQQY into QQQT, Defiance's target-income fund, which uses a daily spread and captures more upside, because he was "more bullish than bearish" on the Nasdaq. He said he did this before the reverse split. — *"Defiance QQQY JEPY IWMY 1_3 Reverse Split | Ignore the FUD!"* [00:13:24], [00:13:39], [00:13:46]; *"Defiance QQQY Reverse Split FOLLOW UP - Reviewing Member Comments"* [00:16:32], [00:16:38]
-- **Account type for Canadians**: Adrian said high-yield U.S.-listed funds such as QQQY are subject to 15% U.S. withholding tax in a TFSA or cash account, and that he felt they are only optimal in an RRSP or LIRA. — *"DO NOT Hold High Yield U.S. Listed Funds in a Canadian Cash or TFSA Account! QQQY JEPY"* [00:00:14], [00:00:43], [00:02:19]
-- Adrian said these very high-yield funds are not ideal to live off by withdrawing all the income, and that a portion should be reinvested. — *"Defiance QQQY JEPY IWMY 1_3 Reverse Split | Ignore the FUD!"* [00:07:20], [00:07:50], [00:08:05]
-
-## Why It Was Presented as a Good Investment (per Transcripts)
-
-- A very high estimated yield, about 60%, versus roughly 10–12% for QYLD or JEPQ-type funds. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:00:45], [00:00:52]
-- Daily resets give "a daily bite at the apple" instead of one monthly shot at premium. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:15:30], [00:15:35]
-- Adrian and the CEO described the risk profile as similar to a covered call ETF, with the main risk being the underlying index. — *"QQQY & JEPY: What Exactly are the RISKS? Let’s cut the Bullsh＊t"* [00:05:33], [00:06:00], [00:14:09], [00:14:17]
-- Behaviour Adrian showed on his watchlist: on flat or down days QQQY tended to fall less than the Nasdaq-100 because of the daily premium; on strong up days it lagged because upside is capped. — *"QQQY & JEPY: What Exactly are the RISKS? Let’s cut the Bullsh＊t"* [00:12:52], [00:13:25], [00:13:48]
-
-## History and Changes
-
-- **Launch**: September 14 (the year is not stated in the caption), with over $12 million in assets and no distribution paid yet. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:04:02], [00:04:09], [00:05:03]
-- **Price and distributions**: in a later Q&A, the CEO said the fund launched at $20 and was at $17.90. Adrian listed monthly distributions of $1.10, then $1, then 93 cents, then 62 cents, and Jay attributed the decline to lower volatility. — *"YieldMax & Defiance ETFs UPDATE: YMAX ETF +QQQY/JEPY Distributions + Upcoming ETFs! MUST WATCH!"* [00:35:11], [00:35:18], [00:35:54], [00:44:57]
-- **1-for-3 reverse split** on QQQY, JEPY and IWMY. The CEO said reverse splits are done when NAV is falling, to bring the price back into a healthy trading range, and that the value of an investor's holding does not change. She said funds paying very high dividends could undergo future reverse splits, because the income is paid out of NAV. — *"Defiance QQQY JEPY IWMY 1_3 Reverse Split | Ignore the FUD!"* [00:00:30], [00:01:10], [00:01:43], [00:03:02], [00:04:22], [00:04:45]
-- Adrian said that with yields of 30–50%+ the share price has to go down over time, and that he expected more reverse splits. — *"Defiance QQQY JEPY IWMY 1_3 Reverse Split | Ignore the FUD!"* [00:03:38], [00:03:43]
-- Defiance said it would not change its policy of paying out all the income; investors decide whether to reinvest. — *"Defiance QQQY JEPY IWMY 1_3 Reverse Split | Ignore the FUD!"* [00:15:16], [00:15:46]
-
-## Risks
-
-- **Falling share price / NAV**: high payouts come out of NAV, and the price declined from the $20 launch. — *"Defiance QQQY JEPY IWMY 1_3 Reverse Split | Ignore the FUD!"* [00:04:45]; *"YieldMax & Defiance ETFs UPDATE: YMAX ETF +QQQY/JEPY Distributions + Upcoming ETFs! MUST WATCH!"* [00:44:57]
-- **Reverse splits** may recur. — *"Defiance QQQY JEPY IWMY 1_3 Reverse Split | Ignore the FUD!"* [00:04:22]
-- **Capped upside**: the fund participates in only part of the Nasdaq-100's gains. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:06:08], [00:06:50]
-- **Downside of the index**: the fund is exposed to falls in the Nasdaq-100, cushioned only partly by premium. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:06:50], [00:19:16]
-- **Variable distributions** that depend on volatility. — *"Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"* [00:28:38], [00:29:17]; *"YieldMax & Defiance ETFs UPDATE: YMAX ETF +QQQY/JEPY Distributions + Upcoming ETFs! MUST WATCH!"* [00:35:06]
-- **Underperformance versus the index over time**, which Adrian acknowledged. — *"3 Reasons Why I SOLD YieldMax ETFs and went “ALL IN” on Defiance QQQY & JEPY"* [00:06:52], [00:07:05]
-- **U.S. withholding tax** for Canadians holding it outside an RRSP/LIRA. — *"DO NOT Hold High Yield U.S. Listed Funds in a Canadian Cash or TFSA Account! QQQY JEPY"* [00:02:19]
-
----
-
-## Sources (Passive Income Investing transcripts)
-
-Evolve QQQY:
-- "QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"
-- "Competitive Sector Covered Call ETFs | Evolve ETFs BANK CALL BASE LIFE QQQY High Yield 10%+"
-- "Evolve ETFs Q&A | BANK UTES QQQY BOND Covered Call ETFs"
-- "BIGY Dividend SAFE? | Full Q&A Evolve ETFs: BANK UTES QQQY LIFE ETFs Discussed"
-
-Defiance QQQY:
-- "Defiance QQQY & JEPY ETFs: 67% & 55% Yields?! Comparison vs JEPI/JEPQ/QYLD! | Q&A w/Sylvia Jablonski"
-- "3 Reasons Why I SOLD YieldMax ETFs and went “ALL IN” on Defiance QQQY & JEPY"
-- "Defiance QQQY JEPY IWMY 1_3 Reverse Split | Ignore the FUD!"
-- "Defiance QQQY Reverse Split FOLLOW UP - Reviewing Member Comments"
-- "QQQY & JEPY: What Exactly are the RISKS? Let’s cut the Bullsh＊t"
-- "YieldMax & Defiance ETFs UPDATE: YMAX ETF +QQQY/JEPY Distributions + Upcoming ETFs! MUST WATCH!"
-- "DO NOT Hold High Yield U.S. Listed Funds in a Canadian Cash or TFSA Account! QQQY JEPY"
-
-Note: Adrian's statement in the QQCL vs QQQY video that a weaker Canadian dollar would hurt the CAD-hedged Evolve QQQY is left out, because it does not match how currency hedging works.
-
-Figures are as stated in the videos and may be out of date. Verify with Evolve's and Defiance's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
