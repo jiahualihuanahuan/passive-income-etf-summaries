@@ -51,8 +51,9 @@ Broad index or many-company funds, including broad fund-of-funds.
 15. **[ZWS](ZWS.md)** 🇨🇦 - BMO US High Dividend Covered Call Hedged to CAD ETF, U.S. dividend stocks across sectors through ZWH, hedged to CAD (29 mentions)
 16. **[USSX](USSX.md)** 🇨🇦 - Global X S&P 500 Index ETF, Canadian-listed unleveraged S&P 500 index ETF, no covered calls (29 mentions)
 17. **[ZPW](ZPW.md)** 🇨🇦 - BMO US Put Write ETF, U.S. large-cap stocks and cash with written put options, monthly income and no stated borrowing (28 mentions)
-18. **[IMAX](IMAX.md)** 🇨🇦 - Hamilton International Equity YIELD MAXIMIZER ETF, developed-market equities outside North America through EFA and IEFA with covered calls, no leverage (20 mentions)
-19. **[CMAX](CMAX.md)** 🇨🇦 - Hamilton Canadian Equity YIELD MAXIMIZER ETF, fund of Hamilton sector covered call ETFs predominantly focused on Canada, no leverage (19 mentions)
+18. **[HRIF](HRIF.md)** 🇨🇦 - Harvest Diversified Equity Income ETF, unleveraged all-in-one of Harvest equity covered call ETFs (22 mentions)
+19. **[IMAX](IMAX.md)** 🇨🇦 - Hamilton International Equity YIELD MAXIMIZER ETF, developed-market equities outside North America through EFA and IEFA with covered calls, no leverage (20 mentions)
+20. **[CMAX](CMAX.md)** 🇨🇦 - Hamilton Canadian Equity YIELD MAXIMIZER ETF, fund of Hamilton sector covered call ETFs predominantly focused on Canada, no leverage (19 mentions)
 
 ## Diversified + leverage (分散型 + 杠杆)
 
@@ -170,6 +171,7 @@ Bond, Treasury and fixed-income-like funds, including funds holding preferred sh
 3. **[HBND](HBND.md)** 🇨🇦 - Hamilton U.S. Bond YIELD MAXIMIZER ETF, long-term U.S. Treasury ETFs with covered calls, CAD-hedged and no leverage (65 mentions)
 4. **[HPYM](HPYM.md)** 🇨🇦 - Harvest Premium Yield 7-10 Year Treasury ETF, intermediate 7-10 year U.S. Treasury bond ETFs with covered calls and no leverage — 「美国国债备兑，非股票」 (49 mentions)
 5. **[SPAY](SPAY.md)** 🇨🇦 - Global X Short-Term U.S. Treasury Premium Yield ETF, short-term U.S. Treasuries with dynamic call and put options and monthly distributions — 「美国国债期权收入，非股票」 (42 mentions)
+6. **[MPAY](MPAY.md)** 🇨🇦 - Global X Mid-Term U.S. Treasury Premium Yield ETF, mid-term U.S. Treasuries with a dynamic option program and monthly distributions (36 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 
@@ -279,6 +281,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [FMAX.md](FMAX.md)
 - [LMAX.md](LMAX.md)
 - [BKCC.md](BKCC.md)
+- [MPAY.md](MPAY.md)
 - [CMVP.md](CMVP.md)
 - [HMMJ.md](HMMJ.md)
 - [ZWS.md](ZWS.md)
@@ -291,6 +294,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [BDAY.md](BDAY.md)
 - [HBND.md](HBND.md)
 - [ZPAY.md](ZPAY.md)
+- [HRIF.md](HRIF.md)
 - [IMAX.md](IMAX.md)
 - [CMAX.md](CMAX.md)
 - [TSLY.md](TSLY.md)
