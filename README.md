@@ -103,6 +103,7 @@ Funds focused on a single sector, industry, or asset theme.
 21. **[HGY](HGY.md)** 🇨🇦 - Global X Gold Yield ETF, physical gold exposure hedged to Canadian dollars with covered calls (66 mentions)
 22. **[ZWT](ZWT.md)** 🇨🇦 - BMO Covered Call Technology ETF, North American technology stocks with dynamic covered calls and no stated borrowing leverage (52 mentions)
 23. **[BCCC](BCCC.md)** 🇨🇦 - Global X Bitcoin Covered Call ETF, Bitcoin exposure through iShares Bitcoin Trust with covered calls, semi-monthly distributions and no stated borrowing leverage (51 mentions)
+24. **[FMAX](FMAX.md)** 🇨🇦 - Hamilton U.S. Financials Yield Maximizer ETF, equal-weighted U.S. banks, insurers, asset managers and payment companies with covered calls and no leverage (41 mentions)
 
 ## Sector + leverage (行业型 + 杠杆)
 
@@ -229,6 +230,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [HPYM.md](HPYM.md)
 - [HLIF.md](HLIF.md)
 - [EQCC.md](EQCC.md)
+- [FMAX.md](FMAX.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
