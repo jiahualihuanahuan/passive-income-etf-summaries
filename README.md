@@ -21,8 +21,9 @@ Broad index, multi-asset, or many-company funds, including broad fund-of-funds.
 5. **[HDIF](HDIF.md)** 🇨🇦 - Harvest Diversified Monthly Income ETF, all-in-one of Harvest covered call ETFs, 25% leverage (417 mentions)
 6. **[BMAX](BMAX.md)** 🇨🇦 - Brompton Enhanced Multi-Asset Income ETF, about 70% covered call equity ETFs and 30% fixed income, 33% leverage (353 mentions)
 7. **[YMAX](YMAX.md)** 🇺🇸 - YieldMax Universe Fund of Option Income ETFs, U.S.-listed equal-weighted fund of funds (312 mentions)
-8. **[SPYI](SPYI.md)** 🇺🇸 - NEOS S&P 500 High Income ETF (118 mentions)
-9. **[TSPY](TSPY.md)** 🇺🇸 - TappAlpha S&P 500 Covered Call ETF (76 mentions)
+8. **[EQCL](EQCL.md)** 🇨🇦 - Global X Enhanced All-Equity Asset Allocation Covered Call ETF, global index covered call fund of funds with 25% leverage (220 mentions)
+9. **[SPYI](SPYI.md)** 🇺🇸 - NEOS S&P 500 High Income ETF (118 mentions)
+10. **[TSPY](TSPY.md)** 🇺🇸 - TappAlpha S&P 500 Covered Call ETF (76 mentions)
 
 ## Concentrated diversified (集中型分散)
 
@@ -100,6 +101,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [HMAX.md](HMAX.md)
 - [ENCL.md](ENCL.md)
 - [QQCC.md](QQCC.md)
+- [EQCL.md](EQCL.md)
 - [QMAX.md](QMAX.md)
 - [KLIP.md](KLIP.md)
 - [UMAX.md](UMAX.md)
