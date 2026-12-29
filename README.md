@@ -33,6 +33,7 @@ Broad index, multi-asset, or many-company funds, including broad fund-of-funds.
 13. **[HPYM](HPYM.md)** 🇨🇦 - Harvest Premium Yield 7-10 Year Treasury ETF, intermediate 7-10 year U.S. Treasury bond ETFs with covered calls and no leverage — 「美国国债备兑，非股票」 (49 mentions)
 14. **[HLIF](HLIF.md)** 🇨🇦 - Harvest Canadian Dividend Leaders Income ETF, 30 equally weighted large-cap Canadian dividend stocks with covered calls and no leverage (borderline: diversified across Canadian sectors, like ZWC) (48 mentions)
 15. **[EQCC](EQCC.md)** 🇨🇦 - Global X All-Equity Asset Allocation Covered Call ETF, global index covered call fund of funds with monthly distributions and no leverage (42 mentions)
+16. **[ZWS](ZWS.md)** 🇨🇦 - BMO US High Dividend Covered Call Hedged to CAD ETF, U.S. dividend stocks across sectors through ZWH, hedged to CAD (29 mentions)
 
 ## Diversified + leverage (分散型 + 杠杆)
 
@@ -239,6 +240,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [BKCC.md](BKCC.md)
 - [CMVP.md](CMVP.md)
 - [HMMJ.md](HMMJ.md)
+- [ZWS.md](ZWS.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
