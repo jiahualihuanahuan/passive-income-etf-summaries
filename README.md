@@ -166,8 +166,9 @@ Sector-specific funds whose official site or ETF Facts states fund-level borrowi
 15. **[BDAY](BDAY.md)** 🇨🇦 - Hamilton Enhanced Bitcoin DayMAX ETF, Bitcoin through IBIT plus leveraged Nasdaq-100 exposure with daily call options and semi-monthly distributions — leverage 25%, [Hamilton BDAY fund page](https://hamiltonetfs.com/etf/bday/) (66 mentions)
 16. **[HUTE](HUTE.md)** 🇨🇦 - Harvest Utilities Leaders Enhanced Income ETF, leveraged global utilities covered call fund holding HUTL — leverage 约 25%, [Harvest HUTE fund page](https://harvestportfolios.com/etf/hute/) (60 mentions)
 17. **[BCCL](BCCL.md)** 🇨🇦 - Global X Enhanced Bitcoin Covered Call ETF, leveraged Bitcoin exposure through BCCC with semi-monthly distributions — leverage 约 25% (1.25x), [Global X BCCL fund page](https://www.globalx.ca/product/bccl) (55 mentions)
-18. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYI fund page](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) (23 mentions)
-19. **[HPYB](HPYB.md)** 🇨🇦 - Harvest Premium Yield Canadian Bank ETF, Big Six Canadian banks with calls and puts and twice-monthly distributions — 「适度杠杆，部分来自期权，具体比例官网未列出」, [Harvest HPYB fund page](https://harvestportfolios.com/etf/hpyb/) (14 mentions)
+18. **[HHLE](HHLE.md)** 🇨🇦 - Harvest Healthcare Leaders Enhanced Income ETF, leveraged exposure to Harvest Healthcare Leaders Income ETF (HHL) — leverage ~25% through cash borrowing, [Harvest HHLE ETF Facts](https://harvestportfolios.com/wp-content/uploads/fund_facts/HHLE_Fund_Facts_EN.pdf) (29 mentions)
+19. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYI fund page](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) (23 mentions)
+20. **[HPYB](HPYB.md)** 🇨🇦 - Harvest Premium Yield Canadian Bank ETF, Big Six Canadian banks with calls and puts and twice-monthly distributions — 「适度杠杆，部分来自期权，具体比例官网未列出」, [Harvest HPYB fund page](https://harvestportfolios.com/etf/hpyb/) (14 mentions)
 
 ## Multi-asset (多资产)
 
@@ -307,6 +308,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [ZWS.md](ZWS.md)
 - [USSX.md](USSX.md)
 - [HUBL.md](HUBL.md)
+- [HHLE.md](HHLE.md)
 - [ZPW.md](ZPW.md)
 - [HPF.md](HPF.md)
 - [CDAY.md](CDAY.md)
