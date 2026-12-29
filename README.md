@@ -106,7 +106,7 @@ Concentrated diversified funds whose official site or ETF Facts states fund-leve
 10. **[PAYU](PAYU-PAYI.md)** 🇨🇦 - Brompton U.S. Equity HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYU fund page](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/) (57 mentions)
 11. **[YMAG](YMAG.md)** 🇨🇦 - Purpose Tech Innovators Yield Shares ETF, Canadian-listed technology and innovation basket with covered calls (separate from the U.S. YieldMax fund with the same ticker) — leverage up to 25%, [Purpose YMAG fund page](https://www.purposeinvest.com/funds/tech-innovators-yield-shares-purpose-etf) (52 mentions)
 12. **[PAYG](PAYG.md)** 🇨🇦 - Brompton Global Equity HighPay ETF, about 20 leading global companies with covered calls and semi-monthly distributions (borderline: global and multi-sector, but concentrated in about 20 stocks) — leverage ~25% of NAV, [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/) (50 mentions)
-13. **[HPYE](HPYE.md)** 🇨🇦 - Harvest Premium Yield Enhanced ETF, 20 large-cap U.S. blue chips with calls and puts and twice-monthly distributions — moderate leverage, [Harvest HPYE fund page](https://harvestportfolios.com/etf/hpye/) (13 mentions)
+13. **[HPYE](HPYE.md)** 🇨🇦 - Harvest Premium Yield Enhanced ETF, 20 large-cap U.S. blue chips with calls and puts and twice-monthly distributions — 「适度杠杆，部分来自期权，具体比例官网未列出」, [Harvest HPYE fund page](https://harvestportfolios.com/etf/hpye/) (13 mentions)
 
 ## Sector specific (行业型)
 
@@ -142,7 +142,8 @@ Funds focused on a single sector, industry, or asset theme.
 28. **[HPF](HPF.md)** 🇨🇦 - Harvest Energy Leaders Income ETF, 20 large global energy companies with covered calls and no stated borrowing leverage (37 mentions)
 29. **[RMAX](RMAX.md)** 🇨🇦 - Hamilton REITs YIELD MAXIMIZER ETF, unleveraged Canadian and U.S. REITs with active covered calls (35 mentions)
 30. **[HMMJ](HMMJ.md)** 🇨🇦 - Global X Marijuana Life Sciences Index ETF, North American cannabis industry index with no stated borrowing leverage (29 mentions)
-31. **[CMCC](CMCC.md)** 🇨🇦 - Global X All-In-One Commodity Producers Equity Covered Call ETF, unleveraged basket of energy, metals and uranium producers; unleveraged counterpart of CMCL (25 mentions)
+31. **[HUBL](HUBL.md)** 🇨🇦 - Harvest US Bank Leaders Income ETF, about 16 large U.S. banks and financial companies with active covered calls, no leverage (29 mentions)
+32. **[CMCC](CMCC.md)** 🇨🇦 - Global X All-In-One Commodity Producers Equity Covered Call ETF, unleveraged basket of energy, metals and uranium producers; unleveraged counterpart of CMCL (25 mentions)
 
 ## Sector + leverage (行业型 + 杠杆)
 
@@ -166,7 +167,7 @@ Sector-specific funds whose official site or ETF Facts states fund-level borrowi
 16. **[HUTE](HUTE.md)** 🇨🇦 - Harvest Utilities Leaders Enhanced Income ETF, leveraged global utilities covered call fund holding HUTL — leverage 约 25%, [Harvest HUTE fund page](https://harvestportfolios.com/etf/hute/) (60 mentions)
 17. **[BCCL](BCCL.md)** 🇨🇦 - Global X Enhanced Bitcoin Covered Call ETF, leveraged Bitcoin exposure through BCCC with semi-monthly distributions — leverage 约 25% (1.25x), [Global X BCCL fund page](https://www.globalx.ca/product/bccl) (55 mentions)
 18. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly — leverage ~25% of NAV, [Brompton PAYI fund page](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/) (23 mentions)
-19. **[HPYB](HPYB.md)** 🇨🇦 - Harvest Premium Yield Canadian Bank ETF, Big Six Canadian banks with calls and puts and twice-monthly distributions — moderate leverage, [Harvest HPYB fund page](https://harvestportfolios.com/etf/hpyb/) (14 mentions)
+19. **[HPYB](HPYB.md)** 🇨🇦 - Harvest Premium Yield Canadian Bank ETF, Big Six Canadian banks with calls and puts and twice-monthly distributions — 「适度杠杆，部分来自期权，具体比例官网未列出」, [Harvest HPYB fund page](https://harvestportfolios.com/etf/hpyb/) (14 mentions)
 
 ## Multi-asset (多资产)
 
@@ -305,6 +306,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [HMMJ.md](HMMJ.md)
 - [ZWS.md](ZWS.md)
 - [USSX.md](USSX.md)
+- [HUBL.md](HUBL.md)
 - [ZPW.md](ZPW.md)
 - [HPF.md](HPF.md)
 - [CDAY.md](CDAY.md)
