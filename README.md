@@ -105,6 +105,7 @@ Funds focused on a single sector, industry, or asset theme.
 23. **[BCCC](BCCC.md)** 🇨🇦 - Global X Bitcoin Covered Call ETF, Bitcoin exposure through iShares Bitcoin Trust with covered calls, semi-monthly distributions and no stated borrowing leverage (51 mentions)
 24. **[FMAX](FMAX.md)** 🇨🇦 - Hamilton U.S. Financials Yield Maximizer ETF, equal-weighted U.S. banks, insurers, asset managers and payment companies with covered calls and no leverage (41 mentions)
 25. **[LMAX](LMAX.md)** 🇨🇦 - Hamilton Healthcare Yield Maximizer ETF, equal-weighted large healthcare companies with covered calls and no leverage (41 mentions)
+26. **[BKCC](BKCC.md)** 🇨🇦 - Global X Equal Weight Canadian Bank Covered Call ETF, six major Canadian banks with covered calls and no stated borrowing leverage (unleveraged counterpart of BKCL) (38 mentions)
 
 ## Sector + leverage (行业型 + 杠杆)
 
@@ -233,6 +234,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [EQCC.md](EQCC.md)
 - [FMAX.md](FMAX.md)
 - [LMAX.md](LMAX.md)
+- [BKCC.md](BKCC.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
