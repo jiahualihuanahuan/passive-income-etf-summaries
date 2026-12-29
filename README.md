@@ -185,6 +185,7 @@ Bond, Treasury and fixed-income-like funds, including funds holding preferred sh
 5. **[SPAY](SPAY.md)** 🇨🇦 - Global X Short-Term U.S. Treasury Premium Yield ETF, short-term U.S. Treasuries with dynamic call and put options and monthly distributions — 「美国国债期权收入，非股票」 (42 mentions)
 6. **[MPAY](MPAY.md)** 🇨🇦 - Global X Mid-Term U.S. Treasury Premium Yield ETF, mid-term U.S. Treasuries with a dynamic option program and monthly distributions (36 mentions)
 7. **[LPAY](LPAY.md)** 🇨🇦 - Global X Long-Term U.S. Treasury Premium Yield ETF, mainly long-term U.S. Treasuries with a dynamic option program and monthly distributions (18 mentions)
+8. **[HBIL](HBIL.md)** 🇨🇦 - Hamilton U.S. T-Bill YIELD MAXIMIZER ETF, unleveraged mix of mainly short-term U.S. Treasuries and TLT with covered calls (14 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 
@@ -321,6 +322,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [CNDX.md](CNDX.md)
 - [EQLI.md](EQLI.md)
 - [HPYB.md](HPYB.md)
+- [HBIL.md](HBIL.md)
 - [HPYE.md](HPYE.md)
 - [GRCC.md](GRCC.md)
 - [TSLY.md](TSLY.md)
