@@ -18,17 +18,17 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 
 Broad index, multi-asset, or many-company funds, including broad fund-of-funds.
 
-1. **[JEPI](JEPI-JEPQ.md)** 🇺🇸 - JPMorgan Equity Premium Income ETF, S&P 500-style U.S. stocks with an income overlay (452 mentions)
-2. **[YMAX](YMAX.md)** 🇺🇸 - YieldMax Universe Fund of Option Income ETFs, U.S.-listed equal-weighted fund of funds (312 mentions)
+1. **[JEPI](JEPI-JEPQ.md)** 🇺🇸 - JPMorgan Equity Premium Income ETF, S&P 500-style U.S. stocks with an income overlay — 杠杆未核实（美国上市，不再跟进） (452 mentions)
+2. **[YMAX](YMAX.md)** 🇺🇸 - YieldMax Universe Fund of Option Income ETFs, U.S.-listed equal-weighted fund of funds — 杠杆未核实（美国上市，不再跟进） (312 mentions)
 3. **[USCC](USCC.md)** 🇨🇦 - Global X S&P 500 Covered Call ETF, Canadian-listed unleveraged U.S. large-cap exposure with index calls (194 mentions)
 4. **[SPLT](SPLT.md)** 🇨🇦 - Brompton Split Corp. Preferred Share ETF, actively managed split-share preferreds across providers, lower-risk monthly income (borderline: diversified preferreds, heavy in financials) (168 mentions)
 5. **[ESPX](ESPX.md)** 🇨🇦 - Evolve S&P 500 Enhanced Yield Fund, Canadian-listed S&P 500 exposure with active covered calls on up to 33% and no leverage (164 mentions)
 6. **[ZWC](ZWC.md)** 🇨🇦 - BMO Canadian High Dividend Covered Call ETF, diversified Canadian high-dividend companies across sectors with dynamic covered calls (158 mentions)
-7. **[SPYI](SPYI.md)** 🇺🇸 - NEOS S&P 500 High Income ETF (118 mentions)
+7. **[SPYI](SPYI.md)** 🇺🇸 - NEOS S&P 500 High Income ETF — 杠杆未核实（美国上市，不再跟进） (118 mentions)
 8. **[CNCC](CNCC.md)** 🇨🇦 - Global X S&P/TSX 60 Covered Call ETF, Canadian large-cap index with dynamic covered calls and no leverage (borderline: 40.47% financial services) (84 mentions)
 9. **[ZWG](ZWG.md)** 🇨🇦 - BMO Global High Dividend Covered Call ETF, global dividend stocks with a large U.S. weighting (83 mentions)
 10. **[HPYT](HPYT.md)** 🇨🇦 - Harvest Premium Yield Treasury ETF, portfolio of longer-dated U.S. Treasury bond ETFs with covered calls on up to 100% and no leverage — 「美国国债备兑，非股票」 (82 mentions)
-11. **[TSPY](TSPY.md)** 🇺🇸 - TappAlpha S&P 500 Covered Call ETF (76 mentions)
+11. **[TSPY](TSPY.md)** 🇺🇸 - TappAlpha S&P 500 Covered Call ETF — 杠杆未核实（美国上市，不再跟进） (76 mentions)
 12. **[ZWQT](ZWQT.md)** 🇨🇦 - BMO Global Enhanced Income Fund, all-in-one global fund of funds predominantly using BMO covered call ETFs (70 mentions)
 
 ## Diversified + leverage (分散型 + 杠杆)
@@ -47,14 +47,14 @@ Diversified funds whose official site or ETF Facts states fund-level borrowing l
 
 Several stocks, concentrated in a few mega-caps, a narrow index such as the Nasdaq-100, or a portfolio of roughly 10–25 stocks.
 
-1. **[QYLD](QYLD.md)** 🇺🇸 - Global X Nasdaq 100 Covered Call ETF, U.S.-listed (628 mentions)
-2. **[QDTE](QDTE.md)** 🇺🇸 - Roundhill Innovation-100 0DTE Covered Call Strategy ETF, U.S.-listed Nasdaq-100 daily covered calls with weekly distributions (331 mentions)
-3. **[JEPQ](JEPI-JEPQ.md)** 🇺🇸 - JPMorgan Nasdaq Equity Premium Income ETF, Nasdaq-100-focused income strategy (310 mentions)
-4. **[QQQI](QQQI.md)** 🇺🇸 - NEOS Nasdaq-100 covered call ETF, U.S.-listed, rules-based monthly index calls (244 mentions)
+1. **[QYLD](QYLD.md)** 🇺🇸 - Global X Nasdaq 100 Covered Call ETF, U.S.-listed — 杠杆未核实（美国上市，不再跟进） (628 mentions)
+2. **[QDTE](QDTE.md)** 🇺🇸 - Roundhill Innovation-100 0DTE Covered Call Strategy ETF, U.S.-listed Nasdaq-100 daily covered calls with weekly distributions — 杠杆未核实（美国上市，不再跟进） (331 mentions)
+3. **[JEPQ](JEPI-JEPQ.md)** 🇺🇸 - JPMorgan Nasdaq Equity Premium Income ETF, Nasdaq-100-focused income strategy — 杠杆未核实（美国上市，不再跟进） (310 mentions)
+4. **[QQQI](QQQI.md)** 🇺🇸 - NEOS Nasdaq-100 covered call ETF, U.S.-listed, rules-based monthly index calls — 杠杆未核实（美国上市，不再跟进） (244 mentions)
 5. **[QQCC](QQCC.md)** 🇨🇦 - Global X Nasdaq-100 Covered Call ETF, Canadian-listed unleveraged Nasdaq-100 exposure with partial index calls (232 mentions)
 6. **[SMAX](SMAX.md)** 🇨🇦 - Hamilton U.S. Equity Yield Maximizer ETF, 25 equal-weighted large-cap U.S. stocks with partial at-the-money covered calls and no leverage (102 mentions)
 
-Also see **[QQQY (Defiance)](QQQY.md)** 🇺🇸 (Defiance), listed under Sector specific together with Evolve QQQY because both funds share the ticker. Defiance QQQY (U.S.) sells daily put options on the Nasdaq-100.
+Also see **[QQQY (Defiance)](QQQY.md)** 🇺🇸 (Defiance), listed under Sector specific together with Evolve QQQY because both funds share the ticker. Defiance QQQY (U.S.) sells daily put options on the Nasdaq-100. — 杠杆未核实（美国上市，不再跟进）
 
 ## Concentrated + leverage (集中型分散 + 杠杆)
 
@@ -75,7 +75,7 @@ Concentrated diversified funds whose official site or ETF Facts states fund-leve
 
 Funds focused on a single sector, industry, or asset theme.
 
-1. **[QQQY](QQQY.md)** 🇨🇦🇺🇸 - 🇨🇦 Evolve NASDAQ Technology Enhanced Yield Index Fund (Canada); 🇺🇸 Defiance NASDAQ 100 Enhanced Option Income ETF (U.S.). Mentions combine both funds (519 mentions)
+1. **[QQQY](QQQY.md)** 🇨🇦🇺🇸 - 🇨🇦 Evolve NASDAQ Technology Enhanced Yield Index Fund (Canada); 🇺🇸 Defiance NASDAQ 100 Enhanced Option Income ETF (U.S.) — 杠杆未核实（美国上市，不再跟进）. Mentions combine both funds (519 mentions)
 2. **[HHL](HHL.md)** 🇨🇦 - Harvest Healthcare Leaders Income ETF, 20 large healthcare companies with partial covered calls (251 mentions)
 3. **[HMAX](HMAX.md)** 🇨🇦 - Hamilton Canadian Financials Yield Maximizer ETF, at-the-money covered calls with no leverage (237 mentions)
 4. **[QMAX](QMAX.md)** 🇨🇦 - Hamilton Technology Yield Maximizer ETF, equal-weighted U.S. technology stocks with partial at-the-money covered calls (169 mentions)
@@ -86,11 +86,11 @@ Funds focused on a single sector, industry, or asset theme.
 9. **[ZWU](ZWU.md)** 🇨🇦 - BMO Covered Call Utilities ETF, North American utilities, telecom and pipeline companies with dynamic covered calls (146 mentions)
 10. **[NXF](NXF.md)** 🇨🇦 - CI Energy Giants Covered Call ETF, equal-weighted large global oil and gas producers with covered calls (144 mentions)
 11. **[ZWB](ZWB.md)** 🇨🇦 - BMO Covered Call Canadian Banks ETF, six major Canadian banks with partial out-of-the-money covered calls and no leverage (144 mentions)
-12. **[KLIP](KLIP.md)** 🇺🇸 - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (135 mentions)
+12. **[KLIP](KLIP.md)** 🇺🇸 - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB — 杠杆未核实（美国上市，不再跟进） (135 mentions)
 13. **[UMAX](UMAX.md)** 🇨🇦 - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
 14. **[CGXF](CGXF.md)** 🇨🇦 - CI Gold+ Giants Covered Call ETF, equal-weighted large gold and precious-metals companies with covered calls (124 mentions)
 15. **[HUTL](HUTL.md)** 🇨🇦 - Harvest Utilities Leaders Income ETF, 30 equal-weighted global utilities, telecom and pipeline companies with covered calls (105 mentions)
-16. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
+16. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF — 杠杆未核实（美国上市，不再跟进） (84 mentions)
 17. **[ZWK](ZWK.md)** 🇨🇦 - BMO Covered Call US Banks ETF, covered calls on a portfolio of U.S. banks (82 mentions)
 18. **[EMAX](EMAX.md)** 🇨🇦 - Hamilton Energy Yield Maximizer ETF, covered calls mainly on U.S. oil and gas producers, without leverage (77 mentions)
 19. **[MREL](MREL.md)** 🇨🇦 - Middlefield Real Estate Dividend ETF, actively managed real estate companies without covered calls (74 mentions)
@@ -122,9 +122,9 @@ Additional funds: diversified income ETFs will be added to the appropriate categ
 
 Existing summaries retained for reference; no new single-stock option-income ETFs will be added.
 
-1. **[TSLY / YieldMax series](TSLY.md)** 🇺🇸 - YieldMax Option Income ETFs (single-stock and others) (751 mentions)
+1. **[TSLY / YieldMax series](TSLY.md)** 🇺🇸 - YieldMax Option Income ETFs (single-stock and others) — 杠杆未核实（美国上市，不再跟进） (751 mentions)
 2. **[MSTE](MSTE.md)** 🇨🇦 - Harvest Strategy Enhanced High Income Shares ETF, leveraged single-stock covered calls on MSTR (624 mentions)
-3. **[MSTY](MSTY.md)** 🇺🇸🇨🇦 - YieldMax MSTR covered call ETF, U.S.-listed unleveraged single-stock income on Strategy (Harvest has a separate Canadian ETF with the same ticker) — 🇺🇸 YieldMax MSTY; 🇨🇦 separate Harvest MSTY (318 mentions)
+3. **[MSTY](MSTY.md)** 🇺🇸🇨🇦 - YieldMax MSTR covered call ETF, U.S.-listed unleveraged single-stock income on Strategy (Harvest has a separate Canadian ETF with the same ticker) — 🇺🇸 YieldMax MSTY — 杠杆未核实（美国上市，不再跟进）; 🇨🇦 separate Harvest MSTY (318 mentions)
 4. **[YTSL](YTSL.md)** 🇨🇦 - Purpose Tesla Yield Shares (89 mentions)
 
 ## Key Themes Across Transcripts
