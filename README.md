@@ -145,6 +145,7 @@ Funds focused on a single sector, industry, or asset theme.
 31. **[HUBL](HUBL.md)** 🇨🇦 - Harvest US Bank Leaders Income ETF, about 16 large U.S. banks and financial companies with active covered calls, no leverage (29 mentions)
 32. **[CMCC](CMCC.md)** 🇨🇦 - Global X All-In-One Commodity Producers Equity Covered Call ETF, unleveraged basket of energy, metals and uranium producers; unleveraged counterpart of CMCL (25 mentions)
 33. **[HGR](HGR.md)** 🇨🇦 - Harvest REIT Leaders Income ETF, global REITs mainly outside Canada with active covered calls and monthly distributions (20 mentions)
+34. **[TRVI](TRVI.md)** 🇨🇦 - Harvest Travel & Leisure Income ETF, mainly U.S. travel and leisure companies with covered calls, no leverage (10 mentions)
 
 ## Sector + leverage (行业型 + 杠杆)
 
@@ -335,6 +336,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [HBIL.md](HBIL.md)
 - [HPYE.md](HPYE.md)
 - [GRCC.md](GRCC.md)
+- [TRVI.md](TRVI.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
