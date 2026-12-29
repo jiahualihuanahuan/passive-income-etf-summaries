@@ -1,46 +1,63 @@
 # ZWQT - BMO Global Enhanced Income Fund (ETF Series)
 
-**Ticker**: ZWQT 🇨🇦  
-**Provider**: BMO Investments Inc.  
-**Launch**: official inception date June 21, 2023  
-**Focus**: All-in-one global fund of funds, predominantly BMO covered call ETFs; monthly distributions  
+**代码 / Ticker**: ZWQT 🇨🇦  
+**发行商 / Provider**: BMO Investments Inc.  
+**成立 / Launch**: 2023 年 6 月 21 日（官网成立日期）  
+**定位 / Focus**: 一体化全球基金中基金，主要持有 BMO 备兑期权 ETF；每月派息  
+**类别 / Category**: Diversified (分散型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+ZWQT 是 BMO 的一体化备兑期权 ETF，主要持有其他 BMO ETF，提供跨行业、跨地区的分散投资和月度派息。
 
-- Adrian described ZWQT as BMO's all-in-one covered call ETF, holding other BMO ETFs. He disclosed that BMO Global Asset Management sponsored this review. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:00:43], [00:00:54], [00:02:42]
-- He described BMO's covered call approach as very balanced and not aggressive. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:18:40], [00:18:52]
-- He said BMO does not charge the management fee twice for the underlying BMO funds. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:12:24], [00:12:40]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与管理人思路
 
-- In the review, he said ZWQT held nine ETFs, with 24.2% in ZWG, the largest position. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:02:55], [00:03:07]
-- Five regional funds, including ZWG, ZWH, ZWC and ZWE, made up a little over 80%. The other four, sector funds for technology, Canadian banks, energy and U.S. banks, made up less than 20%. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:03:34], [00:04:07], [00:04:22]
+- 主持人把 BMO 的备兑期权做法描述为非常平衡、不激进。
+- 主持人认为一体化备兑期权 ETF 可以在一个产品中实现简单投资和即时分散。
+- **推出时的持仓**：持有九只 ETF，最大持仓是 ZWG，占 **24.2%**。包括 ZWG、ZWH、ZWC 和 ZWE 在内的五只地区基金合计略高于 80%；另外四只行业基金（科技、加拿大银行、能源和美国银行）合计不到 20%，其中美国银行不到 2%。
+- **当前持仓**：BMO 截至 2026 年 11 月 30 日的资料列出 **12 项证券**，最大持仓是 **BMO US Dividend ETF（27.06%）**；ZWG 不在当前前十大持仓中。BMO Covered Call US Banks ETF 单独占 **6.37%**。BMO 称该基金**主要**使用备兑期权 ETF。
 
-## Role in a Portfolio
+### 期权操作
 
-- He presented all-in-one covered call ETFs as a way to get simplicity and instant diversification in one product. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:00:19], [00:00:31]
-- In August 2025 he said ZWQT was worth considering for someone who simply wanted an all-in-one fund. — *"August 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.64 (Canada)"* [00:15:19]
-- He included ZWQT as BMO's option when discussing income funds without leverage. — *"IDEAL High Yield Funds to “LIVE OFF” Forever! | U.S. & Canadian Stock Market"* [00:16:33]
+- 视频没有说明具体的期权覆盖比例、行权价或期限。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- In December 2023 he said ZWQT had the lowest yield among the all-in-one funds he compared, but was the least aggressive with covered calls, and called it a good option for someone wanting a really safe choice. — *"December 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.45"* [00:14:08], [00:14:19]
-- He highlighted monthly distributions and diversification across both sectors and regions. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:01:55], [00:22:23]
-- BMO's representative confirmed that BMO monitors ZWQT and can make tactical changes to its holdings. — *"BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"* [00:09:59], [00:10:12], [00:10:22]
+- 主持人讨论不加杠杆的收入基金时，把 ZWQT 列为 BMO 的选择。BMO 当前的基金资料和 ETF Facts 未说明杠杆数字。
 
-## History and Changes
+### 再平衡与选股
 
-- Adrian introduced ZWQT as a newly released BMO all-in-one fund at the time of his review. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:00:43], [00:00:54]
-- In the BMO Q&A, he referred to ZWU having been rotated out of ZWQT. — *"BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"* [00:09:59], [00:10:12]
-- In September 2026 he said ZWQT had moved up in the ranking over another comparison period, after being last in an earlier comparison. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:15:10], [00:15:53]
+- BMO 的代表确认，BMO 会监控 ZWQT，并可以对其持仓进行战术调整。主持人曾提到 ZWU 已被调出 ZWQT。
 
-## Risks
+### 派息政策
 
-- Covered calls give up some upside if markets rise rapidly. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:18:40]
-- Without leverage, ZWQT trailed leveraged all-in-one funds in his September 2026 comparison. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:14:37], [00:15:10]
-- In August 2025 he said its distribution rate was under 6%, and that he personally preferred ZWG for its somewhat higher yield and better performance. — *"August 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.64 (Canada)"* [00:15:34]
+- 每月派息。视频没有讨论派息金额如何确定。
+
+### 费用
+
+- 介绍时提到管理费 0.65%、MER 0.73%。BMO 报告的管理费为 0.65%，MER 为 **0.72%**。
+- 主持人说 BMO 不会对底层 BMO 基金重复收取管理费。
+
+## 优点
+
+- 每月派息，并在行业和地区之间分散。
+- 2023 年 12 月，主持人说 ZWQT 在他比较的一体化基金中收益率最低，但备兑期权最不激进，称它适合想要非常稳妥选择的投资者。
+
+## 缺点 / 风险
+
+- **上涨受限**：市场快速上涨时，备兑期权会放弃部分上涨空间。
+- **不加杠杆**：2026 年 9 月的比较中，ZWQT 落后于使用杠杆的一体化基金。
+- **收益率较低**：2025 年 8 月，主持人说其分配率低于 6%，与 BMO 截至 2026 年 11 月 30 日的 **5.16%** 相符。
+
+## 视频内容总结
+
+- 主持人曾把刚推出的 ZWQT 作为 BMO 新一体化基金介绍。
+- 2025 年 8 月，他说对于只想要一只一体化基金的人，ZWQT 值得考虑；但他个人更偏好 ZWG，因为 ZWG 收益率稍高、表现更好。
+- 2026 年 9 月，他说 ZWQT 在另一个比较期间的排名有所上升，而在较早的一次比较中它排名最后。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -59,12 +76,7 @@ Official sources, checked December 28, 2026: [BMO — ZWQT profile (November 30,
 | Leverage | 官网未列出 |
 | Risk rating | Medium |
 
-### Disagreements between the videos and the official site
-
-- **Holdings**: the launch review described nine ETFs, all BMO covered call ETFs, led by ZWG at 24.2%. BMO's November 30, 2026 profile lists **12 securities**, led by **BMO US Dividend ETF (27.06%)**; ZWG is not among the current top 10. BMO describes the fund as **predominantly** using covered call ETFs. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:02:42], [00:02:55], [00:03:07]
-- **MER**: the review cited a management fee of 0.65% and an MER of 0.73%. BMO reports 0.65% and an MER of **0.72%**. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:11:48]
-- **Sector and bank holdings**: the review said the four sector funds made up less than 20% and U.S. banks less than 2%. As at November 30, 2026, BMO Covered Call US Banks ETF alone was **6.37%**. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:04:07], [00:04:22]
-- **Yield**: the August 2025 statement of under 6% is consistent with BMO's **5.16%** as at November 30, 2026. BMO's current profile and ETF Facts do not state a leverage figure. — *"August 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.64 (Canada)"* [00:15:34]
+持仓和 MER 与官网的差异已在上文说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -88,15 +100,7 @@ Source: [BMO — ZWQT profile](https://df.bmogam.com/assets/static/etf-profiles-
 - **Cash / T-bills as at November 30, 2026**: 官网未列出. The [ETF Facts](https://fundfacts.bmo.com/EtfSeriesEnglish/BMO_Global_Enhanced_Income_Fund-EN-ETF_Series.pdf) reported cash/receivables/payables of **0.9%** as at March 31, 2026.
 - **Leverage / borrowing**: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"
-- "August 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.64 (Canada)"
-- "IDEAL High Yield Funds to “LIVE OFF” Forever! | U.S. & Canadian Stock Market"
-- "December 2023 High Yield Dividend Income Stock Picks & Stock Market Update | Ep.45"
-- "BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

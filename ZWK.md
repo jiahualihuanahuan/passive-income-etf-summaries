@@ -1,48 +1,74 @@
 # ZWK - BMO Covered Call US Banks ETF
 
-**Ticker**: ZWK 🇨🇦  
-**Provider**: BMO Asset Management Inc.  
-**Launch**: official inception date February 12, 2019  
-**Focus**: U.S. banks with covered calls; monthly distributions  
+**代码 / Ticker**: ZWK 🇨🇦  
+**发行商 / Provider**: BMO Asset Management Inc.  
+**成立 / Launch**: 2019 年 2 月 12 日（官网成立日期）  
+**定位 / Focus**: 美国银行股，卖出备兑看涨期权；每月派息  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+ZWK 是 BMO 的美国银行备兑期权 ETF，相当于 BMO 加拿大银行基金 ZWB 的美国银行版本，不加杠杆，每月派息。
 
-- Adrian described ZWK as the U.S. banks version of BMO's ZWB. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:07:40]
-- In June 2026 he said none of the U.S. bank covered call funds he compared, including ZWK, had leverage. — *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:19:36]
-- He said BMO's covered call strategy is relatively conservative. — *"U.S. Banks Down 50%?! FEAR = OPPORTUNITY: High Yield 15%+ U.S. Banks Covered Call ETFs"* [00:03:01]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- In August 2026 he said ZWK and Evolve's CALL focus only on banks, whereas Hamilton's FMAX holds a wider range of financial companies. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:18:52], [00:19:03]
-- He mentioned that BMO also had an equal-weighted banks ETF, which he described as like ZWK without the covered calls. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:25:55]
+- 2026 年 8 月，主持人说 ZWK 和 Evolve 的 CALL 只投资银行，而 Hamilton 的 FMAX 持有更广泛的金融公司。
+- 主持人提到 BMO 还有一只等权重银行 ETF，并把它描述为类似 ZWK 但不卖备兑期权的基金。
 
-## Role in a Portfolio
+### 期权操作
 
-- Adrian presented ZWK as an option for investors specifically interested in U.S. financials or U.S. banks. — *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:19:36]
-- In Update #11, he said ZWK took care of his U.S. bank exposure. — *"My Entire $1.2 Million Portfolio Unveiled: $10K/Month Passive Income | 11%+ Yield | Update #11"* [00:27:24]
-- A guest investor, Jordan, held small positions in both CALL and ZWK out of curiosity about which U.S. bank fund would do better. — *"PII Testimonial #5: Jordan "ALL IN" on Income Investing! Canadian YouTuber @CoveredCallETFInvesting"* [00:26:56], [00:27:09]
+- 主持人说 BMO 的备兑期权策略相对保守。视频没有说明具体覆盖比例、行权价或期限。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- During the 2023 bank selloff, Adrian said the decline had pushed yields higher, and cited about 11.40% for ZWK as of March 24, a large fund of over $200 million, with no leverage. — *"April 2023 High Yield Dividend Income Stock Picks & Stock Market Commentary | Ep.37"* [00:13:48], [00:14:03], [00:14:20]
-- In June 2026 he ranked ZWK first among the U.S. bank funds he was comparing by total return. — *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:19:26]
-- In August 2026 he said ZWK was still well ahead and that he would personally choose it for U.S. bank exposure. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:19:03], [00:19:14]
-- In September 2026 he said ZWK seemed to have the best covered call strategy for total returns in this group, although probably not the highest yield. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:26:33]
+- 2026 年 6 月，主持人说他比较的美国银行备兑期权基金，包括 ZWK，都不使用杠杆。
 
-## History and Changes
+### 再平衡与选股
 
-- A BMO manager said BMO had reduced ZWK's distribution by a penny a month the previous summer, recalling the change as from 10 cents to 9 cents, to avoid paying out more than the ETF earned. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:15:04], [00:15:15], [00:15:21], [00:15:31]
-- In an earlier comparison, Adrian showed Evolve's CALL slightly outperforming ZWK: total returns of -16.74% for CALL and -18.61% for ZWK. — *"Competitive Sector Covered Call ETFs | Evolve ETFs BANK CALL BASE LIFE QQQY High Yield 10%+"* [00:05:15], [00:05:29]
-- In Update #12, Adrian sold ZWK at a $5,000 gain and put more money into all-in-one funds, noting that HDIF itself held U.S. banks. — *"My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11.5% Yield | Update #12"* [00:20:19], [00:20:34]
+- 视频没有说明再平衡或选股方法。
 
-## Risks
+### 派息政策
 
-- Adrian warned that ZWK is concentrated and that U.S. banks are somewhat more volatile than Canadian banks. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:07:40], [00:07:56]
-- During the 2023 selloff he cited a -36% figure for ZWK over the previous six months; the yield at the time was about 12%. — *"U.S. Banks Down 50%?! FEAR = OPPORTUNITY: High Yield 15%+ U.S. Banks Covered Call ETFs"* [00:02:31], [00:02:44], [00:03:14], [00:03:20]
-- BMO described reducing distributions during weaker markets as a way to avoid NAV erosion. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:15:04], [00:15:31]
-- He said Evolve's CALL had a 0.45% management fee, lower than what he thought was ZWK's 0.65%. — *"Income-Oriented Fund Managers EP6: Evolve ETFs | Unique Covered Call ETFs EBNK BASE | Q&A w/ CEO"* [00:09:05], [00:09:17]
+- 每月派息。BMO 的一位经理说，BMO 曾将 ZWK 的月度派息减少一美分，他记得是从 10 美分降至 9 美分，以避免派息超过 ETF 的收益。
+- BMO 表示，在市场较弱时减少派息是避免净值侵蚀的一种方式。
+
+### 费用
+
+- 主持人说 Evolve 的 CALL 管理费为 0.45%，低于他记得的 ZWK 的 0.65%。0.65% 与 BMO 的最高年度管理费一致。他提到的 MER **0.72%** 与 BMO 的 **0.71%** 略有不同。
+
+## 优点
+
+- **近期表现**：2026 年 6 月，按总回报计算，主持人所比较的美国银行基金中 ZWK 排名第一。
+- 2026 年 8 月，他说 ZWK 仍然遥遥领先，如果要投资美国银行，他个人会选择 ZWK。
+- 2026 年 9 月，他说在这一组基金中，ZWK 的备兑期权策略似乎最有利于总回报，尽管收益率可能不是最高的。
+- **规模**：2023 年主持人提到其资产超过 2 亿美元；BMO 报告截至 2026 年 11 月 30 日为 **3.0928 亿**。
+
+## 缺点 / 风险
+
+- **集中**：主持人提醒 ZWK 投资集中，美国银行比加拿大银行波动稍大。
+- **回撤**：2023 年银行股下跌期间，主持人提到 ZWK 过去六个月的跌幅为 **-36%**，当时收益率约 12%。
+- **削减派息**：BMO 曾下调 ZWK 的派息。
+
+## 视频内容总结
+
+### 派息与收益率
+
+- 2023 年银行股下跌期间，主持人说下跌推高了收益率，截至 3 月 24 日 ZWK 约 **11.40%**，当时不加杠杆。
+- BMO 报告截至 2026 年 11 月 30 日的年化分配收益率为 **7.25%**，这些数字来自不同时间。BMO 宣布的 2026 年 12 月派息为 **$0.160**。
+
+### 与其他基金的比较
+
+- **CALL**：在较早的一次比较中，Evolve 的 CALL 略微跑赢 ZWK，总回报分别为 CALL **-16.74%** 和 ZWK **-18.61%**。
+- 主持人把 ZWK 介绍给专门对美国金融股或美国银行感兴趣的投资者。
+
+### 主持人与嘉宾观点
+
+- 主持人曾用 ZWK 获得美国银行敞口，后来卖出 ZWK，获利 **$5,000**，并把更多资金投入一体化基金，同时指出 HDIF 本身也持有美国银行。
+- 一位投资者嘉宾同时小额持有 CALL 和 ZWK，想看看哪只美国银行基金表现更好。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -61,12 +87,7 @@ Official sources, checked December 28, 2026: [BMO — ZWK profile (November 30, 
 | Leverage | 官网未列出 |
 | Risk rating | High |
 
-### Disagreements between the videos and the official site
-
-- **Yield**: videos cited about 11.40% in 2023 and about 12% in another bank-selloff video. BMO reports an annualized distribution yield of **7.25%** as at November 30, 2026. These are different dates. — *"April 2023 High Yield Dividend Income Stock Picks & Stock Market Commentary | Ep.37"* [00:14:03], [00:14:20]; *"U.S. Banks Down 50%?! FEAR = OPPORTUNITY: High Yield 15%+ U.S. Banks Covered Call ETFs"* [00:02:44]
-- **Distribution**: BMO described an earlier cut, recalled as 10 cents to 9 cents. The December 2026 announced distribution is **$0.160**, a later figure rather than a contradiction of that historical statement. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:15:04]
-- **Assets**: Adrian cited over $200 million in 2023; BMO reports **$309.28 million** as at November 30, 2026. — *"April 2023 High Yield Dividend Income Stock Picks & Stock Market Commentary | Ep.37"* [00:14:03]
-- The 0.65% management fee he recalled agrees with BMO's maximum annual management fee. The **0.72%** MER he cited differs slightly from BMO's **0.71%**. — *"Income-Oriented Fund Managers EP6: Evolve ETFs | Unique Covered Call ETFs EBNK BASE | Q&A w/ CEO"* [00:09:17]; *"U.S. Banks Down 50%?! FEAR = OPPORTUNITY: High Yield 15%+ U.S. Banks Covered Call ETFs"* [00:04:49]
+管理费与官网一致；MER、收益率、派息和资产规模的差异已在上文说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -91,21 +112,7 @@ Source: [BMO — ZWK profile](https://df.bmogam.com/assets/static/etf-profiles-p
 - **Older snapshot**: [BMO ETF Facts](https://fundfacts.bmo.com/EtfEnglish/BMO_Covered_Call_US_Banks_ETF-EN-CAD_Units.pdf), as at November 30, 2025: regional banks 52.6%, diversified banks 33.9%, investment banking and brokerage 14.0%, cash/receivables/payables **0.0%**, written covered call option contracts **-0.5%**.
 - **Leverage / borrowing**: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"
-- "Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"
-- "U.S. Banks Down 50%?! FEAR = OPPORTUNITY: High Yield 15%+ U.S. Banks Covered Call ETFs"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"
-- "My Entire $1.2 Million Portfolio Unveiled: $10K/Month Passive Income | 11%+ Yield | Update #11"
-- "PII Testimonial #5: Jordan "ALL IN" on Income Investing! Canadian YouTuber @CoveredCallETFInvesting"
-- "April 2023 High Yield Dividend Income Stock Picks & Stock Market Commentary | Ep.37"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-- "Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"
-- "Competitive Sector Covered Call ETFs | Evolve ETFs BANK CALL BASE LIFE QQQY High Yield 10%+"
-- "My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11.5% Yield | Update #12"
-- "Income-Oriented Fund Managers EP6: Evolve ETFs | Unique Covered Call ETFs EBNK BASE | Q&A w/ CEO"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

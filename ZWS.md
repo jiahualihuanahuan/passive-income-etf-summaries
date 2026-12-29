@@ -1,44 +1,66 @@
 # ZWS - BMO US High Dividend Covered Call Hedged to CAD ETF
 
-**Ticker**: ZWS 🇨🇦  
-**Provider**: BMO Asset Management Inc.  
-**Launch**: official inception date March 2, 2018  
-**Focus**: U.S. high-dividend companies with covered calls, hedged to Canadian dollars  
+**代码 / Ticker**: ZWS 🇨🇦  
+**发行商 / Provider**: BMO Asset Management Inc.  
+**成立 / Launch**: 2018 年 3 月 2 日（官网成立日期）  
+**定位 / Focus**: 美国高股息公司，卖出备兑看涨期权，对冲至加元  
+**类别 / Category**: Diversified (分散型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+ZWS 是 BMO 的美国高股息备兑期权 ETF，对冲至加元，是 BMO 的经典地区备兑期权基金之一，同类基金还有加拿大的 ZWC、欧洲的 ZWE 和全球的 ZWG。
 
-- ZWS is BMO's U.S. high dividend covered call ETF, one of BMO's classic regional covered call funds alongside ZWC for Canada, ZWE for Europe and ZWG for the world. — *"TOP STOCK PICKS |BIG CAP| BROAD EXPOSURE |DIVIDEND PAYING| WITH THESE 7 ETFs| PERFECT FOR BEGINNERS!"* [00:03:24]; *"HOW TO INVEST YOUR FIRST $10,000 IN DIVIDEND PAYING ETFs| 5 PORTFOLIOS BASED ON INVESTOR PERSONALITY"* [00:03:33], [00:03:42]
-- Adrian explained that ZWS is essentially the same as ZWH, a separate unhedged fund, except that ZWS is hedged to the Canadian dollar. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:06:17], [00:06:32]; *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:12:22]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- He described ZWS as holding 35 U.S. blue-chip companies diversified across sectors, with more technology and healthcare than BMO's Canadian fund. — *"TOP STOCK PICKS |BIG CAP| BROAD EXPOSURE |DIVIDEND PAYING| WITH THESE 7 ETFs| PERFECT FOR BEGINNERS!"* [00:03:24], [00:03:41]; *"My Entire $640,000 Dividend PORTFOLIO Update & Review! | $5200/Month of PASSIVE INCOME! | Feb 2021 |"* [00:12:33]
-- He noted that ZWS's holdings page showed that ZWS owned 99.17% of ZWH, rather than listing the companies directly. — *"TOP STOCK PICKS |BIG CAP| BROAD EXPOSURE |DIVIDEND PAYING| WITH THESE 7 ETFs| PERFECT FOR BEGINNERS!"* [00:04:33]
-- ZWS is one of the regional funds held inside BMO's all-in-one ZWQT. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:03:25]
+- 主持人解释，ZWS 与另一只不对冲的基金 ZWH 基本相同，唯一区别是 ZWS 对冲至加元。
+- 他说 ZWS 持有 **35** 家美国蓝筹公司，分散在不同行业，科技和医疗保健的比重高于 BMO 的加拿大基金。
+- 他注意到 ZWS 的持仓页面显示 ZWS 持有 ZWH 的 **99.17%**，而不是直接列出公司。
+- **官网**：ZWS 对冲至加元并主要持有 ZWH，与上述一致。截至 2026 年 11 月 30 日，BMO 列出 ZWS 持有 ZWH **102.28%**、现金 **-2.28%**；底层 ZWH 持有 **79 项证券**。持仓数量与早期描述不同。
+- BMO 自身文件也有不一致：2026 年 11 月 30 日 ZWS 资料的策略段落把投资对象写成 "BMO Europe High Dividend Covered Call ETF"，而同一资料的持仓和 ZWS 的 ETF Facts 写的是 BMO US High Dividend Covered Call ETF。
+- ZWS 是 BMO 一体化基金 ZWQT 所持有的地区基金之一。
 
-## Role in a Portfolio
+### 期权操作
 
-- In an early video on BMO's regional funds, ZWC, ZWS, ZWE and ZWG were described as baseline or foundation ETFs, each focused on a different part of the world. — *"$250,000 Dividend Portfolios RRSP Unveiled | 2000$/Month Compounding Interest | $4.6 Million at 65?!"* [00:10:02], [00:10:21]
-- He used these regional funds as an example of building a diversified portfolio using only covered call ETFs. — *"Covered Call ETFs: 8 Key Features & Benefits Explained | Best ETFs for High Dividend Passive INCOME!"* [00:13:44]
-- He used ZWS, a TSX-listed ETF holding U.S. stocks, as an example in a discussion of investment taxes. — *"Investment TAXES for Canadians Explained Pt1: | RRSP vs.TFSA | Canadian Dividends vs. U.S. Dividends"* [00:04:20], [00:04:52]
+- 视频提到备兑期权带来额外收入，但没有说明覆盖比例、行权价或期限。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- He highlighted the yield of 6% or more, the additional income from covered calls, and protection against currency movements. — *"TOP STOCK PICKS |BIG CAP| BROAD EXPOSURE |DIVIDEND PAYING| WITH THESE 7 ETFs| PERFECT FOR BEGINNERS!"* [00:03:41], [00:03:54]
-- He cited a management fee of 0.65%. — *"TOP STOCK PICKS |BIG CAP| BROAD EXPOSURE |DIVIDEND PAYING| WITH THESE 7 ETFs| PERFECT FOR BEGINNERS!"* [00:03:54]
-- Between the hedged ZWS and the unhedged version, he said he would just choose whichever had the higher yield. — *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:12:22]
+- 视频没有讨论杠杆。
 
-## History and Changes
+### 再平衡与选股
 
-- In April 2021 Adrian said he had previously owned ZWS and had swapped it for more ZWG to simplify his portfolio, because ZWG was also focused on the U.S. — *"My Entire $655,000 Dividend PORTFOLIO Update & Review #4. $5,490/Month of PASSIVE INCOME! April 2021"* [00:18:12], [00:18:15], [00:18:31]
-- Comparing ESPX with ZWS, he noted that ZWS had $174 million in assets and a management fee 20 basis points higher than ESPX. He suggested ESPX's higher total return over the short period showed that choosing the index worked better than stock picking. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:08:52], [00:09:45], [00:09:52]
+- 视频没有说明再平衡或选股方法。
 
-## Risks
+### 派息政策
 
-- Hedging means ZWS and ZWH behave differently when the Canadian and U.S. dollar exchange rates move. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:06:17], [00:06:32]
-- In the ESPX comparison, ZWS had the lower total return over the period shown, although Adrian cautioned that ESPX's history was short. — *"Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"* [00:09:35], [00:09:45], [00:09:52]
+- 主持人强调收益率在 **6% 或以上**。视频没有讨论其他派息政策。
+
+### 费用与货币
+
+- 管理费 **0.65%**，与官网的最高管理费一致。
+- 对冲至加元。
+
+## 优点
+
+- 主持人所强调的优点包括 6% 或以上的收益率、备兑期权带来的额外收入，以及对汇率变动的保护。
+- 主持人把 BMO 的这些地区基金描述为基础 ETF，并以此举例说明如何只用备兑期权 ETF 构建分散组合。
+
+## 缺点 / 风险
+
+- **汇率对冲**：加元与美元汇率变动时，ZWS 和 ZWH 的表现不同。
+- **费用**：与 ESPX 比较时，ZWS 资产为 $174 million，管理费比 ESPX 高 **20 个基点**。
+- **表现**：在该次比较期间，ZWS 的总回报低于 ESPX，但主持人提醒 ESPX 的历史很短。
+
+## 视频内容总结
+
+- **ESPX**：主持人认为，ESPX 在短期内较高的总回报表明，选择指数比选股效果更好。
+- 在对冲的 ZWS 和不对冲的版本之间，主持人说他会直接选择收益率较高的那只。
+- **2021 年 4 月**：主持人说他以前持有 ZWS，后来换成了更多 ZWG 以简化组合，因为 ZWG 也主要投资美国。
+- 主持人曾以在 TSX 上市、持有美国股票的 ZWS 为例讨论投资税务。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -57,12 +79,7 @@ Official sources, checked December 28, 2026: [BMO — ZWS profile (November 30, 
 | Leverage | No fund-level borrowing is mentioned in the BMO profile (November 30, 2026) or ETF Facts (January 23, 2026) |
 | Risk rating | Medium |
 
-### Disagreements between the videos and the official site
-
-- **Number of holdings**: earlier videos described 35 companies. BMO's November 30, 2026 profile of the underlying ZWH lists **79 securities**. — *"TOP STOCK PICKS |BIG CAP| BROAD EXPOSURE |DIVIDEND PAYING| WITH THESE 7 ETFs| PERFECT FOR BEGINNERS!"* [00:03:24]
-- **Underlying fund weight**: Adrian cited 99.17% in ZWH. BMO lists **102.28%** in ZWH and **-2.28%** cash as at November 30, 2026. — *"TOP STOCK PICKS |BIG CAP| BROAD EXPOSURE |DIVIDEND PAYING| WITH THESE 7 ETFs| PERFECT FOR BEGINNERS!"* [00:04:33]
-- **Consistent points**: ZWS is hedged to CAD and primarily holds ZWH, and its maximum management fee is 0.65%, consistent with the videos. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:06:17]; *"TOP STOCK PICKS |BIG CAP| BROAD EXPOSURE |DIVIDEND PAYING| WITH THESE 7 ETFs| PERFECT FOR BEGINNERS!"* [00:03:54]
-- **Official document note**: the strategy paragraph of the ZWS profile dated November 30, 2026 names "BMO Europe High Dividend Covered Call ETF" as the investment, while the same profile's holdings and the ZWS ETF Facts identify BMO US High Dividend Covered Call ETF.
+货币对冲、主要持有 ZWH 和管理费与官网一致；持仓数量、底层基金权重以及 BMO 文件自身的不一致已在上文说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -80,19 +97,7 @@ Source: [BMO — ZWS profile](https://df.bmogam.com/assets/static/etf-profiles-p
 - **Currency hedging**: U.S. currency exposure is hedged back to CAD. Individual hedging positions: 官网未列出.
 - **Leverage / borrowing**: No fund-level borrowing is mentioned in the BMO profile (November 30, 2026) or ETF Facts (January 23, 2026).
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "TOP STOCK PICKS |BIG CAP| BROAD EXPOSURE |DIVIDEND PAYING| WITH THESE 7 ETFs| PERFECT FOR BEGINNERS!"
-- "HOW TO INVEST YOUR FIRST $10,000 IN DIVIDEND PAYING ETFs| 5 PORTFOLIOS BASED ON INVESTOR PERSONALITY"
-- "BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"
-- "Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"
-- "My Entire $640,000 Dividend PORTFOLIO Update & Review! | $5200/Month of PASSIVE INCOME! | Feb 2021 |"
-- "$250,000 Dividend Portfolios RRSP Unveiled | 2000$/Month Compounding Interest | $4.6 Million at 65?!"
-- "Covered Call ETFs: 8 Key Features & Benefits Explained | Best ETFs for High Dividend Passive INCOME!"
-- "Investment TAXES for Canadians Explained Pt1: | RRSP vs.TFSA | Canadian Dividends vs. U.S. Dividends"
-- "My Entire $655,000 Dividend PORTFOLIO Update & Review #4. $5,490/Month of PASSIVE INCOME! April 2021"
-- "Evolve ESPX (S&P 500) & ETSX (TSX) Covered Call ETFs: Index Investing + High Yield & Monthly Income"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

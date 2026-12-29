@@ -1,44 +1,63 @@
 # ZPAY - BMO Premium Yield ETF
 
-**Ticker**: ZPAY 🇨🇦  
-**Provider**: BMO Asset Management Inc.  
-**Launch**: official inception date January 15, 2020  
-**Focus**: U.S. large-cap stocks, cash and written put and call options  
+**代码 / Ticker**: ZPAY 🇨🇦  
+**发行商 / Provider**: BMO Asset Management Inc.  
+**成立 / Launch**: 2020 年 1 月 15 日（官网成立日期）  
+**定位 / Focus**: 美国大盘股、现金，以及卖出的看跌和看涨期权  
+**类别 / Category**: Diversified (分散型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+ZPAY 是 BMO 的 Premium Yield ETF，持有大量现金，对一组美国优质蓝筹股卖出看跌期权，并可通过看跌期权买入股票后卖出备兑看涨期权。
 
-- ZPAY is BMO's Premium Yield ETF. Transcripts also write the ticker as "Z pay", "ZedPay" and "Zed pay"; these forms are counted together with "ZPAY". — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:36:34]; *"Top “Safety” ETFs - Canadian Stock Market | HIGH 6%+ Yield with Lower Volatility, Less Risk!"* [00:10:14]
-- BMO's portfolio manager explained that ZPAY writes put options on a screened basket of high-quality U.S. blue-chip stocks. The fund collects premiums and buys the stocks if the puts finish in the money. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:37:34], [00:37:46], [00:38:04], [00:38:21]
-- Adrian described ZPAY as a hybrid: it acquires stocks through put options and can also write covered calls, unlike ZPW and the Purpose funds he compared, which only write puts. — *"Top “Safety” ETFs - Canadian Stock Market | HIGH 6%+ Yield with Lower Volatility, Less Risk!"* [00:10:42], [00:10:59], [00:13:54]; *"Lower Risk “SAFETY” ETFs with 5%+ Dividend Yield | Safety + Income! | Great Places to “PARK” Money"* [00:19:41]
-- BMO holds cash to support the written put options, and this cash balance changes dynamically as the fund buys and sells equities. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:41:19]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与管理人思路
 
-- BMO named Visa, Mastercard, Meta, Johnson & Johnson and Apple as examples of the stocks used in the strategy. Adrian described ZPAY's stock holdings as defensive. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:38:38], [00:40:48]
-- Adrian noted that cash is the largest part of ZPAY's holdings, alongside some stocks. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:40:38]; *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:15:27]
+- BMO 的投资组合经理解释，ZPAY 对经过筛选的一组高质量美国蓝筹股卖出看跌期权。基金收取期权费，如果看跌期权到期时处于价内，基金就买入这些股票。
+- 主持人把 ZPAY 描述为混合型策略：通过看跌期权获得股票，也可以卖出备兑看涨期权；他所比较的 ZPW 和 Purpose 基金只卖出看跌期权。
+- BMO 持有现金来支持卖出的看跌期权，现金余额随基金买卖股票而动态变化。
+- BMO 列举的股票包括 Visa、Mastercard、Meta、Johnson & Johnson 和 Apple。主持人认为 ZPAY 的股票持仓具有防御性，并指出现金是 ZPAY 最大的持仓。
+- BMO 把 ZPAY 定位在股票投资中风险较低的一端。
 
-## Role in a Portfolio
+### 期权操作
 
-- He presented ZPAY in his videos on lower-risk ETFs for parking cash, and BMO placed it at the lower-risk end of the equity spectrum. — *"2024 Cash Parking “Safety” ETFs: LOW RISK & 6% Yield | Emergency Fund Options!"* [00:08:33], [00:09:17]; *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:37:14]
-- Adrian said he did not personally own ZPAY because he preferred ZPW, which had a higher yield, but that ZPAY was the largest position in his grandparents' portfolio, which he managed. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:42:02]; *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:16:09]
-- He mentioned ZPAY.F as the currency-hedged version, with almost the same yield as the regular ZPAY units. — *"Lower Risk “SAFETY” ETFs with 5%+ Dividend Yield | Safety + Income! | Great Places to “PARK” Money"* [00:19:28], [00:19:41]
+- 视频没有说明具体的期权覆盖比例、行权价或期限。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- BMO said that in 2020 ZPAY fell much less than the S&P 500 because it held so much cash. Its puts then moved into the money, the fund bought equities, and it sold them as markets recovered, while continuing to provide consistent cash flow. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:41:33], [00:41:51]
-- Adrian said ZPAY stood out because its combination of covered calls and put options was, in his view, probably the best combination among the safety ETFs he compared. — *"Top “Safety” ETFs - Canadian Stock Market | HIGH 6%+ Yield with Lower Volatility, Less Risk!"* [00:15:55]
+- 视频没有讨论杠杆。
 
-## History and Changes
+### 再平衡与选股
 
-- Earlier videos cited yields of about 6%; a later video cited almost 7%. — *"My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | May 2021 Stock Picks Reviewed | Ep. 14"* [00:08:45]; *"Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"* [00:16:09]; *"Lower Risk “SAFETY” ETFs with 5%+ Dividend Yield | Safety + Income! | Great Places to “PARK” Money"* [00:19:28]; *"2024 Cash Parking “Safety” ETFs: LOW RISK & 6% Yield | Emergency Fund Options!"* [00:09:17]; *"Top “Safety” ETFs - Canadian Stock Market | HIGH 6%+ Yield with Lower Volatility, Less Risk!"* [00:10:14], [00:10:26]
+- 股票来自经过筛选的美国蓝筹股组合。视频没有说明其他再平衡方法。
 
-## Risks
+### 派息政策
 
-- Although less volatile, ZPAY is still tied to the stock market. — *"Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to "Lower" Risk!"* [00:25:45]; *"2024 Cash Parking “Safety” ETFs: LOW RISK & 6% Yield | Emergency Fund Options!"* [00:08:33]
-- BMO said the S&P 500 subsequently did better than ZPAY after ZPAY returned to a large cash balance, noting that ZPAY investors seek consistent cash flow rather than growth. — *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:41:51]
-- Adrian previously cited an MER of 73 basis points for ZPAY. — *"2024 Cash Parking “Safety” ETFs: LOW RISK & 6% Yield | Emergency Fund Options!"* [00:09:17]
+- 视频没有讨论派息政策。较早提到的收益率约 **6%**，后来提到接近 **7%**。接近 7% 的收益率与 BMO 文件一致。
+
+### 费用与货币
+
+- 主持人曾提到 MER 为 **73 个基点**；BMO 列为 **0.71%**。
+- **ZPAY.F** 是货币对冲版本，主持人说其收益率与普通 ZPAY 几乎相同。
+
+## 优点
+
+- **下跌时较有韧性**：BMO 表示，2020 年 ZPAY 因为持有大量现金，跌幅远小于标普 500。随后其看跌期权变为价内，基金买入股票，并在市场恢复时卖出，同时持续提供稳定的现金流。
+- **期权组合**：主持人认为，ZPAY 的备兑看涨期权和看跌期权的组合，可能是他所比较的稳健型 ETF 中最好的组合。
+
+## 缺点 / 风险
+
+- 虽然波动较小，ZPAY 仍然与股票市场相关。
+- **上涨时落后**：BMO 表示，在 ZPAY 恢复大量现金之后，标普 500 的表现好于 ZPAY；BMO 指出，ZPAY 投资者寻求的是稳定现金流，而不是增长。
+- **费用**：主持人提到的 MER 为 73 个基点。
+
+## 视频内容总结
+
+- 主持人在介绍用于存放资金的较低风险 ETF 时提到 ZPAY。
+- 主持人自己没有持有 ZPAY，因为他更偏好收益率较高的 ZPW；但 ZPAY 是他为祖父母管理的投资组合中最大的持仓。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -57,10 +76,7 @@ Official sources, checked December 28, 2026: [BMO — ZPAY profile (November 30,
 | Leverage | No fund-level borrowing is mentioned in BMO's November 30, 2026 profile or January 23, 2026 ETF Facts. |
 | Risk rating | Low to Medium |
 
-### Disagreements between the videos and the official site
-
-- **MER**: Adrian cited 73 basis points. BMO lists **0.71%**. — *"2024 Cash Parking “Safety” ETFs: LOW RISK & 6% Yield | Emergency Fund Options!"* [00:09:17]
-- **Consistent points**: the almost 7% yield, Low to Medium risk rating, large cash position and availability of hedged ZPAY.F units agree with BMO's documents. — *"Top “Safety” ETFs - Canadian Stock Market | HIGH 6%+ Yield with Lower Volatility, Less Risk!"* [00:10:26]; *"Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"* [00:40:38]; *"Lower Risk “SAFETY” ETFs with 5%+ Dividend Yield | Safety + Income! | Great Places to “PARK” Money"* [00:19:28]
+接近 7% 的收益率、低至中等风险评级、大量现金持仓以及提供对冲的 ZPAY.F 份额，均与 BMO 文件一致；MER 的差异已在上文说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -84,16 +100,7 @@ Source: [BMO — ZPAY profile](https://df.bmogam.com/assets/static/etf-profiles-
 - **Cash / T-bills**: cash **62.26%** and Treasury bill **3.67%** as at November 30, 2026.
 - **Leverage / borrowing**: No fund-level borrowing is mentioned in BMO's November 30, 2026 profile or January 23, 2026 ETF Facts.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Q & A Featuring BMO ETFs Managers: Danielle Neziol & Chris Heakes | Covered Call ETFs ZWC, ZWU, ZPAY"
-- "Top “Safety” ETFs - Canadian Stock Market | HIGH 6%+ Yield with Lower Volatility, Less Risk!"
-- "Lower Risk “SAFETY” ETFs with 5%+ Dividend Yield | Safety + Income! | Great Places to “PARK” Money"
-- "Income-Oriented Fund Managers EP1: BMO | Vanilla Canadian Covered Call ETFs - ZWC ZWB ZWU"
-- "2024 Cash Parking “Safety” ETFs: LOW RISK & 6% Yield | Emergency Fund Options!"
-- "My Dividend Stock Picks 1 Year Later: WAS I RIGHT?! | May 2021 Stock Picks Reviewed | Ep. 14"
-- "Where to PARK CASH?! | Cash Parking ETF Solutions from 0 Risk to "Lower" Risk!"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

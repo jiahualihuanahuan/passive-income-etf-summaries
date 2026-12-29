@@ -1,47 +1,63 @@
 # ZWG - BMO Global High Dividend Covered Call ETF
 
-**Ticker**: ZWG 🇨🇦  
-**Provider**: BMO Asset Management Inc.  
-**Launch**: official inception date January 16, 2020  
-**Focus**: Global dividend-paying stocks with covered calls; monthly distributions  
+**代码 / Ticker**: ZWG 🇨🇦  
+**发行商 / Provider**: BMO Asset Management Inc.  
+**成立 / Launch**: 2020 年 1 月 16 日（官网成立日期）  
+**定位 / Focus**: 全球派息股票，卖出备兑看涨期权；每月派息  
+**类别 / Category**: Diversified (分散型) · 🇨🇦  
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+ZWG 是 BMO 的全球高股息备兑期权 ETF，投资全球多个国家的派息股票，不加杠杆，每月派息。
 
-- Adrian called ZWG the Global High Dividend Covered Call ETF, saying it focuses on the entire globe while ZWC focuses on Canada. — *"My Entire $716,000 Dividend Portfolio: $6425/Month of PASSIVE INCOME | Update #9: October 2021"* [00:24:53]
-- In a BMO Q&A, the BMO representative described ZWG and similar regional portfolios as tilted toward higher-dividend, blue-chip stocks that pay sustainably, while diversified by name and by sector. — *"BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"* [00:07:43], [00:07:55]
-- Adrian described ZWC, ZWG and ZWU as more conservative BMO funds without leverage, which he said would not move up and down as much when markets swing. — *"My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11% Yield | Update #13"* [00:27:11], [00:27:22]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+### 策略与持仓
 
-- In October 2021, Adrian said ZWG held 50 global dividend stocks from the U.S., Europe, Canada, Japan and Australia, with both regional and sector diversification. — *"My Entire $716,000 Dividend Portfolio: $6425/Month of PASSIVE INCOME | Update #9: October 2021"* [00:24:53], [00:25:08]
-- In May 2021, he put the U.S. share at about 66%, attributing this to U.S. corporations. — *"My Entire $660,000 DIVIDEND Portfolio Full Update & Review #5 $5683/Month of PASSIVE INCOME May 2021"* [00:16:31], [00:16:46]
-- In Update #13, he described ZWG and GDV as investing in the same thing: global dividend stocks. — *"My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11% Yield | Update #13"* [00:18:06]
+- ZWG 投资全球，而 ZWC 专注加拿大。BMO 的代表表示，ZWG 和类似的地区组合偏向股息较高、派息可持续的蓝筹股，并在个股和行业之间分散。
+- 2021 年 10 月，主持人说 ZWG 持有来自美国、欧洲、加拿大、日本和澳大利亚的 **50** 只全球股息股，在地区和行业上都有分散。BMO 截至 2026 年 11 月 30 日列出 **83 项证券**；两者时间不同。
+- 2021 年 5 月，主持人说美国约占 **66%**。BMO 截至 2026 年 11 月 30 日报告美国占 **70.74%**。
+- 在一次介绍 ZWQT 持仓的讨论中，主持人有一句话似乎把 ZWG 说成了美国基金；BMO 描述的是可以投资世界任何地方的全球组合，主持人在其他时候也把 ZWG 描述为全球基金。
 
-## Role in a Portfolio
+### 期权操作
 
-- He grouped ZWG with the mixed-sector, broad-based BMO funds suitable for an investor looking for diversification, alongside ZWC for Canada, ZWS for the U.S. and ZWE for Europe. — *"HOW TO INVEST YOUR FIRST $10,000 IN DIVIDEND PAYING ETFs| 5 PORTFOLIOS BASED ON INVESTOR PERSONALITY"* [00:03:42], [00:04:09]
-- In Update #8, he sold ZWE and put half the proceeds into ZWG and half into HUTL, keeping European exposure through HUTL. — *"How I Make $200/Day of Passive Income! | My Entire $708K Dividend Portfolio: 10%+ Yield! | Update #8"* [00:20:33], [00:20:48], [00:21:04], [00:21:18]
-- He showed ZWG as the global fund among the regional BMO ETFs held by ZWQT. In the same passage his wording briefly attached ZWG to the U.S., although he had just described the first fund as global. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:03:34], [00:03:44], [00:03:57]; *"BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"* [00:19:34]
+- 视频没有说明具体的期权覆盖比例、行权价或期限。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+### 杠杆
 
-- Adrian called ZWG a really well diversified fund and one of his favorites because it covers Canada, the U.S. and Europe. — *"My Entire $732,000 Dividend Portfolio Unveiled: $6648/Month PASSIVE INCOME | Update #10 (Nov. 2021)"* [00:21:24]
-- In Update #11, he named ZWG and ZWU as his two favorite covered call ETFs from BMO. — *"My Entire $1.2 Million Portfolio Unveiled: $10K/Month Passive Income | 11%+ Yield | Update #11"* [00:26:58], [00:27:24]
-- He compared ZWG with a split fund holding similar global dividend stocks: ZWG yielded about 6.5% to 6.75%, while the leveraged split fund yielded about 9.5%. — *"My Entire $732,000 Dividend Portfolio Unveiled: $6648/Month PASSIVE INCOME | Update #10 (Nov. 2021)"* [00:34:41], [00:34:54]
+- 主持人说 ZWC、ZWG 和 ZWU 是 BMO 较保守、不加杠杆的基金，市场波动时涨跌不会那么大。所查看的 BMO 文件没有说明该基金是否使用杠杆。
 
-## History and Changes
+### 再平衡与选股
 
-- In April 2021, he said he had swapped ZWS into ZWG to simplify his portfolio, because ZWG already focused largely on U.S. stocks. — *"My Entire $655,000 Dividend PORTFOLIO Update & Review #4. $5,490/Month of PASSIVE INCOME! April 2021"* [00:18:10], [00:18:20], [00:18:31]
-- In Update #12, he said he had sold a little ZWG, along with TXF, CGXF and HHL, into Hamilton's HYLD, and that he did not really remember why. — *"My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11.5% Yield | Update #12"* [00:18:58], [00:19:09]
-- In Update #13, he said he swapped ZWG for GDV. He added that his sales of ZWC, ZWG and ZWU did not mean viewers had to sell. — *"My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11% Yield | Update #13"* [00:18:06], [00:27:11]
+- 视频没有说明再平衡方法。
 
-## Risks
+### 派息政策
 
-- ZWG has geographic concentration despite being global: Adrian put its U.S. weight at about 66% in May 2021. — *"My Entire $660,000 DIVIDEND Portfolio Full Update & Review #5 $5683/Month of PASSIVE INCOME May 2021"* [00:16:31], [00:16:46]
-- Adrian presented ZWG's yield as lower than that of comparable leveraged global dividend split funds. — *"My Entire $716,000 Dividend Portfolio: $6425/Month of PASSIVE INCOME | Update #9: October 2021"* [00:34:06]; *"My Entire $732,000 Dividend Portfolio Unveiled: $6648/Month PASSIVE INCOME | Update #10 (Nov. 2021)"* [00:34:41], [00:34:54]
-- His own use of the fund changed over time, and he eventually sold ZWG. — *"My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11.5% Yield | Update #12"* [00:18:58]; *"My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11% Yield | Update #13"* [00:18:06]
+- 每月派息。视频没有讨论派息金额如何确定。
+
+## 优点
+
+- **分散**：主持人称 ZWG 是一只非常分散的基金，也是他最喜欢的基金之一，因为它覆盖加拿大、美国和欧洲。
+- 主持人曾把 ZWG 和 ZWU 称为他最喜欢的两只 BMO 备兑期权 ETF。
+
+## 缺点 / 风险
+
+- **地区集中**：尽管是全球基金，2021 年 5 月美国权重约 66%。
+- **收益率相对较低**：主持人提到 ZWG 的收益率约 **6.5% 至 6.75%**，而持有类似全球股息股的一只杠杆拆分基金约为 **9.5%**。BMO 截至 2026 年 11 月 30 日报告的收益率为 **6.40%**。
+
+## 视频内容总结
+
+- 主持人把 ZWG 与 ZWC（加拿大）、ZWS（美国）和 ZWE（欧洲）归为适合寻求分散投资的跨行业 BMO 宽基基金。他也将 ZWG 与投资全球股息股的 GDV 视为投资同类资产的基金。
+- ZWG 曾是 ZWQT 所持有的地区 BMO ETF 中的全球基金。
+
+### 主持人的持仓变化
+
+- **2021 年 4 月**：主持人把 ZWS 换成 ZWG，以简化组合，因为 ZWG 本身已经主要投资美国股票。
+- 他曾卖出 ZWE，把一半所得投入 ZWG、另一半投入 HUTL，通过 HUTL 保留欧洲敞口。
+- 后来他卖出少量 ZWG，连同 TXF、CGXF 和 HHL 换成 Hamilton 的 HYLD，并说自己不太记得原因。
+- 之后他把 ZWG 换成了 GDV。他补充说，自己卖出 ZWC、ZWG 和 ZWU 并不意味着观众也必须卖出。
+
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -60,12 +76,7 @@ Official sources, checked December 28, 2026: [BMO — ZWG profile (November 30, 
 | Leverage | 官网未列出 |
 | Risk rating | Low to medium |
 
-### Disagreements between the videos and the official site
-
-- **Number of holdings**: videos referred to 50 stocks. BMO lists **83 securities** as at November 30, 2026. The figures are from different dates. — *"My Entire $716,000 Dividend Portfolio: $6425/Month of PASSIVE INCOME | Update #9: October 2021"* [00:24:53]; *"My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11.5% Yield | Update #12"* [00:25:06]
-- **Yield and U.S. weight**: Adrian cited a yield of about 6.5% to 6.75% and, in May 2021, about 66% U.S. exposure. BMO reports **6.40%** and **70.74%** United States as at November 30, 2026. — *"My Entire $732,000 Dividend Portfolio Unveiled: $6648/Month PASSIVE INCOME | Update #10 (Nov. 2021)"* [00:34:41], [00:34:54]; *"My Entire $660,000 DIVIDEND Portfolio Full Update & Review #5 $5683/Month of PASSIVE INCOME May 2021"* [00:16:31]
-- **Wording**: in one passage Adrian appeared to associate ZWG with the U.S. BMO describes a global portfolio that invests anywhere in the world; other videos, and the lines just before that passage, describe ZWG as global. — *"BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"* [00:03:34], [00:03:44], [00:03:57]
-- The fund name, global coverage across sectors, and predominantly U.S. exposure agree with BMO. BMO's documents reviewed here do not state whether the fund uses leverage; Adrian said it does not. — *"My Entire $716,000 Dividend Portfolio: $6425/Month of PASSIVE INCOME | Update #9: October 2021"* [00:24:53]; *"My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11% Yield | Update #13"* [00:27:22]
+基金名称、全球跨行业投资以及以美国为主的敞口与官网一致；持仓数量、收益率和美国权重的差异已在上文说明。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -90,20 +101,7 @@ Source: [BMO — ZWG profile](https://df.bmogam.com/assets/static/etf-profiles-p
 - **Older snapshot**: [BMO ETF Facts](https://fundfacts.bmo.com/EtfEnglish/BMO_Global_High_Dividend_Covered_Call_ETF-EN-CAD_Units.pdf) reported, as at November 30, 2025, written covered call option contracts of **-0.4%** and cash/receivables/payables of **0.5%**.
 - **Leverage / borrowing**: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "My Entire $716,000 Dividend Portfolio: $6425/Month of PASSIVE INCOME | Update #9: October 2021"
-- "BMO #1 Canadian Covered Call ETF Provider Q&A ZWT ZWC ZWB ZWU ZWQT"
-- "My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11% Yield | Update #13"
-- "My Entire $660,000 DIVIDEND Portfolio Full Update & Review #5 $5683/Month of PASSIVE INCOME May 2021"
-- "HOW TO INVEST YOUR FIRST $10,000 IN DIVIDEND PAYING ETFs| 5 PORTFOLIOS BASED ON INVESTOR PERSONALITY"
-- "How I Make $200/Day of Passive Income! | My Entire $708K Dividend Portfolio: 10%+ Yield! | Update #8"
-- "BMO “All in one” Covered Call ETF: ZWQT Review | Monthly Income, Instant Diversification"
-- "My Entire $732,000 Dividend Portfolio Unveiled: $6648/Month PASSIVE INCOME | Update #10 (Nov. 2021)"
-- "My Entire $1.2 Million Portfolio Unveiled: $10K/Month Passive Income | 11%+ Yield | Update #11"
-- "My Entire $655,000 Dividend PORTFOLIO Update & Review #4. $5,490/Month of PASSIVE INCOME! April 2021"
-- "My Entire $1.25 Million Portfolio Unveiled: $11K/Month of Passive Income | 11.5% Yield | Update #12"
-
-Figures are as stated in the videos and may be out of date. Verify with BMO's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
