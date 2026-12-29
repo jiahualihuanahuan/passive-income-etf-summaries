@@ -56,7 +56,8 @@ Broad index or many-company funds, including broad fund-of-funds.
 20. **[HRIF](HRIF.md)** 🇨🇦 - Harvest Diversified Equity Income ETF, unleveraged all-in-one of Harvest equity covered call ETFs (22 mentions)
 21. **[IMAX](IMAX.md)** 🇨🇦 - Hamilton International Equity YIELD MAXIMIZER ETF, developed-market equities outside North America through EFA and IEFA with covered calls, no leverage (20 mentions)
 22. **[RSCC](RSCC.md)** 🇨🇦 - Global X Russell 2000 Covered Call ETF, U.S. small-cap Russell 2000 exposure with dynamic covered calls, no stated leverage (20 mentions)
-23. **[CMAX](CMAX.md)** 🇨🇦 - Hamilton Canadian Equity YIELD MAXIMIZER ETF, fund of Hamilton sector covered call ETFs predominantly focused on Canada, no leverage (19 mentions)
+23. **[PDIV](PDIV.md)** 🇨🇦 - Purpose Enhanced Dividend Fund, Canadian and U.S. dividend stocks with covered calls and cash-backed puts, no leverage (20 mentions)
+24. **[CMAX](CMAX.md)** 🇨🇦 - Hamilton Canadian Equity YIELD MAXIMIZER ETF, fund of Hamilton sector covered call ETFs predominantly focused on Canada, no leverage (19 mentions)
 
 ## Diversified + leverage (分散型 + 杠杆)
 
@@ -166,6 +167,7 @@ Funds that allocate meaningfully across different asset classes, such as equitie
 
 1. **[BMAX](BMAX.md)** 🇨🇦 - Brompton Enhanced Multi-Asset Income ETF, about 70% covered call equity ETFs and 30% fixed income, 33% leverage — leverage target 33% of NAV, [Brompton BMAX fund page](https://www.bromptongroup.com/product/brompton-enhanced-multi-asset-income-etf/) (353 mentions)
 2. **[HBIE](HBIE.md)** 🇨🇦 - Harvest Balanced Income & Growth Enhanced ETF, leveraged balanced all-in-one of Harvest equity income and fixed income ETFs (about 60/40) — leverage 约 25%, [Harvest HBIE fund page](https://harvestportfolios.com/etf/hbie/) (64 mentions)
+3. **[GRCC](GRCC.md)** 🇨🇦 - Global X Growth Asset Allocation Covered Call ETF, unleveraged global portfolio of about 80% equities and 20% fixed income with covered calls (12 mentions)
 
 ## Fixed income (固定收益)
 
@@ -306,9 +308,11 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [HRIF.md](HRIF.md)
 - [IMAX.md](IMAX.md)
 - [RSCC.md](RSCC.md)
+- [PDIV.md](PDIV.md)
 - [CMAX.md](CMAX.md)
 - [RSCL.md](RSCL.md)
 - [LPAY.md](LPAY.md)
+- [GRCC.md](GRCC.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
