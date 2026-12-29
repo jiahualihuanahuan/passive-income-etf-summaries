@@ -80,6 +80,70 @@
 - "Breaking News! HYLD & HDIV Declare Dividend Increases!"
 - "HUGE NEWS! Dividend Increases HYLD HDIV QDAY HHIC ECHI | It's TOO EASY..."
 
+## 官网核实 / Official-site fact check (as of 2026-12-28)
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Hamilton U.S. Equity YIELD MAXIMIZER™ ETF | [Hamilton SMAX](https://hamiltonetfs.com/etf/smax/) |
+| 发行商 / Provider | Hamilton ETFs (Hamilton Capital Partners Inc.) | [Hamilton SMAX](https://hamiltonetfs.com/etf/smax/) |
+| 交易所 / 货币 / Exchange & currency | TSX，CAD，CAD-unhedged（另有 SMAX.U，USD unhedged） | [Hamilton SMAX](https://hamiltonetfs.com/etf/smax/) |
+| 成立日期 / Inception | October 25, 2023 | [Hamilton SMAX](https://hamiltonetfs.com/etf/smax/) |
+| 管理费 / MER | 管理费 0.65%；MER 0.76%（ETF Facts，September 10, 2026） | [SMAX ETF Facts](https://hamiltonetfs.com/wp-content/uploads/2026/09/ETF-Facts-SMAX-EN-2026-09.pdf) |
+| 派息频率 / Distribution frequency | Monthly | [Hamilton SMAX](https://hamiltonetfs.com/etf/smax/) |
+| 最新派息与收益率 / Latest distribution & yield | $0.2030（除息日 2026-11-30）；当前年化收益率 11.39%（截至 November 30, 2026） | [Hamilton SMAX](https://hamiltonetfs.com/etf/smax/) |
+| 资产规模 / AUM | $1,194.9M CAD | [Hamilton SMAX](https://hamiltonetfs.com/etf/smax/) |
+| 杠杆 / Leverage | 无杠杆（官网：SMAX does not use leverage） | [Hamilton SMAX](https://hamiltonetfs.com/etf/smax/) |
+| 策略 / Strategy | 以美国大型股为主、行业分布接近 S&P 500 的组合，采用主动备兑策略以降低波动并增加收入；每半年再平衡。 | [Hamilton SMAX](https://hamiltonetfs.com/etf/smax/) |
+
+### 持仓 / Holdings (as of 2026-11-30)
+
+全部持仓：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight |
+|---|---|---|
+| V | Visa Inc | 5.1% |
+| WMT | Walmart Inc | 5.1% |
+| LLY | Eli Lilly & Co | 5.0% |
+| BRK/B | Berkshire Hathaway Inc | 5.0% |
+| TSLA | Tesla Inc | 4.9% |
+| NEE | NextEra Energy Inc | 4.7% |
+| WELL | Welltower Inc | 4.7% |
+| AAPL | Apple Inc | 4.6% |
+| GE | General Electric Co | 4.6% |
+| XOM | ExxonMobil Holdings Corp | 4.5% |
+| JNJ | Johnson & Johnson | 4.4% |
+| AMZN | Amazon.com Inc | 4.4% |
+| MSFT | Microsoft Corp | 4.2% |
+| JPM | JPMorgan Chase & Co | 4.0% |
+| PLTR | Palantir Technologies Inc | 4.0% |
+| AVGO | Broadcom Inc | 3.9% |
+| CSCO | Cisco Systems Inc | 3.8% |
+| META | Meta Platforms Inc | 3.8% |
+| GOOGL | Alphabet Inc | 3.7% |
+| CAT | Caterpillar Inc | 3.0% |
+| AMD | Advanced Micro Devices Inc | 3.0% |
+| NVDA | NVIDIA Corp | 2.9% |
+| MU | Micron Technology Inc | 2.9% |
+| LRCX | Lam Research Corp | 2.7% |
+| INTC | Intel Corp | 2.3% |
+| — | Cash And Other Assets/Liabilities | −0.6% |
+| — | Written Call Options | −0.7% |
+
+- 期权头寸 / Option positions：卖出认购期权合计 −0.7%；官网持仓表未列出各期权的行权价和到期日。
+- 行业 / Sectors：Technology 34.1%，Financials 14.0%，Healthcare 9.3%，Consumer Discretionary 9.1% 等。
+- 来源 / Source：[Hamilton SMAX](https://hamiltonetfs.com/etf/smax/)，持仓截至 November 30, 2026。
+
+### 与视频说法对比 / Discrepancies
+
+- ⚠️ **成立日期**：文件写“would begin trading on October 26”；官网成立日期为 **October 25, 2023**。
+- ✅ **无杠杆**。
+- ✅ **不对冲**：官网 CAD-unhedged。
+- ✅ **管理费**：文件说约 65 个基点；官网管理费 0.65%，MER 0.76%。
+- ✅ **持仓数量**：官网 25 只股票。
+- ⚠️ **权重**：当前权重从 5.1% 到 2.3%，并非成立时的每只 4% 等权。
+- ⚠️ **科技占比**：成立时科技 32%；官网截至 November 30, 2026 为 34.1%。
+- ⚠️ **派息**：文件提到后期约 $0.197；官网最新派息为 **$0.2030**（除息日 2026-11-30）。
+
 Figures are as stated in the videos and may be out of date. Verify with Hamilton's official fund documents.
 
 信息整理，不是买卖建议

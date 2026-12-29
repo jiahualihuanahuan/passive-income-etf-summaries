@@ -76,6 +76,56 @@
 - "Hamilton HYLD ETF: Outperforming the S&P 500 since 2024... and it Just got BETTER!"
 - "QQCL vs QQQY | Nasdaq Covered Call Income ETFs Compared | 15-17% Dividend Yields"
 
+## 官网核实 / Official-site fact check (as of 2026-12-28)
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Hamilton Technology YIELD MAXIMIZER™ ETF | [Hamilton QMAX](https://hamiltonetfs.com/etf/qmax/) |
+| 发行商 / Provider | Hamilton ETFs (Hamilton Capital Partners Inc.) | [Hamilton QMAX](https://hamiltonetfs.com/etf/qmax/) |
+| 交易所 / 货币 / Exchange & currency | TSX，CAD，CAD-unhedged（另有 QMAX.U，USD unhedged） | [Hamilton QMAX](https://hamiltonetfs.com/etf/qmax/) |
+| 成立日期 / Inception | October 25, 2023 | [Hamilton QMAX](https://hamiltonetfs.com/etf/qmax/) |
+| 管理费 / MER | 管理费 0.65%；MER 0.77%（ETF Facts，September 10, 2026） | [QMAX ETF Facts](https://hamiltonetfs.com/wp-content/uploads/2026/09/ETF-Facts-QMAX-EN-2026-09.pdf) |
+| 派息频率 / Distribution frequency | Monthly | [Hamilton QMAX](https://hamiltonetfs.com/etf/qmax/) |
+| 最新派息与收益率 / Latest distribution & yield | $0.2230（除息日 2026-11-30）；当前年化收益率 12.13%（截至 November 30, 2026） | [Hamilton QMAX](https://hamiltonetfs.com/etf/qmax/) |
+| 资产规模 / AUM | $1,009.5M CAD | [Hamilton QMAX](https://hamiltonetfs.com/etf/qmax/) |
+| 杠杆 / Leverage | 无杠杆（官网：QMAX does not use leverage） | [Hamilton QMAX](https://hamiltonetfs.com/etf/qmax/) |
+| 策略 / Strategy | 以美国大型科技股为主的组合，采用主动备兑策略以降低波动并增加收入；每半年再平衡。 | [Hamilton QMAX](https://hamiltonetfs.com/etf/qmax/) |
+
+### 持仓 / Holdings (as of 2026-11-30)
+
+全部持仓：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight |
+|---|---|---|
+| TSLA | Tesla Inc | 9.1% |
+| AAPL | Apple Inc | 8.6% |
+| AMZN | Amazon.com Inc | 8.2% |
+| MSFT | Microsoft Corp | 8.0% |
+| PLTR | Palantir Technologies Inc | 7.6% |
+| AVGO | Broadcom Inc | 7.4% |
+| META | Meta Platforms Inc | 7.0% |
+| NFLX | Netflix Inc | 6.9% |
+| GOOGL | Alphabet Inc | 6.8% |
+| AMD | Advanced Micro Devices Inc | 5.7% |
+| NVDA | NVIDIA Corp | 5.5% |
+| AMAT | Applied Materials Inc | 5.5% |
+| MU | Micron Technology Inc | 5.4% |
+| LRCX | Lam Research Corp | 5.2% |
+| INTC | Intel Corp | 4.7% |
+| — | Written Call Options | −0.9% |
+| — | Cash And Other Assets/Liabilities | −0.9% |
+
+- 期权头寸 / Option positions：卖出认购期权合计 −0.9%；官网持仓表未列出各期权的行权价和到期日。
+- 来源 / Source：[Hamilton QMAX](https://hamiltonetfs.com/etf/qmax/)，持仓截至 November 30, 2026。
+
+### 与视频说法对比 / Discrepancies
+
+- ⚠️ **成立日期**：文件写“scheduled to start trading on October 26, 2023”；官网成立日期为 **October 25, 2023**。
+- ✅ **无杠杆**：官网写 QMAX does not use leverage。
+- ✅ **持仓数量**：官网截至 November 30, 2026 持有 15 只股票，与成立时“15 家公司”的说法一致；另一视频说 20 家，与当前官网持仓不符。
+- ⚠️ **权重**：当前权重从 TSLA 9.1% 到 INTC 4.7%，并非严格等权。
+- ⚠️ **派息**：文件提到早期约 18–20.5¢；官网最新派息为 **$0.2230**（除息日 2026-11-30）。
+
 Figures are as stated in the videos and may be out of date. Verify with Hamilton's official fund documents.
 
 信息整理，不是买卖建议

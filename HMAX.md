@@ -67,6 +67,53 @@
 - "Evolve SIXY ETF: 20% Yield Canadian Banks Covered Call ETF | Better than BANK? HMAX BKCL ZWB"
 - "Should you SELL⧸SWAP Split Share Funds for Leveraged Covered Call ETFs? 5 Factors to Consider"
 
+## 官网核实 / Official-site fact check (as of 2026-12-28)
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Hamilton Canadian Financials YIELD MAXIMIZER™ ETF | [Hamilton HMAX](https://hamiltonetfs.com/etf/hmax/) |
+| 发行商 / Provider | Hamilton ETFs (Hamilton Capital Partners Inc.) | [Hamilton HMAX](https://hamiltonetfs.com/etf/hmax/) |
+| 交易所 / 货币 / Exchange & currency | TSX，CAD，无货币对冲（Currency Hedging: None） | [Hamilton HMAX](https://hamiltonetfs.com/etf/hmax/) |
+| 成立日期 / Inception | January 20, 2023 | [Hamilton HMAX](https://hamiltonetfs.com/etf/hmax/) |
+| 管理费 / MER | 管理费 0.65%；MER 0.77%（ETF Facts，January 8, 2026） | [HMAX ETF Facts](https://hamiltonetfs.com/wp-content/uploads/2026/01/ETF-Facts-HMAX-EN-2026-01.pdf) |
+| 派息频率 / Distribution frequency | Monthly | [Hamilton HMAX](https://hamiltonetfs.com/etf/hmax/) |
+| 最新派息与收益率 / Latest distribution & yield | $0.1690（除息日 2026-11-30）；当前年化收益率 12.14%（截至 November 30, 2026） | [Hamilton HMAX](https://hamiltonetfs.com/etf/hmax/) |
+| 资产规模 / AUM | $2,530.9M CAD | [Hamilton HMAX](https://hamiltonetfs.com/etf/hmax/) |
+| 杠杆 / Leverage | 无杠杆（官网：HMAX does not use leverage） | [Hamilton HMAX](https://hamiltonetfs.com/etf/hmax/) |
+| 策略 / Strategy | 市值加权的加拿大金融股组合，采用主动备兑策略以降低波动并增加收入；每半年再平衡。 | [Hamilton HMAX](https://hamiltonetfs.com/etf/hmax/) |
+
+### 持仓 / Holdings (as of 2026-11-30)
+
+全部持仓：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight |
+|---|---|---|
+| RY | Royal Bank of Canada | 24.3% |
+| TD | Toronto-Dominion Bank/The | 17.7% |
+| BMO | Bank of Montreal | 10.3% |
+| BNS | Bank of Nova Scotia/The | 9.6% |
+| BN | Brookfield Corp | 9.6% |
+| CM | Canadian Imperial Bank of Comm | 8.9% |
+| MFC | Manulife Financial Corp | 6.6% |
+| GWO | Great-West Lifeco Inc | 5.5% |
+| NA | National Bank of Canada | 5.2% |
+| SLF | Sun Life Financial Inc | 3.7% |
+| — | Written Call Options | −0.4% |
+| — | Cash And Other Assets/Liabilities | −0.9% |
+
+- 期权头寸 / Option positions：卖出认购期权合计 −0.4%；官网持仓表未列出各期权的行权价和到期日。
+- 行业 / Sectors：Banks 75.0%，Insurance 15.6%，Asset Management 9.5%。
+- 来源 / Source：[Hamilton HMAX](https://hamiltonetfs.com/etf/hmax/)，持仓截至 November 30, 2026。
+
+### 与视频说法对比 / Discrepancies
+
+- ✅ **发行商**：Hamilton ETFs。
+- ✅ **管理费 0.65%**：官网管理费 0.65%；MER 0.77%（ETF Facts，January 8, 2026）。
+- ✅ **无杠杆**：官网写 HMAX does not use leverage。
+- ✅ **每月派息**。
+- ⚠️ **持仓**：截至 November 30, 2026 的 10 只持仓中没有 Intact，保险股为 Manulife、Great-West Lifeco 和 Sun Life；文件描述的是成立时的持仓（含 Intact）。January 8, 2026 的 ETF Facts（截至 November 30, 2025）仍列有 Intact 4.0%。
+- ⚠️ **收益率**：文件提到成立时目标 13% 以上；官网当前年化收益率 12.14%（截至 November 30, 2026）。
+
 Figures are as stated in the videos and may be out of date. Verify with Hamilton's official fund documents.
 
 信息整理，不是买卖建议

@@ -69,6 +69,55 @@
 - "HDIV: The GREATEST Canadian ETF of ALL TIME? Growth Investors will be SHOCKED!"
 - "NEW Covered Call ETFs: Evolve UTES (Utilities) & Hamilton HBIL (U.S. Bonds) - Canada"
 
+## 官网核实 / Official-site fact check (as of 2026-12-28)
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Hamilton Utilities YIELD MAXIMIZER™ ETF | [Hamilton UMAX](https://hamiltonetfs.com/etf/umax/) |
+| 发行商 / Provider | Hamilton ETFs (Hamilton Capital Partners Inc.) | [Hamilton UMAX](https://hamiltonetfs.com/etf/umax/) |
+| 交易所 / 货币 / Exchange & currency | TSX，CAD，无货币对冲（Currency Hedging: None） | [Hamilton UMAX](https://hamiltonetfs.com/etf/umax/) |
+| 成立日期 / Inception | June 14, 2023 | [Hamilton UMAX](https://hamiltonetfs.com/etf/umax/) |
+| 管理费 / MER | 管理费 0.65%；MER 0.77%（ETF Facts，September 10, 2026） | [UMAX ETF Facts](https://hamiltonetfs.com/wp-content/uploads/2026/09/ETF-Facts-UMAX-EN-2026-09.pdf) |
+| 派息频率 / Distribution frequency | Monthly | [Hamilton UMAX](https://hamiltonetfs.com/etf/umax/) |
+| 最新派息与收益率 / Latest distribution & yield | $0.1310（除息日 2026-11-30）；当前年化收益率 11.97%（截至 November 30, 2026） | [Hamilton UMAX](https://hamiltonetfs.com/etf/umax/) |
+| 资产规模 / AUM | $1,498.9M CAD | [Hamilton UMAX](https://hamiltonetfs.com/etf/umax/) |
+| 杠杆 / Leverage | 无杠杆（官网：UMAX does not use leverage） | [Hamilton UMAX](https://hamiltonetfs.com/etf/umax/) |
+| 策略 / Strategy | 以主要在加拿大和美国注册或上市的公用事业类股票为主的组合，采用主动备兑策略以降低波动并增加收入；每半年再平衡。 | [Hamilton UMAX](https://hamiltonetfs.com/etf/umax/) |
+
+### 持仓 / Holdings (as of 2026-11-30)
+
+全部持仓：
+
+| 代码 / Ticker | 名称 / Name | 权重 / Weight |
+|---|---|---|
+| BIP | Brookfield Infrastructure Part | 9.1% |
+| T | TELUS Corp | 8.0% |
+| CP | Canadian Pacific Kansas City L | 8.0% |
+| PPL | Pembina Pipeline Corp | 7.8% |
+| RCI/B | Rogers Communications Inc | 7.8% |
+| CNR | Canadian National Railway Co | 7.8% |
+| WCN | Waste Connections Inc | 7.8% |
+| TRP | TC Energy Corp | 7.7% |
+| FTS | Fortis Inc/Canada | 7.6% |
+| H | Hydro One Ltd | 7.6% |
+| BCE | BCE Inc | 7.6% |
+| EMA | Emera Inc | 7.5% |
+| ENB | Enbridge Inc | 7.0% |
+| — | Written Call Options | −0.8% |
+| — | Cash And Other Assets/Liabilities | −0.8% |
+
+- 期权头寸 / Option positions：卖出认购期权合计 −0.8%；官网持仓表未列出各期权的行权价和到期日。
+- 行业 / Sectors：Utilities 31.4%，Industrials 23.2%，Communication Services 23.1%，Pipelines 22.2%。
+- 来源 / Source：[Hamilton UMAX](https://hamiltonetfs.com/etf/umax/)，持仓截至 November 30, 2026。
+
+### 与视频说法对比 / Discrepancies
+
+- ✅ **成立时间**：文件说 6 月 12 日评测时尚未开始交易；官网成立日期 June 14, 2023。
+- ✅ **无杠杆**。
+- ✅ **持仓数量**：官网 13 只股票。
+- ⚠️ **持仓**：截至 November 30, 2026 持有 Brookfield Infrastructure（9.1%，最大持仓），没有 Northland Power；文件描述的成立时持仓包括 Northland Power。
+- ⚠️ **收益率**：文件提到成立时目标 13% 以上、2024 年 5 月约 16–17%；官网当前年化收益率 11.97%（截至 November 30, 2026）。
+
 Figures are as stated in the videos and may be out of date. Verify with Hamilton's official fund documents.
 
 信息整理，不是买卖建议
