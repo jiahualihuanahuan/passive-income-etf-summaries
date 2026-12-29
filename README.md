@@ -108,7 +108,8 @@ Funds focused on a single sector, industry, or asset theme.
 24. **[FMAX](FMAX.md)** 🇨🇦 - Hamilton U.S. Financials Yield Maximizer ETF, equal-weighted U.S. banks, insurers, asset managers and payment companies with covered calls and no leverage (41 mentions)
 25. **[LMAX](LMAX.md)** 🇨🇦 - Hamilton Healthcare Yield Maximizer ETF, equal-weighted large healthcare companies with covered calls and no leverage (41 mentions)
 26. **[BKCC](BKCC.md)** 🇨🇦 - Global X Equal Weight Canadian Bank Covered Call ETF, six major Canadian banks with covered calls and no stated borrowing leverage (unleveraged counterpart of BKCL) (38 mentions)
-27. **[HMMJ](HMMJ.md)** 🇨🇦 - Global X Marijuana Life Sciences Index ETF, North American cannabis industry index with no stated borrowing leverage (29 mentions)
+27. **[HPF](HPF.md)** 🇨🇦 - Harvest Energy Leaders Income ETF, 20 large global energy companies with covered calls and no stated borrowing leverage (37 mentions)
+28. **[HMMJ](HMMJ.md)** 🇨🇦 - Global X Marijuana Life Sciences Index ETF, North American cannabis industry index with no stated borrowing leverage (29 mentions)
 
 ## Sector + leverage (行业型 + 杠杆)
 
@@ -241,6 +242,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [CMVP.md](CMVP.md)
 - [HMMJ.md](HMMJ.md)
 - [ZWS.md](ZWS.md)
+- [HPF.md](HPF.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
