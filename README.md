@@ -56,11 +56,12 @@ Funds focused on a single sector, industry, or asset theme.
 3. **[HMAX](HMAX.md)** 🇨🇦 - Hamilton Canadian Financials Yield Maximizer ETF, at-the-money covered calls with no leverage (237 mentions)
 4. **[ENCL](ENCL.md)** 🇨🇦 - Global X Enhanced Canadian Oil And Gas Equity Covered Call ETF, Canadian energy producers and pipelines with 25% leverage (236 mentions)
 5. **[HBTE](HBTE.md)** 🇨🇦 - Harvest Bitcoin Leaders Enhanced Income ETF, Bitcoin-ecosystem companies and IBIT with covered calls and 25% leverage (189 mentions)
-6. **[QMAX](QMAX.md)** 🇨🇦 - Hamilton Technology Yield Maximizer ETF, equal-weighted U.S. technology stocks with partial at-the-money covered calls (169 mentions)
-7. **[KLIP](KLIP.md)** 🇺🇸 - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (135 mentions)
-8. **[UMAX](UMAX.md)** 🇨🇦 - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
-9. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
-10. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
+6. **[BTCY](BTCY.md)** 🇨🇦 - Purpose Bitcoin Yield ETF, Bitcoin exposure through Purpose Bitcoin ETFs with covered calls and up to 25% leverage (187 mentions)
+7. **[QMAX](QMAX.md)** 🇨🇦 - Hamilton Technology Yield Maximizer ETF, equal-weighted U.S. technology stocks with partial at-the-money covered calls (169 mentions)
+8. **[KLIP](KLIP.md)** 🇺🇸 - KraneShares China Internet and Covered Call Strategy ETF, U.S.-listed full at-the-money covered calls on KWEB (135 mentions)
+9. **[UMAX](UMAX.md)** 🇨🇦 - Hamilton Utilities Yield Maximizer ETF, Canadian utilities with 50% at-the-money covered calls and no leverage (135 mentions)
+10. **[BTCI](BTCI.md)** 🇺🇸 - NEOS Bitcoin High Income ETF (84 mentions)
+11. **[PAYI](PAYU-PAYI.md)** 🇨🇦 - Brompton Utilities and Infrastructure HighPay ETF, leveraged active covered call fund paying twice monthly (23 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 
@@ -110,6 +111,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [ECHI.md](ECHI.md)
 - [USCC.md](USCC.md)
 - [HBTE.md](HBTE.md)
+- [BTCY.md](BTCY.md)
 - [QMAX.md](QMAX.md)
 - [KLIP.md](KLIP.md)
 - [UMAX.md](UMAX.md)
