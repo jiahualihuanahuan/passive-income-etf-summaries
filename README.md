@@ -26,7 +26,9 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 18. **[QDTE](QDTE.md)** - Roundhill Innovation-100 0DTE Covered Call Strategy ETF, U.S.-listed Nasdaq-100 daily covered calls with weekly distributions (331 mentions)
 19. **[MSTY](MSTY.md)** - YieldMax MSTR covered call ETF, U.S.-listed unleveraged single-stock income on Strategy (Harvest has a separate Canadian ETF with the same ticker) (319 mentions)
 20. **[YMAX](YMAX.md)** - YieldMax Universe Fund of Option Income ETFs, U.S.-listed equal-weighted fund of funds (312 mentions)
-21. Additional funds: PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
+21. **[HHL](HHL.md)** - Harvest Healthcare Leaders Income ETF, 20 large healthcare companies with partial covered calls (251 mentions)
+22. **[HHL](HHL.md)** - Harvest Healthcare Leaders Income ETF, 20 large healthcare companies with partial covered calls (251 mentions)
+23. Additional funds: PAYU/PAYI, KLIP, and Hamilton Yield Maximizers (SMAX, QMAX, etc.)
 
 **How the added funds are ranked**: funds added after the original eight are ordered by case-insensitive ticker mention counts across all 867 Passive Income Investing transcripts. Weekly portfolio-update videos repeat holdings and therefore inflate these counts. The original top eight keep their earlier ordering.
 
@@ -62,5 +64,7 @@ The channel emphasizes total return (income + capital appreciation), NAV stabili
 - [QDTE.md](QDTE.md)
 - [MSTY.md](MSTY.md)
 - [YMAX.md](YMAX.md)
+- [HHL.md](HHL.md)
+- [HHL.md](HHL.md)
 
 More summaries can be added as additional transcripts are processed.
