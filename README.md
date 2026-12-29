@@ -38,8 +38,9 @@ Several stocks, concentrated in a few mega-caps, a narrow index such as the Nasd
 7. **[QQQI](QQQI.md)** 🇺🇸 - NEOS Nasdaq-100 covered call ETF, U.S.-listed, rules-based monthly index calls (244 mentions)
 8. **[HHIC](HHIC.md)** 🇨🇦 - Harvest Canadian High Income Shares ETF, concentrated Canadian stocks with covered calls and 25% leverage (240 mentions)
 9. **[QQCC](QQCC.md)** 🇨🇦 - Global X Nasdaq-100 Covered Call ETF, Canadian-listed unleveraged Nasdaq-100 exposure with partial index calls (232 mentions)
-10. **[SMAX](SMAX.md)** 🇨🇦 - Hamilton U.S. Equity Yield Maximizer ETF, 25 equal-weighted large-cap U.S. stocks with partial at-the-money covered calls and no leverage (102 mentions)
-11. **[PAYU](PAYU-PAYI.md)** 🇨🇦 - Brompton U.S. Equity HighPay ETF, leveraged active covered call fund paying twice monthly (57 mentions)
+10. **[ECHI](ECHI.md)** 🇨🇦 - Ninepoint Enhanced Canadian HighShares ETF, yield-weighted portfolio of Canadian single-stock covered call ETFs with up to 25% leverage (206 mentions)
+11. **[SMAX](SMAX.md)** 🇨🇦 - Hamilton U.S. Equity Yield Maximizer ETF, 25 equal-weighted large-cap U.S. stocks with partial at-the-money covered calls and no leverage (102 mentions)
+12. **[PAYU](PAYU-PAYI.md)** 🇨🇦 - Brompton U.S. Equity HighPay ETF, leveraged active covered call fund paying twice monthly (57 mentions)
 
 Also see **[QQQY (Defiance)](QQQY.md)** 🇺🇸 (Defiance), listed under Sector specific together with Evolve QQQY because both funds share the ticker. Defiance QQQY (U.S.) sells daily put options on the Nasdaq-100.
 
@@ -102,6 +103,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [ENCL.md](ENCL.md)
 - [QQCC.md](QQCC.md)
 - [EQCL.md](EQCL.md)
+- [ECHI.md](ECHI.md)
 - [QMAX.md](QMAX.md)
 - [KLIP.md](KLIP.md)
 - [UMAX.md](UMAX.md)
