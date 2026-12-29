@@ -48,12 +48,13 @@ Broad index or many-company funds, including broad fund-of-funds.
 12. **[ZPAY](ZPAY.md)** 🇨🇦 - BMO Premium Yield ETF, U.S. large-cap stocks and cash with written put and call options, lower-volatility monthly income and no stated borrowing (48 mentions)
 13. **[SMVP](SMVP.md)** 🇨🇦 - Hamilton Champions U.S. Dividend Index ETF, equal-weight portfolio of U.S. dividend growers, CAD-hedged, no covered calls or stated borrowing (46 mentions)
 14. **[EQCC](EQCC.md)** 🇨🇦 - Global X All-Equity Asset Allocation Covered Call ETF, global index covered call fund of funds with monthly distributions and no leverage (42 mentions)
-15. **[ZWS](ZWS.md)** 🇨🇦 - BMO US High Dividend Covered Call Hedged to CAD ETF, U.S. dividend stocks across sectors through ZWH, hedged to CAD (29 mentions)
-16. **[USSX](USSX.md)** 🇨🇦 - Global X S&P 500 Index ETF, Canadian-listed unleveraged S&P 500 index ETF, no covered calls (29 mentions)
-17. **[ZPW](ZPW.md)** 🇨🇦 - BMO US Put Write ETF, U.S. large-cap stocks and cash with written put options, monthly income and no stated borrowing (28 mentions)
-18. **[HRIF](HRIF.md)** 🇨🇦 - Harvest Diversified Equity Income ETF, unleveraged all-in-one of Harvest equity covered call ETFs (22 mentions)
-19. **[IMAX](IMAX.md)** 🇨🇦 - Hamilton International Equity YIELD MAXIMIZER ETF, developed-market equities outside North America through EFA and IEFA with covered calls, no leverage (20 mentions)
-20. **[CMAX](CMAX.md)** 🇨🇦 - Hamilton Canadian Equity YIELD MAXIMIZER ETF, fund of Hamilton sector covered call ETFs predominantly focused on Canada, no leverage (19 mentions)
+15. **[ZWH](ZWH.md)** 🇨🇦 - BMO US High Dividend Covered Call ETF, diversified U.S. dividend stocks with dynamic covered calls, not hedged to CAD (31 mentions)
+16. **[ZWS](ZWS.md)** 🇨🇦 - BMO US High Dividend Covered Call Hedged to CAD ETF, U.S. dividend stocks across sectors through ZWH, hedged to CAD (29 mentions)
+17. **[USSX](USSX.md)** 🇨🇦 - Global X S&P 500 Index ETF, Canadian-listed unleveraged S&P 500 index ETF, no covered calls (29 mentions)
+18. **[ZPW](ZPW.md)** 🇨🇦 - BMO US Put Write ETF, U.S. large-cap stocks and cash with written put options, monthly income and no stated borrowing (28 mentions)
+19. **[HRIF](HRIF.md)** 🇨🇦 - Harvest Diversified Equity Income ETF, unleveraged all-in-one of Harvest equity covered call ETFs (22 mentions)
+20. **[IMAX](IMAX.md)** 🇨🇦 - Hamilton International Equity YIELD MAXIMIZER ETF, developed-market equities outside North America through EFA and IEFA with covered calls, no leverage (20 mentions)
+21. **[CMAX](CMAX.md)** 🇨🇦 - Hamilton Canadian Equity YIELD MAXIMIZER ETF, fund of Hamilton sector covered call ETFs predominantly focused on Canada, no leverage (19 mentions)
 
 ## Diversified + leverage (分散型 + 杠杆)
 
@@ -77,7 +78,8 @@ Several stocks, concentrated in a few mega-caps, a narrow index such as the Nasd
 5. **[QQCC](QQCC.md)** 🇨🇦 - Global X Nasdaq-100 Covered Call ETF, Canadian-listed unleveraged Nasdaq-100 exposure with partial index calls (232 mentions)
 6. **[SMAX](SMAX.md)** 🇨🇦 - Hamilton U.S. Equity Yield Maximizer ETF, 25 equal-weighted large-cap U.S. stocks with partial at-the-money covered calls and no leverage (102 mentions)
 7. **[QQCI](QQCI.md)** 🇨🇦 - Invesco NASDAQ 100 Income Advantage ETF, now managed by CI; Nasdaq-100 income strategy with no stated borrowing leverage (55 mentions)
-8. **[CMVP](CMVP.md)** 🇨🇦 - Hamilton Champions Canadian Dividend Index ETF, 25 equally weighted Canadian dividend growers, without covered calls or stated borrowing (borderline: multi-sector, but 25 holdings) (31 mentions)
+8. **[HBF](HBF.md)** 🇨🇦 - Harvest US Equity Leaders Income ETF, equal-weighted portfolio of 20 large U.S. companies with active covered calls (40 mentions)
+9. **[CMVP](CMVP.md)** 🇨🇦 - Hamilton Champions Canadian Dividend Index ETF, 25 equally weighted Canadian dividend growers, without covered calls or stated borrowing (borderline: multi-sector, but 25 holdings) (31 mentions)
 
 Also see **[QQQY (Defiance)](QQQY.md)** 🇺🇸 (Defiance), listed under Sector specific together with Evolve QQQY because both funds share the ticker. Defiance QQQY (U.S.) sells daily put options on the Nasdaq-100. — 杠杆未核实（美国上市，不再跟进）
 
@@ -280,9 +282,11 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [SPAY.md](SPAY.md)
 - [FMAX.md](FMAX.md)
 - [LMAX.md](LMAX.md)
+- [HBF.md](HBF.md)
 - [BKCC.md](BKCC.md)
 - [MPAY.md](MPAY.md)
 - [CMVP.md](CMVP.md)
+- [ZWH.md](ZWH.md)
 - [HMMJ.md](HMMJ.md)
 - [ZWS.md](ZWS.md)
 - [USSX.md](USSX.md)
