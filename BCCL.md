@@ -4,44 +4,45 @@
 **Provider**: Global X Investments Canada Inc.  
 **Launch**: official inception date April 29, 2025  
 **Focus**: Leveraged Bitcoin covered call income with semi-monthly distributions  
+**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+BCCL 是 Global X 的增强型比特币备兑看涨期权 ETF，通过持有 BCCC 获得比特币敞口，使用约 25% 杠杆，每月派息两次。
 
-- BCCL is Global X's enhanced Bitcoin covered call ETF. Adrian described it as holding iShares' IBIT, writing covered calls on it and using 25% leverage. — *"May 2025 High Yield Income Funds Overview & Stock Market Update | Ep.61 (Canada)"* [00:20:23]
-- It pays semi-monthly, 24 distributions a year, whereas HBIX pays monthly. Adrian said its management fee is somewhat higher than HBIX's. — *"July 2025 High Yield Income Funds Overview & Stock Market Update | Ep.63 (Canada)"* [00:15:56]; *"May 2025 High Yield Income Funds Overview & Stock Market Update | Ep.61 (Canada)"* [00:20:36]
-- He described BCCL as the 25% leveraged version of BCCC. — *"The Bitcoin TRIFORCE for Income Investors: Top BITCOIN Income ETFs Reviewed (Canadian Market)"* [00:05:08]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- 主持人把 BCCL 描述为持有 IBIT、对其卖出备兑期权并使用 25% 杠杆，也称为 BCCC 的 25% 杠杆版本。官网截至 2026 年 11 月 30 日显示，BCCL 持有 BCCC 99.86%，而 BCCC 再持有 iShares Bitcoin Trust 99.84%，因此对 IBIT 的敞口是间接的。
+- 期权：由底层备兑策略执行。官网截至 2026 年 11 月 30 日的平均覆盖比例为 48.68%，平均价内外程度为 2.68%。具体行权价和到期日官网未列出。
+- 杠杆：约 25% 现金借款，对应约 125% 敞口。
+- 派息：每月两次，一年 24 次。HBIX 则是每月派息。
+- 费用：管理费 0.85%。主持人说它比无杠杆的 BCCC（管理费 0.65%）高 20 个基点，并说 BCCL 持有 BCCC。
+- 再平衡规则：现有资料没有说明。
 
-- Adrian listed BCCL with BCCC, HBIX and BTCY as funds providing Bitcoin exposure with covered calls, distinct from HBTE's Bitcoin-related companies. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:28:11]
-- He contrasted these direct Bitcoin funds, which he compared to Bitcoin itself, with Bitcoin miners and companies. — *"July 2025 High Yield Income Funds Overview & Stock Market Update | Ep.63 (Canada)"* [00:17:53]
-- He said BCCL's management fee is 20 basis points higher than the 65 basis point fee of the unleveraged BCCC, which BCCL holds. — *"What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:12:00]
+## 优点
 
-## Role in a Portfolio
+- 在比特币备兑策略上加入适度杠杆，收益率高于无杠杆的 BCCC。
+- 每月两次派息在加拿大当时较少见，主持人把它比作发工资，并因此更能接受较高的费用。
+- 2026 年 9 月，主持人说 BCCL 和 HBIX 表现不错，走势相当接近 IBIT，而 BTCY 落后。
 
-- Adrian said he would personally choose a leveraged fund such as HBIX or BCCL, while BCCC would be his choice for someone who does not want leverage. — *"May 2025 High Yield Income Funds Overview & Stock Market Update | Ep.61 (Canada)"* [00:21:33]
-- He suggested semi-monthly payments appeal to people who like getting paid twice a month, like a paycheck. — *"May 2025 High Yield Income Funds Overview & Stock Market Update | Ep.61 (Canada)"* [00:20:36], [00:20:50]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 与 BCCC 相比，主持人说 BCCL 收益率更高，但波动、风险和管理费也更高。
+- 比特币价格波动大，备兑期权会限制上涨。
+- 比较时历史很短。2025 年 11 月，主持人说要等这些基金有完整一年的记录，比较才更有意义。
+- 官网 MER 为 2.10%（截至 June 30, 2026），明显高于管理费。
 
-- At launch he described semi-monthly distributions as unusual in Canada, simulating a paycheck. — *"Global X Launches 11 NEW ETFs: 6 Covered Call ETFs, including Semi-Monthly Distribution Bitcoin ETFs"* [00:06:39], [00:06:59]
-- He said he was more willing to accept BCCL's higher fee because of its semi-monthly distributions. — *"What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"* [00:12:22], [00:12:41]
-- In September 2026 he said BCCL and HBIX were doing a good job, staying pretty close to IBIT while BTCY lagged. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:35:40]
+## 视频内容总结
 
-## History and Changes
+- Global X 在一批新 ETF 中推出 BCCC 和 BCCL。主持人说 BCCL 管理费为 85 个基点，并有以美元交易的 .U 版本。
+- 接近推出时，他说 BCCL 的收益率比 HBIX 低约 2 个百分点。
+- 2026 年 2 月，他惊讶于 BCCL 把每月两次的派息从 $0.175 提高到 $0.205，收益率约 42%，而当时 HBIX 削减了派息。官网后来列出的派息为每单位 $0.135（除息日 December 15, 2026），年化分配收益率为 53.28%（截至 December 24, 2026）。
+- 主持人把 BCCL 与 BCCC、HBIX、BTCY 一起归为提供比特币敞口并卖备兑期权的基金，与持有比特币相关公司的 HBTE 区分开；他也把这类直接比特币基金与比特币矿企区分开。
+- 他自己会选择 HBIX 或 BCCL 这类杠杆基金；不想用杠杆的人，他会选 BCCC。
+- 2026 年 8 月，他觉得 HBIX、BCCL 和 BTCY 非常接近，当时 HBIX 略领先。
+- 官网价格数据截至 December 24, 2026 显示净值为 $6.08、收盘价为 $9.79，同时溢价/折价为 0.26%。这些数字按官网原样保留，没有核对一致。
 
-- Global X launched BCCC and BCCL among a group of new ETFs; Adrian said BCCL would have an 85 basis point management fee and a .U version for trading in US dollars. — *"Global X Launches 11 NEW ETFs: 6 Covered Call ETFs, including Semi-Monthly Distribution Bitcoin ETFs"* [00:07:21], [00:07:32], [00:12:38]
-- Near launch, Adrian said BCCL's yield was about 2 percentage points lower than HBIX's. — *"Global-X High Yield ETFs Declare First Distributions | RSCL GLCL RNCL BCCL"* [00:07:24]
-- In February 2026 he was surprised that BCCL increased its semi-monthly distribution from $0.175 to $0.205, giving a yield of approximately 42%, while HBIX had cut its distribution. — *"MSTE Distribution Reduction to 15 Cents HHIS Holds! | Harvest High Income Shares Feb. 2026 Update"* [00:05:55], [00:06:04]
-- In November 2025 he said a meaningful comparison should wait until the funds had a full year of history. — *"November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (Canada)"* [00:25:13], [00:25:20]
-
-## Risks
-
-- Compared with BCCC, Adrian said BCCL offers a higher yield but also higher volatility, higher risk and a higher management fee. — *"The Bitcoin TRIFORCE for Income Investors: Top BITCOIN Income ETFs Reviewed (Canadian Market)"* [00:05:08]
-- He noted when comparing these funds that they still had very little performance data over the period he examined. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:30:05]
-- In August 2026 he found HBIX, BCCL and BTCY very close, with HBIX slightly ahead at that time. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:29:08]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -60,12 +61,7 @@ Official sources, checked December 28, 2026: [Global X Canada — BCCL](https://
 | Leverage | Leverage of approximately **125%** through cash borrowing (about **25%** additional exposure), per Global X. The November 30, 2026 top holdings shown on the page do not separately list the borrowing amount. |
 | Risk rating | High |
 
-### Disagreements between the videos and the official site
-
-- **Distribution and yield**: in February 2026 Adrian reported an increase to $0.205 semi-monthly and a yield of approximately 42%. Global X now lists $0.135 per unit (ex-dividend December 15, 2026) and an annualized distribution yield of **53.28%** as at December 24, 2026. — *"MSTE Distribution Reduction to 15 Cents HHIS Holds! | Harvest High Income Shares Feb. 2026 Update"* [00:06:04]
-- **Holdings**: the videos describe BCCL as holding IBIT and writing calls on it. Global X's November 30, 2026 holdings show BCCL holding **99.86%** in BCCC; BCCC in turn held 99.84% in iShares Bitcoin Trust, so the IBIT exposure is indirect. — *"May 2025 High Yield Income Funds Overview & Stock Market Update | Ep.61 (Canada)"* [00:20:23]; *"The Bitcoin TRIFORCE for Income Investors: Top BITCOIN Income ETFs Reviewed (Canadian Market)"* [00:05:08]
-- **Consistent points**: the 85 basis point management fee, 25% leverage and semi-monthly distributions agree with Global X. Adrian expected a MER over 2%; Global X lists 2.10% as at June 30, 2026. — *"Global X Launches 11 NEW ETFs: 6 Covered Call ETFs, including Semi-Monthly Distribution Bitcoin ETFs"* [00:07:21]; *"The Bitcoin TRIFORCE for Income Investors: Top BITCOIN Income ETFs Reviewed (Canadian Market)"* [00:05:08]
-- **Official page note**: Global X's price data as at December 24, 2026 show NAV of $6.08 and a closing price of $9.79, alongside a premium/discount of 0.26%. These figures are reproduced as displayed and were not reconciled.
+讨论中曾把 BCCL 说成直接持有 IBIT；官网持仓显示它持有 BCCC，再由 BCCC 持有 iShares Bitcoin Trust。派息和收益率数字来自不同日期。管理费、25% 杠杆和每月两次派息与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -82,19 +78,7 @@ Source: [Global X Canada — BCCL](https://www.globalx.ca/product/bccl), as at N
 - **Leverage / borrowing**: Leverage of approximately **125%** through cash borrowing (about **25%** additional exposure), per Global X. The November 30, 2026 top holdings shown on the page do not separately list the borrowing amount.
 - **Underlying BCCC holdings**: iShares Bitcoin Trust **99.84%** and cash and cash equivalents **0.16%**, as at November 30, 2026, per [Global X Canada — BCCC](https://www.globalx.ca/product/bccc). These weights are percentages of BCCC; that page does not list tickers.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "May 2025 High Yield Income Funds Overview & Stock Market Update | Ep.61 (Canada)"
-- "July 2025 High Yield Income Funds Overview & Stock Market Update | Ep.63 (Canada)"
-- "The Bitcoin TRIFORCE for Income Investors: Top BITCOIN Income ETFs Reviewed (Canadian Market)"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"
-- "What I DISLIKE about the ETFs I Own: HYLD USCL QQCL HHIS MSTE HBIX HBTE"
-- "Global X Launches 11 NEW ETFs: 6 Covered Call ETFs, including Semi-Monthly Distribution Bitcoin ETFs"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-- "Global-X High Yield ETFs Declare First Distributions | RSCL GLCL RNCL BCCL"
-- "MSTE Distribution Reduction to 15 Cents HHIS Holds! | Harvest High Income Shares Feb. 2026 Update"
-- "November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (Canada)"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

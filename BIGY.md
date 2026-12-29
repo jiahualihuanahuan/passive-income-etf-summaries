@@ -4,73 +4,55 @@
 **Provider**: Evolve ETFs, Ultra Yield series (BIGY was the first Ultra Yield ETF)  
 **Launch**: September 2025  
 **Focus**: Concentrated basket of U.S. large-cap stocks with covered calls and 33% leverage, distributions twice a month  
+**类别 / Category**: Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-Note: transcript "YieldMax NEW Target 12% Yield ETFs: BIGY SOXY" discusses a different, YieldMax fund that also uses the ticker BIGY. It is **not** used as a source here.
+BIGY 是 Evolve 的美国股票高收益 ETF，持有一篮子美国大型公司，卖出备兑看涨期权并使用最高 33% 杠杆，每月派息两次，并对冲加元。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- BIGY is part of Evolve's Ultra Yield series, which uses 33% leverage instead of Evolve's usual 25%, and about 50% covered call coverage instead of the usual 33%. Both help generate a higher yield. — *"'I'm a Big Fan of Leverage' Evolve BIGY & CANY High Yield Covered Call ETFs w/33% Leverage"* [00:02:34], [00:02:59]
-- Evolve's CIO said the Ultra Yield funds pay twice per month, typically own large-cap, well-known companies, earn extra distribution through covered calls, and use "33% leverage roughly ... up to 33%", which enhances income and increases risk. — *"BIGY Dividend CUT Explained + 2 New ETFs: TECY & CAMO | Full Q&A w/Evolve ETFs"* [00:01:38], [00:02:03], [00:02:24]
-- Adrian believes BIGY's 33% is a genuine target, unlike some other managers. — *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:00:50], [00:01:19]
-- Call writing at launch: at the money on about 50% of the portfolio; the prospectus allows more, but the intention is to stay around 50% so investors keep equity participation. BIGY writes both weekly and monthly options. — *"'I'm a Big Fan of Leverage' Evolve BIGY & CANY High Yield Covered Call ETFs w/33% Leverage"* [00:16:02], [00:16:26], [00:18:10]
-- After the "BIGY 2.0" change, Evolve's CIO told Adrian they were no longer writing at-the-money calls on average, with average moneyness about 2–3% out of the money, while still covering about 50%. — *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:10:43], [00:11:07]; *"BIGY Dividend CUT! Should you Sell?"* [00:05:28]
-- **Management fee**: 40 basis points (0.40%). — *"'I'm a Big Fan of Leverage' Evolve BIGY & CANY High Yield Covered Call ETFs w/33% Leverage"* [00:12:46]; *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:06:11]
-- **Currency**: hedged to the Canadian dollar. — *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:06:11]; *"HHIS vs BIGY: Highest Income Covered Call ETFs in Canada | 30%+ Yield"* [00:17:39]
-- **Distributions**: semi-monthly, 24 payments a year (not bi-weekly). — *"'I'm a Big Fan of Leverage' Evolve BIGY & CANY High Yield Covered Call ETFs w/33% Leverage"* [00:10:44], [00:11:16]
+- 属于 Evolve 的 Ultra Yield 系列。该系列使用 33% 杠杆，而 Evolve 通常使用 25%；备兑覆盖约 50%，而通常约 33%。两者都用来提高收益率。
+- Evolve 的首席投资官说，Ultra Yield 基金每月派息两次，通常持有知名大型公司，通过备兑期权增加分配，杠杆大约 33%、最高 33%，这会提高收入，也会增加风险。主持人认为 BIGY 的 33% 是真实目标。
+- 期权：推出时对约 50% 的组合卖出平价看涨期权。说明书允许更高比例，但意图是维持在约 50%，让投资者保留股票上涨参与。BIGY 同时使用每周和每月期权。
+- “BIGY 2.0”之后，Evolve 首席投资官告诉主持人，平均而言已不再卖平价期权，平均约价外 2% 至 3%，覆盖比例仍约 50%。
+- 选股与再平衡：推出时从标普 500 最大的 25 只股票中，选出期权费最高的 8 只，再加入 Strategy 和 Coinbase，共 10 只等权重股票。少于 10 只会触及集中度限制。再平衡通常按季度进行。
+- 派息：每月两次，一年 24 次，不是每两周一次。最初每次 31.25 美分。
+- 费用与货币：管理费 0.40%，对冲加元。
+- 杠杆思路：Evolve 首席执行官说他喜欢杠杆，尤其是在备兑期权基金中，因为杠杆可以增加收益、减少相对底层组合的落后；他也指出下跌时杠杆会放大亏损。
 
-## Key Holdings or Composition
+## 优点
 
-- **At launch**: 10 stocks, equal weight at 10%: the Magnificent 7 plus Palantir, Strategy and Coinbase. Evolve started from the 25 largest S&P 500 stocks, picked eight with the highest option premiums, and added Strategy and Coinbase. Fewer than 10 holdings would raise concentration-limit issues. Rebalancing was typically quarterly. — *"'I'm a Big Fan of Leverage' Evolve BIGY & CANY High Yield Covered Call ETFs w/33% Leverage"* [00:05:02], [00:05:29], [00:05:59], [00:06:29], [00:07:20]; *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:01:44]
-- **SpaceX**: added when holdings went to 14, at about 3.14% at the time. — *"BREAKING! SpaceX Added to BIGY! Will it be Added to HHIS?"* [00:00:23]
-- **Expansion**: stocks were added gradually (e.g., Lilly, JPMorgan, Micron, AMD, Broadcom). Evolve's CIO dated the move from about 10–13 holdings to about 22–23 as June 26, 2026, which Adrian calls "BIGY 2.0". — *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:02:44], [00:03:12], [00:03:41]
-- **After 2.0**: about 22–23 holdings, no longer equal weight, with more "boring" blue chips such as Berkshire Hathaway, Walmart, Visa, Johnson & Johnson and ExxonMobil, plus SpaceX and some Intel. Palantir was later swapped for Mastercard, leaving 23 holdings. — *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:03:41], [00:04:11], [00:04:34]; *"BIGY Dividend CUT! Should you Sell?"* [00:01:28]
-- Adrian said an AI analysis he ran found the 22-holding version more aligned with the S&P 500 than the Nasdaq-100. — *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:04:57], [00:05:23]
+- 管理费较低，为 0.40%。
+- 派息降至 20 美分后，在价格约 15 至 16 美元时收益率仍约 30%，接近 HHIS。
+- 主持人喜欢扩大后的股票名单、策略、杠杆和 Evolve 团队，并把 BIGY 起步不顺与 HYLD 早期相比。
+- 2026 年 6 月 26 日之后，主持人展示 BIGY 的总回报优于对冲加元的标普 500（VSP），并领先对冲的纳斯达克 100（ZQQ）；三个月窗口内排名第一。他也指出数据期间很短。
+- 新股票加入后的一个月，BIGY 在与 HHIS、QQCL、QQC 和 VFV 的比较中排名第一。
 
-## Role in a Portfolio
+## 缺点 / 风险
 
-- Adrian calls BIGY one of his six core U.S. positions. — *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:12:54]
-- After the changes he sees it as a concentrated but still broad U.S. holding that complements HYLD, QQCL and HHIS; he said his position was about $200K and he was thinking of adding. — *"BIGY Dividend CUT! Should you Sell?"* [00:11:19]
-- He considers HHIS and BIGY competitors. Key differences in the comparison video: HHIS 25% leverage vs BIGY 33%; HHIS typically 33% to low-40s coverage vs BIGY 50% at the money; HHIS unhedged vs BIGY CAD-hedged; HHIS monthly vs BIGY semi-monthly. — *"BREAKING! SpaceX Added to BIGY! Will it be Added to HHIS?"* [00:04:02]; *"HHIS vs BIGY: Highest Income Covered Call ETFs in Canada | 30%+ Yield"* [00:16:47], [00:17:09], [00:17:39], [00:18:28]
-- After broadening, Adrian said 14 of BIGY's 23 companies were also in HHIS, and BIGY was broader and slightly more conservative than HHIS. — *"BIGY Dividend CUT! Should you Sell?"* [00:04:40]
+- 自成立以来，BIGY 明显落后于标普 500 和纳斯达克 100，在主持人与 HHIS、QQCL、QQC、VFV 的比较中排在最后。
+- 最初 10 只等权重股票包括与加密资产相关的 Strategy 和 Coinbase，放大了回撤。
+- 33% 杠杆在下跌市场中会放大亏损。
+- 约 50% 的覆盖比例、平价或接近平价的期权会限制更多上涨。主持人称这是加拿大管理人中较激进的备兑做法之一，但他可以接受。
+- 派息曾大幅下调，收入减少。
+- 对冲加元，因此加元走弱时相对未对冲基金不利。
+- 2.0 组合的记录较短，回顾时大约四到五个月。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+## 视频内容总结
 
-- Evolve's CEO said he is a fan of leverage, especially in a covered call fund, because it can enhance gains and reduce underperformance versus the underlying basket; he also noted leverage compounds losses in a downtrend. — *"'I'm a Big Fan of Leverage' Evolve BIGY & CANY High Yield Covered Call ETFs w/33% Leverage"* [00:04:15], [00:17:25]
-- Low management fee of 40 basis points. — *"'I'm a Big Fan of Leverage' Evolve BIGY & CANY High Yield Covered Call ETFs w/33% Leverage"* [00:12:46]
-- After the cut to 20¢, yield was still about 30% at prices near $15–16, close to HHIS. — *"BIGY Dividend CUT! Should you Sell?"* [00:03:58]
-- Adrian liked the broadened stock list, the strategy and leverage, and the Evolve team, and compared BIGY's rough start to HYLD's early period. — *"BIGY Dividend CUT! Should you Sell?"* [00:05:52], [00:06:42], [00:07:06], [00:07:55]
-- Since June 26, 2026, Adrian showed BIGY doing well versus the CAD-hedged S&P 500 (VSP) and ahead of the hedged Nasdaq-100 (ZQQ) on total return, and in first place over a three-month window, while noting the short data period. — *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:08:06], [00:09:00], [00:12:27], [00:12:54]
-- Over one month after the new names were added, BIGY was in first place versus HHIS, QQCL, QQC and VFV. — *"BIGY Dividend CUT! Should you Sell?"* [00:09:38], [00:10:10]
+- 2025 年 9 月推出，价格约每股 25 美元，持有 10 只等权重股票；最初每月两次派息 31.25 美分，初始收益率约 30%。
+- 推出后比特币和加密资产下跌，当时占比较大的 Strategy 和 Coinbase 下跌，价格跌至约 15 美元，价格跌幅约 40%（不含收入）。
+- 后来加入 SpaceX，持仓增至 14 只。
+- 2026 年 6 月 26 日，组合扩大到约 22 至 23 只，并不再等权重，主持人称为 “BIGY 2.0”。之后加入更多较稳健的蓝筹，如 Berkshire Hathaway、Walmart、Visa、Johnson & Johnson 和 ExxonMobil，以及 SpaceX 和部分 Intel。后来 Palantir 换成 Mastercard。官网截至 December 23, 2026 为 22 只股票，含 Anthropic（1.96%），没有 Palantir。
+- 派息从 31.25 美分降至 20 美分，仍为每月两次。主持人称这是 Evolve 第一次削减派息。Evolve 说新水平是让派息相对单位价格回到起点附近，并支持长期可持续；较低的目标收益率使它们可以把期权卖得更价外。官网显示从 2026/08/31 除息起由 $0.31250 降至 $0.20000，之后维持 $0.20000。
+- Evolve 把问题归因于市场领涨从 Magnificent 7 扩散到其他领域，例如半导体，并说在保留原有股票的同时加入了人工智能芯片股和防御型大型公司。
+- 主持人把 BIGY 列为自己六个美国核心持仓之一。扩大之后，他把它看作集中但仍较广的美国持仓，用来补充 HYLD、QQCL 和 HHIS；他说自己的持仓约 20 万美元，并考虑加仓。
+- 与 HHIS 比较：HHIS 杠杆 25%，BIGY 33%；HHIS 覆盖比例通常 33% 到四十出头，BIGY 约 50% 且曾为平价；HHIS 不对冲，BIGY 对冲加元；HHIS 每月派息，BIGY 每月两次。扩大后，主持人说 BIGY 的 23 家公司中有 14 家也在 HHIS 中，BIGY 更宽、略更保守。
+- 文件标题曾写作 “Evolve US Equity Ultra Yield Index ETF”；官网名称为 Evolve US Equity UltraYield ETF。
+- 另有同名代码的 YieldMax 基金，不是本页讨论的 Evolve BIGY。
 
-## History and Changes
-
-- **September 2025**: launched at about $25/share with 10 equal-weight stocks; initial distribution 31.25¢ twice a month; initial yield about 30%. — *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:00:22], [00:02:15]; *"BIGY Dividend CUT! Should you Sell?"* [00:00:00]; *"HHIS vs BIGY: Highest Income Covered Call ETFs in Canada | 30%+ Yield"* [00:18:03]
-- **After launch**: Bitcoin/crypto fell and Strategy and Coinbase, then large positions, dropped; price fell to about $15, roughly a 40% price decline (excluding income). — *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:02:15]; *"BIGY Dividend CUT! Should you Sell?"* [00:00:34]
-- **Mid-June (SpaceX video)**: SpaceX added; 14 holdings. — *"BREAKING! SpaceX Added to BIGY! Will it be Added to HHIS?"* [00:00:23]
-- **June 26, 2026**: portfolio broadened to about 22–23 holdings and moved away from equal weight ("BIGY 2.0"). — *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:03:41], [00:04:34]
-- **Distribution cut**: from 31.25¢ to 20¢, still twice a month. Adrian called it Evolve's first-ever distribution reduction. Evolve said the new level realigns the payment relative to the unit price to where it started and supports long-term sustainability; a lower target lets them write further out of the money. — *"BIGY Dividend CUT! Should you Sell?"* [00:00:00]; *"BIGY Dividend CUT Explained + 2 New ETFs: TECY & CAMO | Full Q&A w/Evolve ETFs"* [00:03:21], [00:04:09], [00:04:51]
-- Evolve attributed the problems to market leadership broadening beyond the Magnificent 7 (e.g., semiconductors) and said it added AI chip names and defensive large caps while keeping the original names. — *"BIGY Dividend CUT Explained + 2 New ETFs: TECY & CAMO | Full Q&A w/Evolve ETFs"* [00:07:28], [00:07:57], [00:08:19]
-
-## Risks
-
-- **Poor since-inception results**: since inception BIGY was well behind the S&P 500 and Nasdaq-100, and in last place in Adrian's comparison with HHIS, QQCL, QQC and VFV. — *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:06:37]; *"BIGY Dividend CUT! Should you Sell?"* [00:09:08], [00:09:38]
-- **Concentration**: the original 10 equal-weight stocks, including crypto-linked Strategy and Coinbase, drove the drawdown. — *"BIGY Dividend CUT! Should you Sell?"* [00:00:34], [00:09:08]
-- **Higher leverage (33%)** compounds losses in a downward market. — *"'I'm a Big Fan of Leverage' Evolve BIGY & CANY High Yield Covered Call ETFs w/33% Leverage"* [00:17:25]
-- **Aggressive call coverage**: about 50% coverage, at or near the money, caps more upside; Adrian calls it among the most aggressive covered call approaches among Canadian managers, though acceptable to him. — *"BIGY Dividend CUT! Should you Sell?"* [00:03:09], [00:06:42]
-- **Distribution cuts**: the payout was cut substantially, reducing income. — *"BIGY Dividend CUT! Should you Sell?"* [00:00:00], [00:10:35]
-- **Currency hedging**: CAD-hedged, so a weaker Canadian dollar works against it relative to unhedged funds. — *"HHIS vs BIGY: Highest Income Covered Call ETFs in Canada | 30%+ Yield"* [00:17:39]
-- Short track record for the 2.0 portfolio (about four to five months when reviewed). — *"BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"* [00:07:36], [00:14:07]
-
-## Sources (Passive Income Investing transcripts)
-
-- "'I'm a Big Fan of Leverage' Evolve BIGY & CANY High Yield Covered Call ETFs w/33% Leverage"
-- "HHIS vs BIGY: Highest Income Covered Call ETFs in Canada | 30%+ Yield"
-- "BREAKING! SpaceX Added to BIGY! Will it be Added to HHIS?"
-- "BIGY Dividend CUT! Should you Sell?"
-- "BIGY Dividend CUT Explained + 2 New ETFs: TECY & CAMO | Full Q&A w/Evolve ETFs"
-- "BIGY 2.0 is OUTPERFORMING the S&P 500?! | Evolve BIGY ETF Update!"
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check (as of 2026-12-28)
 
@@ -86,6 +68,8 @@ Note: transcript "YieldMax NEW Target 12% Yield ETFs: BIGY SOXY" discusses a dif
 | 资产规模 / AUM | Net Assets $345.40M（基金总额） | [Evolve BIGY](https://evolveetfs.com/product/bigy/) |
 | 杠杆 / Leverage | 最高 33%（up to 33% leverage，up to 1.33x） | [Evolve BIGY](https://evolveetfs.com/product/bigy/) |
 | 策略 / Strategy | 主动管理的美国领先公司组合，对约 50% 的组合采用备兑策略，并使用最高 33% 杠杆，每月两次派发现金。 | [Evolve BIGY](https://evolveetfs.com/product/bigy/) |
+
+标题中的旧名称与官网名称 Evolve US Equity UltraYield ETF 不同。讨论中的持仓数量约 22 至 23 只，官网截至 December 23, 2026 为 22 只。成立时间、管理费、对冲、派息频率、杠杆和派息下调与官网一致。
 
 ### 持仓 / Holdings (as of 2026-12-23)
 
@@ -120,17 +104,7 @@ Note: transcript "YieldMax NEW Target 12% Yield ETFs: BIGY SOXY" discusses a dif
 - 现金与杠杆 / Cash & leverage：持仓文件未单列现金或借款；官网说明最高 33% 杠杆。
 - 来源 / Source：[Evolve BIGY](https://evolveetfs.com/product/bigy/) 及官网持仓文件 [BIGY.csv](https://evolveetfs.com/wp-content/uploads/holdings/BIGY.csv)，截至 December 23, 2026。
 
-### 与视频说法对比 / Discrepancies
+---
 
-- ⚠️ **名称**：文件标题写“Evolve US Equity Ultra Yield Index ETF”；官网名称为 **Evolve US Equity UltraYield ETF**。
-- ✅ **成立**：2025 年 9 月（官网基金页 September 9, 2025）。
-- ✅ **管理费 0.40%**；MER 0.61%。
-- ✅ **CAD 对冲**。
-- ✅ **每月两次派息**。
-- ✅ **最高 33% 杠杆**；备兑约 50%。
-- ✅ **派息削减**：官网从 2026/08/31 除息起由 $0.31250 降至 $0.20000，之后维持 $0.20000。
-- ⚠️ **持仓数量**：文件后期说约 22–23 只、Palantir 换成 Mastercard 后 23 只；官网截至 December 23, 2026 为 **22** 只股票，含 Anthropic（1.96%），没有 Palantir。
-
-Figures are as stated in the videos and may be out of date. Verify with Evolve's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

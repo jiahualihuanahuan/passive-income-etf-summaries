@@ -4,43 +4,45 @@
 **Provider**: Hamilton Capital Partners Inc.  
 **Launch**: official inception date June 24, 2026  
 **Focus**: Bitcoin through IBIT plus leveraged Nasdaq-100 exposure with daily call options  
+**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+BDAY 是 Hamilton 的比特币 DayMAX ETF，约全部资产通过 IBIT 持有比特币，并用约 25% 杠杆买入纳斯达克 100 ETF，只对这部分卖出当日到期看涨期权。
 
-- BDAY is the Hamilton Enhanced Bitcoin DayMAX ETF, a Canadian-listed fund and the fourth ETF in Hamilton's DayMAX series. Transcripts usually write the ticker as "B day" or "B-Day"; these forms are counted together with "BDAY". — *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:00:25], [00:01:23]
-- It uses 25% leverage. About 100% of the fund is invested in Bitcoin through IBIT, and the leveraged 25% is invested in the Nasdaq-100 through QQQM. Daily covered calls are written only on the QQQM portion. — *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:01:23], [00:01:43], [00:01:55], [00:02:10], [00:02:25], [00:02:39]
-- Adrian said the structure is very similar to QDAY, with Bitcoin replacing QDAY's technology ETF. — *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:02:39], [00:02:51], [00:03:09]
-- Before launch, he noted that BDAY was permitted to invest up to 100% of its assets in IBIT and to hold other ETFs to support its options strategy. — *"BREAKING: Hamilton ETFs Launching NEW Bitcoin DAYMAX ETF! + HYLD & HDIV Raise Dividends"* [00:04:02]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- 结构与 QDAY 很相似，只是用比特币替代 QDAY 的科技 ETF。约 100% 通过 IBIT 投资比特币，杠杆部分约 25% 投资纳斯达克 100（QQQM）。
+- 期权：当日到期看涨期权只卖在 QQQM 部分，比特币敞口本身不卖备兑期权。官网描述为主动管理、以超短期（0DTE）为主的期权策略。具体行权价和到期日官网未列出。
+- 杠杆：约 25%，通过现金借款。
+- 派息：每月两次。主持人预期大部分分配来自资本利得和资本返还，主要由 QQQM 上的日度期权产生。
+- 推出前，主持人提到 BDAY 最多可将 100% 资产投资于 IBIT，并可持有其他 ETF 以支持期权策略。
+- 费用：管理费 0.85%，与其他 DayMAX ETF 相同。
+- 再平衡规则：现有资料没有说明。
 
-- IBIT provides the Bitcoin exposure, and QQQM, the Nasdaq-100 ETF, provides the basis for the option income. — *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:02:10], [00:02:25], [00:03:09]
+## 优点
 
-## Role in a Portfolio
+- 主持人把它介绍为：想要比特币收入、又不想放弃比特币上涨空间的投资者可以使用的方式，因为比特币部分不卖备兑期权。
+- 他个人认为，当时对希望完整保留比特币敞口的收入投资者来说，BDAY 是较有意思的加拿大收入型 ETF。
+- 2026 年 8 月，他观察到所示期间 BDAY 优于 BCCL，并认为如果比特币大幅上涨，BDAY 可能表现较好，但也说还要看时间。
 
-- He presented BDAY as a way for income investors interested in Bitcoin to gain exposure without giving up Bitcoin's upside. — *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:14:48]
-- In another video, Adrian considered adding BDAY alongside a Strategy position, citing about 18% yield, but said he was still undecided. — *"80k Tax Refund in MSTE?! Weekly Update: Digital Credit Capital Framework | MSTR = 22% DISCOUNT?!"* [00:19:08], [00:19:32], [00:20:52]
-- Unlike most other Canadian Bitcoin covered call ETFs, which typically write calls on IBIT itself, BDAY leaves its Bitcoin exposure free of covered calls. — *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:04:48], [00:04:58], [00:05:58]
-- He expected BDAY to compete with Bitcoin ETFs from Harvest, Purpose and Global X Canada. — *"BREAKING: Hamilton ETFs Launching NEW Bitcoin DAYMAX ETF! + HYLD & HDIV Raise Dividends"* [00:09:06], [00:09:18]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 没有对冲加元。底层 IBIT 和 QQQM 在美国上市，加元走强可能降低基金价值，加元走弱则有利。
+- 使用 25% 杠杆，主持人说每月两次的派息可能变动。
+- 比特币价格波动大。推出时主持人提到，比特币较 2025 年 10 月的历史高点下跌略超过 50%。
+- 成立时间短。
 
-- In his personal opinion, BDAY was then the most interesting income-oriented Canadian ETF for investors who wanted full Bitcoin exposure. — *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:11:51], [00:12:05]
-- He expected most distributions to be capital gains and return of capital, generated mainly by the daily options on QQQM. — *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:10:28], [00:10:58]; *"STRC Coming to Canada!? | My Ideas for Canadian Listed STRC ETFs - 50% Yield Is Doable!"* [00:14:23]
-- In August 2026 he observed that BDAY was beating BCCL over the period shown, and assumed BDAY would do well if Bitcoin rose sharply, while adding that time would tell. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"* [00:29:49], [00:30:17], [00:30:27]
+## 视频内容总结
 
-## History and Changes
+- 基金于 2026 年 6 月 24 日成立，是 Hamilton DayMAX 系列的第四只 ETF。字幕常写成 “B day” 或 “B-Day”。
+- 推出前的公告被读成每月派发税收效率较高的收入；推出后主持人和官网都说明是每月两次派息。
+- 讨论中描述约 100% 比特币和 25% QQQM。官网截至 2026 年 11 月 30 日为 IBIT 100.0%、QQQM 27.5%。
+- 推出前，主持人曾希望 Hamilton 在 HDIV 和 HYLD 中加入少量 BDAY。推出后他说 Hamilton 没有这个计划，他个人希望大约 1%。
+- 他曾考虑在 Strategy 持仓之外加入 BDAY，提到约 18% 的收益率，但当时尚未决定。
+- 他预计 BDAY 会与 Harvest、Purpose 和 Global X Canada 的比特币 ETF 竞争。
 
-- The fund launched on June 24, 2026. Adrian noted that Bitcoin was then down a little over 50% from its October 2025 all-time high, which he thought could make it a good entry point. — *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:04:29]
-- Before launch, Adrian had hoped Hamilton would add a small BDAY position to HDIV and HYLD. After launch, he reported that Hamilton had no plans to do so, personally saying he would have liked about 1%. — *"BREAKING: Hamilton ETFs Launching NEW Bitcoin DAYMAX ETF! + HYLD & HDIV Raise Dividends"* [00:05:50]; *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:07:53], [00:08:08], [00:08:21]
-
-## Risks
-
-- BDAY is not hedged to the Canadian dollar. Its underlying IBIT and QQQM are U.S.-listed, so a stronger Canadian dollar could reduce its value, while a weaker Canadian dollar would help. — *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:03:34], [00:03:41], [00:03:56], [00:04:16]
-- The fund uses 25% leverage, and Adrian said its semi-monthly distributions could vary. — *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:01:23], [00:13:02], [00:13:21]
-- The management fee is 85 basis points, the same as the other DayMAX ETFs. — *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:03:25]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -59,11 +61,7 @@ Official sources, checked December 28, 2026: [Hamilton ETFs — BDAY](https://ha
 | Leverage | Hamilton states modest 25% leverage; the leveraged exposure is funded by a negative cash and other assets/liabilities position of −27.5% as at November 30, 2026. ETF Facts dated June 18, 2026: leverage through cash borrowings or as otherwise permitted; maximum aggregate leverage will not exceed approximately 25% of net asset value. |
 | Risk rating | High |
 
-### Disagreements between the videos and the official site
-
-- **Distribution frequency**: when reading a pre-launch Hamilton announcement, Adrian quoted a description of monthly tax-efficient income. Hamilton now pays BDAY distributions semi-monthly, as Adrian also stated after launch. — *"BREAKING: Hamilton ETFs Launching NEW Bitcoin DAYMAX ETF! + HYLD & HDIV Raise Dividends"* [00:01:45]; *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:13:02]
-- **Weights**: the video described about 100% Bitcoin and 25% QQQM. Hamilton's November 30, 2026 holdings show **100.0%** IBIT and **27.5%** QQQM. — *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:01:43], [00:01:55]
-- **Consistent points**: the launch date, 25% target leverage, absence of currency hedging and 0.85% management fee agree with Hamilton. — *"Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"* [00:01:23], [00:03:25], [00:03:34], [00:04:29]
+推出前公告中的每月派息说法，与推出后的每月两次派息不一致。讨论中的约 25% QQQM 与官网截至 2026 年 11 月 30 日的 27.5% 接近但不相同。成立日期、约 25% 杠杆、不对冲和 0.85% 管理费与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -79,14 +77,7 @@ Source: [Hamilton ETFs — BDAY](https://hamiltonetfs.com/etf/bday/), as at Nove
 - **Cash / T-bills**: cash and other assets/liabilities **−27.5%** as at November 30, 2026.
 - **Leverage / borrowing**: Hamilton states modest 25% leverage; the leveraged exposure is funded by a negative cash and other assets/liabilities position of −27.5% as at November 30, 2026. ETF Facts dated June 18, 2026: leverage through cash borrowings or as otherwise permitted; maximum aggregate leverage will not exceed approximately 25% of net asset value.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Hamilton BDAY DayMax ETF Review: High Income & 100% Bitcoin Upside?!"
-- "BREAKING: Hamilton ETFs Launching NEW Bitcoin DAYMAX ETF! + HYLD & HDIV Raise Dividends"
-- "80k Tax Refund in MSTE?! Weekly Update: Digital Credit Capital Framework | MSTR = 22% DISCOUNT?!"
-- "STRC Coming to Canada!? | My Ideas for Canadian Listed STRC ETFs - 50% Yield Is Doable!"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 Monthly Update: August 2026 - Ep.76"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

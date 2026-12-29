@@ -3,26 +3,49 @@
 **Ticker**: BTCI  
 **Provider**: NEOS  
 **Focus**: Bitcoin exposure with covered call overlay for high monthly income  
+**类别 / Category**: Sector specific (行业型) · 🇺🇸
 
-## Overview
+## 一句话概述
 
-Discussed in a video highlighting ~25% yield on Bitcoin exposure via covered calls. Part of the NEOS high-income suite.
+BTCI 是 NEOS 在美国上市的比特币高收入 ETF，通过比特币相关产品和期权获得比特币敞口，并卖出看涨期权以产生每月收入。
 
-## Strategy
+## 基金经理如何管理
 
-- Hold Bitcoin (or Bitcoin futures/ETFs) and sell covered calls to generate premium income.
-- Aims to provide high monthly distributions from a volatile asset class.
+- NEOS 联合创始人 Troy Cates 说，BTCI 面向希望获得比特币敞口、同时取得收入，并可能降低这部分组合波动的投资者。NEOS 把它定位为另类资产中的比特币产品。
+- 比特币敞口分两部分：最多约 25% 直接持有比特币 ETP，讨论中提到的是 VanEck 的 HODL；其余约 75% 通过 BITO 的期权合成获得，即买入看涨期权并卖出相同到期日、相同行权价的看跌期权，效果类似持有 BITO。
+- 合成多头部分按季度展期，期限略长于一个季度。
+- 收入来自卖出看涨期权。这些期权写在 BITO 上，BITO 通过比特币期货获得敞口。每月底展期，展期时剩余期限大约七周。
+- 覆盖比例和价外程度由规则化流程决定，参考比特币波动率及其变化。覆盖比例可在约 50% 至 75% 之间；访谈时大约覆盖 50%，因此仍有一部分名义敞口可以上涨。
+- 行权价可以从平价到价外。管理人说，因为比特币波动高，多数时候会卖出价外、有时是深度价外的看涨期权。
+- 派息目标大约为年化 25% 至 30%，会随波动率和覆盖比例略高或略低。访谈时已公布的两次派息为 1.12 美元和 1.40 美元，主持人说月度派息会变动。
+- 费用：访谈中提到费用率或 MER 为 98 个基点。
+- 税务：管理人说会尽量在期权组合中实现亏损，部分分配可能被归为资本返还。当时组合中没有指数期权。
+- 管理人说这只基金坚持比特币本身，不写 MicroStrategy 的期权。
+- 当时他们在研究改用 IBIT 期权，但需要额外监管批准，当时只交易 BITO 期权。
 
-## Role in a Portfolio
+## 优点
 
-- Speculative crypto income satellite.
-- Diversification into digital assets with an income overlay.
-- Not a core holding; high risk/high yield.
+- 在比特币敞口之外提供较高的期权收入。
+- 覆盖比例不是 100%，因此保留部分上涨空间。
 
-## Risks
+## 缺点 / 风险
 
-- Extreme volatility of Bitcoin.
-- Potential for significant NAV decline if Bitcoin falls and calls are written at lower levels.
-- Regulatory and crypto-specific risks.
+- 比特币波动极大，基金净值可能大幅下降。
+- 卖出看涨期权会限制部分上涨。
+- 派息会随波动率和覆盖比例变化。
+- 合成敞口和期货型 BITO 期权使结构比直接持有比特币更复杂。
+- 本页没有官网核实数据。
 
-**Sources**: Dedicated BTCI review video.
+## 视频内容总结
+
+- 专门讨论 BTCI 的内容是主持人与 NEOS 联合创始人的访谈，介绍了推出原因、敞口构成、期权期限、覆盖比例和派息目标。
+- 主持人把 BTCI 的约 25% 收益率作为讨论重点，并把它与 NEOS 其他高收入产品的派息特点联系起来。
+- 后来的内容提到 NEOS 计划推出带杠杆的 SPYI、QQQI 和 BTCI 版本。这是后续产品计划，不代表当时的 BTCI 已经使用杠杆。
+- 2026 年 2 月的比较中，主持人说 BCCC 下跌 27%，BTCI 下跌 31%。
+
+部分内容来自赞助视频或发行人访谈
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

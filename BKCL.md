@@ -4,50 +4,47 @@
 **Provider**: Global X Investments Canada Inc.  
 **Launch**: official inception date July 5, 2023 (see official-site fact check)  
 **Focus**: Six major Canadian banks, equal-weighted, with covered calls and approximately 25% leverage  
+**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-**Sponsorship**: Adrian said his 2023 Horizons overview replaced earlier Horizons-sponsored videos that he had taken down; he did not describe the replacement itself as sponsored in that introduction. — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:00:00], [00:00:36] The September 2026 monthly update was sponsored by Harvest. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:00:35]
+BKCL 是 Global X 的增强型等权重加拿大银行备兑看涨期权 ETF，持有六大加拿大银行，卖出备兑期权，并使用约 25% 杠杆。
 
-## Overview and Strategy
+## 基金经理如何管理
 
-- BKCL holds the six major Canadian banks and writes covered calls, with 25% leverage. Adrian described it as BKCC, the unleveraged Horizons (now Global X) bank fund, with leverage added. — *"August 2023 High Yield Dividend Income Stock Picks & Stock Market Commentary | Ep.41"* [00:10:56]
-- Unlike some competing Canadian financial ETFs, it holds only banks and no insurance companies. — *"August 2023 High Yield Dividend Income Stock Picks & Stock Market Commentary | Ep.41"* [00:11:30]; *"Evolve SIXY ETF: 20% Yield Canadian Banks Covered Call ETF | Better than BANK? HMAX BKCL ZWB"* [00:09:18]
-- In the Evolve SIXY comparison, Adrian said BKCL was writing slightly out-of-the-money calls on about 50% of the portfolio, with a yield of about 12–13%. — *"Evolve SIXY ETF: 20% Yield Canadian Banks Covered Call ETF | Better than BANK? HMAX BKCL ZWB"* [00:09:18], [00:09:34]
-- In the CBNK comparison, he cited coverage of approximately 39.75%, compared with CBNK, which wrote calls only on its leveraged portion. — *"Top Performing Canadian Banks Covered Call ETF is Beating the Banks?! | Mulvihill CBNK ETF"* [00:08:04], [00:08:21]
+- 持有六大加拿大银行并卖出备兑期权，使用 25% 杠杆。主持人把它描述为无杠杆的银行基金 BKCC 加上杠杆。底层是 Global X 的等权重加拿大银行备兑期权 ETF。
+- 只持有银行，不包含保险公司。
+- 期权：在与 Evolve SIXY 的比较中，主持人说 BKCL 对约 50% 的组合卖出略微价外的看涨期权，收益率约 12% 至 13%。在与 CBNK 的比较中，他说覆盖比例约 39.75%，而 CBNK 只对杠杆部分卖出期权。官网截至 2026 年 11 月 30 日的平均覆盖比例为 35.54%，平均价内外程度为 2.50%。
+- 2023 年讨论 Horizons 加拿大银行备兑基金时，主持人说持仓包括 Horizons 等权重银行指数 ETF，以及可以卖出备兑期权的个别银行股票。
+- 杠杆：目标敞口约 125%，通过现金借款。
+- 再平衡规则：现有资料没有说明。
 
-## Key Holdings or Composition
+## 优点
 
-- The underlying BKCC tracks the six Canadian banks. In August 2023, Adrian noted that BKCC had recently made a large distribution increase, which raised his yield estimate for BKCL. — *"August 2023 High Yield Dividend Income Stock Picks & Stock Market Commentary | Ep.41"* [00:10:56], [00:11:12]
-- Discussing Horizons' Canadian bank covered call funds in 2023, Adrian said the holdings included the Horizons equal-weight bank index ETF and individual bank shares on which covered calls could be written. — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:08:59], [00:09:19]
+- 提供带杠杆和备兑期权的加拿大银行敞口。
+- 2023 年 8 月，主持人估计收益率超过 15%，称它是当时收益率最高的加拿大金融 ETF，高于 HMAX。
+- 2023 年的 Horizons 回顾中，他说自己持有 BKCL，收益率在 15% 至 16% 区间。
+- 加拿大银行承压时，他加仓 5,000 美元，提到收益率高于 16%，并喜欢它只持有六大银行。金融股在一个表现较差的 10 月之后，他也择机加仓。
 
-## Role in a Portfolio
+## 缺点 / 风险
 
-- Adrian used BKCL for leveraged, covered-call exposure to Canadian banks, alongside similar funds for other markets and sectors. — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:16:59]
-- After selling EIT.UN, he put $5,000 into BKCL to retain Canadian exposure, noting that financials and energy are Canada's two biggest sectors. — *"I SOLD EIT.UN (Canoe EIT Income Fund) What I Bought Instead | EIT Still the KING?"* [00:02:08], [00:05:10]
-- He later made BKCL and Evolve's BANK his two primary sector-specific Canadian financial holdings as part of streamlining, noting that he still had HMAX through HDIV. — *"My $1.2 Million Stock Portfolio Unveiled | 🚀🚀$23,821/Month Passive Income - UPDATE #30"* [00:12:40], [00:12:59], [00:18:35]
+- 卖出更多备兑期权会限制更多上涨。主持人指出 BKCL 卖出期权的比例高于 CBNK。
+- 一次比较中，没有杠杆的 ZWB 与 BKCL 大致相当或略领先。主持人据此认为，对加拿大金融股大量卖出备兑期权通常并不理想。不加备兑期权的杠杆银行基金 HCAL 表现最好。
+- 在 CBNK 的比较中，主持人展示 CBNK 明显优于 ZWB 和 BKCL。
+- 2026 年 2 月，BANK 排在 BKCL 前面。他估计 BKCL 覆盖比例约 40%，而 BANK 最高 33%。
+- 2026 年 9 月，从 2023 年年中起算的比较中，BKCL 和 BKCC 排在最后。他惊讶 BKCL 明显落后于普通等权重银行 ETF ZEB，并怀疑是否因为备兑期权过多。
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+## 视频内容总结
 
-- In August 2023, he estimated a yield of over 15% and called it the highest-yielding Canadian financials ETF, ahead of HMAX. He said he owned BKCL and the two comparable funds. — *"August 2023 High Yield Dividend Income Stock Picks & Stock Market Commentary | Ep.41"* [00:11:12]
-- In his 2023 Horizons overview, he said he personally owned BKCL and that its yield was in the 15–16% range. — *"Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."* [00:09:33]
-- When Canadian banks were under pressure, he added $5,000 to BKCL. He cited a yield above 16% and liked that it held only the six banks. — *"My $1.2 Million High Yield Stock Portfolio Unveiled | $15k/Month Passive Income - UPDATE #28"* [00:15:35], [00:20:32], [00:20:40]
-- He also bought more opportunistically after a poor October for financials. — *"My $1.2 Million Stock Portfolio Unveiled | 🚀🚀$23,821/Month Passive Income - UPDATE #30"* [00:14:28]
+- 推出日期为 2023 年 7 月 5 日。2023 年 8 月，推出后不久，主持人称 BKCL 是他轮动中的新成员。
+- 后来的业绩比较以 7 月 5 日为起点，因为它是该组中最新的基金。
+- 卖出 EIT.UN 后，他把 5,000 美元投入 BKCL 以保留加拿大敞口，并指出金融和能源是加拿大最大的两个行业。
+- 后来为了精简，他把 BKCL 和 Evolve 的 BANK 作为两只主要的加拿大金融行业持仓，并提到通过 HDIV 仍持有 HMAX。
+- 在组合更新中，他在 1 月把 BKCL 换成 BANK 以简化组合，因为 BANK 已持有同样的六家银行。他说 BKCL 大致打平。
+- 2026 年 9 月，他仍把 BKCL 和 BKCC 放在纯等权重加拿大银行备兑期权 ETF 的比较中。
+- 2023 年的讨论提到收益率高于 15% 和 16%。后来与 SIXY 的比较提到约 12% 至 13%，接近官网 12.71% 的年化分配收益率（截至 December 24, 2026）。
 
-## History and Changes
-
-- In August 2023, shortly after launch, Adrian called BKCL a new addition to his rotation. — *"August 2023 High Yield Dividend Income Stock Picks & Stock Market Commentary | Ep.41"* [00:10:49]
-- He used July 5, BKCL's launch date, as the starting point for later performance comparisons, since it was the newest fund in the group. — *"Top Performing Canadian Banks Covered Call ETF is Beating the Banks?! | Mulvihill CBNK ETF"* [00:10:15], [00:10:38]
-- In portfolio update #33, he swapped BKCL into BANK in January to simplify his portfolio, because BANK already held the same six banks. He said he was at break-even on BKCL. — *"My $1.37 Million Stock Portfolio Unveiled | $25,122/Month of Passive Income - UPDATE #33"* [00:14:41], [00:14:47], [00:15:07]
-- In September 2026, he still included BKCL and BKCC in his comparison of pure equal-weight Canadian bank covered call ETFs. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:23:26]
-
-## Risks
-
-- Writing more covered calls caps more of the upside. Adrian noted that BKCL wrote calls on a larger share of its portfolio than CBNK. — *"Top Performing Canadian Banks Covered Call ETF is Beating the Banks?! | Mulvihill CBNK ETF"* [00:08:21], [00:08:40]
-- ZWB, which has no leverage, was roughly matched with or slightly ahead of BKCL in one comparison. Adrian took this as evidence that heavy covered call writing is generally not ideal for Canadian financials. HCAL, the leveraged Canadian banks fund without covered calls, was the highest performer. — *"Evolve SIXY ETF: 20% Yield Canadian Banks Covered Call ETF | Better than BANK? HMAX BKCL ZWB"* [00:12:07], [00:14:04], [00:14:19]
-- In the CBNK video, Adrian showed CBNK outperforming both ZWB and BKCL by a wide margin. — *"Top Performing Canadian Banks Covered Call ETF is Beating the Banks?! | Mulvihill CBNK ETF"* [00:11:06]
-- In February 2026, BANK ranked ahead of BKCL. He estimated BKCL's coverage at approximately 40%, versus a maximum of 33% for BANK. — *"Top Income Covered Call ETFs in Canada Monthly Update: February 2026 - Ep.70"* [00:20:16], [00:20:31]
-- In September 2026, BKCL and BKCC ranked last in a comparison starting in mid-2023. Adrian said he was surprised BKCL was so far behind ZEB, the plain equal-weight bank ETF, and wondered whether excessive covered calls were the cause. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:24:12], [00:24:18]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -67,11 +64,7 @@ Official sources, checked December 28, 2026: [Global X Canada — BKCL](https://
 | Benchmark | Solactive Equal Weight Canada Banks Index |
 | Top holdings | See the holdings tables below |
 
-### Disagreements between the videos and the official site
-
-- **Yield**: the 2023 videos cited yields above 15% and 16%. The later SIXY comparison cited about 12–13%, which is closer to Global X's 12.71% annualized distribution yield as at December 24, 2026. — *"August 2023 High Yield Dividend Income Stock Picks & Stock Market Commentary | Ep.41"* [00:11:12]; *"My $1.2 Million High Yield Stock Portfolio Unveiled | $15k/Month Passive Income - UPDATE #28"* [00:20:40]; *"Evolve SIXY ETF: 20% Yield Canadian Banks Covered Call ETF | Better than BANK? HMAX BKCL ZWB"* [00:09:18]
-- **Option coverage**: the videos cited coverage ranging from about 40% to about 50%. Global X reports average coverage of **35.54%** and average moneyness of **2.50%** as at November 30, 2026. — *"Evolve SIXY ETF: 20% Yield Canadian Banks Covered Call ETF | Better than BANK? HMAX BKCL ZWB"* [00:09:34]; *"Top Performing Canadian Banks Covered Call ETF is Beating the Banks?! | Mulvihill CBNK ETF"* [00:08:21]; *"Top Income Covered Call ETFs in Canada Monthly Update: February 2026 - Ep.70"* [00:20:31]
-- The six-bank portfolio, 25% leverage and relationship to the unleveraged Global X bank covered call ETF agree with Global X. — *"August 2023 High Yield Dividend Income Stock Picks & Stock Market Commentary | Ep.41"* [00:10:56]; *"Evolve SIXY ETF: 20% Yield Canadian Banks Covered Call ETF | Better than BANK? HMAX BKCL ZWB"* [00:09:18]
+讨论中的收益率和覆盖比例与官网当前数字不完全相同，部分来自不同日期。六大银行组合、25% 杠杆以及与无杠杆银行备兑基金的关系与官网一致。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -101,19 +94,7 @@ Source: [Global X Canada — BKCL](https://www.globalx.ca/product/bkcl), as at N
 - **Cash / T-bills**: direct cash **0.05%**; cash on a look-through basis **0.34%**. Separate T-bill position: 官网未列出.
 - **Leverage / borrowing**: target exposure approximately **125%** through cash borrowing. The current borrowing amount: 官网未列出.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Highest Yields% in Canada: Horizons High Yield Covered Call ETFs: USCL QQCL BKCL EQCL etc."
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-- "August 2023 High Yield Dividend Income Stock Picks & Stock Market Commentary | Ep.41"
-- "Evolve SIXY ETF: 20% Yield Canadian Banks Covered Call ETF | Better than BANK? HMAX BKCL ZWB"
-- "Top Performing Canadian Banks Covered Call ETF is Beating the Banks?! | Mulvihill CBNK ETF"
-- "I SOLD EIT.UN (Canoe EIT Income Fund) What I Bought Instead | EIT Still the KING?"
-- "My $1.2 Million Stock Portfolio Unveiled | 🚀🚀$23,821/Month Passive Income - UPDATE #30"
-- "My $1.2 Million High Yield Stock Portfolio Unveiled | $15k/Month Passive Income - UPDATE #28"
-- "My $1.37 Million Stock Portfolio Unveiled | $25,122/Month of Passive Income - UPDATE #33"
-- "Top Income Covered Call ETFs in Canada Monthly Update: February 2026 - Ep.70"
-
-Figures are as stated in the videos and may be out of date. Verify with Global X Canada's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

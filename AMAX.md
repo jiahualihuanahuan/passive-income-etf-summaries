@@ -4,40 +4,44 @@
 **Provider**: Hamilton Capital Partners Inc.  
 **Launch**: official inception date February 6, 2024  
 **Focus**: Equal-weight portfolio of large gold producers with covered calls; monthly distributions  
+**类别 / Category**: Sector specific (行业型) · 🇨🇦
 
-> 信息整理，不是买卖建议
+## 一句话概述
 
-## Overview and Strategy
+AMAX 是 Hamilton 的黄金生产商备兑看涨期权 ETF，以等权重持有大型黄金生产商，每月派息，不使用杠杆。
 
-- Adrian identified AMAX as the Hamilton Gold Producer Yield Maximizer ETF, holding large gold producers, with a management fee of 65 basis points. — *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:02:02], [00:02:14]
-- He described its covered call strategy as at-the-money calls on 30% of the portfolio, similar to CGXF, which writes at-the-money calls on 25%. — *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:26:08], [00:26:18]
+## 基金经理如何管理
 
-## Key Holdings or Composition
+- 持有大型黄金生产商，采用等权重。成立时主持人点名的公司包括 Barrick、Newmont、Royal Gold、Gold Fields、Franco-Nevada 和 Wheaton，并说持仓和管理费与 GLCC 大体相同。
+- 期权：主持人称 AMAX 对约 30% 的组合卖出平价看涨期权。Hamilton 官网则描述为灵活调整覆盖比例，以达到目标收益率并保留上涨空间。
+- 杠杆：官网写明 AMAX 不使用杠杆。
+- 派息：每月派息。主持人曾说派息一度逐月增加，后来又随黄金走弱小幅下降。
+- 再平衡和具体选股规则：现有资料没有说明。
+- 费用：管理费 0.65%。
 
-- At launch he named Barrick, Newmont, Royal Gold, Gold Fields, Franco-Nevada and Wheaton, and said the names and management fee were mostly the same as GLCC. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:10:30], [00:11:23]
-- He distinguished AMAX and other gold producer funds from HGY, which is physical gold with covered calls, and from BASE, which also holds other materials companies. — *"Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"* [00:26:43], [00:26:55]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:44:54], [00:45:06]
+## 优点
 
-## Role in a Portfolio
+- 通过黄金生产商获得黄金相关收入，主持人多次把生产商基金与持有实物黄金并卖备兑期权的 HGY 区分开。
+- 2026 年 2 月，主持人比较后认为黄金生产商基金明显优于对黄金本身做备兑期权的基金；2026 年 9 月，他说 AMAX 表现不错，而实物黄金备兑基金表现较差。
+- AMAX 是 HDIV 的重要持仓之一，主持人说它上升的派息曾帮助提高 HDIV 的派息。
 
-- AMAX is a pretty significant portion of HDIV, and its rising distributions had helped increase HDIV's distribution. — *"BREAKING! Hamilton ETFs Multiple Distribution Increases: HYLD HDIV CDAY SDAY QDAY"* [00:05:07]
-- He also noted overlap because AMAX is held within HDIV alongside other Hamilton funds. — *"The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"* [00:15:22], [00:15:36]
+## 缺点 / 风险
 
-## Why It Was Presented as a Good Investment (per Transcripts)
+- 派息会受黄金价格影响。主持人把 AMAX 派息从 30 美分小幅降至 29 美分，与黄金走弱联系起来。
+- 备兑期权会限制上涨空间。
+- 在几次比较中，AMAX 落后于 Global X 的黄金生产商基金。
+- 行业集中在黄金生产商。官网截至 2026 年 11 月 30 日列出 15 只持仓，地区分布为加拿大 47.7%、美国 33.2%、南非 12.7%、英国 6.3%。
+- 与 HDIV 有重叠，因为 HDIV 持有 AMAX。
 
-- In February 2026 he compared producer funds including AMAX with HGY and said the producers beat covered calls on gold itself by a wide margin. — *"Top Income Covered Call ETFs in Canada Monthly Update: February 2026 - Ep.70"* [00:21:52]
-- In September 2026 he said AMAX was also doing pretty well, while the spot gold covered call funds had done poorly. — *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"* [00:29:17]
-- In an earlier comparison he said AMAX yielded a little under 8%, higher than CGXF, and that its distributions had been increasing monthly. — *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:05:33], [00:05:44]
+## 视频内容总结
 
-## History and Changes
+- AMAX 于 2024 年 2 月推出，是 Hamilton 四只新的 Yield Maximizer ETF 之一。官网成立日期为 February 6, 2024。
+- 较早的比较中，主持人说 AMAX 收益率略低于 8%，高于 CGXF，并且派息当时在逐月增加。官网当前年化收益率为 12.24%（表现面板截至 December 25, 2026），两者日期不同。
+- 2026 年 1 月，主持人把 GLCC 排在第一，CGXF 和 AMAX 随后。2026 年 5 月，他说 AMAX 略领先 CGXF。
+- 后来他报告 AMAX 月度派息从 30 美分降至 29 美分。
+- 主持人把 AMAX 等黄金生产商基金与 HGY（实物黄金加备兑期权）以及还持有其他材料公司的 BASE 区分开。
 
-- AMAX launched in February 2024 as one of four new Hamilton Yield Maximizer ETFs. — *"4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"* [00:01:47], [00:10:20]
-- In January 2026 he ranked GLCC first, with CGXF and AMAX next. In May 2026 AMAX was slightly ahead of CGXF. — *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:27:01]; *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:26:18]
-- He later reported that AMAX's distribution fell slightly from 30 cents to 29 cents as gold showed signs of weakening. — *"BREAKING! Hamilton ETFs Multiple Distribution Increases: HYLD HDIV CDAY SDAY QDAY"* [00:04:46], [00:05:17], [00:05:28]
-
-## Risks
-
-- Distributions depend partly on gold prices: Adrian linked falling AMAX distributions to weakening gold. — *"BREAKING! Hamilton ETFs Multiple Distribution Increases: HYLD HDIV CDAY SDAY QDAY"* [00:04:46], [00:05:28]
-- In several comparisons AMAX trailed Global X's gold producer funds. — *"November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (Canada)"* [00:23:31]; *"Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"* [00:27:01]; *"Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"* [00:46:05]
+部分内容来自赞助视频或发行人访谈
 
 ## 官网核实 / Official-site fact check
 
@@ -56,11 +60,7 @@ Official sources, checked December 28, 2026: [Hamilton ETFs — AMAX](https://ha
 | Leverage | AMAX does not use leverage. |
 | Risk rating | High |
 
-### Disagreements between the videos and the official site
-
-- **Yield**: an earlier video cited a yield of about 8%, slightly under 8%. Hamilton reports a current annualized yield of **12.24%**, with its performance panel as at December 25, 2026. The figures are from different dates. — *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:05:33], [00:05:44]
-- **Coverage**: Adrian described at-the-money calls on 30%. Hamilton describes a **flexible coverage ratio** adjusted to achieve the target yield and preserve upside. — *"Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"* [00:26:08]
-- The gold producer focus and 0.65% management fee agree with Hamilton. — *"Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"* [00:02:02], [00:02:14]
+较早讨论中的收益率与官网当前收益率来自不同日期。主持人说覆盖比例约为 30%，官网则描述为可灵活调整的覆盖比例。
 
 ### 持仓 / Holdings（截至 2026-11-30）
 
@@ -84,20 +84,7 @@ Source: [Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/), as at Nove
 - **Cash / T-bills**: Cash And Other Assets/Liabilities **-0.7%**.
 - **Leverage / borrowing**: AMAX does not use leverage.
 
-## Sources (Passive Income Investing transcripts)
+---
 
-- "Covered Call ETF Battle #3 Gold & Silver : CGXF GLCC GLCL AGCC AMAX ZWGD HGY | Inflation Hedge"
-- "Top Income Covered Call ETFs in Canada 🇨🇦 Monthly Update: May 2026 - Ep.73"
-- "4 NEW Hamilton Yield Maximizer ETFs: FMAX LMAX EMAX AMAX | HUGE Changes Coming to HYLD & HDIV!"
-- "Top Passive Income Covered Call ETFs in Canada 🇨🇦 Total Returns Monthly Update: June 2026 - Ep.74"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: October 2026 - Ep.78"
-- "BREAKING! Hamilton ETFs Multiple Distribution Increases: HYLD HDIV CDAY SDAY QDAY"
-- "The Four Horsemen of PII: Top 4 Covered Call Income ETFs of ALL TIME?"
-- "Top Income Covered Call ETFs in Canada Monthly Update: February 2026 - Ep.70"
-- "Top High Yield Covered Call Income ETFs Canada 🇨🇦 | Monthly Update: September 2026 - Ep.77"
-- "Top Covered Call ETFs in Canada Monthly Update: January 2026 - Ep.69"
-- "November 2025 High Yield Covered Call ETFs & Stock Market Update | Ep.67 (Canada)"
-
-Figures are as stated in the videos and may be out of date. Verify with the issuer's official fund documents.
-
-信息整理，不是买卖建议
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
