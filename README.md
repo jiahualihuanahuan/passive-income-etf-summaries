@@ -93,6 +93,7 @@ Funds focused on a single sector, industry, or asset theme.
 18. **[EMAX](EMAX.md)** 🇨🇦 - Hamilton Energy Yield Maximizer ETF, covered calls mainly on U.S. oil and gas producers, without leverage (77 mentions)
 19. **[MREL](MREL.md)** 🇨🇦 - Middlefield Real Estate Dividend ETF, actively managed real estate companies without covered calls (74 mentions)
 20. **[AMAX](AMAX.md)** 🇨🇦 - Hamilton Gold Producer Yield Maximizer ETF, covered calls on large gold producers and royalty companies, without leverage (66 mentions)
+21. **[HGY](HGY.md)** 🇨🇦 - Global X Gold Yield ETF, physical gold exposure hedged to Canadian dollars with covered calls (66 mentions)
 
 ## Sector + leverage (行业型 + 杠杆)
 
@@ -201,6 +202,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [YMAG.md](YMAG.md)
 - [ZWQT.md](ZWQT.md)
 - [AMAX.md](AMAX.md)
+- [HGY.md](HGY.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
