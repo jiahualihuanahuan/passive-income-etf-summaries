@@ -24,8 +24,9 @@ Broad index, multi-asset, or many-company funds, including broad fund-of-funds.
 6. **[YMAX](YMAX.md)** 🇺🇸 - YieldMax Universe Fund of Option Income ETFs, U.S.-listed equal-weighted fund of funds (312 mentions)
 7. **[EQCL](EQCL.md)** 🇨🇦 - Global X Enhanced All-Equity Asset Allocation Covered Call ETF, global index covered call fund of funds with 25% leverage (220 mentions)
 8. **[USCC](USCC.md)** 🇨🇦 - Global X S&P 500 Covered Call ETF, Canadian-listed unleveraged U.S. large-cap exposure with index calls (194 mentions)
-9. **[SPYI](SPYI.md)** 🇺🇸 - NEOS S&P 500 High Income ETF (118 mentions)
-10. **[TSPY](TSPY.md)** 🇺🇸 - TappAlpha S&P 500 Covered Call ETF (76 mentions)
+9. **[SPLT](SPLT.md)** 🇨🇦 - Brompton Split Corp. Preferred Share ETF, actively managed split-share preferreds across providers, lower-risk monthly income (borderline: diversified preferreds, heavy in financials) (168 mentions)
+10. **[SPYI](SPYI.md)** 🇺🇸 - NEOS S&P 500 High Income ETF (118 mentions)
+11. **[TSPY](TSPY.md)** 🇺🇸 - TappAlpha S&P 500 Covered Call ETF (76 mentions)
 
 ## Concentrated diversified (集中型分散)
 
@@ -113,6 +114,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [HBTE.md](HBTE.md)
 - [BTCY.md](BTCY.md)
 - [QMAX.md](QMAX.md)
+- [SPLT.md](SPLT.md)
 - [KLIP.md](KLIP.md)
 - [UMAX.md](UMAX.md)
 - [SPYI.md](SPYI.md)
