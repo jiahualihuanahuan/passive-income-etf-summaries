@@ -41,6 +41,7 @@ Diversified funds whose official site or ETF Facts states fund-level borrowing l
 4. **[BMAX](BMAX.md)** 🇨🇦 - Brompton Enhanced Multi-Asset Income ETF, about 70% covered call equity ETFs and 30% fixed income, 33% leverage — leverage target 33% of NAV, [Brompton BMAX fund page](https://www.bromptongroup.com/product/brompton-enhanced-multi-asset-income-etf/) (353 mentions)
 5. **[EQCL](EQCL.md)** 🇨🇦 - Global X Enhanced All-Equity Asset Allocation Covered Call ETF, global index covered call fund of funds with 25% leverage — leverage ~25% (125% exposure), [Global X EQCL fund page](https://www.globalx.ca/product/eqcl) (220 mentions)
 6. **[CNCL](CNCL.md)** 🇨🇦 - Global X Enhanced S&P/TSX 60 Covered Call ETF, Canadian large-cap index with covered calls and about 25% leverage (borderline: 40.4% financial services) — leverage ~25% (125% exposure), [Global X CNCL fund page](https://www.globalx.ca/product/cncl) (92 mentions)
+7. **[HBIE](HBIE.md)** 🇨🇦 - Harvest Balanced Income & Growth Enhanced ETF, leveraged balanced all-in-one of Harvest equity income and fixed income ETFs (about 60/40) — leverage 约 25%, [Harvest HBIE fund page](https://harvestportfolios.com/etf/hbie/) (64 mentions)
 
 ## Concentrated diversified (集中型分散)
 
@@ -205,6 +206,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [AMAX.md](AMAX.md)
 - [HGY.md](HGY.md)
 - [HTAE.md](HTAE.md)
+- [HBIE.md](HBIE.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
