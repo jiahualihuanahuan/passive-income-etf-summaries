@@ -177,6 +177,7 @@ Bond, Treasury and fixed-income-like funds, including funds holding preferred sh
 4. **[HPYM](HPYM.md)** 🇨🇦 - Harvest Premium Yield 7-10 Year Treasury ETF, intermediate 7-10 year U.S. Treasury bond ETFs with covered calls and no leverage — 「美国国债备兑，非股票」 (49 mentions)
 5. **[SPAY](SPAY.md)** 🇨🇦 - Global X Short-Term U.S. Treasury Premium Yield ETF, short-term U.S. Treasuries with dynamic call and put options and monthly distributions — 「美国国债期权收入，非股票」 (42 mentions)
 6. **[MPAY](MPAY.md)** 🇨🇦 - Global X Mid-Term U.S. Treasury Premium Yield ETF, mid-term U.S. Treasuries with a dynamic option program and monthly distributions (36 mentions)
+7. **[LPAY](LPAY.md)** 🇨🇦 - Global X Long-Term U.S. Treasury Premium Yield ETF, mainly long-term U.S. Treasuries with a dynamic option program and monthly distributions (18 mentions)
 
 Additional funds: diversified income ETFs will be added to the appropriate category as more transcripts are processed.
 
@@ -307,6 +308,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [RSCC.md](RSCC.md)
 - [CMAX.md](CMAX.md)
 - [RSCL.md](RSCL.md)
+- [LPAY.md](LPAY.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
