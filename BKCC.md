@@ -84,7 +84,7 @@ Source: [Global X Canada — BKCC](https://www.globalx.ca/product/bkcc), as at N
 - **Sector allocation**: FINANCIALS SERVICES 99.71%; CASH & CASH EQUIVALENTS 0.29%.
 - **Geographic exposure**: CANADA 100.00%.
 - **Options**: average coverage **35.54%**, average moneyness **2.50%**, as at November 30, 2026. Individual option positions, strikes and expiries: 官网未列出.
-- - **Leverage / borrowing**: No fund-level borrowing is mentioned on the Global X fund page.
+- **Leverage / borrowing**: No fund-level borrowing is mentioned on the Global X fund page.
 - **Cash / T-bills**: cash & cash equivalents **0.19%** as at November 30, 2026. The sector allocation shows cash & cash equivalents 0.29%.
 - **Look-through underlying holdings as at November 30, 2026**: Toronto Dominion Bank 17.22%, National Bank of Canada 16.63%, Royal Bank of Canada 16.57%, Bank of Montreal 16.53%, Canadian Imperial Bank of Commerce 16.42%, Bank of Nova Scotia 16.36%, cash & cash equivalents 0.29%. Bank tickers: 官网未列出.
 
