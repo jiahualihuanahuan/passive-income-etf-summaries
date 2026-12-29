@@ -30,6 +30,7 @@ Broad index, multi-asset, or many-company funds, including broad fund-of-funds.
 10. **[HPYT](HPYT.md)** 🇨🇦 - Harvest Premium Yield Treasury ETF, portfolio of longer-dated U.S. Treasury bond ETFs with covered calls on up to 100% and no leverage — 「美国国债备兑，非股票」 (82 mentions)
 11. **[TSPY](TSPY.md)** 🇺🇸 - TappAlpha S&P 500 Covered Call ETF — 杠杆未核实（美国上市，不再跟进） (76 mentions)
 12. **[ZWQT](ZWQT.md)** 🇨🇦 - BMO Global Enhanced Income Fund, all-in-one global fund of funds predominantly using BMO covered call ETFs (70 mentions)
+13. **[HPYM](HPYM.md)** 🇨🇦 - Harvest Premium Yield 7-10 Year Treasury ETF, intermediate 7-10 year U.S. Treasury bond ETFs with covered calls and no leverage — 「美国国债备兑，非股票」 (49 mentions)
 
 ## Diversified + leverage (分散型 + 杠杆)
 
@@ -223,6 +224,7 @@ Existing summaries retained for reference; no new single-stock option-income ETF
 - [ZWT.md](ZWT.md)
 - [BCCC.md](BCCC.md)
 - [PAYG.md](PAYG.md)
+- [HPYM.md](HPYM.md)
 - [TSLY.md](TSLY.md)
 - [MSTE.md](MSTE.md)
 - [MSTY.md](MSTY.md)
