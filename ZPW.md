@@ -1,69 +1,71 @@
 # ZPW - BMO US Put Write ETF
 
-**Ticker**: ZPW 🇨🇦; 加元对冲单位 ZPH; 美元单位 ZPW.U  
-**Provider**: BMO Asset Management Inc.  
-**Launch**: official inception date September 2, 2015  
-**Focus**: Put writing on U.S. large-cap equities, with most assets held as cash or cash equivalents, monthly distributions  
 **类别 / Category**: Diversified (分散型) · 🇨🇦
 
-## 一句话概述
+ZPW 是 BMO Asset Management 发行、在多伦多证券交易所（TSX）上市的卖出看跌期权 ETF，于 2015 年 9 月 2 日成立。它对一组美国大型股票卖出看跌期权，并将大部分资金投资于现金或现金等价物。基金每月派息，收入主要来自期权权利金和现金等价物的收益。支持者认为，它适合希望获得收入、同时希望比普通股票投资波动更低的投资者。
 
-ZPW 是 BMO 在 TSX 上市的美国大盘股卖出看跌期权 ETF，通过卖出看跌期权获得收入，大部分资金以现金或现金等价物持有。
+## 策略与管理方式
 
-## 基金经理如何管理
+BMO 分析可用的期权权利金，在美国大型股票组合上卖出短期、价外的看跌期权。卖出看跌期权会先收取权利金；如果股价在到期前跌破行权价，基金需要承担相应的损失或买入义务。现金作为这些期权的支持，因此基金的主要风险来自股票期权。BMO 的现有资料没有说明基金层面的借款杠杆。
 
-- BMO 说明，ZPW 分析可用的期权费，在美国大型股票组合上卖出短期、价外的看跌期权，同时把组合投资于现金等价物。
-- BMO 经理强调，ZPW 只卖出看跌期权，不卖出看涨期权。同系列的 ZPAY 同时卖出看跌期权和看涨期权，因此收入更多，但增长也受到更多限制。
-- 主持人说 ZPW 在一篮子美国股票上卖出看跌期权，并认为它与 PAYF 采用相同策略、针对相同的美国大盘股。
-- 版本：ZPH 是加元对冲版本。
-- 派息：BMO 经理说，卖出看跌期权每月收取期权费，这是收入来源。官网显示每月派息。
-- 杠杆：现有官方资料没有说明基金层面的借款杠杆。
+BMO 经理强调，ZPW 只卖出看跌期权，不卖出看涨期权。另有加元对冲版本 ZPH（BMO US Put Write Hedged to CAD ETF，ZPW 的加元对冲版本）和美元交易单位 ZPW.U。
+
+最高年度管理费为 0.65%。截至 2026 年 11 月 30 日的基金简介显示，管理费用率（MER）为 0.72%；2026 年 1 月 23 日的 ETF Facts 列出的 MER 为 0.71%。
+
+## 收益和派息机制
+
+BMO 表示，基金每月通过卖出看跌期权收取权利金，这是其收入来源。ZPW 每月派息，12 月可能有额外分配。
+
+不同时期的收益率有所变化。一次比较中，ZPW 和 ZPH 的收益率分别为 7.06% 和 7.18%，非常接近；另一次记录为 ZPW 8.89%。截至 2026 年 11 月 30 日，官网年化分配收益率为 9.34%。
 
 ## 优点
 
-- 主持人把 ZPW 和 ZPAY 介绍为较低风险的收入选择。他认为，大部分持仓是现金，使它与股市的相关性较低；他举例说，如果股市下跌 20%，ZPAY、ZPW 这类基金可能下跌约 10%。
-- BMO 将其风险评级定为低至中等。
-- 主持人曾称 ZPW 是加拿大市场上这类另类策略 ETF 中最好的，把自己持有的对冲版本 ZPH 当作少量现金储蓄账户。
-- 在与 PAYF 的比较中，他说两者总回报非常接近，但他更偏向 ZPW，因为 ZPW 的 MER 低得多，而 PAYF 的 MER 为 1.46%。
-- 主持人说，ZPW 的收益率略高于同时卖出看涨期权的 ZPAY：当时 ZPAY 约 6%。
+支持者认为，大部分持仓是现金，使 ZPW 与股市的相关性较低。有观点举例说，如果股市下跌 20%，这类基金可能下跌约 10%。BMO 将基金的风险评级定为低至中等。
 
-## 缺点 / 风险
+支持者认为，ZPW 被视为适合更看重资金安全、同时希望获得比现金更高收益的投资者。
 
-- BMO 说明，如果期权期间股价大幅下跌，基金可能亏损。
-- 主持人指出 ZPW 仍与股市相连，只是波动较低。
-- 后来他说 ZPW 或 ZPH 的收益率已超过 8%，但价格走势不那么理想，出现一定下跌趋势，波动也比以前大一些。
-- 在另一组比较中，ZPW 和 ZPAY 等基金的总回报远低于标普 500，但波动更低。主持人还比较了 SPLT 与 ZPW，认为风险差距较大，不确定多承担的风险是否值得。
+## 风险
 
-## 视频内容总结
+BMO 说明，如果期权期间股价大幅下跌，基金可能亏损。ZPW 的风险仍与股市相连，只是波动较低。后来，ZPW 和 ZPH 的收益率超过 8% 时，基金价格出现一定下跌趋势，波动也比以前大一些。
 
-- 主持人一次展示 ZPW 和 ZPH 的收益率分别为 7.06% 和 7.18%，认为两者非常接近。另一次他引用 ZPW 收益率 8.89%，PAYF 为 8.98%。
-- 他把 ZPW 和 PAYF 描述为比 ZPAY、PYF 一类产品收益率略高、风险也略高的选择。
-- 他曾说，ZPW 是他管理的祖父母组合中最大的持仓；祖父母以前一直投资 GIC，年收益约 1% 或更低。
-- 讨论拆分基金时，他说对更看重安全的投资者，ZPW 或 ZPAY 等期权基金是低风险、收益率可能更高的替代选择。
-- 在后来的现金停放比较中，主持人把 ZPW、ZPAY 等看跌期权相关基金归为收益率约 6% 至 8% 的产品，并说那次总回报比较中 PAYF 排第一。
+在另一组比较中，ZPW 等基金的总回报远低于标普 500，尽管波动更低。
+
+## 历史变化
+
+ZPW 于 2015 年 9 月成立。近年来记录的收益率从约 7% 上升到截至 2026 年 11 月 30 日的 9.34%。截至同日，基金净资产为 1.1150 亿。
+
+## 常见比较
+
+ZPAY（BMO Premium Yield ETF，持有大量现金、对美国蓝筹股卖出看跌期权并可卖出备兑看涨期权的 ETF）是 BMO 的同系列基金。BMO 表示，ZPAY 同时使用两种期权，因此收入更多，但增长受到更多限制；另有一次较早的比较显示，ZPW 的收益率略高于当时约 6% 的 ZPAY。
+
+PAYF（Purpose Enhanced Premium Yield Fund，Purpose 的期权收入基金）常被拿来与 ZPW 比较。有观点认为两者采用类似策略、针对相同的美国大盘股，总回报也非常接近。另一次比较中，ZPW 收益率为 8.89%，PAYF 为 8.98%；支持者更偏好 ZPW，是因为 ZPW 的管理费用率远低于 PAYF 的 1.46%。在后来的一次总回报比较中，PAYF 排在第一。
+
+有观点把 ZPW 和 PAYF 归为比 ZPAY、PYF（Purpose Premium Yield Fund，通过卖出看跌期权等方式获取股票期权收入的基金）收益率略高、风险也略高的选择。与 SPLT（Brompton Split Corp. Preferred Share ETF，持有加拿大拆分股份公司优先股的 ETF）相比，有观点认为两者风险差距较大，不确定 ZPW 多承担的风险是否值得。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official sources, checked December 28, 2026: [BMO — ZPW profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20US%20Put%20Write%20ETF_Factsheet_EN_ZPW.pdf), [BMO — ZPW ETF Facts (January 23, 2026)](https://fundfacts.bmo.com/EtfEnglish/BMO_US_Put_Write_ETF-EN-CAD_Units.pdf) and [BMO — ZPW.U ETF Facts](https://fundfacts.bmo.com/EtfEnglish/BMO_US_Put_Write_ETF-EN-USD_Units.pdf).
+官网核实日期：2026-12-28。
 
-| Item | Official information |
-|---|---|
-| Full fund name | BMO US Put Write ETF |
-| Issuer / manager | BMO Asset Management Inc. |
-| Listing exchange and currency | Toronto Stock Exchange (TSX); Canadian dollars (CAD). USD units: ZPW.U (TSX) |
-| Inception date | September 2, 2015 |
-| Management fee / MER | Maximum annual management fee 0.65%; MER **0.72%** (November 30, 2026 profile). ETF Facts dated January 23, 2026 listed MER 0.71% |
-| Distribution frequency | Monthly, with possible additional December distributions |
-| Latest distribution and yield | Annualized distribution yield **9.34%** as at November 30, 2026 |
-| AUM | Net assets **$111.50 million** as at November 30, 2026 |
-| Leverage | No fund-level borrowing is mentioned in BMO's November 30, 2026 profile or January 23, 2026 ETF Facts. |
-| Risk rating | Low to Medium |
+来源：[BMO — ZPW profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20US%20Put%20Write%20ETF_Factsheet_EN_ZPW.pdf)、[BMO — ZPW ETF Facts (January 23, 2026)](https://fundfacts.bmo.com/EtfEnglish/BMO_US_Put_Write_ETF-EN-CAD_Units.pdf)、[BMO — ZPW.U ETF Facts](https://fundfacts.bmo.com/EtfEnglish/BMO_US_Put_Write_ETF-EN-USD_Units.pdf)。
 
-早期收益率与官网当前收益率来自不同日期。只在美国大盘股上卖出看跌期权、大部分资产为现金，以及低至中等的风险评级，均与官网一致。
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | BMO US Put Write ETF | [BMO — ZPW profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20US%20Put%20Write%20ETF_Factsheet_EN_ZPW.pdf)，核实于 2026-12-28 |
+| 发行商 / Provider | BMO Asset Management Inc. | [BMO — ZPW profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20US%20Put%20Write%20ETF_Factsheet_EN_ZPW.pdf)，核实于 2026-12-28 |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange (TSX); Canadian dollars (CAD). USD units: ZPW.U (TSX) | [BMO — ZPW profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20US%20Put%20Write%20ETF_Factsheet_EN_ZPW.pdf)；[BMO — ZPW.U ETF Facts](https://fundfacts.bmo.com/EtfEnglish/BMO_US_Put_Write_ETF-EN-USD_Units.pdf)，核实于 2026-12-28 |
+| 成立日期 / Inception | September 2, 2015 | [BMO — ZPW profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20US%20Put%20Write%20ETF_Factsheet_EN_ZPW.pdf)，核实于 2026-12-28 |
+| 管理费 / MER | Maximum annual management fee 0.65%; MER **0.72%** (November 30, 2026 profile). ETF Facts dated January 23, 2026 listed MER 0.71% | [BMO — ZPW profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20US%20Put%20Write%20ETF_Factsheet_EN_ZPW.pdf)；[BMO — ZPW ETF Facts (January 23, 2026)](https://fundfacts.bmo.com/EtfEnglish/BMO_US_Put_Write_ETF-EN-CAD_Units.pdf)；[BMO — ZPW.U ETF Facts](https://fundfacts.bmo.com/EtfEnglish/BMO_US_Put_Write_ETF-EN-USD_Units.pdf)，核实于 2026-12-28 |
+| 派息频率 / Distribution frequency | Monthly, with possible additional December distributions | [BMO — ZPW profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20US%20Put%20Write%20ETF_Factsheet_EN_ZPW.pdf)，核实于 2026-12-28 |
+| 最新派息与收益率 / Latest distribution & yield | Annualized distribution yield **9.34%** as at November 30, 2026 | [BMO — ZPW profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20US%20Put%20Write%20ETF_Factsheet_EN_ZPW.pdf)，核实于 2026-12-28 |
+| 资产规模 / AUM | Net assets **$111.50 million** as at November 30, 2026 | [BMO — ZPW profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20US%20Put%20Write%20ETF_Factsheet_EN_ZPW.pdf)，核实于 2026-12-28 |
+| 杠杆 / Leverage | No fund-level borrowing is mentioned in BMO's November 30, 2026 profile or January 23, 2026 ETF Facts. | [BMO — ZPW profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20US%20Put%20Write%20ETF_Factsheet_EN_ZPW.pdf)；[BMO — ZPW ETF Facts (January 23, 2026)](https://fundfacts.bmo.com/EtfEnglish/BMO_US_Put_Write_ETF-EN-CAD_Units.pdf)；[BMO — ZPW.U ETF Facts](https://fundfacts.bmo.com/EtfEnglish/BMO_US_Put_Write_ETF-EN-USD_Units.pdf)，核实于 2026-12-28 |
+| 风险等级 / Risk rating | Low to Medium | [BMO — ZPW profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20US%20Put%20Write%20ETF_Factsheet_EN_ZPW.pdf)，核实于 2026-12-28 |
 
-### 持仓 / Holdings（截至 2026-11-30）
+早期收益率与官网当前收益率来自不同日期；两份 BMO 文件列出的 MER 略有不同。
+
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [BMO — ZPW profile](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20US%20Put%20Write%20ETF_Factsheet_EN_ZPW.pdf), as at November 30, 2026. Top 10 holdings; the profile does not list holding tickers.
 
