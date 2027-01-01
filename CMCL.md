@@ -1,81 +1,60 @@
 # CMCL - Global X Enhanced All-In-One Commodity Producers Equity Covered Call ETF
 
-**Ticker**: CMCL 🇨🇦  
-**Provider**: Global X Investments Canada Inc.  
-**Launch**: official inception date May 13, 2026 on the product page (ETF Facts says May 14, 2026; see official-site fact check)  
-**Focus**: All-in-one basket of commodity-producer covered call ETFs and related holdings (Canadian oil and gas, gold, copper, silver, lithium, natural gas, uranium), with approximately 25% leverage  
 **类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
-## 一句话概述
+CMCL 是 Global X Canada 发行的增强型一体化大宗商品生产商备兑看涨期权 ETF，于 2026 年 5 月推出。基金覆盖石油天然气、黄金、铜、白银、锂、天然气和铀等行业的生产商，收益来自底层股票的价格变化、股息和期权权利金，并使用约 25% 杠杆。基金每月派息两次，适合希望为投资组合增加商品生产商敞口、能够承受杠杆和商品周期波动的投资者。
 
-CMCL 是 Global X Canada 的增强型一体化商品生产商备兑看涨期权 ETF，覆盖石油天然气、黄金、铜、白银、锂、天然气和铀等生产商，并使用约 25% 杠杆。
+## 策略与管理方式
 
-## 基金经理如何管理
+CMCL 是 CMCC（Global X All-In-One Commodity Producers Equity Covered Call ETF，大宗商品生产商备兑期权基金中的基金）的杠杆版本，持有 ENCC（Global X Canadian Oil and Gas Equity Covered Call ETF，加拿大油气和管道公司备兑期权 ETF）、GLCC（Global X Gold Producer Equity Covered Call ETF，黄金生产商备兑期权 ETF）等无杠杆备兑期权基金，但投资权重更高，使总敞口约为 125%。Global X Canada 的 Jean-Christian Daigle 表示，基金使用商品生产商股票而不是期货，因为股票上的备兑期权市场更可持续、更容易管理，而且生产商本身具有经营杠杆。
 
-- 主持人把 CMCL 介绍为 Global X Canada 一体化商品生产商备兑期权 ETF CMCC 的约 25% 杠杆版本。COMX 是不卖备兑期权的一体化生产商版本。
-- 它被描述为商品生产商备兑期权的一站式选择，覆盖黄金、白银、铜、锂、石油天然气、天然气和铀。
-- CMCL 持有 ENCC、GLCC 等无杠杆备兑期权基金，但权重更高，因此总敞口约 125%。
-- Global X Canada 的 Jean-Christian Daigle 说，基金使用股票生产商而不是期货，因为股票上的备兑期权市场更可持续、更容易管理，而且生产商本身有经营杠杆。
-- 他说配置跟随 Bloomberg Commodity Index（BCOM）的权重，应用到 Global X 的股票生产商基金，并每季度再平衡到这些目标。
-- 推出时，主持人拆解底层 CMCC 约为：加拿大石油天然气（ENCC）25%，黄金生产商（GLCC）25%，铜生产商（CPCC）约 20%，白银生产商（SVCC）9%，铀（URCC）、锂和电池技术（LIT）、天然气各约 7%。
-- 关于天然气，他说基金持有 Antero、Devon 和 EQT 三家公司，而不是 LNGX ETF，并对这些公司卖出期权。当前持仓列表显示的是 Global X US Natural Gas ETF（LNGX）6.82%，不是这三家公司。
-- 他说 Global X Canada 确认对 LIT ETF 本身卖出期权，因此即使并不只持有备兑期权 ETF，基金整体仍是备兑期权策略。
-- 他喜欢配置不是在各商品之间等权重，黄金和能源占比更高。
-- 主持人说 Global X 的做法是从不对超过 50% 的组合卖出期权，并使用不同的行权价。
-- 派息：后来说明为每月两次。推出时他说将按月派息。
-- 费用：杠杆版本管理费 85 个基点，无杠杆的 CMCC 为 65 个基点。
+基金的商品配置参考 Bloomberg Commodity Index 的权重，再将这些权重应用到 Global X 的商品生产商股票基金，每季度再平衡到目标配置。推出时，底层同系列基金 CMCC 大约配置加拿大石油天然气 25%、黄金生产商 25%、铜生产商 20%、白银生产商 9%，铀、锂及电池技术和天然气各约 7%。
+
+Global X 通常不会对超过 50% 的组合卖出期权，并使用不同的行权价。即使部分底层资产本身不卖备兑期权，Global X 也会对这些持仓卖出期权，因此基金整体仍采用备兑期权策略。CMCL 的管理费为 0.85%，高于 CMCC 的 0.65%。
+
+## 收益和派息机制
+
+CMCL 目前每月派息两次，收入来自底层资产的分配和期权权利金。推出时曾预计每月派息，后来确定为每月两次。派息会随基金净值变化而调整：从 2026 年 10 月 30 日记录日起，每单位派息从 $0.11600 降至 $0.11000。此前估计的收益率曾在 接近 14% 之间，2026 年 10 月有分析预期为 15% 至 16%；官网没有列出 CMCL 的收益率。
 
 ## 优点
 
-- 一只 ETF 覆盖多种商品生产商，不必在黄金、白银、铜等之间单独选择。
-- 主持人说生产商比实物商品波动更大，但长期总回报更好，备兑期权费也更高。
-- 他说 Global X 的 ENCC 和 GLCC 是表现最好的加拿大石油天然气和黄金生产商备兑期权 ETF，并且是最大持仓。
-- 每月两次派息。
-- 他把它看作股票组合的补充，以及通过商品生产商获得的通胀对冲。
+支持者认为，CMCL 让投资者通过一只 ETF 覆盖多种商品生产商，不必分别在黄金、白银、铜和能源之间选择。商品生产商比实物商品波动更大，因此能带来更高的备兑期权收入，支持者也认为生产商的长期总回报更好。基金并未平均配置各种商品，而是给予黄金和能源更高比重；2026 年 8 月，ENCC 和 GLCC 约占 CMCL 的一半。CMCL 也被用作股票组合的补充，以及通过商品生产商实现的通胀对冲。
 
-## 缺点 / 风险
+## 风险
 
-- 约 25% 杠杆会放大亏损。主持人个人总是更偏好杠杆版本。
-- 杠杆版本的管理费比 CMCC 高 20 个基点，主持人把这看作缺点。
-- 商品具有周期性，股市强时商品可能偏弱。他说自己仍会在这些时期每月买入 CMCL。
-- 派息会调整。他说随着净值变化，CMCL 的派息曾小幅下调。
-- 加入时基金还很新。他说自己放心，是因为了解底层持仓以及 ENCC 和 GLCC 的表现。
+约 25% 的杠杆会放大亏损。商品具有周期性，股市表现强劲时，商品可能表现较弱。批评者指出，CMCL 的管理费比 CMCC 高 0.20 个百分点，而且派息并不固定。基金推出时间较短，历史记录有限。支持者因此有时建议只配置较小比例，例如组合的 3% 至 5%，因为 HDIV（Hamilton Enhanced Canadian Covered Call ETF，以加拿大为主的多行业杠杆备兑期权基金）等综合基金本身也持有商品相关资产。
 
-## 视频内容总结
+## 历史变化
 
-- 介绍新商品基金的新闻稿日期为 5 月 13 日。官网产品页成立日期为 May 13, 2026，ETF Facts 为 May 14, 2026。
-- 推出时尚未公布首次派息，主持人说将按月派息。后来他说 CMCL 每月派息两次，而 CMCC 是每月派息。
-- 收益率方面，他说在 13% 后段到 14%。2026 年 10 月，他预期收益率在 15% 至 16%。官网没有列出 CMCL 的收益率，无法对照。
-- 2026 年 10 月他说派息曾小幅下调。官方历史显示从 2026 年 10 月 30 日记录日起，每单位从 $0.11600 降至 $0.11000。
-- 2026 年 6 月，他称 CMCL “definitely Global X's product of the year”。
-- 2026 年 8 月，他说 ENCC 和 GLCC 约占 CMCL 的一半。
-- 他加入 CMCL 是为了补上组合中的商品缺口，不想分别持有能源、黄金、铜或白银生产商。
-- 他把 HDIV、Class A 和 CMCL 看作非美国部分，用来平衡美国敞口，其中 CMCL 是商品生产商持仓。
-- 2026 年 10 月，他认为合适的 CMCL 配置约 3% 至 4%，最低约 3%，最高 5%，部分因为 HDIV 已经持有商品。播客中他说商品在崩盘时通常表现较好，并建议用百分之几的 CMCL 做分散。
+CMCL 的官网产品页成立日期为 2026 年 5 月 13 日，ETF Facts 记载为 2026 年 5 月 14 日。推出时，基金的天然气敞口通过直接持有 Antero、Devon 和 EQT 并对这些公司卖出期权来实现；官网持仓列表显示的是 LNGX（Global X US Natural Gas ETF，美国天然气行业 ETF），占 6.82%，而不是这三家公司。
+
+## 常见比较
+
+CMCC 是 CMCL 的无杠杆版本，每月派息一次，管理费较低。Global X 还提供不卖备兑期权的一体化商品生产商基金，投资者不必用部分上涨空间换取期权收入。与只投资黄金或能源的单一商品基金相比，CMCL 在多种商品之间分散，常被用来平衡偏向美国市场的投资组合。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official sources, checked December 28, 2026: [Global X Canada — CMCL](https://www.globalx.ca/product/cmcl), [CMCL product sheet (December 24, 2026)](https://assets.globalx.ca/product_sheet%2Fen%2Fcmcl.pdf), [CMCL ETF Facts (April 21, 2026)](https://www.globalx.ca/wp-content/uploads/2026/04/CMCL-ETF_Fact_Sheet-EN.pdf), and [CMCL Summary of Investment Portfolio (September 30, 2026)](https://www.globalx.ca/wp-content/uploads/2026/11/CMCL-SOI-Summary-2026_Q3.pdf).
+官网核实日期：December 28, 2026。来源：[Global X Canada — CMCL](https://www.globalx.ca/product/cmcl), [CMCL product sheet (December 24, 2026)](https://assets.globalx.ca/product_sheet%2Fen%2Fcmcl.pdf), [CMCL ETF Facts (April 21, 2026)](https://www.globalx.ca/wp-content/uploads/2026/04/CMCL-ETF_Fact_Sheet-EN.pdf), and [CMCL Summary of Investment Portfolio (September 30, 2026)](https://www.globalx.ca/wp-content/uploads/2026/11/CMCL-SOI-Summary-2026_Q3.pdf).
 
-| Item | Official information |
-|---|---|
-| Full fund name | Global X Enhanced All-In-One Commodity Producers Equity Covered Call ETF |
-| Issuer / manager | Global X Investments Canada Inc. |
-| Listing exchange and currency | Toronto Stock Exchange (TSX); CAD; no currency hedging |
-| Inception date | May 13, 2026 on the product page and product sheet; ETF Facts says "Date ETF started: May 14, 2026" |
-| Management fee / MER | Management fee 0.85% (plus applicable sales tax); MER N/A (New ETF) |
-| Distribution frequency | Semi-Monthly |
-| Latest distribution and yield | **$0.11000** per unit, record date December 15, 2026, paid December 22, 2026. The distribution was $0.11600 from May 29 to October 15, 2026, and $0.11000 from October 30, 2026. Annualized distribution yield and 12-month trailing yield: 官网未列出 |
-| AUM | Net assets **$38,270,578** as at December 24, 2026 |
-| Leverage | Cash borrowing; generally endeavours to maintain a leverage ratio of approximately 125%. The September 30, 2026 summary shows "Other Assets less Liabilities" of **-26.54%** of net asset value |
-| Risk rating | High |
-| Top holdings | See the holdings table below |
+| Item | Official information | 来源 / Source |
+|---|---|---|
+| Full fund name | Global X Enhanced All-In-One Commodity Producers Equity Covered Call ETF | [Global X Canada — CMCL](https://www.globalx.ca/product/cmcl)，核实于 December 28, 2026 |
+| Issuer / manager | Global X Investments Canada Inc. | [Global X Canada — CMCL](https://www.globalx.ca/product/cmcl)，核实于 December 28, 2026 |
+| Listing exchange and currency | Toronto Stock Exchange (TSX); CAD; no currency hedging | [Global X Canada — CMCL](https://www.globalx.ca/product/cmcl)，核实于 December 28, 2026 |
+| Inception date | May 13, 2026 on the product page and product sheet; ETF Facts says "Date ETF started: May 14, 2026" | [CMCL product sheet (December 24, 2026)](https://assets.globalx.ca/product_sheet%2Fen%2Fcmcl.pdf)，核实于 December 28, 2026 |
+| Management fee / MER | Management fee 0.85% (plus applicable sales tax); MER N/A (New ETF) | [Global X Canada — CMCL](https://www.globalx.ca/product/cmcl)，核实于 December 28, 2026 |
+| Distribution frequency | Semi-Monthly | [Global X Canada — CMCL](https://www.globalx.ca/product/cmcl)，核实于 December 28, 2026 |
+| Latest distribution and yield | **$0.11000** per unit, record date December 15, 2026, paid December 22, 2026. The distribution was $0.11600 from May 29 to October 15, 2026, and $0.11000 from October 30, 2026. Annualized distribution yield and 12-month trailing yield: 官网未列出 | [Global X Canada — CMCL](https://www.globalx.ca/product/cmcl)，核实于 December 28, 2026 |
+| AUM | Net assets **$38,270,578** as at December 24, 2026 | [Global X Canada — CMCL](https://www.globalx.ca/product/cmcl)，核实于 December 28, 2026 |
+| Leverage | Cash borrowing; generally endeavours to maintain a leverage ratio of approximately 125%. The September 30, 2026 summary shows "Other Assets less Liabilities" of **-26.54%** of net asset value | [Global X Canada — CMCL](https://www.globalx.ca/product/cmcl)，核实于 December 28, 2026 |
+| Risk rating | High | [Global X Canada — CMCL](https://www.globalx.ca/product/cmcl)，核实于 December 28, 2026 |
+| Top holdings | See the holdings table below | [Global X Canada — CMCL](https://www.globalx.ca/product/cmcl)，核实于 December 28, 2026 |
 
 推出时曾说按月派息，官网和后来的说明是每月两次。讨论中的天然气个股与当前持仓中的 LNGX 不同。约 25% 杠杆、0.85% 管理费和一体化生产商结构与官网一致。
 
-### 持仓 / Holdings（截至 2026-11-30）
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Global X Canada — CMCL](https://www.globalx.ca/product/cmcl), Top Holdings as at November 30, 2026. All holdings are listed. Weights are shown as percentages of the fund; the page does not state whether they are of net assets.
 
