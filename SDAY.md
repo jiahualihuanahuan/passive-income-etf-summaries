@@ -1,69 +1,73 @@
 # SDAY - Hamilton Enhanced U.S. Equity DayMAX ETF
 
-**Ticker**: SDAY 🇨🇦  
-**Provider**: Hamilton Capital Partners Inc.  
-**Launch**: official inception date July 14, 2025  
-**Focus**: SMVP U.S. dividend growers plus leveraged S&P 500 exposure with daily call options  
 **类别 / Category**: Diversified + leverage (分散型 + 杠杆) · 🇨🇦
 
-## 一句话概述
+SDAY 是 Hamilton ETFs 发行、在 Cboe Canada 上市的美国股票 ETF，于 2025 年 7 月 14 日成立。它主要持有 SMVP.U（Hamilton Champions™ U.S. Dividend Index ETF 的美元交易单位，等权重持有美国股息增长股），并通过约 25% 的借款杠杆增加标普 500 敞口。基金的收入来自底层股票的股息，以及在杠杆部分卖出当日到期看涨期权收取的权利金，每月派息两次。支持者认为，它适合希望获得较高收入、同时偏好相对防守和分散的美国股息股的投资者，也可以作为核心持仓。
 
-SDAY 是 Hamilton 的增强型美国股票 DayMAX ETF，持有美国股息增长股组合，并通过杠杆增加标普 500 敞口，卖出当日到期的看涨期权。
+## 策略与管理方式
 
-## 基金经理如何管理
+SDAY 采用两部分结构。主体约为 100% 的美国股息增长股组合，这部分不卖出备兑看涨期权，因此保留股票的上涨空间；另外约 25% 通过 VOO（Vanguard S&P 500 ETF，美国上市的标普 500 指数 ETF）获得标普 500 敞口，每日看涨期权就卖在这部分杠杆仓位上。截至 2026 年 11 月 30 日，官网显示 SMVP.U 占 102.4%，VOO 占 23.1%，与这一结构接近。
 
-- SDAY 是 Hamilton 最早的三只 0DTE（当日到期）备兑期权 ETF 之一，与 CDAY 和 QDAY 一起推出。
-- 结构：主持人描述为 100% 的 Hamilton 美国股息冠军 ETF 敞口，该部分不卖备兑期权，再加上通过 VOO 获得的 25% 杠杆标普 500 敞口。每日看涨期权卖在杠杆标普 500 部分上。官网截至 2026 年 11 月 30 日显示 SMVP.U 为 102.4%、VOO 为 23.1%。
-- 底层 SMVP 是分散的美国股息增长股组合。主持人把它们描述为大型蓝筹股息股，认为 SDAY 的风格偏向股息股或质量股，有点像道琼斯指数。
-- 分类：SDAY 归为 Diversified + leverage（分散型 + 杠杆）。底层 SMVP 持有 37 家公司，比 CDAY 底层 CMVP 的 25 家更分散；此外，SDAY 还通过 VOO 持有宽基指数标普 500，并使用杠杆。
-- 与 CDAY 结构相同，区别是 CDAY 持有加拿大股息股，SDAY 持有美国股息股。
-- 货币：SDAY 持有 SMVP 的美元单位 SMVP.U，不对冲加元。
-- 派息：每月两次，初始派息 $0.18，与 CDAY 相同。
-- 费用：管理费 85 个基点；虽然 SDAY 持有另一只 Hamilton ETF，投资者不会支付双重管理费。
+底层 SMVP（Hamilton Champions U.S. Dividend Index ETF，等权重美国股息增长股指数 ETF） 组合是一组分散的美国大型蓝筹股息股，涵盖不同行业。支持者认为，SDAY 的整体风格偏向股息股或质量股，有些类似道琼斯指数，比偏重科技股的基金更均衡。
+
+Hamilton 表示，SDAY 主动管理期权，期权以超短期为主，尤其是当日到期（0DTE）期权。卖出看涨期权可以收取权利金，但如果标的价格涨过行权价，卖出期权的部分会放弃超出行权价的收益。官网没有列出单个期权的行权价和到期日。
+
+杠杆来自加拿大金融机构提供的现金借款，而不是衍生品。2026 年 6 月 18 日的 ETF Facts 写明，基金的总杠杆最高不超过资产净值的约 25%。基金持有 SMVP 的美元单位，不对冲加元。管理费为 0.85%；虽然 SDAY 通过另一只 Hamilton ETF 投资，投资者不会因此支付双重管理费。
+
+## 收益和派息机制
+
+SDAY 每月派息两次。初始每次派息为 $0.18，后来曾从 18.2 美分提高到 18.5 美分。Hamilton 官网显示，2026 年 12 月 15 日除息、12 月 22 日支付的派息为每股 $0.186；按 2026 年 11 月 30 日价格计算，当前年化收益率为 17.40%。
+
+基金的大部分收入来自期权权利金，而权利金会随市场波动率变化，所以派息可能小幅上升或下降。
 
 ## 优点
 
-- 主持人称这一策略独特，把股息投资与备兑期权投资结合在一起。当时他提到收益率约 18%。
-- 他指出，底层股息增长组合的波动率低于标普 500，尽管它没有跑赢该指数。
-- 他把 SDAY 描述为相对防守、分散的基金，可以作为核心持仓。
+支持者认为，这种策略把股息投资和备兑期权投资结合了起来：主体股息股保留完整上涨空间，杠杆部分则通过频繁卖出期权产生收入，因此基金能提供较高的收益率。
 
-## 缺点 / 风险
+底层股息增长组合的波动率低于标普 500，尽管它的表现没有超过标普 500。SDAY 同时持有跨行业的股息股和宽基指数，因此支持者将其视为相对防守、分散的基金。
 
-- SDAY 使用 25% 杠杆。主持人在解释 HYLD 加入 SDAY 和 QDAY 后的整体杠杆时提到了这一点。
-- SDAY 不对冲加元。
-- 他说 SDAY 这类基金的派息可能小幅上升或下降，因为大部分收入来自期权费，而期权费随波动率变化。
+## 风险
 
-## 视频内容总结
+SDAY 使用约 25% 的借款杠杆，市场下跌时，杠杆会放大基金的损失。卖出看涨期权也限制了杠杆部分的上涨空间。
 
-- 官网成立日期为 July 14, 2025。
-- 主持人说 SDAY 可以很好地补充 HYLD，尤其因为 SDAY 不做货币对冲，而 HYLD 做对冲。他把 SDAY 与 USCL、HYLD 一起作为自己的美国股票敞口，认为 SDAY 是其中更偏向股息的部分。
-- 因为 SDAY 的股息股产生外国收入，加上他自己作为加拿大非居民的税务情况，他在 2025 年 8 月把 SDAY 全部放在 TFSA 中。
-- HYLD 移除债券时加入了 SDAY 和 QDAY。主持人把 HYLD 最大幅度的一次派息提高归因于这些新增持仓。
-- 2025 年 10 月，主持人卖出 100,000 美元的 SDAY，把所得转入 HYLD 和 QDAY，以简化组合，因为 HYLD 已经持有 SDAY。他说不算已收到的派息，这次卖出大致持平。
-- 后来他报告 SDAY 每月两次的派息从 18.2 美分提高到 18.5 美分。Hamilton 最新派息为 $0.186，当前年化收益率为 17.40%。
+基金不对冲加元，以加元衡量的回报会受到美元与加元汇率变化的影响。派息也不固定，市场波动率变化可能使期权收入减少。
+
+## 历史变化
+
+SDAY 于 2025 年 7 月 14 日成立，与 CDAY（Hamilton Enhanced Canadian Equity DayMAX ETF，结合加拿大股息股和标普 500 当日到期期权的杠杆 ETF）、QDAY（Hamilton Enhanced Technology DayMAX ETF，以美国科技股为主并卖出当日到期看涨期权的杠杆 ETF）同为 Hamilton 最早的三只当日到期期权 ETF。
+
+HYLD（Hamilton Enhanced U.S. Covered Call ETF，以美国股票为主、使用杠杆的备兑期权基金中的基金）移除债券时，加入了 SDAY 和 QDAY。有观点认为，HYLD 最大幅度的一次派息提高与这些新增持仓有关。
+
+## 常见比较
+
+SDAY 与 CDAY 的结构相同，区别在于 CDAY 的主体是加拿大股息股，SDAY 的主体是美国股息股。截至 2026 年 11 月 30 日，SDAY 的底层 SMVP 持有 37 家公司，CDAY 底层的 CMVP（Hamilton Champions Canadian Dividend Index ETF，等权重持有加拿大股息增长股）持有 25 家。
+
+SDAY 不对冲加元，而 HYLD 做货币对冲，因此有观点认为 SDAY 可以补充 HYLD。在美国股票收入基金中，SDAY 也被视为较偏重股息的一种。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official sources, checked December 28, 2026: [Hamilton ETFs — SDAY](https://hamiltonetfs.com/etf/sday/) and [Hamilton ETFs — SDAY ETF Facts (June 18, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/06/ETF-Facts-SDAY-EN-2026-06.pdf).
+官网核实日期：2026-12-28。
 
-| Item | Official information |
-|---|---|
-| Full fund name | Hamilton Enhanced U.S. Equity DayMAX™ ETF |
-| Issuer / manager | Hamilton Capital Partners Inc. (Hamilton ETFs) |
-| Listing exchange and currency | Cboe Canada; Canadian dollars (CAD); CAD-unhedged |
-| Inception date | July 14, 2025 |
-| Management fee / MER | Management fee 0.85%; MER **1.05%** (ETF Facts, June 18, 2026) |
-| Distribution frequency | Semi-monthly |
-| Latest distribution and yield | **$0.186** per unit, ex-dividend December 15, 2026, paid December 22, 2026. Current annualized yield **17.40%**, based on the price per unit on November 30, 2026 |
-| AUM | **$440.7 million CAD** (Hamilton fund page, checked December 28, 2026) |
-| Leverage | Hamilton states modest 25% leverage via cash borrowing (not derivatives), provided by a Canadian financial institution. ETF Facts dated June 18, 2026: maximum aggregate leverage will not exceed approximately 25% of net asset value. |
-| Risk rating | Medium |
+来源：[Hamilton ETFs — SDAY](https://hamiltonetfs.com/etf/sday/)、[Hamilton ETFs — SDAY ETF Facts (June 18, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/06/ETF-Facts-SDAY-EN-2026-06.pdf)。
 
-讨论中的 100% 美国股息 ETF 和 25% 标普 500，与官网截至 2026 年 11 月 30 日的 102.4% 和 23.1% 接近。较早的派息和收益率与官网当前数字来自不同日期。25% 杠杆、不做货币对冲、每月两次派息和 0.85% 管理费与官网一致。
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Hamilton Enhanced U.S. Equity DayMAX™ ETF | [Hamilton ETFs — SDAY](https://hamiltonetfs.com/etf/sday/)，核实于 2026-12-28 |
+| 发行商 / Provider | Hamilton Capital Partners Inc. (Hamilton ETFs) | [Hamilton ETFs — SDAY](https://hamiltonetfs.com/etf/sday/)，核实于 2026-12-28 |
+| 交易所 / 货币 / Exchange & currency | Cboe Canada; Canadian dollars (CAD); CAD-unhedged | [Hamilton ETFs — SDAY](https://hamiltonetfs.com/etf/sday/)，核实于 2026-12-28 |
+| 成立日期 / Inception | July 14, 2025 | [Hamilton ETFs — SDAY](https://hamiltonetfs.com/etf/sday/)，核实于 2026-12-28 |
+| 管理费 / MER | Management fee 0.85%; MER **1.05%** (ETF Facts, June 18, 2026) | [Hamilton ETFs — SDAY](https://hamiltonetfs.com/etf/sday/)；[Hamilton ETFs — SDAY ETF Facts (June 18, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/06/ETF-Facts-SDAY-EN-2026-06.pdf)，核实于 2026-12-28 |
+| 派息频率 / Distribution frequency | Semi-monthly | [Hamilton ETFs — SDAY](https://hamiltonetfs.com/etf/sday/)，核实于 2026-12-28 |
+| 最新派息与收益率 / Latest distribution & yield | **$0.186** per unit, ex-dividend December 15, 2026, paid December 22, 2026. Current annualized yield **17.40%**, based on the price per unit on November 30, 2026 | [Hamilton ETFs — SDAY](https://hamiltonetfs.com/etf/sday/)，核实于 2026-12-28 |
+| 资产规模 / AUM | **$440.7 million CAD** (Hamilton fund page, checked December 28, 2026) | [Hamilton ETFs — SDAY](https://hamiltonetfs.com/etf/sday/)，核实于 2026-12-28 |
+| 杠杆 / Leverage | Hamilton states modest 25% leverage via cash borrowing (not derivatives), provided by a Canadian financial institution. ETF Facts dated June 18, 2026: maximum aggregate leverage will not exceed approximately 25% of net asset value. | [Hamilton ETFs — SDAY](https://hamiltonetfs.com/etf/sday/)；[Hamilton ETFs — SDAY ETF Facts (June 18, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/06/ETF-Facts-SDAY-EN-2026-06.pdf)，核实于 2026-12-28 |
+| 风险等级 / Risk rating | Medium | [Hamilton ETFs — SDAY](https://hamiltonetfs.com/etf/sday/)，核实于 2026-12-28 |
 
-### 持仓 / Holdings（截至 2026-11-30）
+官网截至 2026 年 11 月 30 日显示，美国股息 ETF 占 102.4%、标普 500 ETF 占 23.1%，接近 100% 和 25% 的结构设计。早期派息和收益率与当前官网数字来自不同日期。
+
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Hamilton ETFs — SDAY](https://hamiltonetfs.com/etf/sday/), as at November 30, 2026. All direct ETF holdings.
 
