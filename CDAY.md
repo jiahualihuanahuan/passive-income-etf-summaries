@@ -1,76 +1,61 @@
 # CDAY - Hamilton Enhanced Canadian Equity DayMAX ETF
 
-**Ticker**: CDAY 🇨🇦  
-**Provider**: Hamilton Capital Partners Inc.  
-**Launch**: official inception date July 14, 2025  
-**Focus**: CMVP Canadian dividend stocks plus leveraged S&P 500 exposure with daily call options  
 **类别 / Category**: Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦
 
-## 一句话概述
+CDAY 是 Hamilton ETFs 发行的加拿大股票 DayMAX ETF，于 2025 年 7 月 14 日成立。基金核心持有 CMVP（Hamilton Champions Canadian Dividend Index ETF，等权重加拿大股息增长股 ETF），并使用约 25% 杠杆投资标普 500，只对标普 500 部分卖出当日到期看涨期权。收益来自股息、资产价格变化和期权权利金，每月派息两次。它适合主要希望持有高质量加拿大股息股、同时追求更高收入的投资者。
 
-CDAY 是 Hamilton 的加拿大股票 DayMAX ETF，核心持有 CMVP 的加拿大股息增长股，并用约 25% 杠杆买入标普 500，只对标普 500 部分卖出当日到期看涨期权，每月派息两次。
+## 策略与管理方式
 
-## 基金经理如何管理
+CDAY 约 100% 的资产投资于 CMVP，而 CMVP 本身不卖出备兑期权。CMVP 持有 25 家持续提高股息的加拿大蓝筹公司，行业以金融、能源和材料为主，例如加拿大大型银行、Couche-Tard、Loblaw 和 Fortis。Hamilton 表示，Champions 系列基金所依据的指数，波动率低于宽基基准指数。
 
-- 与 SDAY、QDAY 一起推出，是 Hamilton 最早的当日到期（0DTE）备兑期权 ETF。
-- 结构：约 100% 持有 CMVP，CMVP 本身不卖备兑期权；约 25% 杠杆投资标普 500（VOO）。日度备兑看涨期权只卖在标普 500 部分，通常目标约占组合的 20%。
-- Hamilton 的 Nick Piquard 确认，CDAY 的期权是 SPX 或标普 500 看涨期权，CMVP 部分不卖备兑期权。
-- 他说 Hamilton 选用 Champions 基金，是为了让 CDAY 和 SDAY 专注于当日到期策略，而不是把 HDIV 或 HYLD 这类已有备兑期权的基金放进去。
-- 派息：每月两次。最初每次 $0.18。
-- 费用：管理费 0.85%。Piquard 确认持有 CMVP 不会重复收取管理费，并说 MER 会高于管理费，因为包含杠杆成本。
-- 底层 CMVP 持有 25 家持续提高股息的加拿大蓝筹公司，行业以金融、能源和材料为主。主持人点名六大银行、Couche-Tard、Loblaws 和 Fortis，并说当时没有 Shopify，也没有化工股。
-- 官网截至 2026 年 11 月 30 日：CMVP 102.7%，VOO 23.3%。Hamilton 还列出 CMVP 内的 25 家公司，权重较高的包括 TELUS（T，5.0%）、RB Global（RBA，4.6%）、Waste Connections（WCN，4.4%）、Dollarama（DOL，4.4%）和 Loblaw（L，4.3%）。这份 CMVP 名单没有单独日期。
-- 类别判断：核心底层是 25 家精选的加拿大股息增长公司，不是 TSX 60 这类宽基指数，因此归入集中型分散 + 杠杆。
+基金另外通过约 25% 的杠杆投资 VOO（Vanguard S&P 500 ETF，美国上市的标普 500 指数 ETF）。Hamilton 的 Nick Piquard 确认，日度看涨期权只卖在标普 500 或标普 500 相关持仓上，通常目标约为组合的 20%。Hamilton 选择 Champions 基金作为核心，是为了让 CDAY 专注于当日到期期权策略，而不是再叠加一只本身已经卖出备兑期权的基金。截至 2026 年 11 月 30 日，官网显示 CMVP 占 102.7%，VOO 占 23.3%。因此，CDAY 以加拿大股票为主，但并非全部投资加拿大。
+
+由于核心资产是 25 家精选的加拿大股息增长公司，而不是 S&P/TSX 60 这样的宽基指数，CDAY 被归类为集中型分散加杠杆基金。
+
+## 收益和派息机制
+
+CDAY 每月派息两次，最初每次派息 $0.18。后来一次调整把每次派息从 19.8 美分提高到 20.5 美分，官网记录的最新派息为 $0.213。虽然基金以加拿大股票为主，2025 年收入中只有 2.58% 是加拿大合资格股息，其余为资本利得和资本返还。
+
+CDAY 的管理费为 0.85%。Hamilton 确认，持有 CMVP 不会导致重复收取管理费；管理费用率会高于管理费，因为其中包含杠杆成本。
 
 ## 优点
 
-- 主持人称它把股息投资和备兑期权结合起来，是股息增长加收入的 ETF，收益率很高。
-- 因为备兑期权只作用在标普 500 部分，投资者保留 CMVP 的完整上涨空间。
-- Hamilton 说 Champions 基金背后的指数波动低于宽基基准。
-- 面向主要想持有高质量加拿大股息股、同时又想要更高收入的加拿大投资者。
-- 主持人建议把 CDAY 作为 HDIV 的补充，也可以补充 ECHI、HHIC 或类似 TSX 60 的持仓。
+支持者认为，CDAY 将股息增长投资和较高的期权收入结合在一起。由于备兑期权只作用于标普 500 部分，投资者能够保留加拿大股息股的完整上涨空间。支持者也建议把 CDAY 作为 HDIV（Hamilton Enhanced Canadian Covered Call ETF，以加拿大为主的多行业杠杆备兑期权基金）、ECHI（Ninepoint Enhanced Canadian HighShares ETF，加拿大单股备兑期权基金的组合）或加拿大大型股指数持仓的补充。
 
-## 缺点 / 风险
+## 风险
 
-- 股息股通常较防御，但 CDAY 仍使用杠杆。
-- 对 VOO 卖出平价日度看涨期权，会放弃标普 500 部分的上涨。
-- 一次比较中，CDAY 表现尚可，但 VDY 和 XCI 略优于它。
-- 虽然以加拿大股票为主，主持人计算 2025 年收入中只有 2.58% 是合资格股息，其余为资本利得和资本返还。
-- 科技敞口很少；Hamilton 因此在 HDIV 中与 CDAY 一起加入少量 QDAY。
-- 主持人提到 Hamilton 也可能下调派息。
+股息股通常较为防御，但 CDAY 仍使用杠杆，市场下跌时亏损会被放大。对标普 500 部分卖出平价日度看涨期权，会放弃这部分资产的上涨收益。批评者担心派息并不固定，Hamilton 也可能下调派息。此外，CDAY 的科技行业敞口很少，行业分布偏重金融、能源和材料。
 
-## 视频内容总结
+## 历史变化
 
-- 官网成立日期为 July 14, 2025。
-- CDAY 后来被加入 HDIV，符合 HDIV 偏加拿大的定位。2026 年 2 月，主持人说 HDIV 持有 8% CDAY 和约 2% QDAY。
-- 一次更新中，他报告 CDAY 每月两次的派息从 19.8 美分提高到 20.5 美分。官网最新派息为 $0.213。
-- 他把 SDAY 称为 CDAY 的美国股息股对应产品，后来又说 CDAY 和 SDAY 都是分散的。
-- 一次讨论中，他先称 CDAY 是纯加拿大敞口，随后说明它也通过 VOO 持有标普 500。Hamilton 将其敞口描述为以加拿大股票为主，但并非全部是加拿大股票。
-- 讨论中的 100% CMVP 和 25% 标普 500，与官网截至 2026 年 11 月 30 日的 102.7% 和 23.3% 接近。
-- 25% 杠杆、每月两次派息和 0.85% 管理费与官网一致。
+CDAY 于 2025 年 7 月与 SDAY（Hamilton Enhanced U.S. Equity DayMAX ETF，美国股息股和标普 500 日度期权杠杆 ETF）和 QDAY（Hamilton Enhanced Technology DayMAX ETF，持有美国大型科技股和杠杆纳斯达克 100，卖出日度看涨期权）一起推出，属于 Hamilton 最早的当日到期备兑期权 ETF。此后，CDAY 被加入 HDIV，因为它符合 HDIV 偏重加拿大的定位。由于 CDAY 科技敞口较少，Hamilton 同时在 HDIV 中加入了少量 QDAY。2026 年 2 月，HDIV 持有 8% 的 CDAY 和约 2% 的 QDAY。
+
+## 常见比较
+
+SDAY 是 CDAY 对应的美国股息股产品，两只基金采用相似的结构。与直接持有加拿大高股息股票的基金相比，CDAY 多了杠杆和美国股票敞口；在一次比较中，CDAY 表现尚可，但仍略逊于 VDY（Vanguard FTSE Canadian High Dividend Yield Index ETF，加拿大高股息 ETF）。与 HDIV 相比，CDAY 更集中于加拿大股息增长股，并使用当日到期期权。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official sources, checked December 28, 2026: [Hamilton ETFs — CDAY](https://hamiltonetfs.com/etf/cday/) and [Hamilton ETFs — CDAY ETF Facts (June 18, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/06/ETF-Facts-CDAY-EN-2026-06.pdf).
+官网核实日期：December 28, 2026。来源：[Hamilton ETFs — CDAY](https://hamiltonetfs.com/etf/cday/) and [Hamilton ETFs — CDAY ETF Facts (June 18, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/06/ETF-Facts-CDAY-EN-2026-06.pdf).
 
-| Item | Official information |
-|---|---|
-| Full fund name | Hamilton Enhanced Canadian Equity DayMAX™ ETF |
-| Issuer / manager | Hamilton Capital Partners Inc. (Hamilton ETFs) |
-| Listing exchange and currency | Cboe Canada; Canadian dollars (CAD); CAD-unhedged |
-| Inception date | July 14, 2025 |
-| Management fee / MER | Management fee 0.85%; MER **1.04%** (ETF Facts, June 18, 2026) |
-| Distribution frequency | Semi-monthly |
-| Latest distribution and yield | **$0.213** per unit, ex-dividend December 15, 2026, paid December 22, 2026. Current annualized yield **19.34%**, based on the price per unit on November 30, 2026 |
-| AUM | **$656.7 million CAD** (Hamilton fund page, checked December 28, 2026) |
-| Leverage | Hamilton states modest 25% leverage via cash borrowing (not derivatives), provided by a Canadian financial institution. ETF Facts dated June 18, 2026: maximum aggregate leverage will not exceed approximately 25% of net asset value. |
-| Risk rating | Medium |
+| Item | Official information | 来源 / Source |
+|---|---|---|
+| Full fund name | Hamilton Enhanced Canadian Equity DayMAX™ ETF | [Hamilton ETFs — CDAY](https://hamiltonetfs.com/etf/cday/)，核实于 December 28, 2026 |
+| Issuer / manager | Hamilton Capital Partners Inc. (Hamilton ETFs) | [Hamilton ETFs — CDAY](https://hamiltonetfs.com/etf/cday/)，核实于 December 28, 2026 |
+| Listing exchange and currency | Cboe Canada; Canadian dollars (CAD); CAD-unhedged | [Hamilton ETFs — CDAY](https://hamiltonetfs.com/etf/cday/)，核实于 December 28, 2026 |
+| Inception date | July 14, 2025 | [Hamilton ETFs — CDAY](https://hamiltonetfs.com/etf/cday/)，核实于 December 28, 2026 |
+| Management fee / MER | Management fee 0.85%; MER **1.04%** (ETF Facts, June 18, 2026) | [Hamilton ETFs — CDAY ETF Facts (June 18, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/06/ETF-Facts-CDAY-EN-2026-06.pdf)，核实于 December 28, 2026 |
+| Distribution frequency | Semi-monthly | [Hamilton ETFs — CDAY](https://hamiltonetfs.com/etf/cday/)，核实于 December 28, 2026 |
+| Latest distribution and yield | **$0.213** per unit, ex-dividend December 15, 2026, paid December 22, 2026. Current annualized yield **19.34%**, based on the price per unit on November 30, 2026 | [Hamilton ETFs — CDAY](https://hamiltonetfs.com/etf/cday/)，核实于 December 28, 2026 |
+| AUM | **$656.7 million CAD** (Hamilton fund page, checked December 28, 2026) | [Hamilton ETFs — CDAY](https://hamiltonetfs.com/etf/cday/)，核实于 December 28, 2026 |
+| Leverage | Hamilton states modest 25% leverage via cash borrowing (not derivatives), provided by a Canadian financial institution. ETF Facts dated June 18, 2026: maximum aggregate leverage will not exceed approximately 25% of net asset value. | [Hamilton ETFs — CDAY ETF Facts (June 18, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/06/ETF-Facts-CDAY-EN-2026-06.pdf)，核实于 December 28, 2026 |
+| Risk rating | Medium | [Hamilton ETFs — CDAY](https://hamiltonetfs.com/etf/cday/)，核实于 December 28, 2026 |
 
 讨论中的派息金额与官网最新派息来自不同阶段。讨论中的持仓比例与官网截至 2026 年 11 月 30 日的比例接近。25% 杠杆、每月两次派息和 0.85% 管理费与官网一致。
 
-### 持仓 / Holdings（截至 2026-11-30）
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Hamilton ETFs — CDAY](https://hamiltonetfs.com/etf/cday/), as at November 30, 2026. All direct ETF holdings.
 
