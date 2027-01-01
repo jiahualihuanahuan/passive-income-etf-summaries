@@ -1,72 +1,70 @@
 # HTA - Harvest Tech Leaders Income ETF
 
-**Ticker**: HTA 🇨🇦  
-**Provider**: Harvest ETFs  
-**Launch**: official inception date May 26, 2015; converted from a closed-end fund to an ETF on June 22, 2017 (see official-site fact check)  
-**Focus**: Equal-weighted portfolio of 20 large technology companies with active covered calls, no leverage  
 **类别 / Category**: Sector specific (行业型) · 🇨🇦
 
-## 一句话概述
+HTA 是 Harvest ETFs 发行、在多伦多证券交易所（TSX）上市的科技收入 ETF。它于 2015 年 5 月 26 日作为封闭式基金成立，2017 年 6 月 22 日转为 ETF。基金主动选择并等权重持有 20 家大型科技公司，主动卖出备兑看涨期权，不使用杠杆。基金的收益来自科技公司的股价变化、股息和期权权利金，每月派息。Harvest 将它介绍为核心、稳定并带有一定派息增长的科技敞口，适合希望投资大型科技蓝筹公司并获得稳定月度收入的投资者。
 
-HTA 是 Harvest 的科技龙头收入 ETF，等权重持有 20 家大型科技公司，主动卖出备兑看涨期权，不使用杠杆。
+## 策略与管理方式
 
-## 基金经理如何管理
+Harvest 的 Paul MacDonald 表示，HTA 主动选择 20 只科技股并等权重配置，同时采用主动期权策略：在一些公司上卖出较少的看涨期权，在另一些公司上卖出较多。卖出备兑看涨期权可以收取权利金，代价是股价涨过行权价时放弃被覆盖部分的一些上涨收益。
 
-- Harvest 的 Paul MacDonald 说，HTA 主动选择 20 只等权重科技股，并采用主动期权策略，在一些公司上卖出较少期权，在另一些公司上卖出较多。
-- 主持人称这些公司为经典科技公司，并说 HTA 的持仓与 CI 的 TXF 几乎相同；他描述 TXF 持有 Amazon、Nvidia、Apple、Accenture、Zoom、Google、Microsoft、Cisco、Facebook 和 Intel。
-- 货币：HTA 在 TSX 交易，对冲加元；HTA.B 是不对冲版本。
-- 杠杆：HTA 本身不使用杠杆。HTAE 是另一只基金，通过 25% 杠杆持有 HTA。主持人有一次误把 HTA 说成 25% 杠杆版本。
-- 派息：每月派息，Harvest 通常每月支付相同金额。主持人认为，与每季度派息的 TXF 相比，这是主要区别。
-- 费用：管理费 0.85%。
+截至 2026 年 11 月 30 日，持仓包括 Motorola Solutions、Meta Platforms、Apple、Palo Alto Networks、Broadcom、Microsoft、Alphabet 和 NVIDIA 等公司，权重约在 3.4% 至 6.5% 之间。HTA 主要单位对冲加元；HTA.B 是同一基金不对冲货币的加元单位，HTA.U 是同一基金的美元单位。HTA 本身不使用杠杆，使用 25% 杠杆的是另一只单独的基金。
+
+## 收益和派息机制
+
+HTA 每月派息，Harvest 通常每月支付相同金额。2015 年的月度派息为每单位 $0.058，到 2020 年仍是这个金额，当时收益率为 5.94%。2023 年的一次科技基金回顾中，HTA 收益率为 9.81%。Harvest 在 2023 年 9 月宣布，每月派息从 10 美分提高到 12 美分。Harvest 表示，HTA 在 10 多年里六次提高派息。
+
+2026 年 11 月 30 日除息的派息为每单位 $0.18，高于 2026 年 10 月 30 日除息的 $0.16，于 12 月 4 日支付。截至 2026 年 12 月 24 日，HTA 当前收益率为 10.51%，HTA.B 为 9.03%，HTA.U 为 9.12%。管理费为 0.85%；截至 2026 年 6 月 30 日，管理费用率（MER）为 0.99%。
 
 ## 优点
 
-- 主持人认为稳定的每月收入优于每季度派息。
-- 持有多家大型科技公司，减少对单一公司的依赖，备兑期权则增加收入。
-- 在科技股困难时期，Harvest 说 HTA 表现超出预期：那一年早些时候科技板块下跌了百分之几，HTA 却是上涨的。嘉宾把这归因于选股和 20 只股票的等权重配置。
-- Harvest 说 HTA 在 10 多年里六次提高派息。
-- 2026 年 10 月，主持人展示 HTA 和其他几只科技备兑期权 ETF 在所示期间跑赢纳斯达克 100，这些科技基金之间的回报相近。
+HTA 持有多家大型科技公司，减少了对单一公司的依赖，备兑期权则增加收入。支持者认为，稳定的每月派息比每季度派息更适合需要收入的投资者。
 
-## 缺点 / 风险
+在一段科技股困难时期，Harvest 表示 HTA 表现超出预期：那一年早些时候科技板块下跌了百分之几，HTA 却上涨。Harvest 一方将此归因于选股和 20 只股票的等权重配置。支持者认为 HTA 是更偏向蓝筹、较具防御性的科技敞口，在市场波动时期有用。2026 年 10 月的一次比较中，HTA 和其他几只科技备兑期权 ETF 在所示期间跑赢纳斯达克 100，这些科技基金之间的回报相近。
 
-- 0.85% 的管理费高于 CI 的 TXF 的 0.65%，主持人认为这可能解释部分落后。
-- 他把 QQQY 跑赢 HTA 主要归因于 QQQY 更偏向市值加权，给予 NVIDIA 等最强公司更大权重。
-- 货币对冲影响回报。加元对美元下跌时，不对冲的 ZWT 和 QMAX 受益；主持人指出，如果加元走强，情况可能相反。
-- 只持有科技公司。
+## 风险
 
-## 视频内容总结
+HTA 只投资科技公司，因此会受到科技行业整体波动的影响，备兑期权也会限制部分上涨收益。0.85% 的管理费高于部分竞争产品，有观点认为这可能解释基金部分时期的落后表现。
 
-- 官网显示，基金于 May 26, 2015 以封闭式基金开始，于 June 22, 2017 转为 ETF。官网在截至 April 22, 2026 的名称变更中列出更名为 Harvest Tech Leaders Income ETF。
-- 主持人展示 2015 年月度派息为 $0.058，到 2020 年仍是这个金额，当时收益率为 5.94%。
-- 2023 年科技基金回顾中，HTA 收益率为 9.81%，新推出的 HTAE 为 12.34%。当时他说 HTA 与其他加拿大科技备兑期权 ETF 持有的股票大体相似。
-- Harvest 在 2023 年 9 月宣布，HTA 每月派息从 10 美分提高到 12 美分。官网现在列出每月 $0.18，当前收益率 10.51%（December 24, 2026）。
-- Harvest 把 HTA 介绍为核心、稳定的科技敞口，并带有一定的派息增长。主持人认为 HTA 和 HTAE 是更偏向蓝筹、较防守的科技敞口，不如 HHIS 那么吸引眼球，但在波动时期有用。他把 HTAE 描述为收益率更高、波动也更大的 HTA。
-- 他说 2023 年 9 月 HTA 占 Harvest 一体化基金 HDIF 的 18%。
-- 他自己同时持有 TXF 和 HTA。他稍微更喜欢 TXF，因为其收益率更高、股票更多，但也喜欢 HTA 稳定的每月派息。
+货币对冲会影响回报。加元对美元下跌时，不对冲货币的同类基金受益；如果加元走强，情况可能相反，对冲加元的 HTA 会相对受益。等权重配置则使 HTA 在表现最强的大型科技公司上给予的权重，可能低于按市值加权的基金。
+
+## 历史变化
+
+HTA 于 2015 年 5 月 26 日以在 TSX 上市的封闭式基金开始，原名为 Harvest Tech Achievers Growth & Income ETF。2017 年 6 月 22 日，基金转换为 ETF，同日设立美元单位 HTA.U；HTA.B 于 2020 年 3 月 12 日设立。官网在截至 2026 年 4 月 22 日的名称变更记录中列出更名为 Harvest Tech Leaders Income ETF。
+
+HTA 也是 HDIF（Harvest Diversified Monthly Income ETF，持有多只 Harvest 收入 ETF 的一体化基金）的持仓之一；2023 年 9 月，HTA 占 HDIF 的 18%。
+
+## 常见比较
+
+HTAE（Harvest Tech Leaders Enhanced Income ETF，通过约 25% 杠杆持有 HTA 的 ETF）收益率更高，波动也更大。2023 年的一次比较中，新推出的 HTAE 收益率为 12.34%，HTA 为 9.81%。与 HHIS（Harvest Diversified High Income Shares ETF，持有一篮子杠杆单股高收入 ETF 的基金）相比，有观点认为 HTA 和 HTAE 不那么引人注目，但更加稳定。
+
+TXF（CI Tech Giants Covered Call ETF，投资大型科技公司的备兑期权 ETF）早期持有的股票与 HTA 非常相似，当时包括 Amazon、Nvidia、Apple、Microsoft、Cisco 和 Intel 等。TXF 每季度派息，管理费为 0.65%；支持者认为 HTA 稳定的每月派息是两者的主要区别，而 TXF 当时的收益率更高、持有的股票更多。
+
+QQQY（Evolve NASDAQ Technology Enhanced Yield Index Fund，加拿大上市、按市值加权持有纳斯达克科技股的备兑期权 ETF，与美国同代码基金不同）曾跑赢 HTA，有观点主要归因于它更偏向市值加权，给予 NVIDIA 等最强公司更大权重。ZWT（BMO Covered Call Technology ETF，BMO 的科技股备兑期权 ETF）和 QMAX（Hamilton Technology Yield Maximizer ETF，等权重持有美国科技股的备兑期权 ETF）则是不对冲货币的同类基金。总体而言，这些加拿大科技备兑期权 ETF 持有的股票大体相似。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official sources, checked December 28, 2026: [Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/) and [Harvest ETFs MERs](https://harvestportfolios.com/wp-content/uploads/mers/Harvest_ETFs_MERs.pdf)
+官网核实日期：2026-12-28。
 
-| Item | Official information |
-|---|---|
-| Full fund name | Harvest Tech Leaders Income ETF (formerly Harvest Tech Achievers Growth & Income ETF) |
-| Issuer / manager | Harvest Portfolios Group Inc. (Harvest ETFs) |
-| Listing exchange and currency | Toronto Stock Exchange (TSX): HTA CAD-hedged, HTA.B CAD unhedged, HTA.U USD |
-| Inception date | HTA May 26, 2015 (started as a TSX-listed closed-end fund; converted to an ETF June 22, 2017); HTA.B March 12, 2020; HTA.U June 22, 2017 |
-| Management fee / MER | Management fee 0.85%; MER **0.99%** as at June 30, 2026 |
-| Distribution frequency | Monthly |
-| Latest distribution and yield | **$0.18** per unit, ex-dividend and record date November 30, 2026, paid December 4, 2026 (up from $0.16 at the October 30, 2026 ex-dividend date). Current yield **10.51%** as at December 24, 2026; HTA.B 9.03%, HTA.U 9.12% |
-| AUM | Net AUM **$913.75M** as at December 24, 2026 |
-| Leverage | 官网未列出 for HTA. The leveraged version, HTAE, is a separate fund |
-| Investment style | Active with covered calls; equally weighted 20 large-cap technology companies |
-| Top holdings | See the holdings table below |
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Harvest Tech Leaders Income ETF (formerly Harvest Tech Achievers Growth & Income ETF) | [Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/)，核实于 2026-12-28 |
+| 发行商 / Provider | Harvest Portfolios Group Inc. (Harvest ETFs) | [Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/)，核实于 2026-12-28 |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange (TSX): HTA CAD-hedged, HTA.B CAD unhedged, HTA.U USD | [Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/)，核实于 2026-12-28 |
+| 成立日期 / Inception | HTA May 26, 2015 (started as a TSX-listed closed-end fund; converted to an ETF June 22, 2017); HTA.B March 12, 2020; HTA.U June 22, 2017 | [Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/)，核实于 2026-12-28 |
+| 管理费 / MER | Management fee 0.85%; MER **0.99%** as at June 30, 2026 | [Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/)，核实于 2026-12-28 |
+| 派息频率 / Distribution frequency | Monthly | [Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/)，核实于 2026-12-28 |
+| 最新派息与收益率 / Latest distribution & yield | **$0.18** per unit, ex-dividend and record date November 30, 2026, paid December 4, 2026 (up from $0.16 at the October 30, 2026 ex-dividend date). Current yield **10.51%** as at December 24, 2026; HTA.B 9.03%, HTA.U 9.12% | [Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/)，核实于 2026-12-28 |
+| 资产规模 / AUM | Net AUM **$913.75M** as at December 24, 2026 | [Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/)，核实于 2026-12-28 |
+| 杠杆 / Leverage | 官网未列出 for HTA. The leveraged version, HTAE, is a separate fund | [Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/)，核实于 2026-12-28 |
+| 投资方式 / Investment style | Active with covered calls; equally weighted 20 large-cap technology companies | [Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/)，核实于 2026-12-28 |
+| 主要持仓 / Top holdings | See the holdings table below | [Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/)，核实于 2026-12-28 |
 
-早期派息和收益率与当前官网数字来自不同日期。一次把 HTA 称为 25% 杠杆版本的说法与官网不符，杠杆版本是 HTAE。基金 2015 年以封闭式基金开始，2017 年转为 ETF。0.85% 管理费、20 只等权重股票和货币版本与官网一致。
+其他来源：[Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/)；[Harvest ETFs MERs](https://harvestportfolios.com/wp-content/uploads/mers/Harvest_ETFs_MERs.pdf)，均核实于 2026-12-28。
 
-### 持仓 / Holdings（截至 2026-11-30）
+## 持仓 / Holdings（截至 2026-11-30）
 
 Sources: [Harvest ETFs — HTA](https://harvestportfolios.com/etf/hta/) and [Harvest HTA holdings](https://harvestportfolios.com/wp-content/uploads/monthly_perf/holdings/HTA.xlsx), as at November 30, 2026. All holdings listed on the page:
 

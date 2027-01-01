@@ -1,60 +1,63 @@
 # HRIF - Harvest Diversified Equity Income ETF
 
-**Ticker**: HRIF 🇨🇦  
-**Provider**: Harvest ETFs  
-**Launch**: official inception date April 12, 2023  
-**Focus**: Unleveraged all-in-one portfolio of Harvest equity covered call ETFs  
 **类别 / Category**: Diversified (分散型) · 🇨🇦
 
-## 一句话概述
+HRIF 是 Harvest ETFs 发行、在多伦多证券交易所（TSX）上市的一体化 ETF，于 2023 年 4 月 12 日成立。它是 HDIF（Harvest Diversified Monthly Income ETF，持有多只 Harvest 收入 ETF、使用约 25% 杠杆的一体化基金）的无杠杆版本，持有多只 Harvest 股票备兑期权 ETF。基金的收益来自底层公司的股息和备兑看涨期权的权利金，每月派息。它适合希望用一只基金获得分散收入组合、较保守或不愿使用杠杆的投资者。
 
-HRIF 是 Harvest 在 TSX 上市的一体化 ETF，是 HDIF 的不加杠杆版本，持有多只 Harvest 股票备兑期权 ETF，每月派息。
+## 策略与管理方式
 
-## 基金经理如何管理
+推出时，HRIF 持有与 HDIF 相同的六只 Harvest 备兑期权 ETF，覆盖科技、医疗保健、品牌公司、公用事业、加拿大股息股和美国银行。底层基金卖出备兑看涨期权，即持有股票的同时卖出看涨期权并收取权利金；股价涨过行权价时，卖出期权的部分会放弃一些上涨收益。底层 ETF 对冲加元，Harvest 明确表示 HRIF 不使用杠杆。
 
-- 推出时持有与 HDIF 相同的六只 Harvest 备兑期权 ETF，覆盖科技、医疗、品牌公司、公用事业、加拿大股息股和美国银行，底层基金通过备兑看涨期权增加收入。
-- Harvest 首席执行官 Michael Kovacs 表示，推出 HRIF 是因为利率上升增加了杠杆成本，也有投资顾问希望使用不带杠杆风险的同类基金。
-- Harvest 当时表示，一体化组合中的基金应符合大型公司、良好收入等条件。如果底层收益持续较高，并且经过约三至六个月的检验确认组合能够长期维持，才可能提高派息。
-- 美国银行下跌时，Harvest 表示美国银行基金 HUBL 主要持有大型银行。
-- 费用：HRIF 本身管理费为零，投资者承担底层 ETF 的费用。主持人推出时计算六只底层基金的平均 MER 约为 0.90% 至 0.91%。
+Harvest 表示，进入一体化组合的基金应符合投资大型公司、提供良好收入等条件。Harvest 首席执行官 Michael Kovacs 表示，推出 HRIF 是因为利率上升增加了杠杆成本，也有投资顾问希望使用不带杠杆风险的同类基金。
+
+截至 2026 年 11 月 30 日，HRIF 持有九只 Harvest ETF。最大的三只是 Harvest US Equity Leaders Income ETF（17.76%，等权重投资美国大型品牌公司）、Harvest Tech Leaders Income ETF（16.88%，投资大型科技公司）和 Harvest Canadian Dividend Leaders Income ETF（16.42%，投资加拿大大型股息公司）。其余持仓覆盖医疗保健、高收入股票、公用事业、旅游休闲、工业和美国银行。
+
+## 收益和派息机制
+
+HRIF 收到底层 ETF 的分配后，每月向投资者派息。Harvest 表示，只有底层收益持续较高，并且经过约三至六个月的检验确认组合能够长期维持，才可能提高派息。2026 年 11 月 30 日除息的派息为每单位 $0.145；截至 2026 年 12 月 24 日，当前收益率为 9.91%。
+
+HRIF 本身管理费为零，投资者承担底层 ETF 的费用。推出时，有估计认为六只底层基金的平均管理费用率（MER）约为 0.90% 至 0.91%。当前基金页面没有列出 HRIF 的 MER。
 
 ## 优点
 
-- 一只基金即可获得分散的备兑期权收入组合，没有 HDIF 的 25% 杠杆。主持人认为它适合较保守、不愿使用杠杆的收入投资者。
-- 主持人推出时称它是加拿大市场上首只不加杠杆的一体化备兑期权产品，并预期其波动低于 HDIF。
+投资者通过一只 HRIF 就能获得分散的备兑期权收入组合，而不承担 HDIF 的 25% 杠杆风险。推出时，有观点称它是加拿大市场上首只不加杠杆的一体化备兑期权产品，并预期其波动低于 HDIF。Harvest 不在 HRIF 层面额外收取管理费。
 
-## 缺点 / 风险
+## 风险
 
-- 主持人估计其收益率会比 HDIF 低约 25%。推出时他展示的 HDIF 收益率约 10.5%，HRIF 目标收益率约 8%。主持人自己在可以使用杠杆时更偏好杠杆版本。
-- 虽然基金本身不收管理费，仍需承担底层基金的费用。
-- 底层行业基金可能受到行业冲击，例如推出前后美国银行股曾明显下跌。
+不使用杠杆也意味着收益率通常低于 HDIF。推出时有估计认为，HRIF 的收益率会比 HDIF 低约 25%；当时 HDIF 的收益率约 10.5%，HRIF 的目标收益率约 8%。投资者仍需承担底层基金费用，备兑期权也会限制部分上涨收益。
 
-## 视频内容总结
+底层行业基金可能受到行业冲击。例如，HRIF 推出前后美国银行股曾明显下跌；Harvest 当时表示，HUBL（Harvest US Bank Leaders Income ETF，HRIF 持有的美国银行备兑期权 ETF）主要持有大型银行。基金风险等级为中等。
 
-- 主持人在多期视频中把 HRIF 介绍为 HDIF 的无杠杆替代品。在另一期讨论中，他也把不加杠杆的 BMO 一体化基金 ZWQT 列为可选产品。
-- 后来的访谈中，Harvest 将 HRIF 和 HDIF 与平衡型基金 HBIE 等比较：HRIF 和 HDIF 主要是股票敞口，而平衡型基金还配置固定收益。
+## 历史变化
+
+HRIF 于 2023 年 4 月 12 日成立。推出时它持有六只 ETF，截至 2026 年 11 月 30 日，官网显示持有九只。截至 2026 年 12 月 24 日，基金净资产为 $34.24M。
+
+## 常见比较
+
+HRIF 最常与 HDIF 比较。两者都主要投资股票收入 ETF，区别是 HDIF 使用约 25% 杠杆，因此通常有更高的收益率和更大的波动。Harvest 也将 HRIF 和 HDIF 与 HBIE（Harvest Balanced Income & Growth Enhanced ETF，约 60% 股票、40% 固定收益的杠杆平衡基金）等平衡型基金比较：前两者主要是股票敞口，而平衡型基金还配置固定收益。
+
+另一个无杠杆选择是 ZWQT（BMO Global Enhanced Income Fund，BMO 的全球增强收入一体化基金），有观点将它列为同类备选产品。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official source, checked December 28, 2026: [Harvest — HRIF](https://harvestportfolios.com/etf/hrif/).
+官网核实日期：2026-12-28。
 
-| Item | Official information |
-|---|---|
-| Full fund name | Harvest Diversified Equity Income ETF |
-| Listing exchange and currency | Toronto Stock Exchange (TSX); CAD-hedged underlying ETFs |
-| Inception date | April 12, 2023 |
-| Management fee / MER | Zero management fee; subject to fees of the underlying ETFs; current MER 官网未列出 |
-| Distribution frequency | Monthly |
-| Latest distribution and yield | $0.145 per unit, ex-dividend November 30, 2026; current yield 9.91% as at December 24, 2026 |
-| AUM | Net AUM $34.24M as at December 24, 2026 |
-| Leverage | Harvest states that HRIF invests on a non-levered basis |
-| Risk rating | Medium |
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Harvest Diversified Equity Income ETF | [Harvest — HRIF](https://harvestportfolios.com/etf/hrif/)，核实于 2026-12-28 |
+| 发行商 / Provider | Harvest ETFs | [Harvest — HRIF](https://harvestportfolios.com/etf/hrif/)，核实于 2026-12-28 |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange (TSX); CAD-hedged underlying ETFs | [Harvest — HRIF](https://harvestportfolios.com/etf/hrif/)，核实于 2026-12-28 |
+| 成立日期 / Inception | April 12, 2023 | [Harvest — HRIF](https://harvestportfolios.com/etf/hrif/)，核实于 2026-12-28 |
+| 管理费 / MER | Zero management fee; subject to fees of the underlying ETFs; current MER 官网未列出 | [Harvest — HRIF](https://harvestportfolios.com/etf/hrif/)，核实于 2026-12-28 |
+| 派息频率 / Distribution frequency | Monthly | [Harvest — HRIF](https://harvestportfolios.com/etf/hrif/)，核实于 2026-12-28 |
+| 最新派息与收益率 / Latest distribution & yield | $0.145 per unit, ex-dividend November 30, 2026; current yield 9.91% as at December 24, 2026 | [Harvest — HRIF](https://harvestportfolios.com/etf/hrif/)，核实于 2026-12-28 |
+| 资产规模 / AUM | Net AUM $34.24M as at December 24, 2026 | [Harvest — HRIF](https://harvestportfolios.com/etf/hrif/)，核实于 2026-12-28 |
+| 杠杆 / Leverage | Harvest states that HRIF invests on a non-levered basis | [Harvest — HRIF](https://harvestportfolios.com/etf/hrif/)，核实于 2026-12-28 |
+| 风险等级 / Risk rating | Medium | [Harvest — HRIF](https://harvestportfolios.com/etf/hrif/)，核实于 2026-12-28 |
 
-不加杠杆的一体化备兑期权结构以及基金本身不收管理费与视频一致。推出时持有六只 ETF，截至 2026 年 11 月 30 日官网显示持有九只。
-
-### 持仓 / Holdings（截至 2026-11-30）
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Harvest — HRIF](https://harvestportfolios.com/etf/hrif/), as at November 30, 2026. All listed holdings are shown. The holdings table does not list individual tickers.
 
