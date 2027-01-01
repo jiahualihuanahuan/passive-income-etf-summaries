@@ -1,61 +1,68 @@
 # ZWGD - BMO Covered Call Spread Gold Bullion ETF
 
-**Ticker**: ZWGD 🇨🇦  
-**Provider**: BMO Global Asset Management  
-**Launch**: official inception date May 22, 2025  
-**Focus**: Physical gold through BMO Gold Bullion ETF (ZGLD), with a covered call spread strategy and monthly distributions  
 **类别 / Category**: Sector specific (行业型) · 🇨🇦
 
-## 一句话概述
+ZWGD 是 BMO Global Asset Management 发行、在多伦多证券交易所（TSX）上市的黄金收入 ETF，于 2025 年 5 月 22 日成立。它持有 ZGLD（BMO Gold Bullion ETF，投资实物黄金的 ETF），并使用备兑看涨期权价差策略产生收入。基金每月派息，收入来自期权权利金，持仓价值随金价变化。它适合希望通过实物黄金分散投资组合、同时希望黄金产生月度现金流的投资者。
 
-ZWGD 是 BMO 在 TSX 上市的实物黄金 ETF，持有 BMO 黄金 ETF ZGLD，并使用备兑看涨期权价差策略产生月度现金流。
+## 策略与管理方式
 
-## 基金经理如何管理
+ZWGD 是 BMO 第一只使用备兑看涨期权价差策略的 ETF。基金卖出行权价高于当前价格的虚值看涨期权以收取权利金，同时买入行权价更高的虚值看涨期权。BMO 代表介绍该基金时，这一策略覆盖约一半的投资组合。
 
-- 基金持有 BMO 黄金 ETF ZGLD，并在其上使用备兑看涨期权价差策略。主持人介绍，这是 BMO 第一只使用这种策略的备兑看涨期权 ETF。
-- BMO 的 Jonathan 在访谈中解释，基金卖出虚值看涨期权以收取权利金，同时买入行权价更高的虚值看涨期权。访谈时，这一策略覆盖约一半的投资组合。
-- BMO 选择这种策略，是因为黄金经常长时间波动不大，但偶尔会大幅上涨，尤其是在市场下跌或通胀较高时。买入另一张看涨期权，使基金在金价大涨时仍能跟随黄金上涨。
-- 基金每月派息。BMO 表示，预期派息比例会保持稳定，因此金价上涨时，派息金额预计也会相应增加。
+BMO 选择这种策略，是因为黄金经常长时间波动不大，但偶尔会大幅上涨，尤其是在市场下跌或通胀较高时。买入行权价更高的看涨期权，使基金在金价大涨时仍能跟随黄金上涨。
+
+BMO 举例说明：标的价格为 100 美元，基金卖出行权价 101 美元的看涨期权，同时买入行权价 103 美元的看涨期权。两者相差 2%，由于只覆盖一半仓位，在不考虑收取的权利金时，基金当月相对于黄金最多少赚约 1%；收取的权利金还会进一步缩小这一差距。
+
+最高年度管理费为 0.65%，管理费用率（MER）为 0.73%。
+
+## 收益和派息机制
+
+ZWGD 每月派息。BMO 表示，预期派息比例会保持稳定，因此金价上涨时，派息金额预计也会相应增加。BMO 还表示，期权价差产生的现金流通常按资本利得处理，在非注册账户中通常比固定收益产品的利息更有税务优势。
+
+较早的一次比较中，ZWGD 的收益率约为 5%；截至 2026 年 11 月 30 日，官网年化分配收益率为 6.70%。官网没有列出最新一次派息的金额。
 
 ## 优点
 
-- BMO 表示，这只基金让本身不产生收益的黄金转为每月派息。主持人提到，基金可以通过实物黄金为投资组合提供分散作用。
-- 与普通备兑看涨期权相比，基金相对于黄金少赚的幅度有上限。BMO 举例：标的价格为 100 美元，基金卖出行权价 101 美元的看涨期权，同时买入行权价 103 美元的看涨期权；由于只覆盖一半仓位，当月最多少赚约 1%，再扣除收取的权利金。
-- BMO 表示，期权价差产生的现金流通常按资本利得处理，在非注册账户中通常比固定收益产品的利息更有税务优势。
+黄金本身不产生收益，ZWGD 让持有实物黄金的投资者也能获得每月派息，同时保留实物黄金为投资组合带来的分散作用。与普通备兑看涨期权相比，看涨期权价差限制了基金相对于黄金少赚的幅度。
 
-## 缺点 / 风险
+## 风险
 
-- BMO 指出，所有增加收入的策略都需要在当期收入和未来增长之间取舍。
-- 主持人在黄金和白银基金比较视频中提到，ZWGD 的收益率当时只有约 5%，因为它保留了更多上涨空间。
-- 主持人认为黄金矿业公司的表现远好于实物黄金。在 2026 年 8 月的月度比较中，他指出黄金矿业基金的回报是实物黄金基金的两倍多。
-- 视频中 ZWGD 的 MER 为 0.73%，高于同一视频中 ZGLD 的 0.23%。
+BMO 指出，所有增加收入的策略都需要在当期收入和未来增长之间取舍。金价下跌时，基金仍会随黄金下跌。由于保留了更多上涨空间，ZWGD 的收益率相对不高。
 
-## 视频内容总结
+基金只投资黄金。在黄金上涨周期中，黄金矿业公司的表现可能远好于实物黄金：在 2026 年 8 月的一次月度比较中，黄金矿业基金的回报是实物黄金基金的两倍多。ZWGD 的 0.73% MER 也高于直接持有 ZGLD 时的 0.23%。截至 2026 年 11 月 30 日，基金净资产为 3,959 万，规模较小。
 
-- 核心视频比较了实物黄金、ZGLD 和 ZWGD，并邀请 BMO 代表解释为什么黄金适合使用看涨期权价差策略。
-- 后续月度视频把 ZWGD 作为实物黄金收入基金，与黄金矿业基金比较。
+## 历史变化
 
-核心视频由 BMO ETFs 赞助，并包含 BMO 代表的访谈。
+ZWGD 于 2025 年 5 月 22 日成立，是 BMO 首次采用看涨期权价差策略的备兑期权 ETF。记录中的收益率从较早的约 5% 变为 2026 年 11 月 30 日的 6.70%。
 
-## 官网核实 / Official-site fact check
+## 常见比较
 
-Official sources, checked December 28, 2026: [BMO — ZWGD factsheet (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO-Covered-Call-Spread-Gold-Bullion-ETF-Factsheet-ZWGD.pdf).
+ZGLD 直接持有实物黄金，不卖出期权，因此费用较低，并完整跟随金价，但不产生同类的月度派息。ZWGD 在 ZGLD 的基础上增加期权价差，以部分上涨空间换取月度收入。
 
-| Item | Official information |
-|---|---|
-| Full fund name | BMO Covered Call Spread Gold Bullion ETF |
-| Listing exchange and currency | Toronto Stock Exchange (TSX); CAD |
-| Inception date | May 22, 2025 |
-| Management fee / MER | Maximum annual management fee 0.65%; MER 0.73% |
-| Distribution frequency | Monthly |
-| Latest distribution and yield | Annualized distribution yield 6.70% as at November 30, 2026; latest distribution amount 官网未列出 |
-| AUM | Net assets $39.59M as at November 30, 2026 |
-| Leverage | 官网未列出基金层面的借款杠杆 |
-| Risk rating | Medium (BMO factsheet, November 30, 2026) |
+黄金矿业基金投资的是开采黄金的公司。黄金矿业公司在某些时期的回报可能明显高于实物黄金基金，而 ZWGD 提供的是实物黄金本身的敞口。
 
-持有 ZGLD、卖出较低行权价并买入较高行权价的看涨期权、每月派息，以及 MER 0.73%，均与视频一致。
+部分内容来自赞助视频或发行人访谈
 
-### 持仓 / Holdings（截至 2026-11-30）
+## 关键数据 / Key facts
+
+官网核实日期：2026-12-28。
+
+来源：[BMO — ZWGD factsheet (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO-Covered-Call-Spread-Gold-Bullion-ETF-Factsheet-ZWGD.pdf)。
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | BMO Covered Call Spread Gold Bullion ETF | [BMO — ZWGD factsheet (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO-Covered-Call-Spread-Gold-Bullion-ETF-Factsheet-ZWGD.pdf)，核实于 2026-12-28 |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange (TSX); CAD | [BMO — ZWGD factsheet (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO-Covered-Call-Spread-Gold-Bullion-ETF-Factsheet-ZWGD.pdf)，核实于 2026-12-28 |
+| 成立日期 / Inception | May 22, 2025 | [BMO — ZWGD factsheet (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO-Covered-Call-Spread-Gold-Bullion-ETF-Factsheet-ZWGD.pdf)，核实于 2026-12-28 |
+| 管理费 / MER | Maximum annual management fee 0.65%; MER 0.73% | [BMO — ZWGD factsheet (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO-Covered-Call-Spread-Gold-Bullion-ETF-Factsheet-ZWGD.pdf)，核实于 2026-12-28 |
+| 派息频率 / Distribution frequency | Monthly | [BMO — ZWGD factsheet (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO-Covered-Call-Spread-Gold-Bullion-ETF-Factsheet-ZWGD.pdf)，核实于 2026-12-28 |
+| 最新派息与收益率 / Latest distribution & yield | Annualized distribution yield 6.70% as at November 30, 2026; latest distribution amount 官网未列出 | [BMO — ZWGD factsheet (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO-Covered-Call-Spread-Gold-Bullion-ETF-Factsheet-ZWGD.pdf)，核实于 2026-12-28 |
+| 资产规模 / AUM | Net assets $39.59M as at November 30, 2026 | [BMO — ZWGD factsheet (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO-Covered-Call-Spread-Gold-Bullion-ETF-Factsheet-ZWGD.pdf)，核实于 2026-12-28 |
+| 杠杆 / Leverage | 官网未列出基金层面的借款杠杆 | [BMO — ZWGD factsheet (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO-Covered-Call-Spread-Gold-Bullion-ETF-Factsheet-ZWGD.pdf)，核实于 2026-12-28 |
+| 风险等级 / Risk rating | Medium (BMO factsheet, November 30, 2026) | [BMO — ZWGD factsheet (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO-Covered-Call-Spread-Gold-Bullion-ETF-Factsheet-ZWGD.pdf)，核实于 2026-12-28 |
+
+官网确认基金持有 ZGLD，并卖出较低行权价、买入较高行权价的看涨期权。
+
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [BMO — ZWGD factsheet](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO-Covered-Call-Spread-Gold-Bullion-ETF-Factsheet-ZWGD.pdf), as at November 30, 2026. All listed investment holdings are shown.
 
