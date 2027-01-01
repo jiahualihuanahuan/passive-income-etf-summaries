@@ -1,84 +1,65 @@
 # ZWQT - BMO Global Enhanced Income Fund (ETF Series)
 
-**代码 / Ticker**: ZWQT 🇨🇦  
-**发行商 / Provider**: BMO Investments Inc.  
-**成立 / Launch**: 2023 年 6 月 21 日（官网成立日期）  
-**定位 / Focus**: 一体化全球基金中基金，主要持有 BMO 备兑期权 ETF；每月派息  
-**类别 / Category**: Diversified (分散型) · 🇨🇦  
+**类别 / Category**: Diversified (分散型) · 🇨🇦
 
-## 一句话概述
+ZWQT 是 BMO Investments Inc. 发行、在多伦多证券交易所（TSX）上市的一体化收入 ETF，于 2023 年 6 月 21 日成立。它主要持有其他 BMO ETF，其中大部分是备兑期权 ETF，覆盖不同国家和地区及行业。基金每月派息，收入来自底层基金的股息和期权权利金。支持者认为，它适合希望用一只基金获得分散投资、并偏好较稳妥收入策略的投资者。
 
-ZWQT 是 BMO 的一体化备兑期权 ETF，主要持有其他 BMO ETF，提供跨行业、跨地区的分散投资和月度派息。
+## 策略与管理方式
 
-## 基金经理如何管理
+ZWQT 推出时持有九只 ETF，最大持仓是 ZWG（BMO Global High Dividend Covered Call ETF，全球高股息股票备兑期权 ETF），占 24.2%。包括 ZWG、ZWH（BMO US High Dividend Covered Call ETF，美国高股息股票备兑期权 ETF）、ZWC（BMO Canadian High Dividend Covered Call ETF，加拿大高股息股票备兑期权 ETF）和 ZWE（BMO Europe High Dividend Covered Call Hedged to CAD ETF，对冲加元的欧洲高股息股票备兑期权 ETF）在内的五只地区基金合计略高于 80%；另外四只行业基金分别投资科技、加拿大银行、能源和美国银行，合计不到 20%。
 
-### 策略与管理人思路
+BMO 确认会监控 ZWQT，并对持仓进行战术调整，例如 ZWU（BMO Covered Call Utilities ETF，北美公用事业、电信和管道公司备兑期权 ETF）曾被调出 ZWQT。截至 2026 年 11 月 30 日，BMO 列出 12 项证券，最大持仓是 BMO US Dividend ETF（投资美国股息股的 ETF），占 27.06%，其次是 ZWH，占 14.46%；ZWG 已不在前十大持仓中。组合中也有不卖备兑期权的股息基金和指数基金，这与 BMO 所说的“主要”使用备兑期权 ETF 一致。当时美国占 62.27%，加拿大占 20.43%。
 
-- 主持人把 BMO 的备兑期权做法描述为非常平衡、不激进。
-- 主持人认为一体化备兑期权 ETF 可以在一个产品中实现简单投资和即时分散。
-- **推出时的持仓**：持有九只 ETF，最大持仓是 ZWG，占 **24.2%**。包括 ZWG、ZWH、ZWC 和 ZWE 在内的五只地区基金合计略高于 80%；另外四只行业基金（科技、加拿大银行、能源和美国银行）合计不到 20%，其中美国银行不到 2%。
-- **当前持仓**：BMO 截至 2026 年 11 月 30 日的资料列出 **12 项证券**，最大持仓是 **BMO US Dividend ETF（27.06%）**；ZWG 不在当前前十大持仓中。BMO Covered Call US Banks ETF 单独占 **6.37%**。BMO 称该基金**主要**使用备兑期权 ETF。
+底层备兑期权 ETF 动态卖出价外看涨期权。支持者认为，BMO 的备兑期权做法非常平衡、不激进。ZWQT 被归为不使用杠杆的收入基金；BMO 当前的基金资料和 ETF Facts 没有说明杠杆数字。
 
-### 期权操作
+最高年度管理费为 0.65%，BMO 报告的管理费用率（MER）为 0.72%，略低于较早提到的 0.73%。BMO 会减少所收取的管理费，以抵消底层基金已产生的费用，避免重复收费。
 
-- 视频没有说明具体的期权覆盖比例、行权价或期限。
+## 收益和派息机制
 
-### 杠杆
-
-- 主持人讨论不加杠杆的收入基金时，把 ZWQT 列为 BMO 的选择。BMO 当前的基金资料和 ETF Facts 未说明杠杆数字。
-
-### 再平衡与选股
-
-- BMO 的代表确认，BMO 会监控 ZWQT，并可以对其持仓进行战术调整。主持人曾提到 ZWU 已被调出 ZWQT。
-
-### 派息政策
-
-- 每月派息。视频没有讨论派息金额如何确定。
-
-### 费用
-
-- 介绍时提到管理费 0.65%、MER 0.73%。BMO 报告的管理费为 0.65%，MER 为 **0.72%**。
-- 主持人说 BMO 不会对底层 BMO 基金重复收取管理费。
+ZWQT 每月派息。2025 年 8 月，基金的分配率低于 6%。BMO 于 2026 年 12 月 21 日宣布，2026 年 12 月 30 日除息、2027 年 1 月 5 日支付的派息为每单位 $0.085；截至 2026 年 11 月 30 日，年化分配收益率为 5.16%。
 
 ## 优点
 
-- 每月派息，并在行业和地区之间分散。
-- 2023 年 12 月，主持人说 ZWQT 在他比较的一体化基金中收益率最低，但备兑期权最不激进，称它适合想要非常稳妥选择的投资者。
+投资者通过一只基金就能获得跨行业、跨地区的分散投资和月度派息，不需要自行组合多只地区基金。2023 年 12 月，ZWQT 在一组比较的一体化基金中收益率最低，但备兑期权策略最不激进，因此支持者认为它适合寻求非常稳妥选择的投资者。2026 年 9 月，ZWQT 在另一比较期间的排名较此前有所上升。
 
-## 缺点 / 风险
+## 风险
 
-- **上涨受限**：市场快速上涨时，备兑期权会放弃部分上涨空间。
-- **不加杠杆**：2026 年 9 月的比较中，ZWQT 落后于使用杠杆的一体化基金。
-- **收益率较低**：2025 年 8 月，主持人说其分配率低于 6%，与 BMO 截至 2026 年 11 月 30 日的 **5.16%** 相符。
+市场快速上涨时，备兑期权会使基金放弃部分上涨空间。ZWQT 的收益率相对较低：2026 年 9 月的比较中，它落后于使用杠杆的一体化基金；在更早的一次比较中，它也排名最后。
 
-## 视频内容总结
+截至 2026 年 11 月 30 日，基金净资产为 4,679 万，规模较小。
 
-- 主持人曾把刚推出的 ZWQT 作为 BMO 新一体化基金介绍。
-- 2025 年 8 月，他说对于只想要一只一体化基金的人，ZWQT 值得考虑；但他个人更偏好 ZWG，因为 ZWG 收益率稍高、表现更好。
-- 2026 年 9 月，他说 ZWQT 在另一个比较期间的排名有所上升，而在较早的一次比较中它排名最后。
+## 历史变化
+
+ZWQT 于 2023 年 6 月 21 日推出，最初以上述九只备兑期权 ETF 为主。此后，BMO 调整了组合，移除了部分基金，并加入了不卖备兑期权的股息基金和指数基金，持仓变为 2026 年 11 月的 12 项证券。
+
+## 常见比较
+
+ZWG 是 ZWQT 推出时的最大持仓，也是全球分散的股息基金。2025 年 8 月，有观点认为，对于只想持有一只一体化基金的人，ZWQT 值得考虑；同时也有人更偏好 ZWG，因为 ZWG 当时的收益率稍高、表现更好。与使用杠杆的一体化收入基金相比，ZWQT 的收益率通常较低，策略也更保守。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official sources, checked December 28, 2026: [BMO — ZWQT profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20Global%20Enhanced%20Income%20Fund%20ETF%20Series_Factsheet_EN_ZWQT.pdf), [BMO — ZWQT ETF Facts (May 26, 2026)](https://fundfacts.bmo.com/EtfSeriesEnglish/BMO_Global_Enhanced_Income_Fund-EN-ETF_Series.pdf), and [BMO December 2026 distribution announcement (republished)](https://www.tradingview.com/news/prnewswire:4807c3a006272:0-bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/).
+官网核实日期：2026-12-28。
 
-| Item | Official information |
-|---|---|
-| Full fund name | BMO Global Enhanced Income Fund (ETF Series) |
-| Issuer / manager | BMO Investments Inc. |
-| Listing exchange and currency | Toronto Stock Exchange (TSX); CAD |
-| Inception date | June 21, 2023 |
-| Management fee / MER | Maximum annual management fee 0.65%; MER **0.72%**. BMO reduces the management fees charged by those accrued in the underlying funds |
-| Distribution frequency | Monthly |
-| Latest distribution and yield | **$0.085** per unit, announced December 21, 2026, ex-dividend and record date December 30, 2026, payable January 5, 2027. Annualized distribution yield **5.16%** as at November 30, 2026 |
-| AUM | Net assets **$46.79 million** as at November 30, 2026 |
-| Leverage | 官网未列出 |
-| Risk rating | Medium |
+来源：[BMO — ZWQT profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20Global%20Enhanced%20Income%20Fund%20ETF%20Series_Factsheet_EN_ZWQT.pdf)、[BMO — ZWQT ETF Facts (May 26, 2026)](https://fundfacts.bmo.com/EtfSeriesEnglish/BMO_Global_Enhanced_Income_Fund-EN-ETF_Series.pdf)、[BMO December 2026 distribution announcement (republished)](https://www.tradingview.com/news/prnewswire:4807c3a006272:0-bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/)。
 
-持仓和 MER 与官网的差异已在上文说明。
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | BMO Global Enhanced Income Fund (ETF Series) | [BMO — ZWQT profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20Global%20Enhanced%20Income%20Fund%20ETF%20Series_Factsheet_EN_ZWQT.pdf)，核实于 2026-12-28 |
+| 发行商 / Provider | BMO Investments Inc. | [BMO — ZWQT profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20Global%20Enhanced%20Income%20Fund%20ETF%20Series_Factsheet_EN_ZWQT.pdf)，核实于 2026-12-28 |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange (TSX); CAD | [BMO — ZWQT profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20Global%20Enhanced%20Income%20Fund%20ETF%20Series_Factsheet_EN_ZWQT.pdf)，核实于 2026-12-28 |
+| 成立日期 / Inception | June 21, 2023 | [BMO — ZWQT profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20Global%20Enhanced%20Income%20Fund%20ETF%20Series_Factsheet_EN_ZWQT.pdf)，核实于 2026-12-28 |
+| 管理费 / MER | Maximum annual management fee 0.65%; MER **0.72%**. BMO reduces the management fees charged by those accrued in the underlying funds | [BMO — ZWQT profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20Global%20Enhanced%20Income%20Fund%20ETF%20Series_Factsheet_EN_ZWQT.pdf)，核实于 2026-12-28 |
+| 派息频率 / Distribution frequency | Monthly | [BMO — ZWQT profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20Global%20Enhanced%20Income%20Fund%20ETF%20Series_Factsheet_EN_ZWQT.pdf)，核实于 2026-12-28 |
+| 最新派息与收益率 / Latest distribution & yield | **$0.085** per unit, announced December 21, 2026, ex-dividend and record date December 30, 2026, payable January 5, 2027. Annualized distribution yield **5.16%** as at November 30, 2026 | [BMO — ZWQT profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20Global%20Enhanced%20Income%20Fund%20ETF%20Series_Factsheet_EN_ZWQT.pdf)，核实于 2026-12-28 |
+| 资产规模 / AUM | Net assets **$46.79 million** as at November 30, 2026 | [BMO — ZWQT profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20Global%20Enhanced%20Income%20Fund%20ETF%20Series_Factsheet_EN_ZWQT.pdf)，核实于 2026-12-28 |
+| 杠杆 / Leverage | 官网未列出 | [BMO — ZWQT profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20Global%20Enhanced%20Income%20Fund%20ETF%20Series_Factsheet_EN_ZWQT.pdf)，核实于 2026-12-28 |
+| 风险等级 / Risk rating | Medium | [BMO — ZWQT profile (November 30, 2026)](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20Global%20Enhanced%20Income%20Fund%20ETF%20Series_Factsheet_EN_ZWQT.pdf)，核实于 2026-12-28 |
 
-### 持仓 / Holdings（截至 2026-11-30）
+推出时的持仓与当前持仓不同；BMO 报告的 MER 为 0.72%，较早记录为 0.73%。
+
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [BMO — ZWQT profile](https://df.bmogam.com/assets/static/etf-profiles-pdfs/BMO%20Global%20Enhanced%20Income%20Fund%20ETF%20Series_Factsheet_EN_ZWQT.pdf), as at November 30, 2026. Top 10 holdings; the profile does not list holding tickers.
 

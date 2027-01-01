@@ -78,7 +78,7 @@ Source: [BMO — ZWH profile](https://df.bmogam.com/assets/static/etf-profiles-p
 - **Underlying holdings**: 79 securities. Largest sectors: Information Technology 31.76%, Health Care 14.17%, Financials 11.11%. United States 99.29%, United Kingdom 0.94%.
 - **Options**: BMO dynamically writes covered calls. Individual option positions and coverage: 官网未列出.
 - **Cash / T-bills**: 官网未列出.
-- **Leverage / borrowing**: 官网未列出基金层面的借款杠杆；视频称该基金不加杠杆。
+- **Leverage / borrowing**: 官网未列出基金层面的借款杠杆；基金不使用杠杆。
 
 ---
 
