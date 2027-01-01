@@ -1,79 +1,61 @@
 # GLCC - Global X Gold Producer Equity Covered Call ETF
 
-**Ticker**: GLCC 🇨🇦  
-**Provider**: Global X Investments Canada Inc. (formerly Horizons)  
-**Launch**: official inception date April 11, 2011 (see official-site fact check)  
-**Focus**: Large North American-listed gold producers with dynamic covered calls, no leverage  
 **类别 / Category**: Sector specific (行业型) · 🇨🇦
 
-## 一句话概述
+GLCC 是 Global X Canada 发行的黄金生产商股票备兑看涨期权 ETF，于 2011 年 4 月 11 日成立。基金持有在北美上市的大型黄金生产商，收益来自这些公司的股息、股价变化和卖出看涨期权收取的权利金。基金每月派息，不使用杠杆，适合希望获得一些黄金生产商敞口和月度收入的投资者。
 
-GLCC 是 Global X Canada 的黄金生产商股票备兑看涨期权 ETF，持有在北美上市的大型黄金生产商，使用动态备兑期权，不使用杠杆。
+## 策略与管理方式
 
-## 基金经理如何管理
+GLCC 跟踪自有指数，持有规模最大、流动性最好的一批北美上市黄金生产商，例如 Newmont、Barrick、Franco-Nevada 和 Kinross。基金投资的是黄金生产商，而不是实物黄金，重点是大型公司，而不是初级矿业公司。黄金生产商的利润和股价往往跟随金价变化，因此有时被看作对黄金价格的放大投资。
 
-- 主持人把当时由 Horizons 管理的 GLCC 描述为加拿大上市 ETF，直接持有一些规模最大、流动性最好的北美上市黄金生产商，跟踪指数，并使用动态备兑期权策略。
-- GLCC 持有黄金生产商，不是实物黄金。他解释生产商的利润和股价往往跟随金价。
-- 期权：他说 Horizons 卖出备兑期权不会超过组合的 50%，至少保留一半上涨空间。
-- 官网说明，在 2022 年 6 月 24 日之前，基金通常对 100% 的组合证券卖出备兑期权。当天投资目标改为动态备兑期权计划。现有讨论描述的是之后的策略。
-- GLCL 是相同敞口加 25% 杠杆，按 125% 持有 GLCC。
-- CI 的 CGXF 被描述为非常相似的基金，区别是当时 GLCC 每月派息，而 CI 每季派息。
-- 持仓例子包括 Newmont、Barrick、Franco-Nevada 和 Kinross，强调大型生产商，而不是初级矿商。
-- 黄金和白银比较中，他说多数被比较的黄金生产商 ETF 持有相似名称，尽管 GLCC 跟踪自己的指数。后来他把 GLCC 的持仓描述为全球顶级黄金生产商。
+Global X 采用动态备兑期权策略，卖出期权的比例不会超过组合的 50%，至少一半组合保留完整的上涨空间。期权覆盖比例可能逐月变化。黄金生产商股票波动较大，因此即使只对不到四分之一的组合卖出备兑期权，也能产生较高收入。
+
+## 收益和派息机制
+
+GLCC 每月派息。黄金生产商支付的股息相对较少，因此基金大部分收入来自备兑期权。收益率会随股价、派息金额和期权覆盖比例变化。2023 年，每月派息为 22 美分；官网记录的较新月度派息为 $0.525，截至 2026 年 12 月 24 日的年化分配收益率为 13.87%。管理费一直为 0.65%，管理费用率从 2023 年的 0.79% 变为截至 2026 年 6 月 30 日的 0.76%。
 
 ## 优点
 
-- 专门回顾中，按 8 月 28 日所示价格，GLCC 收益率为 11.40%。黄金生产商股息相对较少，因此大部分收入来自备兑期权。
-- 因为黄金生产商股票波动较大，当时对不到四分之一的组合卖出备兑期权，也能产生较高收入。
-- 他强调每月派息，这是与 CI 的 CGXF 的区别。
-- 黄金和白银比较中，在所示期间，GLCC 是被比较基金中遥遥领先的，优于其他黄金生产商基金和实物黄金。
-- 2025 年 11 月，他再次展示 GLCC 明显领先 AMAX 和 CGXF。他自己持有带杠杆的 GLCL。
-- 回顾 CMCL 时，GLCC 和 ENCC 被称为表现最好的黄金生产商和能源备兑期权 ETF。
+支持者认为，GLCC 通过大型黄金生产商提供了较高的月度收入。在一次黄金和白银基金比较中，GLCC 在所示期间遥遥领先，优于其他黄金生产商基金和实物黄金。2025 年 11 月，GLCC 再次明显领先 AMAX（Hamilton Gold Producer Yield Maximizer ETF，黄金生产商备兑期权 ETF）和 CGXF（CI Gold+ Giants Covered Call ETF，黄金和贵金属公司备兑期权 ETF）。基金资产从 2023 年的 2.56 亿美元增长到截至 2026 年 12 月 24 日的 5.847 亿美元。
 
-## 缺点 / 风险
+## 风险
 
-- 不是实物黄金。想要实物黄金敞口的投资者，不能通过 GLCC 直接获得。黄金生产商比实物黄金更波动。
-- 讨论 HYLD 时，他说前身 HEP 年初至今大约下跌 20%。
-- 专门回顾当时也显示 GLCC 和 CGXF 三年表现为负。
-- 对快速上涨的资产卖出备兑期权，意味着放弃部分上涨。
-- 收益率随股价变化，期权覆盖比例也可能逐月变化。
+GLCC 不是实物黄金，想要直接获得实物黄金敞口的投资者无法通过它实现。批评者指出，黄金生产商比实物黄金更波动。基金前身曾在一年内截至当时下跌约 20%；在另一次回顾中，GLCC 和 CGXF 的三年表现均为负。金矿股快速上涨时，备兑期权会使基金放弃部分上涨收益。
 
-## 视频内容总结
+## 历史变化
 
-- 官网成立日期为 April 11, 2011。
-- 他说基金存在已久，Horizons 在 2022 年年中重新命名备兑期权 ETF，把这只基金的代码从 HEP 改为 GLCC。
-- 2023 年，每月派息为 22 美分。当时资产为 2.56 亿美元，管理费 0.65%，MER 为 0.79%。官网现在列出每月 $0.525，年化分配收益率 13.87%（截至 December 24, 2026）。官网 MER 为 0.76%（截至 June 30, 2026），0.65% 管理费未变。
-- 后来的比较中，他估计资产接近 6 亿美元，并称它是最大、最受欢迎的黄金生产商基金。官网为 $584.7 million（截至 December 24, 2026）。
-- 杠杆版本 GLCL 于 2025 年 5 月推出。官网成立日期为 April 29, 2025。
-- 他把 GLCC 介绍给希望有一些黄金生产商敞口的收入投资者。偏好带收入的实物黄金的投资者，他指向 HGY。
-- 他指出黄金生产商有时被视为对黄金的杠杆押注。
-- GLCC 占 Global X 一体化商品生产商基金 CMCL 的 25%。CMCL 持有无杠杆的 GLCC，而不是 GLCL。
-- GLCC（前身 HEP）是 Hamilton 的 HYLD 中的黄金生产商持仓，他说这提供了一些分散或对冲。
+GLCC 最初由 Horizons 管理，代码为 HEP（Horizons Enhanced Income Gold Producers ETF，GLCC 的前身，同样投资黄金生产商并卖出备兑期权）。2022 年 6 月 24 日之前，基金通常对 100% 的组合证券卖出备兑期权；从这一天起，投资目标改为动态备兑期权计划。2022 年年中，Horizons 重新命名其备兑期权 ETF，代码由 HEP 改为 GLCC。杠杆版本 GLCL（Global X Enhanced Gold Producer Equity Covered Call ETF，杠杆黄金生产商备兑期权 ETF）于 2025 年推出，官网成立日期为 2025 年 4 月 29 日。
+
+## 常见比较
+
+GLCL 以约 125% 的敞口持有 GLCC，相当于在相同投资上加入约 25% 杠杆。CGXF 与 GLCC 非常相似；较早时两者的一个区别是 GLCC 每月派息，而 CGXF 每季度派息，CGXF 于 2026 年 4 月也改为每月派息。AMAX 同样投资黄金生产商并卖出备兑期权。偏好从实物黄金获得收入的投资者，可以选择 HGY（Global X Gold Yield ETF，实物黄金备兑期权 ETF）。
+
+GLCC 也是其他基金的底层持仓。CMCL（Global X Enhanced All-In-One Commodity Producers Equity Covered Call ETF，杠杆大宗商品生产商备兑期权基金）曾持有约 25% 的 GLCC，并选择无杠杆的 GLCC 而不是 GLCL。GLCC 及其前身也作为 HYLD（Hamilton Enhanced U.S. Covered Call ETF，以美国为主的杠杆备兑期权基金）中的黄金生产商持仓，为该基金提供一些分散作用。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official source, checked December 28, 2026: [Global X Canada — GLCC](https://www.globalx.ca/product/glcc)
+官网核实日期：December 28, 2026。来源：[Global X Canada — GLCC](https://www.globalx.ca/product/glcc)
 
-| Item | Official information |
-|---|---|
-| Full fund name | Global X Gold Producer Equity Covered Call ETF (formerly Horizons Gold Producer Equity Covered Call ETF) |
-| Issuer / manager | Global X Investments Canada Inc. |
-| Listing exchange and currency | Toronto Stock Exchange (TSX); CAD; not currency hedged |
-| Inception date | April 11, 2011 |
-| Management fee / MER | Management fee 0.65% plus applicable sales tax; MER **0.76%** as at June 30, 2026 |
-| Distribution frequency | Monthly |
-| Latest distribution and yield | **$0.525** per unit, ex-dividend and record date November 30, 2026, paid December 7, 2026. Annualized distribution yield **13.87%** as at December 24, 2026; 12-month trailing yield **13.37%** as at November 30, 2026 |
-| AUM | Net assets **$584,723,325** as at December 24, 2026 |
-| Leverage | 官网未列出 for GLCC |
-| Risk rating | High |
-| Benchmark | Mirae Asset North American Listed Gold Producers Index |
-| Top holdings | See the holdings table below |
+| Item | Official information | 来源 / Source |
+|---|---|---|
+| Full fund name | Global X Gold Producer Equity Covered Call ETF (formerly Horizons Gold Producer Equity Covered Call ETF) | [Global X Canada — GLCC](https://www.globalx.ca/product/glcc)，核实于 December 28, 2026 |
+| Issuer / manager | Global X Investments Canada Inc. | [Global X Canada — GLCC](https://www.globalx.ca/product/glcc)，核实于 December 28, 2026 |
+| Listing exchange and currency | Toronto Stock Exchange (TSX); CAD; not currency hedged | [Global X Canada — GLCC](https://www.globalx.ca/product/glcc)，核实于 December 28, 2026 |
+| Inception date | April 11, 2011 | [Global X Canada — GLCC](https://www.globalx.ca/product/glcc)，核实于 December 28, 2026 |
+| Management fee / MER | Management fee 0.65% plus applicable sales tax; MER **0.76%** as at June 30, 2026 | [Global X Canada — GLCC](https://www.globalx.ca/product/glcc)，核实于 December 28, 2026 |
+| Distribution frequency | Monthly | [Global X Canada — GLCC](https://www.globalx.ca/product/glcc)，核实于 December 28, 2026 |
+| Latest distribution and yield | **$0.525** per unit, ex-dividend and record date November 30, 2026, paid December 7, 2026. Annualized distribution yield **13.87%** as at December 24, 2026; 12-month trailing yield **13.37%** as at November 30, 2026 | [Global X Canada — GLCC](https://www.globalx.ca/product/glcc)，核实于 December 28, 2026 |
+| AUM | Net assets **$584,723,325** as at December 24, 2026 | [Global X Canada — GLCC](https://www.globalx.ca/product/glcc)，核实于 December 28, 2026 |
+| Leverage | 官网未列出 for GLCC | [Global X Canada — GLCC](https://www.globalx.ca/product/glcc)，核实于 December 28, 2026 |
+| Risk rating | High | [Global X Canada — GLCC](https://www.globalx.ca/product/glcc)，核实于 December 28, 2026 |
+| Benchmark | Mirae Asset North American Listed Gold Producers Index | [Global X Canada — GLCC](https://www.globalx.ca/product/glcc)，核实于 December 28, 2026 |
+| Top holdings | See the holdings table below | [Global X Canada — GLCC](https://www.globalx.ca/product/glcc)，核实于 December 28, 2026 |
 
 2023 年的派息和收益率与当前官网来自不同日期。2023 年的 MER 与官网截至 2026 年 6 月 30 日的 MER 不同，0.65% 管理费未变。较早资产规模与官网不同，后来接近 6 亿美元的估计与官网接近。官网说明 2022 年 6 月 24 日之前通常对 100% 的组合卖出备兑期权，讨论描述的是之后的动态策略。
 
-### 持仓 / Holdings（截至 2026-11-30）
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Global X Canada — GLCC](https://www.globalx.ca/product/glcc), as at November 30, 2026.
 

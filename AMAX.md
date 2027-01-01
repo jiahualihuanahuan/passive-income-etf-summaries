@@ -51,7 +51,7 @@ HGY（Global X Gold Yield ETF，实物黄金备兑期权 ETF）则持有实物�
 | Leverage | AMAX does not use leverage. | [Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/)，核实于 December 28, 2026 |
 | Risk rating | High | [Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/)，核实于 December 28, 2026 |
 
-较早讨论中的收益率与官网当前收益率来自不同日期。较早的描述为覆盖比例约为 30%，官网则描述为可灵活调整的覆盖比例。
+较早讨论中的收益率与官网当前收益率来自不同日期。较早的介绍称覆盖比例约为 30%，官网则描述为可灵活调整的覆盖比例。
 
 ## 持仓 / Holdings（截至 2026-11-30）
 
