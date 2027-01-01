@@ -1,63 +1,59 @@
 # HMMJ - Global X Marijuana Life Sciences Index ETF
 
-**Ticker**: HMMJ 🇨🇦  
-**Provider**: Global X Investments Canada Inc. (formerly Horizons)  
-**Launch**: official inception date April 4, 2017  
-**Focus**: North American cannabis industry index  
 **类别 / Category**: Sector specific (行业型) · 🇨🇦
 
-## 一句话概述
+HMMJ 是 Global X Investments Canada（原 Horizons）发行、在多伦多证券交易所（TSX）上市的大麻行业指数 ETF，于 2017 年 4 月 4 日成立。它跟踪 North American Marijuana Index，持有北美大麻行业公司，不使用杠杆。底层公司通常不支付股息，基金通过证券借贷取得收入，并按季度分配（如有）。早期它曾被视为被动收入投资，但随着分配大幅下降，现在更常有观点把它看作投机性或成长型的行业投资，只适合能承受高风险的投资者。
 
-HMMJ 是 Global X（原 Horizons）跟踪北美大麻行业的指数 ETF，不使用杠杆。
+## 策略与管理方式
 
-## 基金经理如何管理
+HMMJ 按指数持有北美大麻行业公司，每季度再平衡。组合既包括 Canopy Growth、Tilray 和 Aurora 等大麻公司，也包括与该行业间接相关的公司，例如 Innovative Industrial Properties 和 Scotts Miracle-Gro。间接相关公司还包括研发大麻药物的制药公司，以及为大麻生产商提供不动产的房地产投资信托。
 
-- 指数 ETF，持有北美大麻行业公司，每季度再平衡。
-- 主持人介绍时提到大型大麻公司 Canopy Growth、Tilray 和 Aurora，以及与该行业间接相关的公司，例如 Innovative Industrial Properties 和 Scotts Miracle-Gro。间接相关公司还包括研发大麻药物的制药公司，以及为大麻生产提供不动产的 REIT。
-- 派息：主持人说，底层公司通常不会支付股息，基金通过以相对较高的费率出借股票的证券借贷，每季度支付分配。
-- 杠杆与费用：主持人把不使用杠杆的 HMMJ 与高杠杆的每日 2 倍做多大麻 ETF HMJU 区分开。管理费为 0.75%；他提到的 MER 为 0.85%，官网 MER 为 0.97%（截至 June 30, 2026）。
+截至 2026 年 11 月 30 日，前十大持仓中最大的是 Jazz Pharmaceuticals，占 12.64%，其次是 Cronos Group，占 11.82%。基金在 TSX 以加元交易，另有以美元交易的同一基金单位 HMMJ.U。Global X 基金页面没有提到 HMMJ 使用基金层面的借款。
+
+## 收益和派息机制
+
+多数底层公司不支付股息。基金以相对较高的费率出借所持股票，从证券借贷中取得收入，并每季度分配，但分配并不固定。早期收益率曾为 15% 至 16%，2020 年 9 月约为 9% 至 10%。
+
+之后季度分配持续下降，基金曾漏发一个第三季度的分配，当时出现了分配可能已经取消的猜测。官网记录显示，此后基金仍有分配，2026 年共有三次。最近一次为每单位 $0.085，2026 年 9 月 29 日除息，10 月 7 日支付。截至 2026 年 9 月 30 日，过去 12 个月收益率为 2.58%；截至 2026 年 12 月 24 日，年化分配收益率为 6.05%。
+
+管理费为 0.75% 加适用的销售税。早期提到的管理费用率（MER）为 0.85%，截至 2026 年 6 月 30 日的官网 MER 为 0.97%。
 
 ## 优点
 
-- 主持人说，指数结构提供许多大麻公司的敞口，不必挑选个股，从而降低风险。当时他认为单独买入这些公司风险太高，也很难判断谁会占据主导。
-- 同时持有大麻生产商和间接相关公司，在行业内部有一定分散。
-- 他最看重的是，在底层公司不付股息的情况下，这只 ETF 仍能提供分配。
+指数结构让投资者一次获得许多大麻公司的敞口，不必挑选个股。支持者曾认为这能降低风险，因为单独买入这些公司风险太高，也很难判断哪家公司会占据主导。同时持有大麻生产商和间接相关公司，也使基金在行业内部有一定分散。对早期收入投资者而言，最受重视的特点是底层公司不付股息时，基金仍能提供分配。
 
-## 缺点 / 风险
+## 风险
 
-- 派息每季度变动，后来大幅下降。主持人在一年后的回顾中说，派息持续下降后，基金漏发了第三季度的分配。
-- 价格波动很大。主持人展示过，基金在 2017 年初以约 10 美元推出，最高到约 24 至 26 美元，2019 年 4 月开始大幅下跌，从当时的 21 美元跌到他介绍时的约 6.17 美元。
-- 集中于大麻行业。当时主持人说该行业的上市公司都尚未盈利。他后来把大麻视为投机性投资。
+Global X 将 HMMJ 的风险等级定为高。基金集中于大麻行业，早期曾有观点指出该行业的上市公司都尚未盈利，后来大麻也被一些人视为投机性投资。
 
-## 视频内容总结
+基金价格波动很大。基金在 2017 年以约 10 美元推出，最高涨到约 24 至 26 美元；2019 年 4 月开始大幅下跌，从当时约 21 美元跌至后来一次记录中的约 6.17 美元。分配每季度变动，并已大幅下降，因此不宜把早期的高收益率视为当前收入水平。
 
-- 官网成立日期为 April 4, 2017。主持人称它是第一只大麻 ETF，发行人为 Horizons；当前官网发行人为 Global X Investments Canada Inc。
-- 他早期从被动收入角度喜欢 HMMJ。一次提到股息收益率为 15% 至 16%，2020 年 9 月提到 9% 至 10%。官网过去 12 个月收益率为 2.58%（截至 September 30, 2026），年化分配收益率为 6.05%（截至 December 24, 2026）。
-- 2020 年美国大选后，他说 HMMJ 可能适合收入型、价值型和成长型投资者，当时他投入约 14,000 美元。
-- 在 2021 年回顾 2020 年 11 月所选基金时，他说 HMMJ 价格从 $5.95 涨到约 $7.53。他回忆选择该基金时平均每年股息为每股 83 美分。漏发一季度后，他曾以为分配可能已经取消；官网列有之后的分配，包括 2026 年的三次。
-- 由于季度股息非常小，他后来把 HMMJ 描述为投机或成长持仓，而不是收入投资，并把它从主要组合移到投机性成长持仓。
-- 2021 年 10 月，他说 HMMJ 亏损约 2,000 美元，计划卖出。2021 年 11 月，他报告已以小幅亏损卖出。
+## 历史变化
 
-## 官网核实 / Official-site fact check
+HMMJ 于 2017 年 4 月 4 日由 Horizons 推出，当时被称为第一只大麻 ETF；现在的发行人是 Global X Investments Canada。2020 年美国大选后，有观点认为它可能同时适合收入型、价值型和成长型投资者。在一次回顾中，基金价格从 2020 年 11 月的 $5.95 涨到约 $7.53。随着季度分配变得非常小，对 HMMJ 的看法逐渐从收入投资转向投机性成长投资。
 
-Official sources, checked December 28, 2026: [Global X Canada — HMMJ](https://www.globalx.ca/product/hmmj).
+## 常见比较
 
-| Item | Official information |
-|---|---|
-| Full fund name | Global X Marijuana Life Sciences Index ETF |
-| Issuer / manager | Global X Investments Canada Inc. |
-| Listing exchange and currency | Toronto Stock Exchange (TSX); CAD. A U.S. dollar-traded ticker, HMMJ.U, also exists |
-| Inception date | April 4, 2017 |
-| Management fee / MER | Management fee 0.75% plus applicable sales tax; MER **0.97%** as at June 30, 2026 |
-| Distribution frequency | Quarterly (if any) |
-| Latest distribution and yield | **$0.08500** per unit, ex-dividend September 29, 2026, paid October 7, 2026. Annualized distribution yield **6.05%** as at December 24, 2026; 12-month trailing yield **2.58%** as at September 30, 2026 |
-| AUM | Net assets **$32,357,611** as at December 24, 2026 |
-| Leverage | No fund-level borrowing is mentioned for HMMJ itself on the Global X fund page |
-| Risk rating | High |
+HMMJ 不同于 HMJU（BetaPro Marijuana Companies 2x Daily Bull ETF，同一发行人旗下每日 2 倍做多大麻公司的杠杆 ETF）。两者都投资大麻公司，但 HMMJ 不使用杠杆，HMJU 使用较高杠杆。与直接购买单只大麻股票相比，HMMJ 把投资分散到多家生产商和相关公司。
 
-早期收益率与官网当前收益率来自不同日期。2021 年漏发一季度后曾有分配可能取消的猜测，但官网列有之后的分配。MER 与较早数字不同，0.75% 管理费一致。发行人已由 Horizons 变为 Global X Investments Canada Inc。
+## 关键数据 / Key facts
 
-### 持仓 / Holdings（截至 2026-11-30）
+官网核实日期：2026-12-28。
+
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Global X Marijuana Life Sciences Index ETF | [Global X Canada — HMMJ](https://www.globalx.ca/product/hmmj)，核实于 2026-12-28 |
+| 发行商 / Provider | Global X Investments Canada Inc. | [Global X Canada — HMMJ](https://www.globalx.ca/product/hmmj)，核实于 2026-12-28 |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange (TSX); CAD. A U.S. dollar-traded ticker, HMMJ.U, also exists | [Global X Canada — HMMJ](https://www.globalx.ca/product/hmmj)，核实于 2026-12-28 |
+| 成立日期 / Inception | April 4, 2017 | [Global X Canada — HMMJ](https://www.globalx.ca/product/hmmj)，核实于 2026-12-28 |
+| 管理费 / MER | Management fee 0.75% plus applicable sales tax; MER **0.97%** as at June 30, 2026 | [Global X Canada — HMMJ](https://www.globalx.ca/product/hmmj)，核实于 2026-12-28 |
+| 派息频率 / Distribution frequency | Quarterly (if any) | [Global X Canada — HMMJ](https://www.globalx.ca/product/hmmj)，核实于 2026-12-28 |
+| 最新派息与收益率 / Latest distribution & yield | **$0.08500** per unit, ex-dividend September 29, 2026, paid October 7, 2026. Annualized distribution yield **6.05%** as at December 24, 2026; 12-month trailing yield **2.58%** as at September 30, 2026 | [Global X Canada — HMMJ](https://www.globalx.ca/product/hmmj)，核实于 2026-12-28 |
+| 资产规模 / AUM | Net assets **$32,357,611** as at December 24, 2026 | [Global X Canada — HMMJ](https://www.globalx.ca/product/hmmj)，核实于 2026-12-28 |
+| 杠杆 / Leverage | No fund-level borrowing is mentioned for HMMJ itself on the Global X fund page | [Global X Canada — HMMJ](https://www.globalx.ca/product/hmmj)，核实于 2026-12-28 |
+| 风险等级 / Risk rating | High | [Global X Canada — HMMJ](https://www.globalx.ca/product/hmmj)，核实于 2026-12-28 |
+
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Global X Canada — HMMJ](https://www.globalx.ca/product/hmmj), as at November 30, 2026. Top 10 holdings; the page does not list holding tickers.
 
