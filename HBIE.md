@@ -1,71 +1,62 @@
 # HBIE - Harvest Balanced Income & Growth Enhanced ETF
 
-**Ticker**: HBIE 🇨🇦  
-**Provider**: Harvest Portfolios Group Inc.  
-**Launch**: official inception date 2024-04-15  
-**Focus**: Leveraged balanced (about 60/40) all-in-one portfolio of Harvest equity income ETFs and fixed income ETFs  
 **类别 / Category**: Multi-asset (多资产) · 🇨🇦 — 杠杆约 25%
 
-## 一句话概述
+HBIE 是 Harvest Portfolios Group 发行、在多伦多证券交易所（TSX）上市的平衡型一体化 ETF，于 2024 年 4 月 15 日成立。它持有 Harvest 的股票收入 ETF 和固定收益 ETF，目标配置约为 60% 股票和 40% 债券，并使用约 25% 的借款杠杆。基金的收益来自底层股票的股息、债券利息和备兑看涨期权的权利金，每月派息。Harvest 认为它较适合希望兼顾收入和稳定性的保守型投资者，有观点也认为它适合退休人士。
 
-HBIE 是 Harvest 的平衡收入与增长增强 ETF，以约 60% 股票、40% 债券的经典平衡配置，持有 Harvest 股票收入 ETF 和固定收益 ETF，并使用杠杆。
+## 策略与管理方式
 
-## 基金经理如何管理
+HBIE 通过持有其他 ETF 建立经典的 60/40 组合。股票收入 ETF 和大部分固定收益资产都采用备兑看涨期权策略，即持有资产的同时卖出看涨期权并收取权利金；如果资产价格涨过行权价，卖出期权的部分会放弃一些上涨收益。杠杆来自现金借款，2026 年 4 月 2 日的 ETF Facts 写明，现金借款总额约为基金净值的 25%。官网显示底层 ETF 对冲加元。
 
-- 主持人把 HBIE 描述为 Harvest 的杠杆一体化基金，面向想要经典 60/40 配置的投资者，约 60% 股票和 40% 债券，并称它是 HDIF 的一种 60/40 版本。
-- 他说它像 HDIF 一样使用备兑期权和 25% 杠杆，并且大部分固定收益资产上也有备兑期权。
-- Harvest 解释，在平衡基金和 HDIF 之间选择取决于个人偏好：HDIF 适合纯多头股票定位，平衡基金适合固定收益加股票增长的平衡方法。
-- 他说 HBIE 和 BMAX 是他列表中仅有的含有一些固定收益的基金。
-- 他说 HBIE 持有其他 Harvest ETF，使用 25% 杠杆，并且在该组基金中固定收益敞口最高，为 40%。
-- 他指出 HBIE 有无杠杆版本 HBIG。
-- 杠杆：25% 杠杆的描述与基金页面（“modest leverage at around 25%”）和 ETF Facts（现金借款约为净值的 25%）一致。
-- 2026 年 11 月 30 日持仓显示政府债券 ETF（HPYM 23.73%、XSB 12.93%、HPYT 7.24%）加上 Harvest Canadian T-Bill ETF 4.09%，其余为股票收入 ETF，按杠杆后口径。
+截至 2026 年 11 月 30 日，按杠杆后的持仓口径，固定收益主要包括 HPYM（Harvest Premium Yield 7-10 Year Treasury ETF，投资 7 至 10 年期美国国债并卖出备兑期权的 ETF），占 23.73%；XSB（iShares Core Canadian Short Term Bond Index ETF，追踪加拿大短期债券的 ETF），占 12.93%；HPYT（Harvest Premium Yield Treasury ETF，投资较长期美国国债并卖出备兑期权的 ETF），占 7.24%；以及 4.09% 的 Harvest Canadian T-Bill ETF。其余为股票收入 ETF，其中较大的是 HBF（Harvest US Equity Leaders Income ETF，等权重持有约 20 家美国大型品牌公司的备兑期权 ETF），占 14.24%，以及 HTA（Harvest Tech Leaders Income ETF，大型科技公司备兑期权 ETF），占 13.35%。
+
+## 收益和派息机制
+
+HBIE 收到底层 ETF 的分配后，每月向投资者派发现金。因此，如果 HTA 或 HUBL（Harvest US Bank Leaders Income ETF，美国大型银行备兑期权 ETF）等底层基金提高派息，HBIE 收到的收入也会增加，即使 HBIE 自身没有宣布提高派息。
+
+2024 年 6 月宣布的第二次派息为每单位 $0.20。2026 年 11 月 30 日除息的现金派息仍为 $0.20，于 2026 年 12 月 4 日支付。截至 2026 年 12 月 24 日，按最新派息年化后除以收盘市价计算的当前收益率为 10.48%。HBIE 本身不收取管理费，但投资者承担底层 ETF 的费用；2026 年 4 月 2 日的 ETF Facts 显示管理费用率（MER）为 2.27%。
 
 ## 优点
 
-- 他把 HBIE、BMAX 和 EIT 列为列表中防守性最强的三只基金，说 HBIE 和 BMAX 因为持有固定收益而波动较小，并建议给更保守的投资者或退休人士。
-- 他说自己不持有 HBIE，因为他不喜欢固定收益，但对一定要 60/40 配置的人来说，HBIE 是选择，收益率约 10%，每月派息，并有 25% 杠杆。
-- 他说自己特别喜欢 HBIE，因为它是杠杆版本。
-- Harvest 说更保守的投资者会更喜欢 HBIE 而不是 HDIF，并且因为更稳定的固定收益部分，平衡基金的波动应低于 HDIF。
+HBIE 让投资者用一只基金同时持有股票和债券，并获得月度收入。Harvest 认为，较稳定的固定收益部分应使平衡基金的波动低于全股票的收入基金，因此更保守的投资者会偏好 HBIE。支持者也把固定收益视为 HBIE 波动较小的原因，并认为它适合不想全部投资股票的投资者。
 
-## 缺点 / 风险
+## 风险
 
-- 他说自己不持有 HBIE，因为他更偏好 100% 股票，而不是固定收益。
-- 固定收益可以降低波动，但基金仍使用约 25% 杠杆，他把它与其他杠杆基金归在一起。
+固定收益可以降低波动，但 HBIE 仍使用约 25% 的杠杆，借款会放大资产价格的上涨和下跌。截至 2026 年 11 月 30 日，现金和其他资产及负债为 -25.96%。备兑期权会限制部分上涨收益。偏好全部投资股票的投资者可能不喜欢基金较大的固定收益配置。
 
-## 视频内容总结
+## 历史变化
 
-- 官网成立日期为 2024-04-15。
-- 2024 年 5 月，他说 Harvest 推出了 HBIG 和 HBIE，与全股票的 HDIF 相比，约 60% 股票和 40% 固定收益，几乎全部以备兑期权为主。
-- 2024 年 6 月，他说 HBIE 刚宣布第二次派息，为 $0.20，并预测每月派息会保持不变。
-- 2024 年 10 月，他更正自己，说 HBIE 没有提高派息，仍为每月 20 美分。Harvest 列出的最新现金派息为每单位 $0.2000（除息日 November 30, 2026），金额未变。
-- 2024 年 9 月，他把 HBIE 收益率定为略高于 9%，后来描述为约 10%。
-- 他说 HBIE 适合对带备兑期权的 60/40 组合感兴趣的投资者，并把它列在他认为属于基础配置的杠杆一体化基金中。
-- 他把 BMAX（他定为约 75% 股票和 25% 固定收益）与 HBIE 相比，面向想加入一些固定收益、不想满仓股票的投资者。
-- 他说 HTA 和 HUBL 的底层派息提高会惠及 HDIF 和 HBIE，因为这两只 ETF 都持有它们，即使 HDIF 和 HBIE 自己没有宣布提高。
+Harvest 于 2024 年推出 HBIE，官网上的成立日期为 2024 年 4 月 15 日。2024 年 9 月，基金收益率被描述为略高于 9%，后来约为 10%。每单位月度派息在 2024 年为 $0.20，与 2026 年 11 月官网最新派息相同。
+
+## 常见比较
+
+HBIE 常被称为 HDIF（Harvest Diversified Monthly Income ETF，Harvest 以股票收入 ETF 为主、使用杠杆的一体化基金）的 60/40 版本。两者都使用备兑期权和约 25% 杠杆。Harvest 表示，选择取决于投资者偏好：HDIF 适合纯多头股票定位，HBIE 适合固定收益加股票增长的平衡方式。
+
+
+BMAX（Brompton Enhanced Multi-Asset Income ETF，同时持有股票和固定收益并使用杠杆的多资产 ETF）与 HBIE 相似，都面向不想满仓股票的投资者。BMAX 当时约 75% 投资股票、25% 投资固定收益，而 HBIE 的固定收益比例更高，约为 40%。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official sources, checked December 28, 2026: [Harvest — HBIE](https://harvestportfolios.com/etf/hbie/); [Harvest ETF Facts](https://harvestportfolios.com/wp-content/uploads/fund_facts/HBIE_Fund_Facts_EN.pdf).
+官网核实日期：2026-12-28。
 
-| Item | Official information |
-|---|---|
-| Full fund name | Harvest Balanced Income & Growth Enhanced ETF |
-| Issuer / manager | Harvest Portfolios Group Inc. |
-| Listing exchange and currency | TSX; CAD-Hedged (underlying ETFs) |
-| Inception date | 2024/04/15 |
-| Management fee / MER | Management fee: Zero Management Fee (ETF is subject to fees of the underlying ETFs in the portfolio). MER **2.27%** ([ETF Facts, April 2, 2026](https://harvestportfolios.com/wp-content/uploads/fund_facts/HBIE_Fund_Facts_EN.pdf)) |
-| Distribution frequency | Monthly |
-| Latest distribution and yield | $0.2000 per unit, ex-dividend 2026/11/30, paid 2026/12/04. Current yield **10.48%** as at 2026/12/24 (annualized latest distribution divided by closing market price) |
-| AUM | **$13.18M** net AUM; key facts as at 2026/12/24 |
-| Leverage | Around **25%**, per Harvest ("Modest leverage at around 25%"). ETF Facts (April 2, 2026) state leverage is created through cash borrowings and aggregate exposure to cash borrowing will be approximately **25%** of NAV. Holdings as at November 30, 2026 show cash and other assets and liabilities of -25.96%. |
-| Risk rating | medium |
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Harvest Balanced Income & Growth Enhanced ETF | [Harvest — HBIE](https://harvestportfolios.com/etf/hbie/)，核实于 2026-12-28 |
+| 发行商 / Provider | Harvest Portfolios Group Inc. | [Harvest — HBIE](https://harvestportfolios.com/etf/hbie/)，核实于 2026-12-28 |
+| 交易所 / 货币 / Exchange & currency | TSX; CAD-Hedged (underlying ETFs) | [Harvest — HBIE](https://harvestportfolios.com/etf/hbie/)，核实于 2026-12-28 |
+| 成立日期 / Inception | 2024/04/15 | [Harvest — HBIE](https://harvestportfolios.com/etf/hbie/)，核实于 2026-12-28 |
+| 管理费 / MER | Management fee: Zero Management Fee (ETF is subject to fees of the underlying ETFs in the portfolio). MER **2.27%** ([ETF Facts, April 2, 2026](https://harvestportfolios.com/wp-content/uploads/fund_facts/HBIE_Fund_Facts_EN.pdf)) | [ETF Facts, April 2, 2026](https://harvestportfolios.com/wp-content/uploads/fund_facts/HBIE_Fund_Facts_EN.pdf)；[Harvest — HBIE](https://harvestportfolios.com/etf/hbie/)，核实于 2026-12-28 |
+| 派息频率 / Distribution frequency | Monthly | [Harvest — HBIE](https://harvestportfolios.com/etf/hbie/)，核实于 2026-12-28 |
+| 最新派息与收益率 / Latest distribution & yield | $0.2000 per unit, ex-dividend 2026/11/30, paid 2026/12/04. Current yield **10.48%** as at 2026/12/24 (annualized latest distribution divided by closing market price) | [Harvest — HBIE](https://harvestportfolios.com/etf/hbie/)，核实于 2026-12-28 |
+| 资产规模 / AUM | **$13.18M** net AUM; key facts as at 2026/12/24 | [Harvest — HBIE](https://harvestportfolios.com/etf/hbie/)，核实于 2026-12-28 |
+| 杠杆 / Leverage | Around **25%**, per Harvest ("Modest leverage at around 25%"). ETF Facts (April 2, 2026) state leverage is created through cash borrowings and aggregate exposure to cash borrowing will be approximately **25%** of NAV. Holdings as at November 30, 2026 show cash and other assets and liabilities of -25.96%. | [Harvest — HBIE](https://harvestportfolios.com/etf/hbie/)，核实于 2026-12-28 |
+| 风险等级 / Risk rating | medium | [Harvest — HBIE](https://harvestportfolios.com/etf/hbie/)，核实于 2026-12-28 |
 
-2024 年的每月 20 美分派息与官网最新派息相同。约 60/40 的描述与 2026 年 11 月 30 日持仓中的债券和股票收入 ETF 大体相符。25% 杠杆与官网一致。
+其他来源：[Harvest — HBIE](https://harvestportfolios.com/etf/hbie/)；[Harvest ETF Facts](https://harvestportfolios.com/wp-content/uploads/fund_facts/HBIE_Fund_Facts_EN.pdf)，均核实于 2026-12-28。
 
-### 持仓 / Holdings（截至 2026-11-30）
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Harvest — HBIE](https://harvestportfolios.com/etf/hbie/) and [Harvest holdings download](https://harvestportfolios.com/wp-content/uploads/monthly_perf/holdings/HBIE.xlsx), as at 2026-11-30.
 
