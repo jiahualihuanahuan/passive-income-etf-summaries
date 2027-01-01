@@ -1,69 +1,59 @@
 # BDAY - Hamilton Enhanced Bitcoin DayMAX ETF
 
-**Ticker**: BDAY 🇨🇦  
-**Provider**: Hamilton Capital Partners Inc.  
-**Launch**: official inception date June 24, 2026  
-**Focus**: Bitcoin through IBIT plus leveraged Nasdaq-100 exposure with daily call options  
 **类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
-## 一句话概述
+BDAY 是 Hamilton ETFs 发行的比特币 DayMAX ETF，于 2026 年 6 月 24 日成立。基金通过 IBIT（iShares Bitcoin Trust ETF，美国上市的现货比特币 ETF）投资比特币，并借款约相当于净资产 25% 的资金投资 QQQM（Invesco NASDAQ 100 ETF，美国上市的纳斯达克 100 指数 ETF），只对纳斯达克 100 部分卖出当日到期看涨期权。其收益来自两类资产的价格变化和期权权利金，每月派息两次。它适合希望保留比特币完整上涨空间、同时获得一定现金收入，并能承受杠杆风险的投资者。
 
-BDAY 是 Hamilton 的比特币 DayMAX ETF，约全部资产通过 IBIT 持有比特币，并用约 25% 杠杆买入纳斯达克 100 ETF，只对这部分卖出当日到期看涨期权。
+## 策略与管理方式
 
-## 基金经理如何管理
+BDAY 的结构与 QDAY（Hamilton Enhanced Technology DayMAX ETF，持有美国大型科技股和杠杆纳斯达克 100，卖出日度看涨期权）相似，区别在于 BDAY 用比特币替代了 QDAY 的主要科技股持仓。基金约 100% 的资产通过 IBIT 投资比特币，额外借来的资金用于投资纳斯达克 100。截至 2026 年 11 月 30 日，官网持仓为 IBIT 100.0% 和 QQQM 27.5%。基金也可以持有其他 ETF，以支持期权策略。
 
-- 结构与 QDAY 很相似，只是用比特币替代 QDAY 的科技 ETF。约 100% 通过 IBIT 投资比特币，杠杆部分约 25% 投资纳斯达克 100（QQQM）。
-- 期权：当日到期看涨期权只卖在 QQQM 部分，比特币敞口本身不卖备兑期权。官网描述为主动管理、以超短期（0DTE）为主的期权策略。具体行权价和到期日官网未列出。
-- 杠杆：约 25%，通过现金借款。
-- 派息：每月两次。主持人预期大部分分配来自资本利得和资本返还，主要由 QQQM 上的日度期权产生。
-- 推出前，主持人提到 BDAY 最多可将 100% 资产投资于 IBIT，并可持有其他 ETF 以支持期权策略。
-- 费用：管理费 0.85%，与其他 DayMAX ETF 相同。
-- 再平衡规则：现有资料没有说明。
+Hamilton 主动管理这只基金，主要使用当日到期（0DTE）期权。这些看涨期权只卖在 QQQM 持仓上，比特币部分不卖备兑期权，因此比特币上涨时，该部分可以保留完整涨幅。具体行权价和到期日官网未列出。杠杆来自约 25% 的现金借款。BDAY 的管理费为 0.85%，与其他 DayMAX ETF 相同。
+
+## 收益和派息机制
+
+BDAY 每月派息两次。派息预计主要来自 QQQM 上的日度期权，并以资本利得和资本返还为主。由于期权收入取决于市场情况，每次派息金额可能变化。基金在推出前的公告曾被理解为每月派发一次税收效率较高的收入，推出后的实际安排和官网说明都是每月两次。
 
 ## 优点
 
-- 主持人把它介绍为：想要比特币收入、又不想放弃比特币上涨空间的投资者可以使用的方式，因为比特币部分不卖备兑期权。
-- 他个人认为，当时对希望完整保留比特币敞口的收入投资者来说，BDAY 是较有意思的加拿大收入型 ETF。
-- 2026 年 8 月，他观察到所示期间 BDAY 优于 BCCL，并认为如果比特币大幅上涨，BDAY 可能表现较好，但也说还要看时间。
+支持者认为，BDAY 为想要获得现金收入、又不想放弃比特币上涨空间的投资者提供了一种方式，因为限制上涨的备兑期权并不作用于比特币持仓。2026 年 8 月的一次比较中，BDAY 在所示期间的表现优于 BCCL（Global X Enhanced Bitcoin Covered Call ETF，使用杠杆的比特币备兑期权 ETF）；支持者认为，如果比特币大幅上涨，BDAY 可能表现较好，但仍需要更长时间来验证。
 
-## 缺点 / 风险
+## 风险
 
-- 没有对冲加元。底层 IBIT 和 QQQM 在美国上市，加元走强可能降低基金价值，加元走弱则有利。
-- 使用 25% 杠杆，主持人说每月两次的派息可能变动。
-- 比特币价格波动大。推出时主持人提到，比特币较 2025 年 10 月的历史高点下跌略超过 50%。
-- 成立时间短。
+BDAY 使用约 25% 杠杆，市场下跌时亏损会被放大。比特币价格波动很大：基金推出时，比特币已较 2025 年 10 月的历史高点下跌略超过 50%。基金还承担纳斯达克 100 的市场风险，而该部分的上涨收益会受到日度看涨期权的限制。
 
-## 视频内容总结
+BDAY 不对冲加元汇率风险。IBIT 和 QQQM 都在美国上市，因此加元走强可能降低基金以加元计算的价值，加元走弱则相反。基金成立时间较短，历史业绩有限。
 
-- 基金于 2026 年 6 月 24 日成立，是 Hamilton DayMAX 系列的第四只 ETF。
-- 推出前的公告被读成每月派发税收效率较高的收入；推出后主持人和官网都说明是每月两次派息。
-- 讨论中描述约 100% 比特币和 25% QQQM。官网截至 2026 年 11 月 30 日为 IBIT 100.0%、QQQM 27.5%。
-- 推出前，主持人曾希望 Hamilton 在 HDIV 和 HYLD 中加入少量 BDAY。推出后他说 Hamilton 没有这个计划，他个人希望大约 1%。
-- 他曾考虑在 Strategy 持仓之外加入 BDAY，提到约 18% 的收益率，但当时尚未决定。
-- 他预计 BDAY 会与 Harvest、Purpose 和 Global X Canada 的比特币 ETF 竞争。
+## 历史变化
+
+BDAY 于 2026 年 6 月成立，是 Hamilton DayMAX 系列的第四只 ETF。推出前，有投资者希望 Hamilton 在 HDIV（Hamilton Enhanced Canadian Covered Call ETF，以加拿大为主的多行业杠杆备兑期权基金）和 HYLD（Hamilton Enhanced U.S. Covered Call ETF，以美国为主的杠杆备兑期权基金）中加入少量 BDAY，但 Hamilton 当时没有这一计划。
+
+## 常见比较
+
+与 BCCL 等对比特币相关资产卖出看涨期权的基金不同，BDAY 不对比特币部分卖出期权。BDAY 推出时的竞争对手包括 Harvest、Purpose 和 Global X Canada 发行的比特币 ETF，例如 HBIX（Harvest Bitcoin Enhanced Income ETF，杠杆比特币备兑期权 ETF）、BTCY（Purpose Bitcoin Yield ETF，杠杆比特币备兑期权 ETF）和 BCCC（Global X Bitcoin Covered Call ETF，无杠杆的比特币备兑期权 ETF）。与结构相近的 QDAY 相比，BDAY 的核心资产是比特币，而 QDAY 的核心资产是美国科技股。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official sources, checked December 28, 2026: [Hamilton ETFs — BDAY](https://hamiltonetfs.com/etf/bday/) and [Hamilton ETFs — BDAY ETF Facts (June 18, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/06/ETF-Facts-BDAY-EN-2026-06.pdf).
+官网核实日期：December 28, 2026。来源：[Hamilton ETFs — BDAY](https://hamiltonetfs.com/etf/bday/) and [Hamilton ETFs — BDAY ETF Facts (June 18, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/06/ETF-Facts-BDAY-EN-2026-06.pdf).
 
-| Item | Official information |
-|---|---|
-| Full fund name | Hamilton Enhanced Bitcoin DayMAX™ ETF |
-| Issuer / manager | Hamilton Capital Partners Inc. (Hamilton ETFs) |
-| Listing exchange and currency | Cboe Canada; Canadian dollars (CAD); CAD-unhedged |
-| Inception date | June 24, 2026 according to the fund page. The pre-launch ETF Facts dated June 18, 2026 list June 18, 2026 as the start date |
-| Management fee / MER | Management fee 0.85%; MER: 官网未列出. The June 18, 2026 ETF Facts say the MER was unavailable because the ETF was new |
-| Distribution frequency | Semi-monthly |
-| Latest distribution and yield | **$0.193** per unit, ex-dividend December 15, 2026, paid December 22, 2026. The November 13, 2026 ex-dividend distribution was $0.215. Yield: 官网未列出 |
-| AUM | **$26.2 million CAD** (Hamilton fund page, checked December 28, 2026) |
-| Leverage | Hamilton states modest 25% leverage; the leveraged exposure is funded by a negative cash and other assets/liabilities position of −27.5% as at November 30, 2026. ETF Facts dated June 18, 2026: leverage through cash borrowings or as otherwise permitted; maximum aggregate leverage will not exceed approximately 25% of net asset value. |
-| Risk rating | High |
+| Item | Official information | 来源 / Source |
+|---|---|---|
+| Full fund name | Hamilton Enhanced Bitcoin DayMAX™ ETF | [Hamilton ETFs — BDAY](https://hamiltonetfs.com/etf/bday/)，核实于 December 28, 2026 |
+| Issuer / manager | Hamilton Capital Partners Inc. (Hamilton ETFs) | [Hamilton ETFs — BDAY](https://hamiltonetfs.com/etf/bday/)，核实于 December 28, 2026 |
+| Listing exchange and currency | Cboe Canada; Canadian dollars (CAD); CAD-unhedged | [Hamilton ETFs — BDAY](https://hamiltonetfs.com/etf/bday/)，核实于 December 28, 2026 |
+| Inception date | June 24, 2026 according to the fund page. The pre-launch ETF Facts dated June 18, 2026 list June 18, 2026 as the start date | [Hamilton ETFs — BDAY ETF Facts (June 18, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/06/ETF-Facts-BDAY-EN-2026-06.pdf)，核实于 December 28, 2026 |
+| Management fee / MER | Management fee 0.85%; MER: 官网未列出. The June 18, 2026 ETF Facts say the MER was unavailable because the ETF was new | [Hamilton ETFs — BDAY ETF Facts (June 18, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/06/ETF-Facts-BDAY-EN-2026-06.pdf)，核实于 December 28, 2026 |
+| Distribution frequency | Semi-monthly | [Hamilton ETFs — BDAY](https://hamiltonetfs.com/etf/bday/)，核实于 December 28, 2026 |
+| Latest distribution and yield | **$0.193** per unit, ex-dividend December 15, 2026, paid December 22, 2026. The November 13, 2026 ex-dividend distribution was $0.215. Yield: 官网未列出 | [Hamilton ETFs — BDAY](https://hamiltonetfs.com/etf/bday/)，核实于 December 28, 2026 |
+| AUM | **$26.2 million CAD** (Hamilton fund page, checked December 28, 2026) | [Hamilton ETFs — BDAY](https://hamiltonetfs.com/etf/bday/)，核实于 December 28, 2026 |
+| Leverage | Hamilton states modest 25% leverage; the leveraged exposure is funded by a negative cash and other assets/liabilities position of −27.5% as at November 30, 2026. ETF Facts dated June 18, 2026: leverage through cash borrowings or as otherwise permitted; maximum aggregate leverage will not exceed approximately 25% of net asset value. | [Hamilton ETFs — BDAY ETF Facts (June 18, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/06/ETF-Facts-BDAY-EN-2026-06.pdf)，核实于 December 28, 2026 |
+| Risk rating | High | [Hamilton ETFs — BDAY](https://hamiltonetfs.com/etf/bday/)，核实于 December 28, 2026 |
 
 推出前公告中的每月派息说法，与推出后的每月两次派息不一致。讨论中的约 25% QQQM 与官网截至 2026 年 11 月 30 日的 27.5% 接近但不相同。成立日期、约 25% 杠杆、不对冲和 0.85% 管理费与官网一致。
 
-### 持仓 / Holdings（截至 2026-11-30）
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Hamilton ETFs — BDAY](https://hamiltonetfs.com/etf/bday/), as at November 30, 2026. All direct ETF holdings.
 

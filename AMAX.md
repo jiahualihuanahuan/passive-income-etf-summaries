@@ -1,68 +1,59 @@
 # AMAX - Hamilton Gold Producer YIELD MAXIMIZER™ ETF
 
-**Ticker**: AMAX 🇨🇦  
-**Provider**: Hamilton Capital Partners Inc.  
-**Launch**: official inception date February 6, 2024  
-**Focus**: Equal-weight portfolio of large gold producers with covered calls; monthly distributions  
 **类别 / Category**: Sector specific (行业型) · 🇨🇦
 
-## 一句话概述
+AMAX 是 Hamilton ETFs 发行、在多伦多证券交易所上市的黄金生产商备兑看涨期权 ETF，于 2024 年 2 月成立。基金等权重持有大型黄金生产商，收益来自这些公司的股价变化、股息以及卖出看涨期权收取的权利金，每月派息，不使用杠杆。它适合希望投资黄金相关股票、同时获得月度收入，并能承受单一行业波动的投资者。
 
-AMAX 是 Hamilton 的黄金生产商备兑看涨期权 ETF，以等权重持有大型黄金生产商，每月派息，不使用杠杆。
+## 策略与管理方式
 
-## 基金经理如何管理
+AMAX 持有大型黄金生产商。成立时的持仓包括 Barrick、Newmont、Royal Gold、Gold Fields、Franco-Nevada 和 Wheaton Precious Metals。基金采用等权重方式配置各家公司，这是基金的基本持仓方式。
 
-- 持有大型黄金生产商，采用等权重。成立时主持人点名的公司包括 Barrick、Newmont、Royal Gold、Gold Fields、Franco-Nevada 和 Wheaton，并说持仓和管理费与 GLCC 大体相同。
-- 期权：主持人称 AMAX 对约 30% 的组合卖出平价看涨期权。Hamilton 官网则描述为灵活调整覆盖比例，以达到目标收益率并保留上涨空间。
-- 杠杆：官网写明 AMAX 不使用杠杆。
-- 派息：每月派息。主持人曾说派息一度逐月增加，后来又随黄金走弱小幅下降。
-- 再平衡和具体选股规则：现有资料没有说明。
-- 费用：管理费 0.65%。
+卖出备兑看涨期权，是指基金在持有股票的同时卖出看涨期权并收取权利金；如果股价大幅上涨，这部分股票的上涨收益会受到限制。AMAX 曾被描述为对约 30% 的组合卖出行权价接近当前股价的平价看涨期权，Hamilton 官网则说明基金会灵活调整覆盖比例，以达到目标收益率并保留上涨空间。基金的管理费为 0.65%。
+
+## 收益和派息机制
+
+AMAX 每月向投资者派息，派息会随黄金市场变化。基金成立后，派息曾一度逐月增加，并曾帮助持有 AMAX 的 HDIV（Hamilton Enhanced Canadian Covered Call ETF，以加拿大为主的多行业杠杆备兑期权基金）提高派息；后来黄金走弱，AMAX 的月度派息也从 30 美分小幅降至 29 美分。
 
 ## 优点
 
-- 通过黄金生产商获得黄金相关收入，主持人多次把生产商基金与持有实物黄金并卖备兑期权的 HGY 区分开。
-- 2026 年 2 月，主持人比较后认为黄金生产商基金明显优于对黄金本身做备兑期权的基金；2026 年 9 月，他说 AMAX 表现不错，而实物黄金备兑基金表现较差。
-- AMAX 是 HDIV 的重要持仓之一，主持人说它上升的派息曾帮助提高 HDIV 的派息。
+支持者认为，AMAX 让投资者通过一支基金分散持有多家大型黄金生产商，并获得月度收入，同时不必承担杠杆带来的额外风险。与对实物黄金本身卖出备兑期权的基金相比，黄金生产商基金在 2026 年的多次比较中表现更好。2026 年 2 月和 9 月的比较均显示，黄金生产商基金明显优于实物黄金备兑基金，后者同期表现较差。
 
-## 缺点 / 风险
+## 风险
 
-- 派息会受黄金价格影响。主持人把 AMAX 派息从 30 美分小幅降至 29 美分，与黄金走弱联系起来。
-- 备兑期权会限制上涨空间。
-- 在几次比较中，AMAX 落后于 Global X 的黄金生产商基金。
-- 行业集中在黄金生产商。官网截至 2026 年 11 月 30 日列出 15 只持仓，地区分布为加拿大 47.7%、美国 33.2%、南非 12.7%、英国 6.3%。
-- 与 HDIV 有重叠，因为 HDIV 持有 AMAX。
+AMAX 集中投资黄金生产商，因此会受到黄金价格和矿业公司经营状况的影响。截至 2026 年 11 月 30 日，官网列出 15 只持仓，地区分布为加拿大 47.7%、美国 33.2%、南非 12.7% 和英国 6.3%。批评者担心，黄金价格走弱时，基金的资产价值和派息可能同时下降。备兑期权也会在金矿股快速上涨时限制收益。此外，HDIV 持有 AMAX，同时持有两只基金会增加对黄金生产商的重叠投资。
 
-## 视频内容总结
+## 历史变化
 
-- AMAX 于 2024 年 2 月推出，是 Hamilton 四只新的 Yield Maximizer ETF 之一。官网成立日期为 February 6, 2024。
-- 较早的比较中，主持人说 AMAX 收益率略低于 8%，高于 CGXF，并且派息当时在逐月增加。官网当前年化收益率为 12.24%（表现面板截至 December 25, 2026），两者日期不同。
-- 2026 年 1 月，主持人把 GLCC 排在第一，CGXF 和 AMAX 随后。2026 年 5 月，他说 AMAX 略领先 CGXF。
-- 后来他报告 AMAX 月度派息从 30 美分降至 29 美分。
-- 主持人把 AMAX 等黄金生产商基金与 HGY（实物黄金加备兑期权）以及还持有其他材料公司的 BASE 区分开。
+AMAX 于 2024 年 2 月推出，是 Hamilton 当时推出的四只新 Yield Maximizer ETF 之一，官网成立日期为 2024 年 2 月 6 日。较早的时候，AMAX 的收益率略低于 8%，高于 CGXF（CI Gold+ Giants Covered Call ETF，黄金和贵金属公司备兑期权 ETF），派息当时逐月增加。后来派息随黄金走弱而下调。官网显示，截至 2026 年 12 月 25 日，当前年化收益率为 12.24%；这一数字与早期收益率来自不同日期。
+
+## 常见比较
+
+AMAX 和 GLCC（Global X Gold Producer Equity Covered Call ETF，黄金生产商备兑期权 ETF）的持仓及管理费大体相同，两者都投资黄金生产商并卖出备兑期权。在几次比较中，AMAX 落后于 Global X 的黄金生产商基金。2026 年 1 月的一次比较中，GLCC 排在第一，CGXF 和 AMAX 随后；到 2026 年 5 月，AMAX 略领先 CGXF。
+
+HGY（Global X Gold Yield ETF，实物黄金备兑期权 ETF）则持有实物黄金并卖出备兑期权，投资对象与 AMAX 不同。AMAX 也不同于投资范围更广、还持有其他材料公司的综合材料基金。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official sources, checked December 28, 2026: [Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/) and [Hamilton ETFs — AMAX ETF Facts (January 8, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/01/ETF-Facts-AMAX-EN-2026-01.pdf).
+官网核实日期：December 28, 2026。来源：[Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/) and [Hamilton ETFs — AMAX ETF Facts (January 8, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/01/ETF-Facts-AMAX-EN-2026-01.pdf).
 
-| Item | Official information |
-|---|---|
-| Full fund name | Hamilton Gold Producer YIELD MAXIMIZER™ ETF |
-| Issuer / manager | Hamilton Capital Partners Inc. |
-| Listing exchange and currency | Toronto Stock Exchange (TSX); Canadian Dollars; CAD-unhedged |
-| Inception date | February 6, 2024 |
-| Management fee / MER | Management fee 0.65%; MER **0.80%** in ETF Facts dated January 8, 2026 |
-| Distribution frequency | Monthly |
-| Latest distribution and yield | **$0.2960** per unit, ex-dividend 2026-11-30, paid 2026-12-07. Current annualized yield **12.24%**; performance panel as at December 25, 2026 |
-| AUM | **$554.8M CAD**; performance panel as at December 25, 2026 |
-| Leverage | AMAX does not use leverage. |
-| Risk rating | High |
+| Item | Official information | 来源 / Source |
+|---|---|---|
+| Full fund name | Hamilton Gold Producer YIELD MAXIMIZER™ ETF | [Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/)，核实于 December 28, 2026 |
+| Issuer / manager | Hamilton Capital Partners Inc. | [Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/)，核实于 December 28, 2026 |
+| Listing exchange and currency | Toronto Stock Exchange (TSX); Canadian Dollars; CAD-unhedged | [Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/)，核实于 December 28, 2026 |
+| Inception date | February 6, 2024 | [Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/)，核实于 December 28, 2026 |
+| Management fee / MER | Management fee 0.65%; MER **0.80%** in ETF Facts dated January 8, 2026 | [Hamilton ETFs — AMAX ETF Facts (January 8, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/01/ETF-Facts-AMAX-EN-2026-01.pdf)，核实于 December 28, 2026 |
+| Distribution frequency | Monthly | [Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/)，核实于 December 28, 2026 |
+| Latest distribution and yield | **$0.2960** per unit, ex-dividend 2026-11-30, paid 2026-12-07. Current annualized yield **12.24%**; performance panel as at December 25, 2026 | [Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/)，核实于 December 28, 2026 |
+| AUM | **$554.8M CAD**; performance panel as at December 25, 2026 | [Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/)，核实于 December 28, 2026 |
+| Leverage | AMAX does not use leverage. | [Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/)，核实于 December 28, 2026 |
+| Risk rating | High | [Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/)，核实于 December 28, 2026 |
 
-较早讨论中的收益率与官网当前收益率来自不同日期。主持人说覆盖比例约为 30%，官网则描述为可灵活调整的覆盖比例。
+较早讨论中的收益率与官网当前收益率来自不同日期。较早的描述为覆盖比例约为 30%，官网则描述为可灵活调整的覆盖比例。
 
-### 持仓 / Holdings（截至 2026-11-30）
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Hamilton ETFs — AMAX](https://hamiltonetfs.com/etf/amax/), as at November 30, 2026. Top 10 underlying holdings.
 
