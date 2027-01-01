@@ -1,95 +1,57 @@
 # PAYG - Brompton Global Equity HighPay ETF
 
-**代码 / Ticker**: PAYG 🇨🇦  
-**发行商 / Provider**: Brompton Funds Limited  
-**成立 / Launch**: 2026 年 3 月 30 日（官网成立日期）  
-**定位 / Focus**: 主动管理约 20 家全球领先公司的组合，卖出备兑看涨期权并使用适度杠杆，每月派息两次  
-**类别 / Category**: Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦  
+**类别 / Category**: Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦
 
-## 一句话概述
+PAYG 是 Brompton Funds Limited 发行、在多伦多证券交易所（TSX）上市的全球股票收入 ETF，于 2026 年 3 月 30 日成立。它主动持有约 20 家全球大型公司，卖出备兑看涨期权，并使用约为净资产 25% 的杠杆。收入来自股票股息和期权权利金，每月派息两次，并对冲至加元。它适合希望在美国和加拿大之外获得全球股票敞口、同时需要较高频率收入的投资者。
 
-PAYG 是 Brompton 发行的全球股票 HighPay ETF，主动持有约 20 家全球大型公司，卖出备兑看涨期权并使用约 25% 杠杆，每月派息两次。
+## 策略与管理方式
 
-## 基金经理如何管理
+Brompton 围绕人口结构、人工智能及其应用、基础设施等主题主动选股。截至 2026 年 11 月 30 日，基金持有 20 只股票，最大持仓为 Eli Lilly 7.7%、Sony 6.5%、Amazon 6.3% 和 Walmart 6.2%，也包括 BHP、台积电、阿里巴巴和 Shell 等美国以外或涉及其他行业的公司。截至 2026 年 9 月 30 日，北美占组合的 55.3%，欧洲占 24.4%，亚洲占 14.6%，大洋洲占 5.4%。
 
-### 策略与持仓
+备兑看涨期权是指持有股票的同时卖出看涨期权，收取权利金；股价涨过行权价时，卖出期权的部分会放弃一部分上涨收益。Brompton 没有在基金页面列出具体的期权覆盖比例、行权价或期限。
 
-- PAYG 是 Brompton 的 Global Equity HighPay ETF。主持人把它介绍为 Brompton 新推出的收益率较高的基金之一。
-- 他把 PAYG 描述为一种全球版 HHIS：分散但集中，并且是全球分散，而 HHIS 侧重美国。他指出全球基金中最大的部分通常仍在美国。
-- 他说 PAYG 是由 20 只股票组成、侧重全球的集中型分散组合，股票可能更偏蓝筹，因此波动较小，收益率略低。
-- 在 Brompton 问答中，Brompton 表示 PAYG 的选股围绕几个主题：人口结构、AI 及 AI 应用，以及基础设施。
-- 主持人提到北美以外的持仓，如阿里巴巴和属于原材料行业的 BHP。他说 PAYG 约 50% 在美国，也持有一些全球巨头，并提到通过 Shell 获得一些能源敞口。
-- 2026 年 5 月，他把 PAYG 描述为 20 只股票，带备兑期权和 25% 杠杆。
+基金通过借款使用杠杆，约为净资产的 25%。截至 2026 年 9 月 30 日，应付贷款为净资产的 25.9%。
 
-### 期权操作
+## 收益和派息机制
 
-- Brompton 描述收入来自股息和备兑看涨期权计划。视频没有说明覆盖比例、行权价和期限。
-
-### 杠杆
-
-- 主持人描述为 25% 杠杆。官网列出约为净资产的 25%；组合摘要显示截至 2026 年 9 月 30 日应付贷款为净资产的 25.9%。
-
-### 再平衡与选股
-
-- 主动选股，围绕主题进行。视频没有讨论再平衡方法。
-
-### 派息政策
-
-- 官网列出每月派息两次（semi-monthly）。视频没有进一步讨论派息政策。
+Brompton 表示，PAYG 的收入来自股息和备兑看涨期权计划。基金每月派息两次。登记日为 2026 年 12 月 15 日的派息为每单位 $0.20；登记日为 2026 年 12 月 31 日的另一次派息也已宣布为 $0.20。基金页面没有列出收益率。基金管理费为 0.60%，官网未列出管理费用率（MER）。
 
 ## 优点
 
-- 主持人说他喜欢 PAYG 的一切。
-- 他说 PAYG 类似全球版 HHIS，提供全球敞口，包括美国以外的市场。
-- Brompton 表示，PAYG 个股平均波动率 32%，组合后降至 16.2%，接近 MSCI World 的 14.3%。
-- 主持人说他喜欢这家发行商，认为 Brompton 是较保守的公司，而这是它首次进入更积极的备兑期权策略。
+PAYG 为集中型收入基金提供了全球范围的投资，包括美国以外的市场，但北美仍是最大的部分。Brompton 表示，PAYG 所持个股的平均波动率为 32%，组合在一起后降至 16.2%，接近 MSCI World 指数的 14.3%。支持者还认为，这些公司偏向蓝筹股，波动可能较小。
 
-## 缺点 / 风险
+## 风险
 
-- PAYG 集中在约 20 只股票。
-- 主持人描述的 25% 杠杆会增加风险。
-- 主持人自己的经历中，卖出 PAYG 时出现了小额资本损失。
-- 2026 年 10 月他比较 PAYG 和 Brompton 的 GDV 时说，这类基金很多上市时间不长，数据很少。
+基金只持有约 20 只股票，个别公司的表现对整体影响较大。约 25% 的杠杆会放大下跌，备兑期权则会限制部分上涨空间。PAYG 于 2026 年 3 月才成立，可供评估的业绩记录较短。此外，官网对基金资产的部分数字不一致：持仓表所标注的资产总值与基金报告的资产规模不相符。
 
-## 视频内容总结
+## 历史变化
 
-### 历史变动
+PAYG 于 2026 年 3 月 30 日成立。有观点认为，这是一贯较为保守的 Brompton 首次进入更积极的备兑期权策略。Brompton 表示，推出约五个月后，PAYG 规模已超过 9,000 万美元并继续增长。截至 2026 年 12 月 24 日，官网显示总资产为 $100,488,341。
 
-- Brompton 表示，推出约五个月后 PAYG 规模超过 9,000 万美元，并仍在增长。官网显示截至 2026 年 12 月 24 日总资产为 $100,488,341。
-- 推出视频的标题提到 20% 的收益率；Brompton 基金页面没有列出收益率，无法核实。
+## 常见比较
 
-### 与其他基金的比较
-
-- **HHIS、YMAG、BIGY**：2026 年 6 月主持人说 PAYG 只有 20 只股票，因此会把它作为集中型全球基金与 HHIS、YMAG 和 BIGY 比较。
-- **GDV**：2026 年 10 月与 Brompton 的 GDV 比较。
-
-### 主持人与嘉宾观点
-
-- 主持人在 2026 年把 PAYG 作为新仓位加入组合，并说他对新增持仓非常挑剔。
-- 他说 PAYG 填补了他在国际股票方面的空缺；他个人对国际股票不太感兴趣，但认为少量加入 PAYG 没有坏处。
-- 在 2026 年 7 月的组合更新中，他说卖出 PAYG 换入 Class A，结果成了一场 "debacle"，并提到 PAYG 有 463 美元的小额资本损失，而收入约为 200 多美元。
+支持者将 PAYG 比作全球版的 HHIS（Harvest Diversified High Income Shares ETF，持有一篮子 Harvest 美国个股备兑期权 ETF 的杠杆基金）：两者都是持有一定数量股票的集中型组合，但 HHIS 侧重美国，PAYG 投资全球。PAYG 也常与 YMAG（Purpose Tech Innovators Yield Shares ETF，在加拿大上市的科技与创新股票备兑期权基金）和 BIGY（Evolve US Equity UltraYield ETF，集中持有美国大型股并卖出备兑期权的杠杆基金）等集中型收入基金一起比较。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official sources, checked December 28, 2026: [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/) and [Brompton PAYG portfolio summary (September 30, 2026)](https://www.bromptongroup.com/wp-content/uploads/2018/11/PAYG_Portfolio_Summary.pdf).
+官网核实日期：2026-12-28。
 
-| Item | Official information |
-|---|---|
-| Full fund name | Brompton Global Equity HighPay ETF |
-| Issuer / manager | Brompton Funds Limited |
-| Listing exchange and currency | Toronto Stock Exchange (TSX); CAD-Hedged |
-| Inception date | March 30, 2026 |
-| Management fee / MER | Management fee 0.60%; MER: 官网未列出 |
-| Distribution frequency | Semi-monthly |
-| Latest distribution and yield | **$0.20000** per unit, record date December 15, 2026, paid December 23, 2026; a further **$0.20000** is declared for record date December 31, 2026, payable January 11, 2027. The fund page header shows $0.200 semi-monthly as at December 24, 2026. Yield: 官网未列出 |
-| AUM | Total assets **$100,488,341** as at December 24, 2026; total net asset value $98,782,432 as at September 30, 2026 (portfolio summary) |
-| Leverage | **~25% of NAV** (fund page). Portfolio summary as at September 30, 2026: loans payable **(25.9%)** of net asset value |
-| Risk rating | Medium |
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Brompton Global Equity HighPay ETF | [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/)，核实于 2026-12-28 |
+| 发行商 / Provider | Brompton Funds Limited | [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/)，核实于 2026-12-28 |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange (TSX); CAD-Hedged | [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/)，核实于 2026-12-28 |
+| 成立日期 / Inception | March 30, 2026 | [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/)，核实于 2026-12-28 |
+| 管理费 / MER | Management fee 0.60%; MER: 官网未列出 | [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/)，核实于 2026-12-28 |
+| 派息频率 / Distribution frequency | Semi-monthly | [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/)，核实于 2026-12-28 |
+| 最新派息与收益率 / Latest distribution & yield | **$0.20000** per unit, record date December 15, 2026, paid December 23, 2026; a further **$0.20000** is declared for record date December 31, 2026, payable January 11, 2027. The fund page header shows $0.200 semi-monthly as at December 24, 2026. Yield: 官网未列出 | [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/)，核实于 2026-12-28 |
+| 资产规模 / AUM | Total assets **$100,488,341** as at December 24, 2026; total net asset value $98,782,432 as at September 30, 2026 (portfolio summary) | [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/)，核实于 2026-12-28 ；[Brompton PAYG portfolio summary (September 30, 2026)](https://www.bromptongroup.com/wp-content/uploads/2018/11/PAYG_Portfolio_Summary.pdf)，2026-09-30 |
+| 杠杆 / Leverage | **~25% of NAV** (fund page). Portfolio summary as at September 30, 2026: loans payable **(25.9%)** of net asset value | [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/)，核实于 2026-12-28 ；[Brompton PAYG portfolio summary (September 30, 2026)](https://www.bromptongroup.com/wp-content/uploads/2018/11/PAYG_Portfolio_Summary.pdf)，2026-09-30 |
+| 风险等级 / Risk rating | Medium | [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/)，核实于 2026-12-28 |
 
-
-### 持仓 / Holdings（截至 2026-11-30）
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/), holdings as at November 30, 2026 (% of portfolio). All holdings listed; the page does not list tickers.
 
