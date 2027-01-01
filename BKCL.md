@@ -1,72 +1,62 @@
 # BKCL - Global X Enhanced Equal Weight Canadian Banks Covered Call ETF
 
-**Ticker**: BKCL 🇨🇦  
-**Provider**: Global X Investments Canada Inc.  
-**Launch**: official inception date July 5, 2023 (see official-site fact check)  
-**Focus**: Six major Canadian banks, equal-weighted, with covered calls and approximately 25% leverage  
 **类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
-## 一句话概述
+BKCL 是 Global X Canada 发行的增强型等权重加拿大银行备兑看涨期权 ETF，于 2023 年 7 月 5 日推出。基金通过 BKCC（Global X Equal Weight Canadian Bank Covered Call ETF，等权重加拿大六大银行备兑期权 ETF）等权重投资加拿大六大银行，收益来自银行股息、股价变化和期权权利金，并使用约 25% 的现金借款杠杆。它适合希望提高加拿大银行投资收入、能够承受杠杆风险的投资者。
 
-BKCL 是 Global X 的增强型等权重加拿大银行备兑看涨期权 ETF，持有六大加拿大银行，卖出备兑期权，并使用约 25% 杠杆。
+## 策略与管理方式
 
-## 基金经理如何管理
+BKCL 可以看作 BKCC 的杠杆版本。基金只投资银行，不包含保险公司。2023 年，Global X 前身 Horizons 管理的这类银行基金同时持有等权重银行指数 ETF 和可以卖出备兑期权的个别银行股票。BKCL 通过现金借款将目标敞口提高到约 125%。
 
-- 持有六大加拿大银行并卖出备兑期权，使用 25% 杠杆。主持人把它描述为无杠杆的银行基金 BKCC 加上杠杆。底层是 Global X 的等权重加拿大银行备兑期权 ETF。
-- 只持有银行，不包含保险公司。
-- 期权：在与 Evolve SIXY 的比较中，主持人说 BKCL 对约 50% 的组合卖出略微价外的看涨期权，收益率约 12% 至 13%。在与 CBNK 的比较中，他说覆盖比例约 39.75%，而 CBNK 只对杠杆部分卖出期权。官网截至 2026 年 11 月 30 日的平均覆盖比例为 35.54%，平均价内外程度为 2.50%。
-- 2023 年讨论 Horizons 加拿大银行备兑基金时，主持人说持仓包括 Horizons 等权重银行指数 ETF，以及可以卖出备兑期权的个别银行股票。
-- 杠杆：目标敞口约 125%，通过现金借款。
-- 再平衡规则：现有资料没有说明。
+期权覆盖比例会随时间变化。在与 Evolve 加拿大银行高收入基金的一次比较中，BKCL 对约 50% 的组合卖出略微价外的看涨期权；在另一次与 CBNK（Mulvihill Canadian Bank Enhanced Yield ETF，加拿大六大银行杠杆收入 ETF）的比较中，覆盖比例约为 39.75%。截至 2026 年 11 月 30 日，官网显示平均覆盖比例为 35.54%，平均价内外程度为 2.50%。
+
+## 收益和派息机制
+
+BKCL 每月派息。收入来自底层银行的股息和备兑期权权利金，杠杆扩大了投资规模，也提高了可分配收入。基金推出后的 2023 年，收益率一度超过 15% 至 16%。后来在与 Evolve 产品的比较中，收益率约为 12% 至 13%，接近官网截至 2026 年 12 月 24 日显示的 12.71%。
 
 ## 优点
 
-- 提供带杠杆和备兑期权的加拿大银行敞口。
-- 2023 年 8 月，主持人估计收益率超过 15%，称它是当时收益率最高的加拿大金融 ETF，高于 HMAX。
-- 2023 年的 Horizons 回顾中，他说自己持有 BKCL，收益率在 15% 至 16% 区间。
-- 加拿大银行承压时，他加仓 5,000 美元，提到收益率高于 16%，并喜欢它只持有六大银行。金融股在一个表现较差的 10 月之后，他也择机加仓。
+支持者看重 BKCL 只持有加拿大六大银行，同时提供杠杆和较高的期权收入。2023 年 8 月，估计收益率超过 15%，当时高于 HMAX（Hamilton Canadian Financials Yield Maximizer ETF，加拿大金融股备兑期权 ETF），被认为是收益率最高的加拿大金融 ETF。在加拿大银行股价承压、基金收益率高于 16% 的时候，也有投资者选择增加对 BKCL 的投资。
 
-## 缺点 / 风险
+## 风险
 
-- 卖出更多备兑期权会限制更多上涨。主持人指出 BKCL 卖出期权的比例高于 CBNK。
-- 一次比较中，没有杠杆的 ZWB 与 BKCL 大致相当或略领先。主持人据此认为，对加拿大金融股大量卖出备兑期权通常并不理想。不加备兑期权的杠杆银行基金 HCAL 表现最好。
-- 在 CBNK 的比较中，主持人展示 CBNK 明显优于 ZWB 和 BKCL。
-- 2026 年 2 月，BANK 排在 BKCL 前面。他估计 BKCL 覆盖比例约 40%，而 BANK 最高 33%。
-- 2026 年 9 月，从 2023 年年中起算的比较中，BKCL 和 BKCC 排在最后。他惊讶 BKCL 明显落后于普通等权重银行 ETF ZEB，并怀疑是否因为备兑期权过多。
+杠杆会放大银行股下跌造成的亏损，而基金集中于六家银行，缺少跨行业分散。卖出的备兑期权越多，银行股上涨时放弃的收益也越多。批评者认为，对加拿大金融股大量卖出备兑期权通常并不是理想做法。
 
-## 视频内容总结
+在从 2023 年年中开始、截至 2026 年 9 月的一次比较中，BKCL 和 BKCC 排在最后。BKCL 也明显落后于 ZEB（BMO Equal Weight Banks Index ETF，等权重持有加拿大大型银行、不卖备兑期权的指数 ETF），这使批评者怀疑其备兑期权覆盖比例过高。
 
-- 推出日期为 2023 年 7 月 5 日。2023 年 8 月，推出后不久，主持人称 BKCL 是他轮动中的新成员。
-- 后来的业绩比较以 7 月 5 日为起点，因为它是该组中最新的基金。
-- 卖出 EIT.UN 后，他把 5,000 美元投入 BKCL 以保留加拿大敞口，并指出金融和能源是加拿大最大的两个行业。
-- 后来为了精简，他把 BKCL 和 Evolve 的 BANK 作为两只主要的加拿大金融行业持仓，并提到通过 HDIV 仍持有 HMAX。
-- 在组合更新中，他在 1 月把 BKCL 换成 BANK 以简化组合，因为 BANK 已持有同样的六家银行。他说 BKCL 大致打平。
-- 2026 年 9 月，他仍把 BKCL 和 BKCC 放在纯等权重加拿大银行备兑期权 ETF 的比较中。
-- 2023 年的讨论提到收益率高于 15% 和 16%。后来与 SIXY 的比较提到约 12% 至 13%，接近官网 12.71% 的年化分配收益率（截至 December 24, 2026）。
+## 历史变化
+
+BKCL 于 2023 年 7 月 5 日推出。由于它当时是同类基金中最新的一只，后来的一些业绩比较以这一天作为共同起点。推出后，基金收益率从 2023 年的 15% 以上，变为后来约 12% 至 13%。截至 2026 年 9 月，BKCL 仍被归入只投资等权重加拿大银行的备兑期权 ETF 进行比较。
+
+## 常见比较
+
+BKCC 是 BKCL 的无杠杆版本。CBNK 主要对杠杆部分卖出期权，而 BKCL 的期权覆盖比例更高；在一次比较中，CBNK 明显优于 BKCL 和 ZWB（BMO Covered Call Canadian Banks ETF，加拿大六大银行备兑期权 ETF）。ZWB 没有杠杆，在另一次比较中表现与 BKCL 大致相当或略微领先，而使用杠杆但不卖备兑期权的 HCAL（Hamilton Enhanced Canadian Bank ETF，不卖备兑期权的加拿大六大银行杠杆 ETF）表现最好。
+
+BKCL 覆盖的是银行，与同时投资多个行业的 HDIV（Hamilton Enhanced Canadian Covered Call ETF，以加拿大为主的多行业杠杆备兑期权基金）相比更加集中；HDIV 也通过其底层基金持有加拿大金融股。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official sources, checked December 28, 2026: [Global X Canada — BKCL](https://www.globalx.ca/product/bkcl) and [Global X Canada — BKCL product sheet](https://assets.globalx.ca/product_sheet%2Fen%2Fbkcl.pdf).
+官网核实日期：December 28, 2026。来源：[Global X Canada — BKCL](https://www.globalx.ca/product/bkcl) and [Global X Canada — BKCL product sheet](https://assets.globalx.ca/product_sheet%2Fen%2Fbkcl.pdf).
 
-| Item | Official information |
-|---|---|
-| Full fund name | Global X Enhanced Equal Weight Canadian Banks Covered Call ETF |
-| Issuer / manager | Global X Investments Canada Inc. |
-| Listing exchange and currency | Toronto Stock Exchange (TSX); CAD; currency hedging not applicable |
-| Inception date | July 5, 2023 |
-| Management fee / MER | Management fee 0.65% plus applicable sales tax; MER **1.51%** as at June 30, 2026 |
-| Distribution frequency | Monthly |
-| Latest distribution and yield | **$0.255** per unit, ex-dividend and record date November 30, 2026, paid December 7, 2026. Annualized distribution yield **12.71%** as at December 24, 2026; 12-month trailing yield **12.25%** as at November 30, 2026 |
-| AUM | Net assets **$171,157,093** as at December 24, 2026 |
-| Leverage | Generally approximately **125%** exposure through cash borrowing |
-| Benchmark | Solactive Equal Weight Canada Banks Index |
-| Top holdings | See the holdings tables below |
+| Item | Official information | 来源 / Source |
+|---|---|---|
+| Full fund name | Global X Enhanced Equal Weight Canadian Banks Covered Call ETF | [Global X Canada — BKCL](https://www.globalx.ca/product/bkcl)，核实于 December 28, 2026 |
+| Issuer / manager | Global X Investments Canada Inc. | [Global X Canada — BKCL](https://www.globalx.ca/product/bkcl)，核实于 December 28, 2026 |
+| Listing exchange and currency | Toronto Stock Exchange (TSX); CAD; currency hedging not applicable | [Global X Canada — BKCL](https://www.globalx.ca/product/bkcl)，核实于 December 28, 2026 |
+| Inception date | July 5, 2023 | [Global X Canada — BKCL](https://www.globalx.ca/product/bkcl)，核实于 December 28, 2026 |
+| Management fee / MER | Management fee 0.65% plus applicable sales tax; MER **1.51%** as at June 30, 2026 | [Global X Canada — BKCL](https://www.globalx.ca/product/bkcl)，核实于 December 28, 2026 |
+| Distribution frequency | Monthly | [Global X Canada — BKCL](https://www.globalx.ca/product/bkcl)，核实于 December 28, 2026 |
+| Latest distribution and yield | **$0.255** per unit, ex-dividend and record date November 30, 2026, paid December 7, 2026. Annualized distribution yield **12.71%** as at December 24, 2026; 12-month trailing yield **12.25%** as at November 30, 2026 | [Global X Canada — BKCL](https://www.globalx.ca/product/bkcl)，核实于 December 28, 2026 |
+| AUM | Net assets **$171,157,093** as at December 24, 2026 | [Global X Canada — BKCL](https://www.globalx.ca/product/bkcl)，核实于 December 28, 2026 |
+| Leverage | Generally approximately **125%** exposure through cash borrowing | [Global X Canada — BKCL](https://www.globalx.ca/product/bkcl)，核实于 December 28, 2026 |
+| Benchmark | Solactive Equal Weight Canada Banks Index | [Global X Canada — BKCL](https://www.globalx.ca/product/bkcl)，核实于 December 28, 2026 |
+| Top holdings | See the holdings tables below | [Global X Canada — BKCL](https://www.globalx.ca/product/bkcl)，核实于 December 28, 2026 |
 
 讨论中的收益率和覆盖比例与官网当前数字不完全相同，部分来自不同日期。六大银行组合、25% 杠杆以及与无杠杆银行备兑基金的关系与官网一致。
 
-### 持仓 / Holdings（截至 2026-11-30）
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Global X Canada — BKCL](https://www.globalx.ca/product/bkcl), as at November 30, 2026. The page does not list holding tickers.
 
