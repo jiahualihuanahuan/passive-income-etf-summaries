@@ -61,6 +61,8 @@ HHIS（Harvest Diversified High Income Shares ETF，持有一篮子 Harvest 美�
 
 Hamilton 官网标明 QDAY 不对冲货币，与部分较早的描述不同。
 
+其他官方来源 / Other official sources：[QDAY fact sheet (November 30, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/12/QDAY_EN_2026-11.pdf)，核实于 2026-12-28。
+
 ## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Hamilton ETFs — QDAY](https://hamiltonetfs.com/etf/qday/), as at November 30, 2026.

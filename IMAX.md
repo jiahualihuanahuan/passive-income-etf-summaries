@@ -50,6 +50,8 @@ IMAX 于 2026 年 5 月与 CMAX（Hamilton Canadian Equity YIELD MAXIMIZER ETF�
 | 杠杆 / Leverage | Hamilton states that IMAX does not use leverage | [Hamilton ETFs — IMAX](https://hamiltonetfs.com/etf/imax/)，核实于 2026-12-28 |
 | 风险等级 / Risk rating | Medium | [Hamilton ETFs — IMAX](https://hamiltonetfs.com/etf/imax/)，核实于 2026-12-28 |
 
+其他官方来源 / Other official sources：[Hamilton IMAX fact sheet (November 30, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/12/IMAX_EN_2026-11.pdf)，核实于 2026-12-28。
+
 ## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Hamilton ETFs — IMAX](https://hamiltonetfs.com/etf/imax/), as at November 30, 2026. All listed holdings are shown.

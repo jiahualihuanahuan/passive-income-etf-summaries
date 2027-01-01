@@ -1,115 +1,65 @@
 # QQCL - Global X Enhanced Nasdaq-100 Covered Call ETF
 
-**代码 / Ticker**: QQCL (TSX)  
-**发行商 / Provider**: Global X Canada（原 Horizons ETFs）  
-**成立 / Launch**: 官网成立日期为 2023 年 10 月 10 日；一期视频称其为 2023 年底推出，2023 年底录制的 Horizons 概览称其 "very very new"  
-**定位 / Focus**: 纳斯达克 100 指数，加上备兑看涨期权和 25% 杠杆  
-**类别 / Category**: Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦  
+**类别 / Category**: Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦
 
-## 一句话概述
+QQCL 是 Global X Investments Canada Inc.（前身为 Horizons ETFs）发行、在多伦多证券交易所（TSX）上市的增强型纳斯达克 100 收入 ETF，于 2023 年 10 月 10 日成立。它通过持有 QQCC（Global X Nasdaq-100 Covered Call ETF，不加杠杆的纳斯达克 100 备兑期权 ETF），并使用约 25% 的借款杠杆，获得约 125% 的纳斯达克 100 备兑期权敞口。收入主要来自底层基金卖出看涨期权收取的权利金，每月派息。它适合希望以较简单的方式获得偏重科技和增长的纳斯达克 100 收入敞口、并能承受杠杆风险的投资者。
 
-QQCL 是 Global X Canada 发行的增强型纳斯达克 100 备兑期权 ETF，即 QQCC 的 25% 杠杆版本，通过持有约 125% 的 QQCC 获得纳斯达克 100 备兑期权敞口，每月派息。
+## 策略与管理方式
 
-## 基金经理如何管理
+纳斯达克 100 按市值加权，约一半是科技股，主要公司包括 Nvidia、Microsoft、Apple、Amazon、Google、Meta、Tesla、Broadcom 和 Netflix，也包括 Costco、Pepsi、AstraZeneca 和 T-Mobile 等非科技公司。QQCL 通过 QQCC 获得这一指数的敞口。
 
-### 策略与持仓
+备兑看涨期权由底层的 QQCC 在纳斯达克 100 指数（NDX）上卖出。基金收取期权权利金，代价是指数涨过行权价时放弃部分上涨收益。覆盖比例最多为组合的 50%，行权价通常接近平价或略高于当前指数价格。截至 2026 年 11 月 30 日，官网显示平均覆盖率为 45.42%，平均价外程度为 3.12%。
 
-- QQCL 被描述为 "the Nasdaq 100 index with covered calls and 25 percent leverage"，是不加杠杆的纳斯达克 100 备兑期权 ETF QQCC 的 25% 杠杆版本。
-- 杠杆版本只是持有 125% 的不加杠杆 ETF；QQCL 的持仓显示 QQCC 为 125。官网持仓表显示 QQCC 99.93%，杠杆通过借款实现，持仓表未单列借款。
-- 敞口是按市值加权的纳斯达克 100。主持人指出该指数约 50% 是科技股（另一处说 "about 55 tech stocks"），并有 Costco、Pepsi、AstraZeneca 和 T-Mobile 等非科技公司。
-- 展示的主要公司包括 Nvidia、Microsoft、Apple、Amazon、Google、Meta、Tesla、Broadcom 和 Netflix。主持人称它是 "pure Nasdaq 100"，持仓没有问题。
+QQCL 使用约 25% 的杠杆。官网持仓表以另一种口径显示 QQCC 占 99.93%、现金占 0.07%，没有单独列出用于实现杠杆的借款。基金不对冲货币，因此美元兑加元走强对加元投资者有利。
 
-### 期权操作
+## 收益和派息机制
 
-- 备兑看涨期权在纳斯达克 100 指数本身上卖出（NDX 指数期权），由底层 QQCC 卖出。
-- **覆盖比例**：最多为组合的 50%。Horizons 确认其新的备兑期权政策允许最多 50% 的覆盖比例。官网组合指标显示截至 2026 年 11 月 30 日平均覆盖率为 45.42%。
-- **行权价**：通常接近平价或略微价外。官网显示平均价外程度为 3.12%。
+QQCL 每月派息，金额可能根据市场情况、波动率和预测进行调整。2026 年 11 月 30 日除息的派息为每单位 $0.315；截至 2026 年 12 月 24 日，分配收益率为 15.07%。纳斯达克 100 的波动通常大于标普 500，因此这类基金的收益率往往略高于标普 500 备兑期权基金。
 
-### 杠杆
-
-- 25% 杠杆，约 125% 敞口。
-
-### 再平衡与选股
-
-- 跟踪纳斯达克 100。视频没有讨论再平衡方法。
-
-### 派息政策
-
-- 每月派息。主持人说应预期月度派息会有一些变化。
-
-### 费用与货币
-
-- 管理费 85 个基点；MER 更高，因为包含杠杆成本（一期视频显示 MER 为 1.88）。官网显示管理费 0.85%，MER 1.71%（截至 2026 年 6 月 30 日）。
-- 不对冲至加元，因此加元走弱、美元走强对 QQCL 有利。
-- 发行商名称：2023 年的概览称其为 Horizons ETFs；后来的视频称发行商为 Global X (Canada)。
+基金管理费为 0.85%，另加销售税。管理费用率（MER）更高，因为包含杠杆成本；截至 2026 年 6 月 30 日，MER 为 1.71%，较早的一次记录为 1.88%。
 
 ## 优点
 
-- 简单：主持人称其 "straight up super simple"，就是纳斯达克 100 指数加备兑期权。
-- 总回报接近指数：QQCL 66%，QQC 65%， "pretty much neck and neck"，而不加杠杆的 QQCC 回报为 53%，主持人以此说明 25% 杠杆的重要性。
-- 收益率通常略高于标普 500 备兑期权基金，因为纳斯达克 100 波动更大；主持人预期约 13.5–15%。
-- 比 QQQY 这类纯科技基金更分散：4 月科技股大幅下跌时，QQQY 跌得比 QQCL 更多。
-- 主持人称纳斯达克 100 是他最喜欢的指数。
+支持者认为，QQCL 的结构简单明了，就是纳斯达克 100 指数加上备兑期权和适度杠杆。杠杆有助于弥补备兑期权对上涨的限制：一次比较中，QQCL 的总回报为 66%，接近不卖期权的 QQC（CI Invesco NASDAQ 100 Index ETF，加拿大上市的纳斯达克 100 指数 ETF）的 65%，而不加杠杆的 QQCC 为 53%。
 
-## 缺点 / 风险
+与只持有科技股的纳斯达克备兑期权基金相比，QQCL 更分散。在一次 4 月科技股大幅下跌期间，纯科技的同类基金跌幅大于 QQCL。
 
-- **杠杆**：杠杆增加波动；主持人认为对于长期买入并持有的投资者来说，这种波动是可以接受的。
-- **上涨受限**：备兑期权限制最多 50% 组合的上涨空间。
-- **费用**：管理费 85 个基点，主持人批评它比 QQCC 的 65 个基点高 20 个基点， "just because it's leveraged"。
-- **汇率**：不对冲，因此加元走强会降低以加元计算的回报。
-- **派息可能变化**：派息可能根据市场、波动率和预测进行调整。
-- **科技权重高**：比标普 500 有更多科技敞口和波动。
+## 风险
 
-## 视频内容总结
+杠杆会增加波动并放大亏损；支持者认为，对于长期持有的投资者，这种波动可以接受，但这取决于投资者的风险承受能力。备兑期权会限制最多一半组合的上涨空间。纳斯达克 100 的科技股权重高于标普 500，波动也更大。
 
-### 历史变动
+基金不对冲货币，加元走强会降低以加元计算的回报。派息可能变化。批评者指出，QQCL 的 0.85% 管理费比不加杠杆的 QQCC 的 0.65% 高 0.20 个百分点。
 
-- 2023 年底，QQCL 被描述为非常新；由于成立不到一年的基金无法显示收益率，收益率需要手动计算。
+## 历史变化
 
-### 派息变化
+QQCL 由当时名为 Horizons ETFs 的发行商推出，现在的发行商名称为 Global X Canada。2023 年开始时，每月派息为 25 美分，并在整个 2024 年保持不变。2025 年 1 月，基金宣布将月度派息从 25 美分提高到 29.5 美分，增幅为 18%。之后，派息曾有一个月降至 27.5 美分，随后回到 29.5 美分，再升至 31.5 美分。
 
-- 2023 年开始时每月 25 美分，并在整个 2024 年保持 25 美分。
-- 2025 年 1 月宣布，QQCL 从每月 25 美分提高到 29.5 美分，增加 18%。
-- 后来有一个月为 27.5 美分，然后回到 29.5 美分，之后为 31.5 美分。
-- 在 QQCL 与 QQQY 的比较视频中，最新派息从 27.5 美分升至 29.5 美分，收益率约 15.5%。
+## 常见比较
 
-### 市场表现
+QQCC 是 QQCL 不加杠杆的基础基金，费用较低，风险也较低。QQC 跟踪纳斯达克 100 但不卖备兑期权，是衡量 QQCL 总回报的常见基准；另一段时期，QQCL 在 4 月之前一直跑赢 QQC，之后略微落后。
 
-- 在一期谈及所持基金优点的视频中，QQCL 略低于 QQC，但在 4 月之前一直跑赢它。
-
-### 与其他基金的比较
-
-- **QQCC**：QQCL 是 QQCC 的杠杆版本。
-- **QQC**：总回报接近。
-- **HHIS**：与 HHIS 相比，主持人把 HHIS 看作 QQCL 的集中版本。
-- **QQQY**：QQCL 更分散。
-
-### 主持人与嘉宾观点
-
-- QQCL 被列为频道备兑期权 ETF 的 "Four Horsemen" 之一，与 HYLD、HDIV 和 HHIS 并列。
-- 主持人把 QQCL 描述为他最喜欢的核心仓位之一，并将其列在他持有的 ETF 中。
-- 他把它定位为纳斯达克 100 收入敞口， "a little bit more technology focus a little bit more growth focus"，同时仍是纯指数。
+Evolve 的 QQQY（Evolve NASDAQ Technology Enhanced Yield Index Fund，加拿大上市、只持有纳斯达克 100 中科技公司的备兑期权 ETF）更集中于科技股。HHIS（Harvest Diversified High Income Shares ETF，持有一篮子 Harvest 美国个股备兑期权 ETF 的杠杆基金）也被视为比 QQCL 更集中的美国股票收入基金。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check (as of 2026-12-28)
+## 关键数据 / Key facts
+
+官网核实日期：2026-12-28。
 
 | 项目 / Item | 官网数据 / Official value | 来源 / Source |
 |---|---|---|
-| 全称 / Full name | Global X Enhanced Nasdaq-100 Covered Call ETF | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
-| 发行商 / Provider | Global X Investments Canada Inc. | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
-| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange，CAD，Currency Hedging: No | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
-| 成立日期 / Inception | October 10, 2023 | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
-| 管理费 / MER | 管理费 0.85%（另加销售税）；MER 1.71%（截至 June 30, 2026） | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
-| 派息频率 / Distribution frequency | Monthly | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
-| 最新派息与收益率 / Latest distribution & yield | $0.31500（除息日 November 30, 2026）；Distribution Yield 15.07%（截至 December 24, 2026）；12 个月 trailing yield 15.63%（截至 November 30, 2026） | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
-| 资产规模 / AUM | Net Assets $385,963,493（截至 December 24, 2026） | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
-| 杠杆 / Leverage | 轻度杠杆，约 125% 敞口 | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
-| 策略 / Strategy | 通过持有 Global X Nasdaq 100 Covered Call ETF（QQCC）获得 Nasdaq-100 备兑敞口，并用约 125% 的轻度杠杆提高增长潜力和收益。 | [Global X QQCL](https://www.globalx.ca/product/qqcl) |
+| 全称 / Full name | Global X Enhanced Nasdaq-100 Covered Call ETF | [Global X QQCL](https://www.globalx.ca/product/qqcl)，核实于 2026-12-28 |
+| 发行商 / Provider | Global X Investments Canada Inc. | [Global X QQCL](https://www.globalx.ca/product/qqcl)，核实于 2026-12-28 |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange，CAD，Currency Hedging: No | [Global X QQCL](https://www.globalx.ca/product/qqcl)，核实于 2026-12-28 |
+| 成立日期 / Inception | October 10, 2023 | [Global X QQCL](https://www.globalx.ca/product/qqcl)，核实于 2026-12-28 |
+| 管理费 / MER | 管理费 0.85%（另加销售税）；MER 1.71%（截至 June 30, 2026） | [Global X QQCL](https://www.globalx.ca/product/qqcl)，核实于 2026-12-28 |
+| 派息频率 / Distribution frequency | Monthly | [Global X QQCL](https://www.globalx.ca/product/qqcl)，核实于 2026-12-28 |
+| 最新派息与收益率 / Latest distribution & yield | $0.31500（除息日 November 30, 2026）；Distribution Yield 15.07%（截至 December 24, 2026）；12 个月 trailing yield 15.63%（截至 November 30, 2026） | [Global X QQCL](https://www.globalx.ca/product/qqcl)，核实于 2026-12-28 |
+| 资产规模 / AUM | Net Assets $385,963,493（截至 December 24, 2026） | [Global X QQCL](https://www.globalx.ca/product/qqcl)，核实于 2026-12-28 |
+| 杠杆 / Leverage | 轻度杠杆，约 125% 敞口 | [Global X QQCL](https://www.globalx.ca/product/qqcl)，核实于 2026-12-28 |
+| 策略 / Strategy | 通过持有 Global X Nasdaq 100 Covered Call ETF（QQCC）获得 Nasdaq-100 备兑敞口，并用约 125% 的轻度杠杆提高增长潜力和收益。 | [Global X QQCL](https://www.globalx.ca/product/qqcl)，核实于 2026-12-28 |
 
-85 个基点管理费、不对冲、持有 QQCC、覆盖比例最多 50% 和最新派息 31.5 美分与官网一致；成立日期的差异已在标题信息中说明。
-
-### 持仓 / Holdings (as of 2026-11-30)
+## 持仓 / Holdings（截至 2026-11-30）
 
 基金层面持仓：
 

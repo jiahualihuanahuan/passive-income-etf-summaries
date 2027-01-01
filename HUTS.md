@@ -65,6 +65,8 @@ ZUT（BMO Equal Weight Utilities Index ETF，等权重投资公用事业且不�
 
 注意：此前介绍的约 7% 收益率与官网截至 2026-11-30 的 5.44% 年化收益率记录于不同时间。
 
+其他官方来源 / Other official sources：[HUTS fact sheet (November 30, 2026)](https://hamiltonetfs.com/wp-content/uploads/2026/12/HUTS_EN_2026-11.pdf)，核实于 2026-12-28。
+
 ## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Hamilton ETFs — HUTS](https://hamiltonetfs.com/etf/huts/), as at November 30, 2026.

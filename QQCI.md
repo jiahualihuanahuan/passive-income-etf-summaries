@@ -1,108 +1,63 @@
 # QQCI - Invesco NASDAQ 100 Income Advantage ETF
 
-**代码 / Ticker**: QQCI 🇨🇦  
-**发行商 / Provider**: CI Global Asset Management（原 Invesco Canada）  
-**成立 / Launch**: 2024-08-15（官网成立日期）  
-**定位 / Focus**: 通过 QQC、衍生品或结构性产品以及现金等价物获得纳斯达克 100 收入  
-**类别 / Category**: Concentrated diversified (集中型分散) · 🇨🇦  
+**类别 / Category**: Concentrated diversified (集中型分散) · 🇨🇦
 
-## 一句话概述
+QQCI 是最初由 Invesco 推出、自 2026 年 6 月 1 日起由 CI Global Asset Management 管理的纳斯达克 100 收入 ETF，在多伦多证券交易所（TSX）上市，于 2024 年 8 月 15 日成立。它主要持有一只按市值加权的纳斯达克 100 指数 ETF，并使用衍生品或结构性产品增加收入，不使用基金层面的借款。基金每月派息，适合希望以较低费用获得纳斯达克 100 敞口和月度收入、不想使用杠杆的投资者。
 
-QQCI 是加拿大上市的纳斯达克 100 收入 ETF，主要通过持有纳斯达克 100 指数 ETF QQC，并结合期权等衍生品或结构性产品产生收入，不加杠杆，每月派息。
+## 策略与管理方式
 
-## 基金经理如何管理
+截至 2026 年 11 月 30 日，QQCI 将 74.45% 的资产投资于 QQC（CI Invesco NASDAQ 100 Index ETF，加拿大上市的纳斯达克 100 指数 ETF），其余主要为三笔美国短期国债等现金及等价物，现金及等价物合计 25.58%。ETF Facts 显示，基金最多可将 35% 的净资产持有为现金或现金等价物。底层指数基金的主要持仓包括 NVIDIA、Alphabet、Apple、Microsoft 和 Amazon。纳斯达克 100 含有大量科技股，但并不只投资科技行业。
 
-### 策略与持仓
+ETF Facts 将基金的收入策略描述为使用衍生品和/或结构性产品。早期介绍中，这一策略被形容为较基础的备兑期权做法，并通过类似 JPMorgan 所用的股票挂钩票据（ELN）获得期权敞口。期权权利金增加了收入，代价是指数大幅上涨时放弃部分收益。截至 2026 年 11 月 30 日的官方持仓还列出了以 QQQ（Invesco QQQ Trust，美国上市的纳斯达克 100 指数 ETF）为标的的看涨和看跌期权合约，多数显示权重为 0.00%。
 
-- QQCI 是加拿大上市的 Invesco 纳斯达克 100 收入 ETF；QQA 是 Invesco 另一只美国上市的对应基金。主持人称其策略是非常基础的备兑期权做法。
-- 他说 Invesco 像 JPMorgan 一样用股票挂钩票据（ELN）获得期权敞口，并认为这只是实现备兑期权策略的另一种方式。
-- 他把 QQCI 这种经典的按市值加权纳斯达克 100 与等权重基金作对比。
-- 主持人把 QQCI 与其他纳斯达克 100 基金归为一类，指出纳斯达克有很多科技股，同时把这些基金与 HTAE 等专门的科技 ETF 区分开。
-- 官网持仓截至 2026 年 11 月 30 日：QQC 74.45%，三笔美国短期国债分别占 8.35%、8.03% 和 7.03%，现金及等价物合计 25.58%。
+QQCI 的主要份额为加元份额；另有对冲至加元的 QQCI.F 和以美元交易的 QQCI.U。
 
-### 期权操作
+## 收益和派息机制
 
-- 主持人称其为非常基础的备兑期权策略，并通过 ELN 获得期权敞口。
-- 官网持仓列出 QQQ 的看涨和看跌期权合约，多数权重显示为 0.00%。
-- 视频没有说明覆盖比例、行权价和期限。
+QQCI 每月派息。推出时公布的初始加拿大派息为 16.8 美分；2026 年 11 月 27 日除息的派息为每单位 $0.1922。此前有估计称收益率约为 10%；所查阅的 CI 文件没有列出当前收益率。
 
-### 杠杆
-
-- 主持人多次描述 QQCI 不加杠杆。所查阅的 CI 文件没有说明基金层面的借款。
-
-### 再平衡与选股
-
-- 视频没有讨论再平衡方法。
-
-### 派息政策
-
-- 每月派息。
-
-### 费用与管理人
-
-- 推出时主持人强调加拿大管理费较低，为 34 个基点，并有推广期减免。
-- 2024 年 10 月他说推广期零管理费持续到年底，之后变为 34 个基点。CI 的 ETF Facts 显示管理人从成立起至 **2025 年 6 月 30 日**减免管理费；之后的 0.34% 与视频一致。
-- 大多数视频把发行商称为 Invesco。CI 自 2026 年 6 月 1 日起管理该基金，与 2026 年 9 月提到的 Invesco / CI 一致。
+管理费为 0.34%。CI 的 ETF Facts 显示，管理人从基金成立起至 2025 年 6 月 30 日减免了管理费；早期曾有说法认为减免只持续到 2024 年底。截至 2026 年 6 月 30 日，管理费用率（MER）为 0.21%。
 
 ## 优点
 
-- 推出时管理费较低，并有推广期减免。
-- 主持人估计收益率约为 10%。
-- 他认为由管理 QQQ 的 Invesco 推出纳斯达克 100 收入基金是合理的。
-- 2025 年 10 月他说 QQCI 不差，尽管 QQCC 表现更好，他会继续选择 Global X。
-- 2026 年 6 月和 9 月，他说 QQCC 和 QQCI 的表现非常接近。
+QQCI 的管理费较低，成立初期还免除了管理费，并为加拿大投资者提供了按市值加权的纳斯达克 100 收入投资。Invesco 是美国纳斯达克 100 指数基金 QQQ 的管理人，支持者认为由它推出这类收入基金是合理的；转由 CI 管理后，Invesco Advisers 和 Invesco Capital Management 仍担任投资组合副顾问。
 
-## 缺点 / 风险
+## 风险
 
-- 主持人最初说判断这一策略还为时过早。
-- 2026 年 4 月他说 QQCI 略微落后于 QQCL，也落后于 QQC，他认为这对不加杠杆的备兑期权基金来说是正常的。
-- 2026 年 8 月，他在比较中加入另一只不加备兑期权的杠杆纳斯达克 100 基金，并预计那只基金会跑赢；他说 QQCI 略微落后于 Global X 的基金。
+备兑期权策略会限制部分上涨空间。在市场上涨时，不加杠杆的 QQCI 可能落后于不卖期权的纳斯达克 100 指数基金或使用杠杆的同类基金；2026 年 4 月的一次比较中，QQCI 就落后于这两类基金。纳斯达克 100 中科技股权重较高，基金会随这些公司的价格波动。主要份额不对冲货币，投资组合中也有以美元计价的美国国库券，因此加元投资者会受到汇率变动影响。
 
-## 视频内容总结
+## 历史变化
 
-### 历史变动
+QQCI 于 2024 年 8 月 15 日成立，2024 年 10 月公布了较早的一次派息。2025 年 4 月，基金资产约 3,000 万美元，当时派息为 17 美分；截至 2026 年 11 月 30 日，净资产为 6,130 万加元。Invesco Canada Ltd. 将加拿大基金业务出售给 CI 后，CI 自 2026 年 6 月 1 日起管理该基金，基金名称仍保留 Invesco 字样。
 
-- 2024 年 10 月，主持人说 QQCI 公布了他认为是首次的派息。
-- 2025 年 4 月，他提到资产约 3,000 万美元，派息 17 美分。
-- 推出视频提到初始加拿大派息为 16.8 美分；2026 年 11 月 27 日的派息为 $0.1922。
+## 常见比较
 
-### 市场表现
+QQCC（Global X Nasdaq-100 Covered Call ETF，加拿大上市、不加杠杆的纳斯达克 100 备兑期权 ETF）是 QQCI 的主要竞争对手。2024 年 12 月至 2025 年 7 月，虽然 QQCI 费用更低，QQCC 的总回报多次优于 QQCI；2026 年 6 月和 9 月，两者表现非常接近，2026 年 8 月 QQCI 仍略微落后于 Global X 的基金。
 
-- 从 2024 年 12 月到 2025 年 7 月，主持人多次报告 QQCC 在总回报上跑赢 QQCI，尽管 QQCI 费用更低。
-- 2026 年 6 月和 9 月，两者表现非常接近。
-
-### 与其他基金的比较
-
-- **QQCC**：主持人认为 QQCI 是不加杠杆的 Global X 基金 QQCC 的主要竞争对手，也把它视为基础纳斯达克 100 备兑期权 ETF 的选择，与加拿大的 QQCC 相当。
-- **JEPQ**：他也认为 QQCI 与 JEPQ 竞争。
-- **QQCL**：主持人个人持有带杠杆的 QQCL，并说他会选择 QQCL。
-
-### 主持人与嘉宾观点
-
-- 主持人对 QQCI 的评价较为中性，长期更偏好 Global X 的 QQCC 或带杠杆的 QQCL。
+QQCL（Global X Enhanced Nasdaq-100 Covered Call ETF，QQCC 的杠杆版本，使用约 25% 杠杆）承担更高风险，以争取更多增长。美国上市的 QQA（Invesco QQQ Income Advantage ETF，Invesco 在美国发行的对应纳斯达克 100 收入 ETF）和 JEPQ（JPMorgan Nasdaq Equity Premium Income ETF，JPMorgan 主动管理的纳斯达克收入 ETF）也是同类产品。与 HTAE（Harvest Tech Leaders Enhanced Income ETF，使用约 25% 杠杆投资大型科技公司的备兑期权 ETF）等专门的科技 ETF 相比，QQCI 覆盖的是整个纳斯达克 100。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official sources, checked December 28, 2026: [CI monthly profile](https://funds.cifinancial.com/en/documents/static/Fund_Profiles/Exchange_Traded_Funds/383283/InvescoNASDAQ100IncomeAdvantageETF_Monthly_Profile.pdf); [CI ETF Facts](https://funds.cifinancial.com/en/ajax/fund-fact.html?series_id=49788); [CI semi-annual MRFP](https://funds.cifinancial.com/en/documents/static/Financial_Reports/Exchange_Traded_Funds/377460/InvescoNASDAQ100IncomeAdvantageETF_Semi-Annual_Management_Report_of_Fund_Performance_-_Financial_Reports.pdf).
+官网核实日期：2026-12-28。
 
-| Item | Official information |
-|---|---|
-| Full fund name | Invesco NASDAQ 100 Income Advantage ETF – CAD Units |
-| Issuer / manager | CI Global Asset Management since June 1, 2026, following the sale of Invesco Canada Ltd.'s Canadian fund business to CI; portfolio sub-advisors Invesco Advisers, Inc. and Invesco Capital Management LLC |
-| Listing exchange and currency | TSX; CAD (QQCI). Separate units: QQCI.F (CAD hedged) and QQCI.U (USD) |
-| Inception date | 2024-08-15 |
-| Management fee / MER | Management fee **0.34%**, waived from inception until June 30, 2025. MER **0.21%** as at June 30, 2026 |
-| Distribution frequency | Monthly |
-| Latest distribution and yield | **$0.1922** per unit, ex-date November 27, 2026, per the November 30, 2026 monthly profile. Yield: 官网未列出 in the CI documents checked. |
-| AUM | **$61.3 million** CAD total net assets as at November 30, 2026 |
-| Leverage | No fund-level borrowing is stated in the CI monthly profile (November 30, 2026) or ETF Facts (June 9, 2026). ETF Facts describe an income strategy using derivatives and/or structured products. |
-| Risk rating | Medium (ETF Facts, June 9, 2026) |
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Invesco NASDAQ 100 Income Advantage ETF – CAD Units | [CI monthly profile](https://funds.cifinancial.com/en/documents/static/Fund_Profiles/Exchange_Traded_Funds/383283/InvescoNASDAQ100IncomeAdvantageETF_Monthly_Profile.pdf)，核实于 2026-12-28 |
+| 发行商 / Provider | CI Global Asset Management since June 1, 2026, following the sale of Invesco Canada Ltd.'s Canadian fund business to CI; portfolio sub-advisors Invesco Advisers, Inc. and Invesco Capital Management LLC | [CI monthly profile](https://funds.cifinancial.com/en/documents/static/Fund_Profiles/Exchange_Traded_Funds/383283/InvescoNASDAQ100IncomeAdvantageETF_Monthly_Profile.pdf)，核实于 2026-12-28 |
+| 交易所 / 货币 / Exchange & currency | TSX; CAD (QQCI). Separate units: QQCI.F (CAD hedged) and QQCI.U (USD) | [CI monthly profile](https://funds.cifinancial.com/en/documents/static/Fund_Profiles/Exchange_Traded_Funds/383283/InvescoNASDAQ100IncomeAdvantageETF_Monthly_Profile.pdf)，核实于 2026-12-28 |
+| 成立日期 / Inception | 2024-08-15 | [CI monthly profile](https://funds.cifinancial.com/en/documents/static/Fund_Profiles/Exchange_Traded_Funds/383283/InvescoNASDAQ100IncomeAdvantageETF_Monthly_Profile.pdf)，核实于 2026-12-28 |
+| 管理费 / MER | Management fee **0.34%**, waived from inception until June 30, 2025. MER **0.21%** as at June 30, 2026 | [CI monthly profile](https://funds.cifinancial.com/en/documents/static/Fund_Profiles/Exchange_Traded_Funds/383283/InvescoNASDAQ100IncomeAdvantageETF_Monthly_Profile.pdf)，核实于 2026-12-28 |
+| 派息频率 / Distribution frequency | Monthly | [CI monthly profile](https://funds.cifinancial.com/en/documents/static/Fund_Profiles/Exchange_Traded_Funds/383283/InvescoNASDAQ100IncomeAdvantageETF_Monthly_Profile.pdf)，核实于 2026-12-28 |
+| 最新派息与收益率 / Latest distribution & yield | **$0.1922** per unit, ex-date November 27, 2026, per the November 30, 2026 monthly profile. Yield: 官网未列出 in the CI documents checked. | [CI monthly profile](https://funds.cifinancial.com/en/documents/static/Fund_Profiles/Exchange_Traded_Funds/383283/InvescoNASDAQ100IncomeAdvantageETF_Monthly_Profile.pdf)，核实于 2026-12-28 |
+| 资产规模 / AUM | **$61.3 million** CAD total net assets as at November 30, 2026 | [CI monthly profile](https://funds.cifinancial.com/en/documents/static/Fund_Profiles/Exchange_Traded_Funds/383283/InvescoNASDAQ100IncomeAdvantageETF_Monthly_Profile.pdf)，核实于 2026-12-28 |
+| 杠杆 / Leverage | No fund-level borrowing is stated in the CI monthly profile (November 30, 2026) or ETF Facts (June 9, 2026). ETF Facts describe an income strategy using derivatives and/or structured products. | [CI ETF Facts](https://funds.cifinancial.com/en/ajax/fund-fact.html?series_id=49788)，核实于 2026-12-28 |
+| 风险等级 / Risk rating | Medium (ETF Facts, June 9, 2026) | [CI ETF Facts](https://funds.cifinancial.com/en/ajax/fund-fact.html?series_id=49788)，核实于 2026-12-28 |
 
-不加杠杆与 CI 文件一致；费用减免期限、管理人和派息的差异已在正文中说明。
+其他官方来源 / Other official sources：[CI semi-annual MRFP](https://funds.cifinancial.com/en/documents/static/Financial_Reports/Exchange_Traded_Funds/377460/InvescoNASDAQ100IncomeAdvantageETF_Semi-Annual_Management_Report_of_Fund_Performance_-_Financial_Reports.pdf)，核实于 2026-12-28。
 
-### 持仓 / Holdings（截至 2026-11-30）
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [CI monthly profile](https://funds.cifinancial.com/en/documents/static/Fund_Profiles/Exchange_Traded_Funds/383283/InvescoNASDAQ100IncomeAdvantageETF_Monthly_Profile.pdf), as at November 30, 2026. Top 10 listed positions.
 
