@@ -1,95 +1,67 @@
 # UTES - Evolve Canadian Utilities Enhanced Yield Index Fund
 
-**代码 / Ticker**: UTES 🇨🇦  
-**发行商 / Provider**: Evolve Funds Group Inc.  
-**成立 / Launch**: Evolve 基金页面为 2024 年 9 月 3 日；ETF Facts 为 2024 年 9 月 4 日  
-**定位 / Focus**: 等权重跟踪十家加拿大公用事业、电信和管道公司的指数，卖出备兑看涨期权，最高 25% 杠杆  
-**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦  
+**类别 / Category**: Sector + leverage (行业型 + 杠杆) · 🇨🇦
 
-## 一句话概述
+UTES 是 Evolve Funds Group 发行、在多伦多证券交易所（TSX）上市的加拿大公用事业杠杆 ETF，于 2024 年 9 月成立。它等权重跟踪由十家加拿大大型公用事业、管道和电信公司组成的指数，使用最高 25% 的杠杆，并卖出备兑看涨期权。基金的收入来自底层公司的股息和期权权利金，每月派息。它适合希望从加拿大基础服务公司获得较高收入、并能接受杠杆和行业集中风险的投资者。
 
-UTES 是 Evolve 发行的杠杆备兑期权 ETF，等权重持有十家加拿大公用事业、管道和电信公司。
+## 策略与管理方式
 
-## 基金经理如何管理
+Evolve 表示，UTES 跟踪指数，是因为在只有少数大公司的行业中，主动选股增加价值的空间很小。Evolve 认为这些业务属于基本服务，现金流具有持续性。持仓包括电力相关公司、三大电信公司 Bell、Telus 和 Rogers，以及管道公司 Enbridge、TC Energy 和 Pembina Pipeline。UTES 不属于 Evolve 的 Ultra Yield 系列。
 
-### 策略与管理人思路
+Evolve 最多对 33% 的组合卖出看涨期权，通常卖出价外期权，因此大部分组合保留上涨空间。基金通过借款购买额外股票，杠杆最高为 25%，即 1.25 倍敞口。基金不对冲货币。管理费为 0.60%，另加适用的销售税；2026 年 7 月 16 日的 ETF Facts 显示，管理费用率（MER）为 0.85%。
 
-- 主持人介绍 UTES 是 Evolve 继 BANK 之后的第二只杠杆备兑期权 ETF，与 BANK 非常相似，同样持有 10 只股票。
-- Evolve 的代表表示，UTES 跟踪指数，因为在只有少数大公司的行业中，选股增加价值的空间很小。Evolve 认为这些业务是基本服务，现金流具有持续性。
-- 主持人向 Evolve 确认，UTES 不属于 Evolve 的 Ultra Yield 系列。
-- 提到的持仓包括电力相关公司、三大电信公司 Bell、Telus 和 Rogers，以及管道公司 Enbridge、TC Energy 和 Pembina Pipeline。
+## 收益和派息机制
 
-### 期权操作
-
-- Evolve 最多对 **33%** 的组合卖出看涨期权，通常为**价外**期权。相比之下，UMAX 对 50% 的组合卖出平价看涨期权，且不加杠杆。
-- 视频没有说明期权期限。
-
-### 杠杆
-
-- 最高 **25%** 杠杆，与十家公司的组合一样，均与 Evolve 官网一致。Evolve 表示，BANK 和 UTES 这两只使用 25% 杠杆的基金都很成功。
-
-### 再平衡与选股
-
-- 等权重跟踪加拿大前十大公用事业、管道和电信公司的指数。视频没有说明再平衡频率。
-
-### 派息政策
-
-- 推出时，主持人估计收益率约为 12% 至 14%。Evolve 宣布首次派息后，主持人开始感兴趣，并提到 **16%** 的收益率。
-- Evolve 报告截至 2026 年 11 月 30 日的过去 12 个月收益率为 **19.76%**。这些数字来自不同时间，计算方法也可能不同。
+UTES 每月派息。推出时，有人估计收益率约为 12% 至 14%；Evolve 宣布首次派息后，按当时价格计算的收益率被描述为 16%。Evolve 报告，截至 2026 年 11 月 30 日的过去 12 个月收益率为 19.76%。这些数字来自不同时间，计算方法也可能不同。截至 2026 年 12 月 21 日，最新派息为每单位 $0.13800。
 
 ## 优点
 
-- 持有具有持续性现金流的基本服务公司。
-- 期权覆盖相对较少且多为价外，不同于 UMAX 对一半组合卖出平价期权的做法。
-- 主持人称其收益率曾达 16%；他买入了 $20,000 的 UTES。
-- 2026 年 4 月，在主持人比较的加拿大公用事业备兑期权基金中，UTES 排名高于 UMAX，但 Harvest 的全球公用事业基金排在两者之前。
+UTES 持有提供基本服务、现金流具有持续性的公司。与一些期权操作更积极的公用事业基金相比，它的期权覆盖比例较低，而且多为价外期权，保留了更多上涨空间。杠杆和期权共同提高了基金的收益率。
 
-## 缺点 / 风险
+2026 年 4 月，在一组加拿大相关公用事业备兑期权基金的比较中，UTES 排名高于 UMAX（Hamilton Utilities Yield Maximizer ETF，不使用杠杆的加拿大公用事业备兑期权 ETF），但 Harvest 的全球公用事业基金排在两者之前。
 
-- **杠杆**：较高的收益率伴随着 25% 杠杆。
-- **集中**：集中持有十家防御型加拿大公司。
-- **利率**：Evolve 解释，利率上升曾导致部分资金从高股息公用事业转向债券。
+## 风险
 
-## 视频内容总结
+较高的收益率伴随着最高 25% 的杠杆，市场下跌时杠杆会放大损失。基金集中持有十家加拿大公司，行业和地域都很集中。
 
-### 历史变动
+公用事业股对利率较敏感。Evolve 解释，利率上升曾导致部分资金从高股息公用事业股票转向债券。
 
-- Evolve 后来推出了 CUTE，这是基于同一指数、不加杠杆的基金。
-- Evolve 自己的文件对成立日期有一天的差异：基金页面为 2024 年 9 月 3 日，ETF Facts 为 2024 年 9 月 4 日。
+## 历史变化
 
-### 与其他基金的比较
+UTES 是 Evolve 继 BANK（Evolve Canadian Banks and Lifecos Enhanced Yield Index Fund，使用 25% 杠杆、持有加拿大银行和寿险公司的备兑期权 ETF）之后推出的第二只杠杆备兑期权 ETF，两者设计非常相似，都持有 10 只股票。Evolve 自己的文件对成立日期有一天的差异：基金页面为 2024 年 9 月 3 日，ETF Facts 为 2024 年 9 月 4 日。Evolve 后来推出了基于同一指数、不使用杠杆的 CUTE（Evolve Canadian Utilities Yield Fund，不使用杠杆的加拿大公用事业收入 ETF）。
 
-- **ENCL**：主持人把 UTES 视为 ENCL 的补充，因为 UTES 包括管道和其他派息的加拿大大型公司。
-- **地域**：UTES 和 UMAX 只投资加拿大，ZWU 投资北美，Harvest 的 HUTL 及相关基金投资全球。
+## 常见比较
 
-### 主持人与嘉宾观点
+UMAX 对 50% 的组合卖出平价看涨期权，并且不使用杠杆；UTES 的期权覆盖比例较低，但使用杠杆。有观点把 UMAX 相对较弱的表现部分归因于其较激进的备兑期权操作。
 
-- 主持人曾把 UTES 作为其加拿大敞口的一部分，而他的大部分组合在美国。
-- 主持人后来卖出了全部 UTES。卖出后他说，他更喜欢 HHIS 持有的美国公司，HHIS 的收益率也更高、费用更低。
-- 主持人把 UMAX 相对较弱的部分原因归于激进的备兑期权操作。
+ENCL（Global X Enhanced Canadian Oil And Gas Equity Covered Call ETF，加拿大油气和管道公司杠杆备兑期权 ETF）常被视为可与 UTES 搭配的基金，因为 UTES 还包括管道以外的其他加拿大大型派息公司。
+
+从地域看，UTES 和 UMAX 只投资加拿大，ZWU（BMO Covered Call Utilities ETF，北美公用事业、电信和管道公司备兑期权 ETF）投资北美，HUTL（Harvest Utilities Leaders Income ETF，全球公用事业公司备兑期权 ETF）等 Harvest 基金投资全球。也有投资者更偏好 HHIS（Harvest Diversified High Income Shares ETF，持有多只 Harvest 美国单股收入基金的 ETF）所持有的美国公司，并认为 HHIS 的收益率更高、费用更低。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official sources, checked December 28, 2026: [Evolve ETFs — UTES](https://evolveetfs.com/product/utes/), [Evolve — UTES ETF Facts (July 16, 2026)](https://evolve-cdn.tor1.cdn.digitaloceanspaces.com/wp-content/uploads/2026/07/ETF-Facts-UTES-Evolve-Canadian-Utilities-Enhanced-Yield-Index-Fund.pdf) and [Evolve — UTES holdings CSV](https://evolveetfs.com/wp-content/uploads/holdings/UTES.csv).
+官网核实日期：2026-12-28。
 
-| Item | Official information |
-|---|---|
-| Full fund name | Evolve Canadian Utilities Enhanced Yield Index Fund |
-| Issuer / manager | Evolve Funds Group Inc. |
-| Listing exchange and currency | Toronto Stock Exchange (TSX); CAD, unhedged |
-| Inception date | September 3, 2024 on the fund page; September 4, 2024 in ETF Facts |
-| Management fee / MER | Management fee 0.60% plus applicable sales taxes; MER **0.85%** per ETF Facts dated July 16, 2026 |
-| Distribution frequency | Monthly |
-| Latest distribution and yield | **$0.13800** per unit, as at December 21, 2026. Trailing 12-month yield **19.76%** as at November 30, 2026 |
-| AUM | Fund total net assets **$476.55 million**; page header as at December 23, 2026 |
-| Leverage | **Up to 25% (1.25x)**, through borrowing to purchase additional equity securities |
-| Risk rating | Medium |
+来源：[Evolve ETFs — UTES](https://evolveetfs.com/product/utes/)、[Evolve — UTES ETF Facts (July 16, 2026)](https://evolve-cdn.tor1.cdn.digitaloceanspaces.com/wp-content/uploads/2026/07/ETF-Facts-UTES-Evolve-Canadian-Utilities-Enhanced-Yield-Index-Fund.pdf)、[Evolve — UTES holdings CSV](https://evolveetfs.com/wp-content/uploads/holdings/UTES.csv)。
 
-十家公司的组合和 25% 杠杆与 Evolve 一致；收益率和成立日期的差异已在上文说明。
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Evolve Canadian Utilities Enhanced Yield Index Fund | [Evolve ETFs — UTES](https://evolveetfs.com/product/utes/)，核实于 2026-12-28 |
+| 发行商 / Provider | Evolve Funds Group Inc. | [Evolve ETFs — UTES](https://evolveetfs.com/product/utes/)，核实于 2026-12-28 |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange (TSX); CAD, unhedged | [Evolve ETFs — UTES](https://evolveetfs.com/product/utes/)，核实于 2026-12-28 |
+| 成立日期 / Inception | September 3, 2024 on the fund page; September 4, 2024 in ETF Facts | [Evolve ETFs — UTES](https://evolveetfs.com/product/utes/)；[Evolve — UTES ETF Facts (July 16, 2026)](https://evolve-cdn.tor1.cdn.digitaloceanspaces.com/wp-content/uploads/2026/07/ETF-Facts-UTES-Evolve-Canadian-Utilities-Enhanced-Yield-Index-Fund.pdf)，核实于 2026-12-28 |
+| 管理费 / MER | Management fee 0.60% plus applicable sales taxes; MER **0.85%** per ETF Facts dated July 16, 2026 | [Evolve ETFs — UTES](https://evolveetfs.com/product/utes/)；[Evolve — UTES ETF Facts (July 16, 2026)](https://evolve-cdn.tor1.cdn.digitaloceanspaces.com/wp-content/uploads/2026/07/ETF-Facts-UTES-Evolve-Canadian-Utilities-Enhanced-Yield-Index-Fund.pdf)，核实于 2026-12-28 |
+| 派息频率 / Distribution frequency | Monthly | [Evolve ETFs — UTES](https://evolveetfs.com/product/utes/)，核实于 2026-12-28 |
+| 最新派息与收益率 / Latest distribution & yield | **$0.13800** per unit, as at December 21, 2026. Trailing 12-month yield **19.76%** as at November 30, 2026 | [Evolve ETFs — UTES](https://evolveetfs.com/product/utes/)，核实于 2026-12-28 |
+| 资产规模 / AUM | Fund total net assets **$476.55 million**; page header as at December 23, 2026 | [Evolve ETFs — UTES](https://evolveetfs.com/product/utes/)，核实于 2026-12-28 |
+| 杠杆 / Leverage | **Up to 25% (1.25x)**, through borrowing to purchase additional equity securities | [Evolve ETFs — UTES](https://evolveetfs.com/product/utes/)，核实于 2026-12-28 |
+| 风险等级 / Risk rating | Medium | [Evolve ETFs — UTES](https://evolveetfs.com/product/utes/)，核实于 2026-12-28 |
 
-### 持仓 / Holdings（截至 2026-12-23）
+基金页面与 ETF Facts 的成立日期相差一天；不同时期的收益率来自不同日期，计算方法也可能不同。
+
+## 持仓 / Holdings（截至 2026-12-23）
 
 Source: [Evolve — UTES holdings CSV](https://evolveetfs.com/wp-content/uploads/holdings/UTES.csv), retrieved December 28, 2026; the file was last modified December 24, 2026 (08:00 ET) and contains no as-of date itself. The [Evolve fund page](https://evolveetfs.com/product/utes/) labels its holdings section as at December 23, 2026. All ten underlying stocks:
 

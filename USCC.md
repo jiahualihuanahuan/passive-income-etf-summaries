@@ -1,97 +1,71 @@
 # USCC - Global X S&P 500 Covered Call ETF
 
-**代码 / Ticker**: USCC 🇨🇦；美元份额 **USCC.U**  
-**发行商 / Provider**: Global X Canada（较早时为 Horizons ETFs）  
-**成立 / Launch**: 2011 年 9 月 13 日（官网成立日期）  
-**定位 / Focus**: 加拿大上市、不加杠杆的美国大盘股敞口，卖出备兑看涨期权  
-**类别 / Category**: Diversified (分散型) · 🇨🇦  
+**类别 / Category**: Diversified (分散型) · 🇨🇦
 
-## 一句话概述
+USCC 是 Global X Investments Canada（前身为 Horizons ETFs）发行、在多伦多证券交易所（TSX）上市的美国大盘股 ETF，官网成立日期为 2011 年 9 月 13 日。它通过底层 ETF 获得标普 500 敞口，并对标普 500 指数卖出备兑看涨期权。基金不使用杠杆，每月派息，收入来自底层股票的股息和期权权利金。支持者认为，它适合希望以较低费用获得广泛美国股票敞口和月度收入的投资者。
 
-USCC 是 Global X Canada 发行的加拿大上市 ETF，提供美国大盘股敞口并对标普 500 指数卖出备兑看涨期权，不加杠杆。
+## 策略与管理方式
 
-## 基金经理如何管理
+目前，USCC 通过 USSX.U（Global X S&P 500 Index ETF 的美元交易单位，直接持有标普 500 成分股）获得美国大盘股敞口。早期 USCC 持有 HULC（Global X US Large Cap Index Corporate Class ETF，美国大盘股公司类别指数 ETF），该基金约持有 500 家公司，当时科技股占 33%，略高于估计的标普 500 的 28% 至 29%。因此，较早时有观点指出 USCC 严格来说并不是标普 500，只是与之非常接近。
 
-### 策略与持仓
+Global X 为 USCC 卖出标普 500 指数（SPX）看涨期权，覆盖率最高为 50%，其余部分保留完整的上涨空间。基金不对冲货币；另有美元交易单位 USCC.U。管理费为 0.39%，另加适用的销售税。
 
-- 主持人把 USCC 描述为基本上是**美国大盘股加备兑期权**，与标普 500 非常接近；较早的讨论说它严格意义上并不是标普 500。现在的官方名称是 Global X S&P 500 Covered Call ETF，与后来的描述一致。
-- 早期 USCC 持有 **HULC**。主持人说 HULC 持有约 500 家公司，科技敞口略高于标普 500：**33%**，而他估计标普 500 约为 28% 至 29%。目前官网列出的底层基金是 **Global X S&P 500 Index ETF（USSX.U）**。
+## 收益和派息机制
 
-### 期权操作
+USCC 每月派息。Global X Canada 表示，USCC 及其杠杆版本的派息可能包含少量来自标普 500 股息的境外收入。
 
-- Global X 为 USCC 卖出 **SPX** 指数期权。
-- 覆盖率最高 **50%**。视频没有说明行权价和期权期限。
-
-### 杠杆
-
-- 不加杠杆。杠杆版本 USCL 持有 **125%** 的 USCC 敞口。Global X 确认 USCL 不会同时收取两只基金的管理费。
-
-### 再平衡与选股
-
-- 视频没有讨论再平衡或选股方法。
-
-### 派息与税务
-
-- Global X Canada 表示，USCC 或 USCL 的派息可能包含少量来自标普 500 股息的境外收入。
-- 视频没有说明派息政策的其他细节。
-
-### 费用与货币
-
-- 管理费 **39 个基点**，与官网 0.39% 一致。
-- **不对冲货币**。
+官网显示，2026 年 11 月 30 日登记、12 月 7 日支付的派息为每单位 $0.12000。截至 2026 年 12 月 24 日，年化分配收益率为 10.09%；截至 2026 年 11 月 30 日，过去 12 个月收益率为 10.17%。
 
 ## 优点
 
-- **广泛敞口和低费用**：主持人认为 39 个基点的管理费非常有竞争力。
-- **收益率**：主持人根据 7 月 18 日的价格，展示了**超过 10%** 的收益率，没有给出更精确的数字。官网截至 2026 年 12 月 24 日的年化分配收益率为 10.09%。
-- **参与上涨**：主持人偏好 USCC 及类似基金，因为它们能捕捉上涨。
-- **适用账户**：在讨论美国上市基金相关的 15% 预扣税时，USCC 被提到可作为 TFSA 或现金账户中的加拿大上市替代选择。
+USCC 提供广泛的美国大盘股敞口，支持者认为 0.39% 的管理费非常有竞争力。由于期权最多覆盖一半组合，基金仍能参与相当一部分市场上涨，这也是支持者偏好 USCC 及类似基金的原因。
 
-## 缺点 / 风险
+对于关注美国上市基金 15% 预扣税的投资者，USCC 曾被提及可作为免税储蓄账户（TFSA）或普通现金账户中的加拿大上市替代选择。
 
-- **上涨受限**：卖出的备兑期权越多，放弃的上涨空间越多。主持人比较了 USCC 最高 50% 的覆盖率和竞争基金最高 33% 的覆盖率，后者在标普 500 大幅上涨时可以获得更多收益。
-- **汇率**：USCC 不对冲货币，因此主持人把它与不对冲的 ESPX.B 比较，而不是对冲的 ESPX。
-- **税务**：派息可能包含少量境外收入。
+## 风险
 
-## 视频内容总结
+卖出的备兑看涨期权越多，基金放弃的上涨空间越多。USCC 的最高覆盖率为 50%，而一些竞争基金最高为 33%；标普 500 大幅上涨时，覆盖率较低的基金可以获得更多收益。
 
-### 历史变动
+基金不对冲货币，美元与加元之间的汇率变化会影响以加元计算的回报。派息中少量的境外收入也会影响税务处理。
 
-- 管理费从 **65 个基点降至 39 个基点**。主持人估计 MER 会从当时显示的 **0.80%** 降至约 **0.54%**；目前官网 MER 为 **0.47%**（截至 2026 年 6 月 30 日）。
-- 官网成立日期 **2011 年 9 月 13 日** 远早于一次介绍中所说的 USCC 已存在“一年多”。那次介绍并未说明这是指基金最初的成立时间，官网也没有解释基金更早的历史。
+## 历史变化
 
-### 与其他基金的比较
+USCC 的管理费从 0.65% 降至 0.39%。降费时，有人估计管理费用率（MER）会从当时的 0.80% 降至约 0.54%；截至 2026 年 6 月 30 日，官网 MER 为 0.47%。底层基金也从早期的 HULC 变为目前的 USSX（Global X S&P 500 Index ETF，标普 500 指数 ETF） 美元单位。
 
-- **ESPX**：主持人说 USCC 的表现与 Evolve 的 ESPX 非常相似；在另一处比较中，他说 USCC 的表现略好。
-- **JEPI**：对于不想使用杠杆的投资者，主持人更偏好 USCC 或 ESPX，而不是 JEPI。
-- **组合中的使用**：2023 年 12 月，USCC 是 HYLD 的持仓之一，也是 Global X 全股票多指数基金的组成部分。
+官网成立日期为 2011 年 9 月 13 日，早于一次介绍中所说的基金只存在“一年多”；官网没有进一步说明基金更早的历史。
 
-### 主持人与嘉宾观点
+## 常见比较
 
-- 主持人把 USCC 视为收入投资者获得广泛美国股票敞口的方式，并说自己持有很多 USCC。
+USCL（Global X Enhanced S&P 500 Covered Call ETF，USCC 的杠杆版本）持有约 125% 的 USCC 敞口。Global X 确认，USCL 不会同时收取两只基金的管理费。
+
+ESPX（Evolve S&P 500 Enhanced Yield Fund，标普 500 备兑期权 ETF）是 USCC 的相近产品，两者表现非常相似，有一次比较中 USCC 略好。由于 USCC 不对冲货币，更合适的比较对象是 ESPX 的不对冲单位 ESPX.B。对于不想使用杠杆的投资者，有支持者更偏好 USCC 或 ESPX，而不是 JEPI（JPMorgan Equity Premium Income ETF，美国上市的股票期权收入 ETF）。
+
+2023 年 12 月，USCC 是 HYLD（Hamilton Enhanced U.S. Covered Call ETF，以美国股票为主、使用杠杆的备兑期权基金中的基金）的持仓之一，也是 Global X 全股票多指数基金的组成部分。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official source, checked December 28, 2026: [Global X Canada — USCC](https://www.globalx.ca/product/uscc)
+官网核实日期：2026-12-28。
 
-| Item | Official information |
-|---|---|
-| Full fund name | Global X S&P 500 Covered Call ETF |
-| Issuer / manager | Global X Investments Canada Inc. |
-| Listing exchange and currency | Toronto Stock Exchange; CAD; currency hedging: No |
-| Inception date | September 13, 2011 |
-| Management fee / MER | Management fee 0.39% (Plus applicable sales tax); MER 0.47% As at June 30, 2026 |
-| Distribution frequency | Monthly (if any) |
-| Latest distribution and yield | $0.12000 per unit; record date November 30, 2026; paid December 7, 2026. Annualized distribution yield 10.09% as at December 24, 2026; 12-month trailing yield 10.17% as at November 30, 2026 |
-| AUM | Net assets $594,990,891 As at December 24, 2026 |
-| Leverage | Official leverage figure: 官网未列出. |
-| Top holdings | See the holdings table below |
+来源：[Global X Canada — USCC](https://www.globalx.ca/product/uscc)。
 
-管理费与官网一致；底层 ETF、指数描述、MER 及存在时间的差异已在上文说明。
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Global X S&P 500 Covered Call ETF | [Global X Canada — USCC](https://www.globalx.ca/product/uscc)，核实于 2026-12-28 |
+| 发行商 / Provider | Global X Investments Canada Inc. | [Global X Canada — USCC](https://www.globalx.ca/product/uscc)，核实于 2026-12-28 |
+| 交易所 / 货币 / Exchange & currency | Toronto Stock Exchange; CAD; currency hedging: No | [Global X Canada — USCC](https://www.globalx.ca/product/uscc)，核实于 2026-12-28 |
+| 成立日期 / Inception | September 13, 2011 | [Global X Canada — USCC](https://www.globalx.ca/product/uscc)，核实于 2026-12-28 |
+| 管理费 / MER | Management fee 0.39% (Plus applicable sales tax); MER 0.47% As at June 30, 2026 | [Global X Canada — USCC](https://www.globalx.ca/product/uscc)，核实于 2026-12-28 |
+| 派息频率 / Distribution frequency | Monthly (if any) | [Global X Canada — USCC](https://www.globalx.ca/product/uscc)，核实于 2026-12-28 |
+| 最新派息与收益率 / Latest distribution & yield | $0.12000 per unit; record date November 30, 2026; paid December 7, 2026. Annualized distribution yield 10.09% as at December 24, 2026; 12-month trailing yield 10.17% as at November 30, 2026 | [Global X Canada — USCC](https://www.globalx.ca/product/uscc)，核实于 2026-12-28 |
+| 资产规模 / AUM | Net assets $594,990,891 As at December 24, 2026 | [Global X Canada — USCC](https://www.globalx.ca/product/uscc)，核实于 2026-12-28 |
+| 杠杆 / Leverage | Official leverage figure: 官网未列出. | [Global X Canada — USCC](https://www.globalx.ca/product/uscc)，核实于 2026-12-28 |
+| Top holdings | See the holdings table below | [Global X Canada — USCC](https://www.globalx.ca/product/uscc)，核实于 2026-12-28 |
 
-### 持仓 / Holdings（截至 2026-11-30）
+早期底层基金、费用和派息数据与当前官网数据来自不同时期，差异见正文。
+
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Global X Canada — USCC](https://www.globalx.ca/product/uscc), as at November 30, 2026.
 

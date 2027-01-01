@@ -1,98 +1,74 @@
 # USHI - Ninepoint Enhanced U.S. Equity HighShares ETF
 
-**代码 / Ticker**: USHI 🇨🇦  
-**发行商 / Provider**: Ninepoint Partners LP  
-**成立 / Launch**: 2026-09-14（基金页面）；ETF Facts 为 2026 年 7 月 30 日  
-**定位 / Focus**: 集中持有约 25 只美国大盘股，主动管理备兑看涨期权，最高 33% 杠杆  
-**类别 / Category**: Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦  
+**类别 / Category**: Concentrated + leverage (集中型分散 + 杠杆) · 🇨🇦
 
-## 一句话概述
+USHI 是 Ninepoint Partners LP 发行、在多伦多证券交易所（TSX）上市的集中型美国大盘股 ETF，是其加拿大基金 ECHI（Ninepoint Enhanced Canadian HighShares ETF，加拿大单股备兑期权基金的组合）的美国版本。它从标普 500 成分股中选择约 25 家公司，主动卖出备兑看涨期权，并可使用最高 33% 的杠杆。基金每月派息两次，收入来自股票股息和期权权利金。支持者认为，它适合希望获得较高收入、同时偏好传统美国蓝筹股的投资者。
 
-USHI 是 Ninepoint 发行的集中型美国大盘股 ETF，是 ECHI 的美国版本，结合主动备兑期权和杠杆，每月派息两次。
+## 策略与管理方式
 
-## 基金经理如何管理
+Ninepoint 从标普 500 成分股中选择公司，权重不是等权重。USHI 不是固定不变的指数，管理人可以添加、删除或替换公司。持仓包括 Goldman Sachs、Caterpillar、GE 和 Union Pacific 等。USHI 不持有加密货币相关资产，2026 年 10 月时也不持有 SpaceX。
 
-### 策略与持仓
+基金主动管理备兑看涨期权，最多可对组合的 50% 卖出期权，但这是上限，并不意味着基金会卖出到 50%。
 
-- 主持人将 USHI 介绍为 Ninepoint 新推出的一体化美国集中型组合，提供美国大盘股敞口、备兑期权，并每月派息两次。
-- 持有约 **25** 只股票，是主持人当时比较的基金中持股数量最多的。
-- USHI 完全不持有加密货币相关资产，不同于持有 Coinbase 和 Strategy 的 HHIS 和 BIGY。主持人认为它更像传统的标普 500、风险较低的蓝筹股敞口。
-- 主持人认为其行业配置更接近标普 500 和 PAYU，而 BIGY 和 HHIS 更像纳斯达克 100。他提到 Goldman Sachs、Caterpillar、GE，以及 USHI 特有的 Union Pacific 等持仓。2026 年 10 月他提到 USHI 不持有 SpaceX。
+杠杆上限为 33%。2026 年 7 月 30 日的 ETF Facts 说明，杠杆通过现金借款实现。Ninepoint 表示，预计使用与 ECHI 相近的杠杆，最高约 25%；把上限设为 33%，是因为杠杆比例会随市场价格波动而变化，需要留出余地。
 
-### 期权操作
+USHI 管理费为 0.40%，不对冲加元。
 
-- 主动管理备兑看涨期权，最多可对净资产的 **50%** 卖出期权，与 HHIS 和 BIGY 相同；但主持人对这类基金表示，这并不意味着基金一定会达到 50%。
-- 视频没有说明行权价和期权期限。
+## 收益和派息机制
 
-### 杠杆
+USHI 每月派息两次。推出前，有人估计收益率会在 20% 出头，低于波动更高的同类基金约 25% 至 30% 的水平，因为 USHI 所持股票的波动较低。2026 年 9 月，有记录显示 USHI 的起始收益率为 15%。Ninepoint 基金页面没有列出收益率。
 
-- 最高 **33%** 杠杆，与 BIGY 相同，而 PAYU 和 HHIS 使用 25%。33% 的上限与基金页面和 ETF Facts 一致。
-- Ninepoint 表示，预计使用与 ECHI 相近的杠杆，最高 **25%**；33% 是上限，因为杠杆比例会随市场价格波动而变化，所以需要留出余地。
-
-### 再平衡与选股
-
-- Ninepoint 从**标普 500** 成分股中选择公司，权重**不是等权重**。USHI 不是固定不变的指数，可以添加、删除或替换公司。
-- 视频没有说明具体的再平衡频率。
-
-### 派息政策
-
-- 每月派息两次。
-- 推出时，主持人估计收益率在 20% 出头，更接近 PAYU，而不是 HHIS 和 BIGY 约 25% 至 30% 的水平，因为 USHI 的股票波动较低。2026 年 9 月，他说 USHI 的起始收益率为 **15%**，低于波动更高的 HHIS 和 BIGY。Ninepoint 基金页面未列出 USHI 的收益率。
-
-### 费用与货币
-
-- 管理费 **0.4%**，与基金页面的 0.40% 一致。
-- 不对冲至加元。
+官网显示，2026 年 12 月 15 日除息、12 月 21 日支付的派息为每股 $0.06500；基金还宣布将于 2027 年 1 月 7 日支付 $0.06500。
 
 ## 优点
 
-- **蓝筹股组合**：不持有加密货币相关资产，主持人认为其风险低于持有这类资产的同类基金。
-- **优于标普 500 的补充**：主持人认为它可以很好地补充 USCL 或标普 500 投资，因为它更集中、波动更大，因此期权费也比标普 500 更多。
-- **费用**：主持人喜欢 USHI 的选股、策略和费用。
-- **早期表现**：2026 年 10 月，主持人说由于 USHI 更接近标普 500，跑赢 VFV 会是一个好迹象，而且当时确实跑赢，但他指出数据非常有限。
+支持者认为，USHI 是较传统、偏向标普 500 的蓝筹股组合。由于不持有加密货币相关资产，它的风险被认为低于持有这类资产的同类基金。支持者也认可 Ninepoint 的选股、策略和 0.40% 的管理费。
 
-## 缺点 / 风险
+USHI 比标普 500 更集中，波动也更大，因此可以收取更多期权权利金，支持者认为它可以补充广泛的标普 500 投资。2026 年 10 月，USHI 曾跑赢 VFV（Vanguard S&P 500 Index ETF，在加拿大上市的标普 500 指数 ETF），但当时的数据非常有限。
 
-- **集中**：比标普 500 更集中，意味着波动更大。
-- **汇率**：不对冲至加元。
-- **历史很短**：2026 年 10 月，主持人指出 USHI 只有几周的数据。
+## 风险
 
-## 视频内容总结
+USHI 的风险评级为中高，这是因为基金较新而作出的估计。基金只持有约 25 只股票，比标普 500 集中，波动更大；杠杆会进一步放大市场下跌时的损失。备兑看涨期权限制了部分上涨空间。
 
-### 与其他基金的比较
+基金不对冲加元，因此受到汇率变化影响。USHI 成立时间很短，可供评估的业绩记录有限。
 
-- 主持人认为 Ninepoint 最后推出产品，吸收了 HHIS、BIGY 和 PAYU 的优点，并从 BIGY 吸取经验，没有采用等权重，也没有大量配置加密货币。
-- 他按保守程度从高到低排序：**PAYU、USHI、BIGY 2.0、HHIS**。
-- 2026 年 9 月，他把 HYLD 和 USHI 归为标普 500 风格，把 QQCL 和 QDAY 归为更偏纳斯达克的敞口，把 HHIS 和 BIGY 归为集中型敞口。
+## 历史变化
 
-### 主持人与嘉宾观点
+Ninepoint 的两份官方资料给出了不同的成立日期：基金页面显示 2026 年 9 月 14 日，ETF Facts 则显示基金于 2026 年 7 月 30 日开始运作。由于是新基金，管理费用率（MER）尚未列出。截至 2026 年 11 月 30 日，基金资产为 1,069 万加元。有观点认为，Ninepoint 推出较晚，吸收了同类产品的优点，选择了非等权重配置，也没有配置加密货币相关资产。
 
-- 主持人认为 USHI 是其美国敞口的良好补充。
-- 2026 年 10 月，他报告买入了 **$10,000** 的 USHI，称它类似于 HHIS 或 BIGY，但更偏向标普 500 而不是纳斯达克 100。
+## 常见比较
+
+HHIS（Harvest Diversified High Income Shares ETF，持有多只 Harvest 美国单股收入基金的 ETF）和 BIGY（Evolve US Equity UltraYield ETF，集中持有美国大型股的杠杆备兑期权 ETF）同样最多可对 50% 的组合卖出期权，但它们持有 Coinbase、Strategy 等加密货币相关公司，风格更接近纳斯达克 100。BIGY 的杠杆上限也是 33%，HHIS 使用 25%。
+
+PAYU（Brompton U.S. Equity HighPay ETF，主动管理、使用约 25% 杠杆的美国股票备兑期权基金）的行业配置与 USHI 一样，更接近标普 500。在一次按保守程度从高到低的排序中，依次为 PAYU、USHI、BIGY 的新版本和 HHIS。
+
+与 USCL（Global X Enhanced S&P 500 Covered Call ETF，杠杆标普 500 备兑期权 ETF）相比，USHI 更集中，支持者认为两者可以互相补充。另有观点把 HYLD（Hamilton Enhanced U.S. Covered Call ETF，以美国股票为主、使用杠杆的备兑期权基金中的基金）和 USHI 归为标普 500 风格，把 QQCL（Global X Enhanced Nasdaq-100 Covered Call ETF，纳斯达克 100 杠杆备兑期权 ETF）和 QDAY（Hamilton Enhanced Technology DayMAX ETF，以美国科技股为主并卖出当日到期看涨期权的杠杆 ETF）归为更偏纳斯达克的基金。
 
 部分内容来自赞助视频或发行人访谈
 
-## 官网核实 / Official-site fact check
+## 关键数据 / Key facts
 
-Official sources, checked December 28, 2026: [Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/); [Ninepoint ETF Facts (July 30, 2026)](https://www.ninepoint.com/media/uzjfr0u3/ninepoint-enhanced-us-equity-highshares-etf-fund-facts.pdf).
+官网核实日期：2026-12-28。
 
-| Item | Official information |
-|---|---|
-| Full fund name | Ninepoint Enhanced U.S. Equity HighShares ETF |
-| Issuer / manager | Ninepoint Partners LP |
-| Listing exchange and currency | TSX; CAD |
-| Inception date | Fund page: September 14, 2026. ETF Facts (July 30, 2026): "Date ETF started: July 30, 2026". The two official sources differ. |
-| Management fee / MER | Management fee **0.40%**. MER: 官网未列出 (ETF Facts: not available because the ETF is new) |
-| Distribution frequency | Twice-monthly (semi-monthly) |
-| Latest distribution and yield | $0.06500 per share, record and ex-dividend date December 15, 2026, paid December 21, 2026; $0.06500 also announced for payment January 7, 2027. Yield: 官网未列出 |
-| AUM | **$10.69M** CAD as at November 30, 2026 |
-| Leverage | Up to **33%**, per the Ninepoint fund page ("Leverage Ratio: up to 33%"). ETF Facts (July 30, 2026) state leverage is created through cash borrowings and aggregate exposure to cash borrowing will be up to **33%** of unlevered net asset value. In the Q&A, Ninepoint said it expects to use a ratio similar to ECHI's, up to 25%, and that the 33% ceiling gives leeway as prices move. |
-| Covered calls | Up to 50% of portfolio (fund page); ETF Facts: maximum write level of 50% of the portfolio securities held |
-| Risk rating | Medium to high (ETF Facts; estimate, as the ETF is new) |
+来源：[Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/)、[Ninepoint ETF Facts (July 30, 2026)](https://www.ninepoint.com/media/uzjfr0u3/ninepoint-enhanced-us-equity-highshares-etf-fund-facts.pdf)。
 
-33% 杠杆上限和 0.40% 管理费与官网一致；收益率、实际计划使用的杠杆以及成立日期的差异已在上文说明。
+| 项目 / Item | 官网数据 / Official value | 来源 / Source |
+|---|---|---|
+| 全称 / Full name | Ninepoint Enhanced U.S. Equity HighShares ETF | [Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/)，核实于 2026-12-28 |
+| 发行商 / Provider | Ninepoint Partners LP | [Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/)，核实于 2026-12-28 |
+| 交易所 / 货币 / Exchange & currency | TSX; CAD | [Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/)，核实于 2026-12-28 |
+| 成立日期 / Inception | Fund page: September 14, 2026. ETF Facts (July 30, 2026): "Date ETF started: July 30, 2026". The two official sources differ. | [Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/)；[Ninepoint ETF Facts (July 30, 2026)](https://www.ninepoint.com/media/uzjfr0u3/ninepoint-enhanced-us-equity-highshares-etf-fund-facts.pdf)，核实于 2026-12-28 |
+| 管理费 / MER | Management fee **0.40%**. MER: 官网未列出 (ETF Facts: not available because the ETF is new) | [Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/)；[Ninepoint ETF Facts (July 30, 2026)](https://www.ninepoint.com/media/uzjfr0u3/ninepoint-enhanced-us-equity-highshares-etf-fund-facts.pdf)，核实于 2026-12-28 |
+| 派息频率 / Distribution frequency | Twice-monthly (semi-monthly) | [Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/)，核实于 2026-12-28 |
+| 最新派息与收益率 / Latest distribution & yield | $0.06500 per share, record and ex-dividend date December 15, 2026, paid December 21, 2026; $0.06500 also announced for payment January 7, 2027. Yield: 官网未列出 | [Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/)，核实于 2026-12-28 |
+| 资产规模 / AUM | **$10.69M** CAD as at November 30, 2026 | [Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/)，核实于 2026-12-28 |
+| 杠杆 / Leverage | Up to **33%**, per the Ninepoint fund page ("Leverage Ratio: up to 33%"). ETF Facts (July 30, 2026) state leverage is created through cash borrowings and aggregate exposure to cash borrowing will be up to **33%** of unlevered net asset value. In the Q&A, Ninepoint said it expects to use a ratio similar to ECHI's, up to 25%, and that the 33% ceiling gives leeway as prices move. | [Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/)；[Ninepoint ETF Facts (July 30, 2026)](https://www.ninepoint.com/media/uzjfr0u3/ninepoint-enhanced-us-equity-highshares-etf-fund-facts.pdf)，核实于 2026-12-28 |
+| Covered calls | Up to 50% of portfolio (fund page); ETF Facts: maximum write level of 50% of the portfolio securities held | [Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/)；[Ninepoint ETF Facts (July 30, 2026)](https://www.ninepoint.com/media/uzjfr0u3/ninepoint-enhanced-us-equity-highshares-etf-fund-facts.pdf)，核实于 2026-12-28 |
+| 风险等级 / Risk rating | Medium to high (ETF Facts; estimate, as the ETF is new) | [Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/)；[Ninepoint ETF Facts (July 30, 2026)](https://www.ninepoint.com/media/uzjfr0u3/ninepoint-enhanced-us-equity-highshares-etf-fund-facts.pdf)，核实于 2026-12-28 |
 
-### 持仓 / Holdings（截至 2026-11-30）
+基金页面与 ETF Facts 给出的成立日期不同；杠杆上限为 33%，Ninepoint 预计实际使用的杠杆最高约 25%。
+
+## 持仓 / Holdings（截至 2026-11-30）
 
 Source: [Ninepoint — USHI](https://www.ninepoint.com/funds/ninepoint-enhanced-us-equity-highshares-etf/), Portfolio Holdings as at 11/30/2026. Top 10 of 25 listed exposures. The page identifies holdings by name only and says the table shows look-through equity exposure and excludes cash, options and certain other positions.
 
