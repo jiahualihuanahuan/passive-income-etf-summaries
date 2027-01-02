@@ -78,6 +78,8 @@ Harvest Premium Yield 系列的 HPYB、HPYE 和 HPYG 按审核决定保留或归
 - PAYB：~25% of NAV — [Brompton PAYB fund page](https://www.bromptongroup.com/product/brompton-financials-highpay-etf/)
 - BANK：up to 25% (1.25x) — [Evolve BANK fund page](https://evolveetfs.com/product/bank/)
 - SIXY：up to 33% (1.33x NAV) — [Evolve SIXY fund page](https://evolveetfs.com/product/sixy/)
+- OILY：up to 25% (up to 1.25x) — [Evolve OILY fund page](https://evolveetfs.com/product/oily/)
+- TECY：up to 33% (up to 1.33x) — [Evolve TECY fund page](https://evolveetfs.com/product/tecy/)
 - HPYE：（「适度杠杆，部分来自期权，具体比例官网未列出」） — [Harvest HPYE fund page](https://harvestportfolios.com/etf/hpye/)
 - ENCL：~25% (125% exposure) — [Global X ENCL fund page](https://www.globalx.ca/product/encl)
 - HBTE：~25% — [Harvest HBTE fund page](https://harvestportfolios.com/etf/hbte/)
