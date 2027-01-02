@@ -148,6 +148,8 @@
 - [PAYI](PAYU-PAYI.md) 🇨🇦 Brompton Utilities and Infrastructure HighPay ETF — 主动管理的公用事业和基础设施备兑期权基金，每月派息两次（杠杆约净资产的 25%） [来源](https://www.bromptongroup.com/product/brompton-utilities-infrastructure-highpay-etf/)
 - [HPYB](HPYB.md) 🇨🇦 Harvest Premium Yield Canadian Bank ETF — 持有加拿大六大银行，卖出看涨和看跌期权，每月派息两次（「适度杠杆，部分来自期权，具体比例官网未列出」） [来源](https://harvestportfolios.com/etf/hpyb/)
 - [HPYG](HPYG.md) 🇨🇦 Harvest Premium Yield Gold ETF — 持有黄金矿业公司及少量实物黄金，卖出看涨和看跌期权（「适度杠杆，部分来自期权，具体比例官网未列出」） [来源](https://harvestportfolios.com/etf/hpyg/)
+- [PAYT](PAYT.md) 🇨🇦 Brompton Technology HighPay ETF — 通过 TLF 和直接持股投资科技公司，每月派息两次（杠杆约净资产的 25%） [来源](https://www.bromptongroup.com/product/brompton-technology-highpay-etf/)
+- [PAYB](PAYB.md) 🇨🇦 Brompton Financials HighPay ETF — 通过 BFIN 和直接持股投资金融公司，每月派息两次（杠杆约净资产的 25%） [来源](https://www.bromptongroup.com/product/brompton-financials-highpay-etf/)
 
 ## Multi-asset (多资产)
 

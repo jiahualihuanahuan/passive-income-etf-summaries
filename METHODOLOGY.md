@@ -71,6 +71,8 @@ Harvest Premium Yield 系列的 HPYB、HPYE 和 HPYG 按审核决定保留或归
 - PAYU：~25% of NAV — [Brompton PAYU fund page](https://www.bromptongroup.com/product/brompton-u-s-equity-highpay-etf/)
 - YMAG：up to 25% — [Purpose YMAG fund page](https://www.purposeinvest.com/funds/tech-innovators-yield-shares-purpose-etf)
 - PAYG：~25% of NAV — [Brompton PAYG fund page](https://www.bromptongroup.com/product/brompton-global-equity-highpay-etf/)
+- PAYT：~25% of NAV — [Brompton PAYT fund page](https://www.bromptongroup.com/product/brompton-technology-highpay-etf/)
+- PAYB：~25% of NAV — [Brompton PAYB fund page](https://www.bromptongroup.com/product/brompton-financials-highpay-etf/)
 - HPYE：（「适度杠杆，部分来自期权，具体比例官网未列出」） — [Harvest HPYE fund page](https://harvestportfolios.com/etf/hpye/)
 - ENCL：~25% (125% exposure) — [Global X ENCL fund page](https://www.globalx.ca/product/encl)
 - HBTE：~25% — [Harvest HBTE fund page](https://harvestportfolios.com/etf/hbte/)
