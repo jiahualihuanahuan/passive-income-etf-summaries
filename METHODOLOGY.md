@@ -89,6 +89,7 @@ Harvest Premium Yield 系列的 HPYB、HPYE 和 HPYG 按审核决定保留或归
 - EQHI：up to 33% of NAV through cash borrowing — [Ninepoint EQHI fund page](https://www.ninepoint.com/funds/ninepoint-enhanced-global-technology-highshares-etf/)
 - EUHI：up to 33% of NAV through cash borrowing — [Ninepoint EUHI fund page](https://www.ninepoint.com/funds/ninepoint-enhanced-canadian-utilities-highshares-etf/)
 - EDHI：up to 33% of NAV through cash borrowing — [Ninepoint EDHI fund page](https://www.ninepoint.com/funds/ninepoint-enhanced-aerospace-and-defense-highshares-etf/)
+- NRGI：约 17% actual bank borrowing per the 2026-09-30 quarterly disclosure (bank indebtedness (17.3)% of NAV); the combined 300% of NAV limit is a permitted cap, not the leverage the fund actually uses — [Ninepoint NRGI quarterly portfolio disclosure](https://www.ninepoint.com/media/vbzltyut/qpd-q3-ninepoint-energy-income-fund.pdf)
 - EMCL：约 25% (leverage ratio approximately 125%, cash borrowing) — [Global X EMCL fund page](https://www.globalx.ca/product/emcl)
 - EACL：约 25% (leverage ratio approximately 125%, cash borrowing) — [Global X EACL fund page](https://www.globalx.ca/product/eacl)
 - HPYE：（「适度杠杆，部分来自期权，具体比例官网未列出」） — [Harvest HPYE fund page](https://harvestportfolios.com/etf/hpye/)
