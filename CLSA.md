@@ -1,8 +1,8 @@
 # CLSA - Brompton Split Corp. Enhanced Equity Income ETF
 
-**类别 / Category**: Diversified (分散型) · 🇨🇦
+**类别 / Category**: Concentrated diversified (集中型分散) · 🇨🇦
 
-CLSA 是 Brompton Funds Limited 发行、在多伦多证券交易所（TSX）上市的主动管理收入 ETF，于 2025 年 3 月 20 日成立。Brompton 称它是加拿大第一只拆分股份公司 A 股 ETF。基金主动投资多家加拿大拆分股份公司（split share corporation）的 A 股（Class A shares），这些 A 股背后是大型股息股票组合，其中以加拿大和北美金融公司为主。基金每月派息。CLSA 本身的官网资料没有提到基金层面的借款杠杆，但 A 股本身的结构会放大底层股票的涨跌。它适合希望通过一只 ETF 持有多只拆分股份 A 股、并获得月度收入的投资者。
+CLSA 是 Brompton Funds Limited 发行、在多伦多证券交易所（TSX）上市的主动管理收入 ETF，于 2025 年 3 月 20 日成立。Brompton 称它是加拿大第一只拆分股份公司 A 股 ETF。基金主动投资多家加拿大拆分股份公司（split share corporation）的 A 股（Class A shares），这些 A 股背后是大型股息股票组合，其中以加拿大和北美金融公司为主。基金每月派息。基金没有基金层面的借款，但拆分股份 A 股结构本身会放大收益和亏损。它适合希望通过一只 ETF 持有多只拆分股份 A 股、并获得月度收入的投资者。
 
 ## 策略与管理方式
 

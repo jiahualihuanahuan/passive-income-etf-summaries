@@ -80,6 +80,8 @@ Harvest Premium Yield 系列的 HPYB、HPYE 和 HPYG 按审核决定保留或归
 - SIXY：up to 33% (1.33x NAV) — [Evolve SIXY fund page](https://evolveetfs.com/product/sixy/)
 - OILY：up to 25% (up to 1.25x) — [Evolve OILY fund page](https://evolveetfs.com/product/oily/)
 - TECY：up to 33% (up to 1.33x) — [Evolve TECY fund page](https://evolveetfs.com/product/tecy/)
+- SVCL：约 25% (leverage ratio approximately 125%, cash borrowing) — [Global X SVCL fund page](https://www.globalx.ca/product/svcl)
+- EMCL：约 25% (leverage ratio approximately 125%, cash borrowing) — [Global X EMCL fund page](https://www.globalx.ca/product/emcl)
 - HPYE：（「适度杠杆，部分来自期权，具体比例官网未列出」） — [Harvest HPYE fund page](https://harvestportfolios.com/etf/hpye/)
 - ENCL：~25% (125% exposure) — [Global X ENCL fund page](https://www.globalx.ca/product/encl)
 - HBTE：~25% — [Harvest HBTE fund page](https://harvestportfolios.com/etf/hbte/)
